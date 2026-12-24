@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="2080185" name="Marshall Islands" iso2="MH" iso3="MHL" numeric_code="584" currency.code="USD" capital="Majuro" continent="OC" dialling_code="692" languages="mh,en-MH" timezones="Pacific/Kwajalein,Pacific/Majuro" />
+  <State geoname_id="7303491" name="Ailinginae Atoll" country.iso2="MH" code="MH.007" type="ADM1" latitude="11.13333" longitude="166.4" />
+  <State geoname_id="7303492" name="Ailinglaplap Atoll" country.iso2="MH" code="MH.010" type="ADM1" latitude="7.38333" longitude="168.76667" />
+  <State geoname_id="7303493" name="Ailuk Atoll" country.iso2="MH" code="MH.030" type="ADM1" latitude="10.28621" longitude="169.92176" />
+  <State geoname_id="7303494" name="Arno Atoll" country.iso2="MH" code="MH.040" type="ADM1" latitude="7.06137" longitude="171.78549" />
+  <State geoname_id="7303495" name="Aur Atoll" country.iso2="MH" code="MH.050" type="ADM1" latitude="8.18702" longitude="171.13953" />
+  <State geoname_id="7303496" name="Bikar Atoll" country.iso2="MH" code="MH.060" type="ADM1" latitude="12.25111" longitude="170.10303" />
+  <State geoname_id="7303497" name="Bikini Atoll" country.iso2="MH" code="MH.070" type="ADM1" latitude="11.58363" longitude="165.37617" />
+  <State geoname_id="7303498" name="Ebon Atoll" country.iso2="MH" code="MH.080" type="ADM1" latitude="4.63333" longitude="168.71667" />
+  <State geoname_id="7303499" name="Enewetak Atoll" country.iso2="MH" code="MH.090" type="ADM1" latitude="11.5" longitude="162.25" />
+  <State geoname_id="7303500" name="Erikub Atoll" country.iso2="MH" code="MH.100" type="ADM1" latitude="9.12515" longitude="169.9918" />
+  <State geoname_id="7303501" name="Jaluit Atoll" country.iso2="MH" code="MH.120" type="ADM1" latitude="6" longitude="169.58333" />
+  <State geoname_id="7303502" name="Kwajalein Atoll" country.iso2="MH" code="MH.150" type="ADM1" latitude="9.182" longitude="167.308" />
+  <State geoname_id="7303503" name="Lae Atoll" country.iso2="MH" code="MH.160" type="ADM1" latitude="8.93333" longitude="166.23333" />
+  <State geoname_id="7303504" name="Likiep Atoll" country.iso2="MH" code="MH.180" type="ADM1" latitude="9.88333" longitude="169.15" />
+  <State geoname_id="7303505" name="Majuro Atoll" country.iso2="MH" code="MH.190" type="ADM1" latitude="7.15" longitude="171.2" />
+  <State geoname_id="7303506" name="Maloelap Atoll" country.iso2="MH" code="MH.300" type="ADM1" latitude="8.75" longitude="171.05" />
+  <State geoname_id="7303507" name="Mili Atoll" country.iso2="MH" code="MH.320" type="ADM1" latitude="6.13333" longitude="171.91667" />
+  <State geoname_id="7303508" name="Namdrik Atoll" country.iso2="MH" code="MH.330" type="ADM1" latitude="5.6" longitude="168.11667" />
+  <State geoname_id="7303509" name="Namu Atoll" country.iso2="MH" code="MH.340" type="ADM1" latitude="8" longitude="168.16667" />
+  <State geoname_id="7303510" name="Rongelap Atoll" country.iso2="MH" code="MH.350" type="ADM1" latitude="11.33333" longitude="166.83333" />
+  <State geoname_id="7303511" name="Rongrik Atoll" country.iso2="MH" code="MH.360" type="ADM1" latitude="11.35" longitude="167.43333" />
+  <State geoname_id="7303512" name="Taka Atoll" country.iso2="MH" code="MH.385" type="ADM1" latitude="11.17301" longitude="169.58633" />
+  <State geoname_id="7303513" name="Bokak Atoll" country.iso2="MH" code="MH.073" type="ADM1" latitude="14.61667" longitude="168.96667" />
+  <State geoname_id="7303514" name="Ujae Atoll" country.iso2="MH" code="MH.390" type="ADM1" latitude="9.0804" longitude="165.62782" />
+  <State geoname_id="7303515" name="Ujelang" country.iso2="MH" code="MH.400" type="ADM1" latitude="9.81667" longitude="160.91667" />
+  <State geoname_id="7303516" name="Utrik Atoll" country.iso2="MH" code="MH.410" type="ADM1" latitude="11.26865" longitude="169.80967" />
+  <State geoname_id="7303517" name="Wotho Atoll" country.iso2="MH" code="MH.420" type="ADM1" latitude="10.1" longitude="165.98333" />
+  <State geoname_id="7303518" name="Wotje Atoll" country.iso2="MH" code="MH.430" type="ADM1" latitude="9.5134" longitude="170.02304" />
+  <State geoname_id="7303519" name="Jabat Island" country.iso2="MH" code="MH.110" type="ADM1" latitude="7.75131" longitude="168.97676" />
+  <State geoname_id="7303520" name="Jemo Island" country.iso2="MH" code="MH.130" type="ADM1" latitude="10.0792" longitude="169.524" />
+  <State geoname_id="7303521" name="Kili Island" country.iso2="MH" code="MH.140" type="ADM1" latitude="5.64605" longitude="169.12654" />
+  <State geoname_id="7303522" name="Lib Island" country.iso2="MH" code="MH.170" type="ADM1" latitude="8.3136" longitude="167.38" />
+  <State geoname_id="7303523" name="Mejit Island" country.iso2="MH" code="MH.310" type="ADM1" latitude="10.2775" longitude="170.8692" />
+  <City geoname_id="2080115" name="Likiep" latitude="9.82511" longitude="169.31065" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303504" timezone="Pacific/Majuro" />
+  <City geoname_id="2080422" name="Jabor" latitude="5.92098" longitude="169.64335" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303501" timezone="Pacific/Majuro" />
+  <City geoname_id="2080970" name="Ailuk" latitude="10.21972" longitude="169.97967" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303493" timezone="Pacific/Majuro" />
+  <City geoname_id="2113779" name="Majuro" latitude="7.08971" longitude="171.38027" country.iso2="MH" feature_code="PPLC" state.geoname_id="7303505" timezone="Pacific/Majuro" />
+  <City geoname_id="4039539" name="Taroa" latitude="8.70576" longitude="171.2275" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303506" timezone="Pacific/Majuro" />
+  <City geoname_id="7304298" name="Laura" latitude="7.14654" longitude="171.03704" country.iso2="MH" feature_code="PPL" state.geoname_id="7303505" timezone="Pacific/Majuro" />
+  <City geoname_id="7304467" name="Ebaye" latitude="8.77479" longitude="167.73919" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303502" timezone="Pacific/Kwajalein" />
+  <City geoname_id="7306511" name="Enewetak" latitude="11.34735" longitude="162.33733" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303499" timezone="Pacific/Majuro" />
+  <City geoname_id="7306512" name="Ebon" latitude="4.58199" longitude="168.69636" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303498" timezone="Pacific/Majuro" />
+  <City geoname_id="7306513" name="Aur" latitude="8.1499" longitude="171.16869" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303495" timezone="Pacific/Majuro" />
+  <City geoname_id="7306514" name="Arno" latitude="7.06691" longitude="171.55413" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303494" timezone="Pacific/Majuro" />
+  <City geoname_id="7306515" name="Airuk" latitude="7.27717" longitude="168.8203" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303492" timezone="Pacific/Majuro" />
+  <City geoname_id="7306516" name="Mili" latitude="6.0815" longitude="171.73502" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303507" timezone="Pacific/Majuro" />
+  <City geoname_id="7306517" name="Lae" latitude="8.92217" longitude="166.26344" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303503" timezone="Pacific/Majuro" />
+  <City geoname_id="7306518" name="Utrik" latitude="11.22778" longitude="169.84739" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303516" timezone="Pacific/Majuro" />
+  <City geoname_id="7306519" name="Ujae" latitude="8.93218" longitude="165.76416" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303514" timezone="Pacific/Majuro" />
+  <City geoname_id="7306520" name="Rongelap" latitude="11.16351" longitude="166.89408" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303510" timezone="Pacific/Majuro" />
+  <City geoname_id="7306521" name="Loen" latitude="7.76007" longitude="168.23072" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303509" timezone="Pacific/Majuro" />
+  <City geoname_id="7306522" name="Namdrik" latitude="5.59944" longitude="168.10282" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303508" timezone="Pacific/Majuro" />
+  <City geoname_id="7306523" name="Mejit" latitude="10.27531" longitude="170.86461" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303523" timezone="Pacific/Majuro" />
+  <City geoname_id="7306524" name="Lib" latitude="8.31221" longitude="167.37662" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303522" timezone="Pacific/Majuro" />
+  <City geoname_id="7306525" name="Kili" latitude="5.64387" longitude="169.12109" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303521" timezone="Pacific/Majuro" />
+  <City geoname_id="7306526" name="Jabat" latitude="7.75003" longitude="168.97513" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303519" timezone="Pacific/Kwajalein" />
+  <City geoname_id="7306528" name="Wotje" latitude="9.45429" longitude="170.23674" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303518" timezone="Pacific/Majuro" />
+  <City geoname_id="7306529" name="Wotho" latitude="10.16575" longitude="166.01022" country.iso2="MH" feature_code="PPLA" state.geoname_id="7303517" timezone="Pacific/Majuro" />
+  <City geoname_id="8347657" name="Dalap-Uliga-Dorrit" latitude="7.087" longitude="171.377" country.iso2="MH" feature_code="PPL" state.geoname_id="7303505" timezone="Pacific/Majuro" />
+</SeedData>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="JMD" name="Jamaican Dollar" />
+  <Country geoname_id="3489940" name="Jamaica" iso2="JM" iso3="JAM" numeric_code="388" currency.code="JMD" capital="Kingston" continent="NA" dialling_code="+1-876" languages="en-JM" timezones="America/Jamaica" latitude="18.16667" longitude="-77.25" />
+  <State geoname_id="3488081" name="Westmoreland" country.iso2="JM" code="JM.16" type="ADM1" latitude="18.23333" longitude="-78.15" />
+  <State geoname_id="3488222" name="Trelawny Parish" country.iso2="JM" code="JM.15" type="ADM1" latitude="18.38333" longitude="-77.63333" />
+  <State geoname_id="3488688" name="Saint Thomas Parish" country.iso2="JM" code="JM.14" type="ADM1" latitude="17.9" longitude="-76.43333" />
+  <State geoname_id="3488693" name="Saint Mary Parish" country.iso2="JM" code="JM.13" type="ADM1" latitude="18.31667" longitude="-76.9" />
+  <State geoname_id="3488700" name="Saint James Parish" country.iso2="JM" code="JM.12" type="ADM1" latitude="18.38333" longitude="-77.88333" />
+  <State geoname_id="3488708" name="St. Elizabeth" country.iso2="JM" code="JM.11" type="ADM1" latitude="18.05" longitude="-77.78333" />
+  <State geoname_id="3488711" name="Saint Catherine Parish" country.iso2="JM" code="JM.10" type="ADM1" latitude="18.06667" longitude="-77.01667" />
+  <State geoname_id="3488715" name="Saint Ann Parish" country.iso2="JM" code="JM.09" type="ADM1" latitude="18.35" longitude="-77.26667" />
+  <State geoname_id="3488716" name="Saint Andrew Parish" country.iso2="JM" code="JM.08" type="ADM1" latitude="18.06667" longitude="-76.75" />
+  <State geoname_id="3488997" name="Portland Parish" country.iso2="JM" code="JM.07" type="ADM1" latitude="18.13333" longitude="-76.53333" />
+  <State geoname_id="3489586" name="Manchester" country.iso2="JM" code="JM.04" type="ADM1" latitude="18.05" longitude="-77.53333" />
+  <State geoname_id="3489853" name="Kingston" country.iso2="JM" code="JM.17" type="ADM1" latitude="17.96667" longitude="-76.8" />
+  <State geoname_id="3490145" name="Hanover" country.iso2="JM" code="JM.02" type="ADM1" latitude="18.41667" longitude="-78.13333" />
+  <State geoname_id="3490952" name="Clarendon" country.iso2="JM" code="JM.01" type="ADM1" latitude="17.98333" longitude="-77.3" />
+  <City geoname_id="3487943" name="Sherwood Content" latitude="18.39116" longitude="-77.62834" country.iso2="JM" feature_code="PPL" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3487963" name="Yallahs" latitude="17.8748" longitude="-76.56245" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3488020" name="Williamsfield" latitude="18.06667" longitude="-77.46667" country.iso2="JM" feature_code="PPL" state.geoname_id="3489586" timezone="America/Jamaica" />
+  <City geoname_id="3488037" name="Whithorn" latitude="18.26379" longitude="-78.03328" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3488056" name="Whitehouse" latitude="18.09342" longitude="-77.96711" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3488133" name="Wakefield" latitude="18.41211" longitude="-77.72183" country.iso2="JM" feature_code="PPL" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3488180" name="Ulster Spring" latitude="18.31482" longitude="-77.52067" country.iso2="JM" feature_code="PPL" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3488217" name="Trinity Ville" latitude="17.96076" longitude="-76.51427" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3488236" name="Tower Hill" latitude="18.0128" longitude="-76.65098" country.iso2="JM" feature_code="PPL" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3488380" name="Stony Hill" latitude="18.07716" longitude="-76.79" country.iso2="JM" feature_code="PPL" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3488465" name="Spanish Town" latitude="17.99107" longitude="-76.95742" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3488479" name="Southfield" latitude="17.8878" longitude="-77.66713" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3488540" name="Siloah" latitude="18.16709" longitude="-77.70348" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3488597" name="Seaforth" latitude="17.93578" longitude="-76.4573" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3488613" name="Savanna-la-Mar" latitude="18.21895" longitude="-78.1332" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3488620" name="Santa Cruz" latitude="18.05336" longitude="-77.69836" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3488635" name="Sandy Bay" latitude="18.44854" longitude="-78.07321" country.iso2="JM" feature_code="PPL" state.geoname_id="3490145" timezone="America/Jamaica" />
+  <City geoname_id="3488713" name="Saint Ann’s Bay" latitude="18.43581" longitude="-77.20098" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3488726" name="Runaway Bay" latitude="18.45962" longitude="-77.3357" country.iso2="JM" feature_code="PPL" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3488777" name="Rocky Point" latitude="17.774" longitude="-77.26107" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3488809" name="Riversdale" latitude="18.16586" longitude="-76.96417" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3488834" name="Richmond" latitude="18.25478" longitude="-76.88799" country.iso2="JM" feature_code="PPL" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3488914" name="Race Course" latitude="17.836" longitude="-77.2855" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3488977" name="Porus" latitude="18.03535" longitude="-77.41166" country.iso2="JM" feature_code="PPL" state.geoname_id="3489586" timezone="America/Jamaica" />
+  <City geoname_id="3488980" name="Port Royal" latitude="17.93738" longitude="-76.84062" country.iso2="JM" feature_code="PPL" state.geoname_id="3489853" timezone="America/Jamaica" />
+  <City geoname_id="3488981" name="Portmore" latitude="17.97102" longitude="-76.88691" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3488985" name="Port Maria" latitude="18.36849" longitude="-76.88946" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3489005" name="Port Antonio" latitude="18.17889" longitude="-76.45215" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488997" timezone="America/Jamaica" />
+  <City geoname_id="3489011" name="Point Hill" latitude="18.08988" longitude="-77.10759" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3489062" name="Petersfield" latitude="18.26158" longitude="-78.07117" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3489193" name="Orange Bay" latitude="18.3667" longitude="-78.30754" country.iso2="JM" feature_code="PPL" state.geoname_id="3490145" timezone="America/Jamaica" />
+  <City geoname_id="3489200" name="Oracabessa" latitude="18.40319" longitude="-76.94641" country.iso2="JM" feature_code="PPL" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3489225" name="Old Harbour Bay" latitude="17.90918" longitude="-77.09718" country.iso2="JM" feature_code="PPLA2" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3489227" name="Old Harbour" latitude="17.94144" longitude="-77.10898" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3489239" name="Ocho Rios" latitude="18.4076" longitude="-77.10312" country.iso2="JM" feature_code="PPL" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3489297" name="New Kingston" latitude="18.00747" longitude="-76.78319" country.iso2="JM" feature_code="PPLX" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3489331" name="Negril" latitude="18.26844" longitude="-78.3481" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3489344" name="Nain" latitude="17.96526" longitude="-77.60528" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3489411" name="Mountain View Gardens" latitude="17.98559" longitude="-76.76714" country.iso2="JM" feature_code="PPLX" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3489440" name="Morant Bay" latitude="17.88145" longitude="-76.40927" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3489445" name="Moore Town" latitude="18.07767" longitude="-76.42577" country.iso2="JM" feature_code="PPL" state.geoname_id="3488997" timezone="America/Jamaica" />
+  <City geoname_id="3489460" name="Montego Bay" latitude="18.47116" longitude="-77.91883" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488700" timezone="America/Jamaica" />
+  <City geoname_id="3489464" name="Moneague" latitude="18.27556" longitude="-77.11177" country.iso2="JM" feature_code="PPL" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3489467" name="Mona Heights" latitude="18.01375" longitude="-76.75186" country.iso2="JM" feature_code="PPLX" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3489523" name="May Pen" latitude="17.96454" longitude="-77.24515" country.iso2="JM" feature_code="PPLA" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3489531" name="Mavis Bank" latitude="18.03111" longitude="-76.65792" country.iso2="JM" feature_code="PPL" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3489555" name="Maroon Town" latitude="18.34464" longitude="-77.79544" country.iso2="JM" feature_code="PPL" state.geoname_id="3488700" timezone="America/Jamaica" />
+  <City geoname_id="3489577" name="Mandeville" latitude="18.04168" longitude="-77.50714" country.iso2="JM" feature_code="PPLA" state.geoname_id="3489586" timezone="America/Jamaica" />
+  <City geoname_id="3489582" name="Manchioneal" latitude="18.04444" longitude="-76.27735" country.iso2="JM" feature_code="PPL" state.geoname_id="3488997" timezone="America/Jamaica" />
+  <City geoname_id="3489603" name="Malvern" latitude="17.96667" longitude="-77.7" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3489633" name="Maggotty" latitude="18.16129" longitude="-77.76457" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3489651" name="Lucky Hill" latitude="18.31002" longitude="-77.01491" country.iso2="JM" feature_code="PPL" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3489657" name="Lucea" latitude="18.45095" longitude="-78.17356" country.iso2="JM" feature_code="PPLA" state.geoname_id="3490145" timezone="America/Jamaica" />
+  <City geoname_id="3489714" name="Lluidas Vale" latitude="18.12756" longitude="-77.14881" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3489741" name="Little London" latitude="18.2483" longitude="-78.21641" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3489758" name="Lionel Town" latitude="17.81007" longitude="-77.24061" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3489760" name="Linstead" latitude="18.13683" longitude="-77.03171" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3489829" name="Lacovia" latitude="18.09356" longitude="-77.769" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3489854" name="Kingston" latitude="17.99702" longitude="-76.79358" country.iso2="JM" feature_code="PPLC" state.geoname_id="3489853" timezone="America/Jamaica" />
+  <City geoname_id="3489888" name="Kellits" latitude="18.17278" longitude="-77.23083" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3489962" name="Islington" latitude="18.30922" longitude="-76.85482" country.iso2="JM" feature_code="PPL" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3490031" name="Hope Bay" latitude="18.19882" longitude="-76.56539" country.iso2="JM" feature_code="PPL" state.geoname_id="3488997" timezone="America/Jamaica" />
+  <City geoname_id="3490106" name="Hayes" latitude="17.87569" longitude="-77.23711" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3490165" name="Half Way Tree" latitude="18.01248" longitude="-76.79928" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3490273" name="Grange Hill" latitude="18.31062" longitude="-78.18431" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3490293" name="Gordon Town" latitude="18.03578" longitude="-76.71783" country.iso2="JM" feature_code="PPL" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3490318" name="Golden Grove" latitude="17.93361" longitude="-76.27254" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3490368" name="Gayle" latitude="18.32642" longitude="-77.00971" country.iso2="JM" feature_code="PPL" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3490390" name="Frome" latitude="18.29407" longitude="-78.15469" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3490520" name="Falmouth" latitude="18.49358" longitude="-77.65587" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3490539" name="Ewarton" latitude="18.18333" longitude="-77.08536" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3490616" name="Easington" latitude="17.92397" longitude="-76.58824" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3490633" name="Duncans" latitude="18.468" longitude="-77.53633" country.iso2="JM" feature_code="PPL" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3490716" name="Discovery Bay" latitude="18.45873" longitude="-77.39997" country.iso2="JM" feature_code="PPL" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3490758" name="Darliston" latitude="18.23731" longitude="-77.97626" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3490768" name="Dalvey" latitude="17.91184" longitude="-76.24864" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3490880" name="Constant Spring" latitude="18.05078" longitude="-76.79372" country.iso2="JM" feature_code="PPL" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="3490899" name="Coleyville" latitude="18.20783" longitude="-77.50754" country.iso2="JM" feature_code="PPL" state.geoname_id="3489586" timezone="America/Jamaica" />
+  <City geoname_id="3490944" name="Clarks Town" latitude="18.4182" longitude="-77.54632" country.iso2="JM" feature_code="PPL" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3491007" name="Chapelton" latitude="18.08333" longitude="-77.26667" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="3491055" name="Cascade" latitude="18.39747" longitude="-78.10337" country.iso2="JM" feature_code="PPL" state.geoname_id="3490145" timezone="America/Jamaica" />
+  <City geoname_id="3491102" name="Cambridge" latitude="18.31326" longitude="-77.90252" country.iso2="JM" feature_code="PPL" state.geoname_id="3488700" timezone="America/Jamaica" />
+  <City geoname_id="3491161" name="Bull Savannah" latitude="17.88678" longitude="-77.59022" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3491175" name="Buff Bay" latitude="18.23287" longitude="-76.66118" country.iso2="JM" feature_code="PPL" state.geoname_id="3488997" timezone="America/Jamaica" />
+  <City geoname_id="3491293" name="Bog Walk" latitude="18.10205" longitude="-77.00541" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="3491327" name="Bluefields" latitude="18.16602" longitude="-78.02702" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3491355" name="Black River" latitude="18.02636" longitude="-77.84873" country.iso2="JM" feature_code="PPLA" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3491381" name="Bethel Town" latitude="18.29503" longitude="-77.95112" country.iso2="JM" feature_code="PPL" state.geoname_id="3488081" timezone="America/Jamaica" />
+  <City geoname_id="3491448" name="Bath" latitude="17.9482" longitude="-76.34916" country.iso2="JM" feature_code="PPL" state.geoname_id="3488688" timezone="America/Jamaica" />
+  <City geoname_id="3491465" name="Barbican" latitude="18.45038" longitude="-78.10142" country.iso2="JM" feature_code="PPL" state.geoname_id="3490145" timezone="America/Jamaica" />
+  <City geoname_id="3491487" name="Bamboo" latitude="18.39216" longitude="-77.26429" country.iso2="JM" feature_code="PPL" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3491501" name="Balaclava" latitude="18.17228" longitude="-77.64375" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="3491556" name="Annotto Bay" latitude="18.2717" longitude="-76.76523" country.iso2="JM" feature_code="PPL" state.geoname_id="3488693" timezone="America/Jamaica" />
+  <City geoname_id="3491570" name="Anchovy" latitude="18.4103" longitude="-77.93166" country.iso2="JM" feature_code="PPL" state.geoname_id="3488700" timezone="America/Jamaica" />
+  <City geoname_id="3491586" name="Alligator Pond" latitude="17.86932" longitude="-77.56769" country.iso2="JM" feature_code="PPL" state.geoname_id="3489586" timezone="America/Jamaica" />
+  <City geoname_id="3491593" name="Alexandria" latitude="18.30768" longitude="-77.35335" country.iso2="JM" feature_code="PPL" state.geoname_id="3488715" timezone="America/Jamaica" />
+  <City geoname_id="3491602" name="Albert Town" latitude="18.29434" longitude="-77.54239" country.iso2="JM" feature_code="PPL" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="3491620" name="Accompong" latitude="18.22627" longitude="-77.7536" country.iso2="JM" feature_code="PPL" state.geoname_id="3488708" timezone="America/Jamaica" />
+  <City geoname_id="6690257" name="Above Rocks" latitude="18.10678" longitude="-76.87608" country.iso2="JM" feature_code="PPL" state.geoname_id="3488711" timezone="America/Jamaica" />
+  <City geoname_id="8062858" name="Limit" latitude="18.15287" longitude="-77.47121" country.iso2="JM" feature_code="PPL" state.geoname_id="3490952" timezone="America/Jamaica" />
+  <City geoname_id="9308152" name="Quickstep" latitude="18.25268" longitude="-77.7044" country.iso2="JM" feature_code="PPLA2" state.geoname_id="3488222" timezone="America/Jamaica" />
+  <City geoname_id="10400280" name="Barrett Town" latitude="18.51491" longitude="-77.80178" country.iso2="JM" feature_code="PPL" state.geoname_id="3488700" timezone="America/Jamaica" />
+  <City geoname_id="12625467" name="Penwood" latitude="18.00982" longitude="-76.83347" country.iso2="JM" feature_code="PPLX" state.geoname_id="3488716" timezone="America/Jamaica" />
+  <City geoname_id="12625903" name="Torrington Park" latitude="17.98878" longitude="-76.79426" country.iso2="JM" feature_code="PPLX" state.geoname_id="3488716" timezone="America/Jamaica" />
+</SeedData>

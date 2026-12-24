@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="KZT" name="Tenge" />
+  <Country geoname_id="1522867" name="Kazakhstan" iso2="KZ" iso3="KAZ" numeric_code="398" currency.code="KZT" capital="Nur-Sultan" continent="AS" dialling_code="7" languages="kk,ru" timezones="Asia/Almaty,Asia/Aqtau,Asia/Aqtobe,Asia/Atyrau,Asia/Oral,Asia/Qostanay,Asia/Qyzylorda" neighbours.iso2="TM,CN,KG,UZ,RU" latitude="48" longitude="68" />
+  <State geoname_id="607847" name="West Kazakhstan" country.iso2="KZ" code="KZ.07" type="ADM1" latitude="49.81667" longitude="50.68333" />
+  <State geoname_id="608879" name="Mangystau" country.iso2="KZ" code="KZ.09" type="ADM1" latitude="44.06667" longitude="53.98333" />
+  <State geoname_id="609862" name="Atyrau Oblisi" country.iso2="KZ" code="KZ.06" type="ADM1" latitude="47" longitude="52" />
+  <State geoname_id="610688" name="Aktobe" country.iso2="KZ" code="KZ.04" type="ADM1" latitude="48.61667" longitude="58.6" />
+  <State geoname_id="1517381" name="East Kazakhstan" country.iso2="KZ" code="KZ.15" type="ADM1" latitude="49.03333" longitude="84.15" />
+  <State geoname_id="1518003" name="Aqmola" country.iso2="KZ" code="KZ.03" type="ADM1" latitude="51.78333" longitude="69.9" />
+  <State geoname_id="1519367" name="North Kazakhstan" country.iso2="KZ" code="KZ.16" type="ADM1" latitude="54.28333" longitude="69.46667" />
+  <State geoname_id="1520239" name="Pavlodar Region" country.iso2="KZ" code="KZ.11" type="ADM1" latitude="52.08333" longitude="76.25" />
+  <State geoname_id="1521406" name="Kyzylorda" country.iso2="KZ" code="KZ.14" type="ADM1" latitude="45.16667" longitude="63.7" />
+  <State geoname_id="1521671" name="Kostanay" country.iso2="KZ" code="KZ.13" type="ADM1" latitude="51.6" longitude="64.01667" />
+  <State geoname_id="1523401" name="Karaganda" country.iso2="KZ" code="KZ.12" type="ADM1" latitude="48.71667" longitude="73.76667" />
+  <State geoname_id="1524444" name="Zhambyl" country.iso2="KZ" code="KZ.17" type="ADM1" latitude="44.31667" longitude="72.13333" />
+  <State geoname_id="1524787" name="Turkistan" country.iso2="KZ" code="KZ.10" type="ADM1" latitude="43.25" longitude="68.66667" />
+  <State geoname_id="1526395" name="Almaty" country.iso2="KZ" code="KZ.02" type="ADM1" latitude="43.26667" longitude="76.9" />
+  <State geoname_id="1537162" name="Almaty Region" country.iso2="KZ" code="KZ.01" type="ADM1" latitude="44.06667" longitude="76.45" />
+  <State geoname_id="1537272" name="Shymkent" country.iso2="KZ" code="KZ.1537272" type="ADM1" latitude="42.31667" longitude="69.58333" />
+  <State geoname_id="1538316" name="Baikonur" country.iso2="KZ" code="KZ.08" type="ADM1" latitude="45.65" longitude="63.28333" />
+  <State geoname_id="1538317" name="Astana" country.iso2="KZ" code="KZ.05" type="ADM1" latitude="51.13333" longitude="71.43333" />
+  <State geoname_id="12510143" name="Abai Region" country.iso2="KZ" code="KZ.12510143" type="ADM1" latitude="49.28961" longitude="79.33354" />
+  <State geoname_id="12510144" name="Zhetysu Region" country.iso2="KZ" code="KZ.12510144" type="ADM1" latitude="45.65465" longitude="78.68622" />
+  <State geoname_id="12510145" name="Ulytau Region" country.iso2="KZ" code="KZ.12510145" type="ADM1" latitude="48.13857" longitude="68.74941" />
+  <City geoname_id="607510" name="Zhumysker" latitude="49.33333" longitude="49.4" country.iso2="KZ" feature_code="PPL" timezone="Asia/Oral" />
+  <City geoname_id="607551" name="Zhetybay" latitude="43.58928" longitude="52.10313" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="607610" name="Zhanaozen" latitude="43.34116" longitude="52.86192" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="607629" name="Zhanama" latitude="48.81799" longitude="51.86308" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="608036" name="Temir" latitude="49.14284" longitude="57.12736" country.iso2="KZ" feature_code="PPL" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608053" name="Taūshyq" latitude="44.34678" longitude="51.34932" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="608270" name="Shubarshi" latitude="48.58022" longitude="57.18289" country.iso2="KZ" feature_code="PPL" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608271" name="Shubarkuduk" latitude="49.14391" longitude="56.48196" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608324" name="Shetpe" latitude="44.13922" longitude="52.15305" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="608359" name="Shalqar" latitude="47.83154" longitude="59.61926" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608362" name="Shalkar" latitude="48.03333" longitude="48.9" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="608402" name="Say-Otes" latitude="44.32787" longitude="53.53216" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="608413" name="Saykhin" latitude="48.85611" longitude="46.83361" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="608414" name="Saykhin" latitude="48.81441" longitude="46.76946" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="608629" name="Peremetnoe" latitude="51.19801" longitude="50.85291" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="608647" name="Oyyl" latitude="49.0725" longitude="54.66304" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608668" name="Oral" latitude="51.24601" longitude="51.42558" country.iso2="KZ" feature_code="PPLA" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="608679" name="Kandyagash" latitude="49.46917" longitude="57.41865" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608722" name="Xamït Erğalïyev awılı" latitude="47.35296" longitude="51.20102" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="608724" name="Qobda" latitude="50.14928" longitude="55.66889" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608729" name="Zhana-Omir" latitude="51.05998" longitude="51.56722" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="608778" name="Munayshy" latitude="43.49988" longitude="52.09745" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="608816" name="Miyaly" latitude="48.88548" longitude="53.79168" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="608867" name="Martuk" latitude="50.74746" longitude="56.50611" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="608872" name="Maqat" latitude="47.64967" longitude="53.34291" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="608880" name="Mangistau" latitude="43.69088" longitude="51.32237" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="608901" name="Maloye Ganyushkino" latitude="46.6" longitude="49.26667" country.iso2="KZ" feature_code="PPLX" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="608915" name="Makhambet" latitude="47.67061" longitude="51.58598" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="609123" name="Qulsary" latitude="46.95307" longitude="54.01978" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="609167" name="Krugloozërnoye" latitude="51.08167" longitude="51.29052" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609404" name="Khromtau" latitude="50.25161" longitude="58.43574" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="609454" name="Kaztalovka" latitude="49.76702" longitude="48.6893" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609537" name="Karaton" latitude="46.43685" longitude="53.48905" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="609544" name="Karatobe" latitude="49.68914" longitude="53.51005" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609655" name="Karagandy" latitude="49.80187" longitude="73.10211" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="609721" name="Tasqala" latitude="51.11073" longitude="50.29454" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609798" name="Inderbor" latitude="48.55" longitude="51.78333" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="609906" name="Fort-Shevchenko" latitude="44.50654" longitude="50.26388" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="609915" name="Terekti" latitude="51.2221" longitude="51.95731" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609919" name="Kuryk" latitude="43.18032" longitude="51.68116" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="609924" name="Embi" latitude="48.82981" longitude="58.15042" country.iso2="KZ" feature_code="PPL" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="609953" name="Zhanibek" latitude="49.42278" longitude="46.84626" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609965" name="Zhangaqala" latitude="49.21532" longitude="50.29009" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="609977" name="Zhympity" latitude="50.25645" longitude="52.59707" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="610023" name="Dossor" latitude="47.53234" longitude="52.9709" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="610091" name="Shyngyrlau" latitude="51.09959" longitude="54.08412" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="610132" name="Chapayev" latitude="50.18888" longitude="51.16978" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="610164" name="Burlin" latitude="51.42781" longitude="52.71076" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="610298" name="Beyneu" latitude="45.31667" longitude="55.2" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="610386" name="Bayganin" latitude="48.68975" longitude="55.87512" country.iso2="KZ" feature_code="PPL" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="610389" name="Baychunas" latitude="47.2404" longitude="52.9403" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="610398" name="Bautino" latitude="44.54479" longitude="50.24629" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="610416" name="Badamsha" latitude="50.56183" longitude="58.2772" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="610445" name="Balykshi" latitude="47.06667" longitude="51.86667" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="610529" name="Atyrau" latitude="47.1048" longitude="51.88427" country.iso2="KZ" feature_code="PPLA" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="610611" name="Aktobe" latitude="50.27969" longitude="57.20718" country.iso2="KZ" feature_code="PPLA" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="610612" name="Aktau" latitude="43.66105" longitude="51.17392" country.iso2="KZ" feature_code="PPLA" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="610613" name="Aqsay" latitude="51.1681" longitude="52.99782" country.iso2="KZ" feature_code="PPL" state.geoname_id="607847" timezone="Asia/Oral" />
+  <City geoname_id="610658" name="Algha" latitude="49.89863" longitude="57.32787" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="610743" name="Akkistau" latitude="47.22107" longitude="51.0063" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="610764" name="Akkol’" latitude="48.77358" longitude="53.18177" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="828390" name="Umirzak" latitude="43.59762" longitude="51.24094" country.iso2="KZ" feature_code="PPL" state.geoname_id="608879" timezone="Asia/Aqtau" />
+  <City geoname_id="828394" name="Biikzhal" latitude="46.7949" longitude="54.71762" country.iso2="KZ" feature_code="PPL" state.geoname_id="609862" timezone="Asia/Atyrau" />
+  <City geoname_id="1484007" name="Qasym Qaysenov" latitude="49.87386" longitude="82.49485" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1516438" name="Altay" latitude="49.73626" longitude="84.25416" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1516519" name="Zhosaly" latitude="45.48778" longitude="64.07806" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1516527" name="Zholymbet" latitude="51.74259" longitude="71.70971" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1516589" name="Zhezqazghan" latitude="47.79411" longitude="67.70628" country.iso2="KZ" feature_code="PPLA" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="1516590" name="Zhezkent" latitude="50.93112" longitude="81.3615" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1516601" name="Zhitikara" latitude="52.19019" longitude="61.19894" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1516634" name="Zhelezinka" latitude="53.5388" longitude="75.31326" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1516678" name="Zharyk" latitude="48.85692" longitude="72.83598" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1516776" name="Zhansugurov" latitude="45.39743" longitude="79.50345" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1516788" name="Zhangatas" latitude="43.56274" longitude="69.73209" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1516789" name="Novokazalinsk" latitude="45.84806" longitude="62.15254" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1516905" name="Taraz" latitude="42.89799" longitude="71.37334" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1516984" name="Zhalghyztobe" latitude="49.21094" longitude="81.21596" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1517020" name="Zhaksy" latitude="51.91058" longitude="67.31665" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1517047" name="Zerenda" latitude="52.90599" longitude="69.15593" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1517060" name="Zaysan" latitude="47.46657" longitude="84.87144" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1517073" name="Tobyl" latitude="53.20666" longitude="63.70038" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1517092" name="Zaporozhye" latitude="51.61297" longitude="67.42492" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1517131" name="Yul’yevka" latitude="52.11775" longitude="64.27539" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1517136" name="Yrghyz" latitude="48.61958" longitude="61.26067" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="1517305" name="Yavlenka" latitude="54.34525" longitude="68.4574" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1517323" name="Zhangaqorghan" latitude="43.90652" longitude="67.24637" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1517354" name="Vozvyshenka" latitude="54.4354" longitude="70.94224" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1517410" name="Saumalkol’" latitude="53.2927" longitude="68.105" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1517411" name="Volodarskoye" latitude="52.66119" longitude="66.59684" country.iso2="KZ" feature_code="PPL" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1517443" name="Arshaly" latitude="50.83112" longitude="72.17995" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1517471" name="Atameken" latitude="44.21321" longitude="80.20605" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1517474" name="Verkhniye Kayrakty" latitude="48.68333" longitude="73.28333" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1517501" name="Turar Ryskulov" latitude="42.5334" longitude="70.3496" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1517563" name="Uzunagach" latitude="43.22259" longitude="76.31871" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1517610" name="Ūst’-Talovka" latitude="50.55058" longitude="81.84847" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1517628" name="Uspenka" latitude="52.90727" longitude="77.41813" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1517637" name="Ushtobe" latitude="45.25258" longitude="77.98284" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1517717" name="Saryköl" latitude="53.31891" longitude="65.53923" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1517721" name="Urzhar" latitude="47.09302" longitude="81.62939" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1517743" name="Ulytau" latitude="48.65504" longitude="67.00586" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="1517746" name="Botaqara" latitude="50.05928" longitude="73.71524" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1517808" name="Ul’ba" latitude="50.26581" longitude="83.37804" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1517836" name="Usharal" latitude="46.16926" longitude="80.94331" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1517880" name="Tyul’kubas" latitude="42.48578" longitude="70.29601" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1517945" name="Turkistan" latitude="43.29458" longitude="68.25685" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1517957" name="Turgen" latitude="43.40056" longitude="77.59333" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1518009" name="Timiryazevo" latitude="53.74947" longitude="66.48852" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1518019" name="Troyebratskiy" latitude="54.44306" longitude="66.07982" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1518062" name="Torghay" latitude="49.63072" longitude="63.49035" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1518112" name="Tokarevka" latitude="50.11573" longitude="73.16034" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1518139" name="Tobol" latitude="52.69366" longitude="62.5914" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1518203" name="Terenozek" latitude="45.05048" longitude="64.98258" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1518262" name="Temirtau" latitude="50.05197" longitude="72.95497" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1518266" name="Temirlanovka" latitude="42.59998" longitude="69.25836" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1518296" name="Tekeli" latitude="44.8678" longitude="78.72807" country.iso2="KZ" feature_code="PPLX" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1518380" name="Tasty" latitude="50.46429" longitude="65.97296" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1518431" name="Tasbuget" latitude="44.77018" longitude="65.55461" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1518462" name="Ayat" latitude="52.83554" longitude="62.52078" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1518511" name="Talshik" latitude="53.63736" longitude="71.87404" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1518518" name="Talghar" latitude="43.30235" longitude="77.23811" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1518542" name="Taldykorgan" latitude="45.01556" longitude="78.37389" country.iso2="KZ" feature_code="PPLA" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1518622" name="Tayynsha" latitude="53.84665" longitude="69.75987" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1518687" name="Suykbulak" latitude="49.70837" longitude="81.04854" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1518768" name="Stepnyak" latitude="52.83489" longitude="70.78861" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1518936" name="Smirnovo" latitude="54.5148" longitude="69.42732" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1518945" name="Myrzakent" latitude="40.66338" longitude="68.5451" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1518980" name="Shymkent" latitude="42.30988" longitude="69.60042" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1537272" timezone="Asia/Almaty" />
+  <City geoname_id="1519030" name="Shu" latitude="43.60507" longitude="73.76221" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1519050" name="Shortandy" latitude="51.69934" longitude="70.99129" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1519055" name="Chernak" latitude="43.40025" longitude="68.0237" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1519226" name="Shemonaikha" latitude="50.62899" longitude="81.91092" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1519230" name="Shelek" latitude="43.59623" longitude="78.25745" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1519244" name="Shchuchinsk" latitude="52.93592" longitude="70.18895" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1519246" name="Sharbaqty" latitude="52.49087" longitude="78.15556" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1519259" name="Shaul’der" latitude="42.79097" longitude="68.37172" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1519275" name="Shar" latitude="49.5872" longitude="81.04883" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1519277" name="Shantobe" latitude="52.45376" longitude="68.17475" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1519327" name="Shakhtinsk" latitude="49.70713" longitude="72.59321" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1519333" name="Shakhan" latitude="49.81958" longitude="72.65407" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1519379" name="Sevastopol’" latitude="53.13434" longitude="65.79138" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1519385" name="Sergeyevka" latitude="53.88139" longitude="67.40882" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1519395" name="Serebryansk" latitude="49.68402" longitude="83.29677" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1519417" name="Äūlīeköl" latitude="52.3585" longitude="64.13429" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1519422" name="Semey" latitude="50.42064" longitude="80.25025" country.iso2="KZ" feature_code="PPLA" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1519455" name="Sayram" latitude="42.3025" longitude="69.75758" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1519463" name="Sayaq" latitude="47" longitude="77.26667" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1519516" name="Sastobe" latitude="42.5533" longitude="69.99835" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1519563" name="Saryshaghan" latitude="46.11805" longitude="73.61336" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1519580" name="Saryozek" latitude="44.36178" longitude="77.97279" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1519625" name="Sarykamys" latitude="47.78333" longitude="78.71667" country.iso2="KZ" feature_code="PPL" timezone="Asia/Almaty" />
+  <City geoname_id="1519673" name="Saryaghash" latitude="41.46042" longitude="69.16791" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1519691" name="Sarqant" latitude="45.41322" longitude="79.91713" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1519725" name="Saran" latitude="49.80245" longitude="72.83186" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1519756" name="Samarskoye" latitude="49.02247" longitude="83.36634" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1519776" name="Saksaul’skiy" latitude="47.08152" longitude="61.15239" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1519843" name="Rudnyy" latitude="52.97244" longitude="63.11055" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1519922" name="Qyzylorda" latitude="44.85278" longitude="65.50917" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1519924" name="Qusmuryn" latitude="52.45144" longitude="64.61682" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1519928" name="Kostanay" latitude="53.21435" longitude="63.62463" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1519932" name="Qashar" latitude="53.36799" longitude="62.86839" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1519933" name="Qarsaqbay" latitude="47.83678" longitude="66.72639" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="1519934" name="Qarqaraly" latitude="49.41244" longitude="75.47228" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1519935" name="Qarazhal" latitude="48.01085" longitude="70.80058" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="1519936" name="Karaaul" latitude="48.94509" longitude="79.25502" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1519938" name="Karatau" latitude="43.17959" longitude="70.4592" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1519948" name="Konayev" latitude="43.86681" longitude="77.06304" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1520025" name="Tughyl" latitude="47.72497" longitude="84.20585" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1520051" name="Presnovka" latitude="54.6693" longitude="67.14912" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1520172" name="Petropavl" latitude="54.87343" longitude="69.15065" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1520196" name="Pervorossiyskoye" latitude="49.71739" longitude="83.8486" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1520208" name="Pervomayka" latitude="43.37361" longitude="76.94" country.iso2="KZ" feature_code="PPL" state.geoname_id="1526395" timezone="Asia/Almaty" />
+  <City geoname_id="1520240" name="Pavlodar" latitude="52.27601" longitude="76.96881" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1520253" name="Zharkent" latitude="44.16619" longitude="80.00736" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1520281" name="Oytal" latitude="42.90573" longitude="73.26972" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1520316" name="Öskemen" latitude="49.97143" longitude="82.60586" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1520327" name="Osakarovka" latitude="50.56315" longitude="72.57278" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1520381" name="Denisovka" latitude="52.44772" longitude="61.74942" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1520425" name="Oktyabr’skoye" latitude="52.11106" longitude="65.67578" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1520474" name="Ognyovka" latitude="49.68368" longitude="83.01687" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1520590" name="Zhabagly" latitude="42.43781" longitude="70.47841" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1520627" name="Novodolinskiy" latitude="49.7065" longitude="72.70807" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1520656" name="Novaya Shūl’ba" latitude="50.53978" longitude="81.32882" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1520660" name="Novaya Bukhtarma" latitude="49.62873" longitude="83.52102" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1520692" name="Satpayev" latitude="47.90409" longitude="67.54112" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="1520747" name="Narynkol" latitude="42.72636" longitude="80.17495" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1520789" name="Mynaral" latitude="45.44344" longitude="73.65453" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1520831" name="Mulaly" latitude="45.45055" longitude="78.31481" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1520844" name="Moyynty" latitude="47.21968" longitude="73.35437" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1520885" name="Kurchatov" latitude="50.75617" longitude="78.54188" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1520947" name="Sarykemer" latitude="43.00929" longitude="71.5101" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1520969" name="Merke" latitude="42.87183" longitude="73.19648" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1521048" name="Mayqayyng" latitude="51.45981" longitude="75.80232" country.iso2="KZ" feature_code="PPL" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1521079" name="Matay" latitude="45.8996" longitude="78.72039" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1521126" name="Maqanshy" latitude="46.78166" longitude="82.02258" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1521153" name="Mamlyutka" latitude="54.93896" longitude="68.53889" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1521193" name="Aqmol" latitude="51.06568" longitude="70.97777" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1521230" name="Makinsk" latitude="52.6329" longitude="70.41911" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1521292" name="Kulan" latitude="42.91018" longitude="72.71571" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1521293" name="Lugovoy" latitude="42.94197" longitude="72.76098" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1521296" name="Lugansk" latitude="52.64282" longitude="77.3338" country.iso2="KZ" feature_code="PPL" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1521315" name="Lisakovsk" latitude="52.54488" longitude="62.49893" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1521333" name="Lepsi" latitude="46.23426" longitude="78.94034" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1521348" name="Uzynköl" latitude="54.03782" longitude="65.3354" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1521351" name="Kazygurt" latitude="41.7564" longitude="69.3839" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1521365" name="Leninskiy" latitude="52.25346" longitude="76.78211" country.iso2="KZ" feature_code="PPL" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1521368" name="Baikonur" latitude="45.61667" longitude="63.31667" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1538316" timezone="Asia/Qostanay" />
+  <City geoname_id="1521370" name="Ridder" latitude="50.34524" longitude="83.51562" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1521374" name="Leningradskoye" latitude="53.53319" longitude="71.54252" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1521379" name="Lenger" latitude="42.18152" longitude="69.88582" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1521381" name="Akkuly" latitude="51.46967" longitude="77.77857" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1521401" name="Kishkenekol’" latitude="53.63589" longitude="72.34079" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1521425" name="Kyzylzhar" latitude="49.98197" longitude="72.60761" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1521638" name="Novoishimskoye" latitude="53.2035" longitude="66.81431" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1521677" name="Kushoky" latitude="50.23091" longitude="73.40146" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1521750" name="Qorghalzhyn" latitude="50.58371" longitude="70.0189" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1521762" name="Kurchum" latitude="48.56603" longitude="83.66146" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1521998" name="Egindiköl" latitude="51.05227" longitude="69.47511" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1522021" name="Aqtoghay" latitude="53.00888" longitude="75.98495" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1522026" name="Krasnogorskiy" latitude="52.2456" longitude="66.52081" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1522035" name="Taiynsha" latitude="53.84796" longitude="69.76773" country.iso2="KZ" feature_code="PPL" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1522202" name="Koshi" latitude="50.97075" longitude="71.35311" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1522203" name="Kokshetau" latitude="53.28414" longitude="69.39364" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1522331" name="Selo Temirbeka Zhurgenova" latitude="50.43326" longitude="60.5004" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="610688" timezone="Asia/Aqtobe" />
+  <City geoname_id="1522348" name="Qarabalyq" latitude="53.75019" longitude="62.0584" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1522447" name="Kokterek" latitude="42.49442" longitude="70.25478" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1522466" name="Koktal" latitude="49.65" longitude="73.51667" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1522503" name="Kokpekty" latitude="48.75" longitude="82.4" country.iso2="KZ" feature_code="PPL" timezone="Asia/Almaty" />
+  <City geoname_id="1522505" name="Kokpekty" latitude="48.7553" longitude="82.38617" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1522605" name="Nura" latitude="50.26159" longitude="71.54802" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1522642" name="Balpyk Bi" latitude="44.90115" longitude="78.22933" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1522643" name="Asyqata" latitude="40.8946" longitude="68.3643" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1522684" name="Khorgos" latitude="44.22335" longitude="80.38522" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1522714" name="Khantau" latitude="44.22627" longitude="73.7941" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1522738" name="Karabulak" latitude="44.90881" longitude="78.49044" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1522751" name="Kentau" latitude="43.51672" longitude="68.50463" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1522818" name="Kegen" latitude="43.01451" longitude="79.22638" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1522862" name="Kazalinsk" latitude="45.76257" longitude="62.10334" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1523149" name="Karasu" latitude="52.65995" longitude="65.48421" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1523470" name="Karabas" latitude="46.53333" longitude="76.2" country.iso2="KZ" feature_code="PPL" timezone="Asia/Almaty" />
+  <City geoname_id="1523512" name="Kantagi" latitude="43.52786" longitude="68.58287" country.iso2="KZ" feature_code="PPLX" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1523543" name="Qamysty" latitude="51.96382" longitude="61.78641" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1523605" name="Kalkaman" latitude="51.95349" longitude="76.02723" country.iso2="KZ" feature_code="PPL" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1523662" name="Terengköl" latitude="53.06649" longitude="76.10489" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1523741" name="Esik" latitude="43.3552" longitude="77.45245" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1523768" name="Irtyshsk" latitude="53.33365" longitude="75.45775" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1523986" name="Altynemel" latitude="44.33574" longitude="78.44751" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1524138" name="Atakent" latitude="40.84782" longitude="68.50643" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1524165" name="Gülshat" latitude="46.62973" longitude="74.35586" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1524182" name="Granitogorsk" latitude="42.744" longitude="73.46848" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1524227" name="Glubokoye" latitude="50.13887" longitude="82.31114" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1524243" name="Korday" latitude="43.03882" longitude="74.71287" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1524245" name="Kalbatau" latitude="49.33009" longitude="81.57275" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1524265" name="Moyynkum" latitude="44.28314" longitude="72.94369" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1524282" name="Fyodorov" latitude="53.63809" longitude="62.69653" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1524296" name="Esil" latitude="51.95453" longitude="66.40772" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1524298" name="Aksu" latitude="52.04023" longitude="76.92748" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1524302" name="Yereymentau" latitude="51.62364" longitude="73.10265" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1524308" name="Otegen Batyra" latitude="43.41845" longitude="77.02187" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1524325" name="Ekibastuz" latitude="51.72371" longitude="75.32287" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1524385" name="Zhetysay" latitude="40.77631" longitude="68.32774" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1524451" name="Dzhambul" latitude="47.20618" longitude="71.39496" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1524478" name="Zhalagash" latitude="45.07958" longitude="64.68175" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1524484" name="Dzerzhinskoye" latitude="45.81837" longitude="81.07962" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1524537" name="Druzhba" latitude="45.25332" longitude="82.48044" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="1524571" name="Dolinka" latitude="49.67685" longitude="72.67822" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1524577" name="Qaramengdi" latitude="51.65708" longitude="64.22535" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1524606" name="Derzhavinsk" latitude="51.09718" longitude="66.31875" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1524696" name="Chundzha" latitude="43.53813" longitude="79.46582" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1524703" name="Sholakkorgan" latitude="43.76453" longitude="69.17856" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1524801" name="Shiyeli" latitude="44.17057" longitude="66.73376" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1524815" name="Zhibek Zholy" latitude="41.4759" longitude="69.36497" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1524871" name="Shayan" latitude="43.03399" longitude="69.38048" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1524889" name="Shardara" latitude="41.25832" longitude="67.96991" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1524958" name="Burunday" latitude="43.35567" longitude="76.85477" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1524965" name="Bauyrzhan Momyshuly" latitude="42.61419" longitude="70.76975" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1525014" name="Bulayevo" latitude="54.90596" longitude="70.44155" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1525121" name="Borovskoy" latitude="53.7927" longitude="64.18268" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1525126" name="Būrabay" latitude="53.08382" longitude="70.31379" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1525134" name="Borodulikha" latitude="50.71841" longitude="80.9295" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1525197" name="Ulken Naryn" latitude="49.21245" longitude="84.50758" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1525199" name="Besqaraghay" latitude="50.88671" longitude="79.48229" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1525223" name="Boko" latitude="49.05632" longitude="81.63721" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1525295" name="Bishkul" latitude="54.77763" longitude="69.09951" country.iso2="KZ" feature_code="PPL" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1525376" name="Bestobe" latitude="52.49795" longitude="73.09592" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1525462" name="Aksu" latitude="42.42193" longitude="69.82709" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1525490" name="Belousovka" latitude="50.13287" longitude="82.52481" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1525504" name="Koktobe" latitude="51.52983" longitude="77.47146" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1525506" name="Belogorskiy" latitude="49.47887" longitude="83.14138" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1525576" name="Bayzhansay" latitude="43.16708" longitude="69.91459" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1525650" name="Bayanaul" latitude="50.79304" longitude="75.70123" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1520239" timezone="Asia/Almaty" />
+  <City geoname_id="1525658" name="Qogham" latitude="42.82774" longitude="68.28074" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1525798" name="Balqash" latitude="46.84546" longitude="74.98213" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1525809" name="Balkashino" latitude="52.51779" longitude="68.7516" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1525850" name="Bakanas" latitude="44.80595" longitude="76.27464" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1525973" name="Ayatskiy" latitude="52.86222" longitude="61.52557" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1525988" name="Ayagoz" latitude="47.96447" longitude="80.43437" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1526021" name="Auezov" latitude="49.71003" longitude="81.58018" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1526038" name="Atbasar" latitude="51.80854" longitude="68.35823" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1526041" name="Zhangaarqa" latitude="48.68659" longitude="71.64469" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="1526055" name="Asubulak" latitude="49.54026" longitude="82.99471" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1526059" name="Astrakhanka" latitude="51.53068" longitude="69.79685" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1526066" name="Asa" latitude="43.03735" longitude="71.14737" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1526081" name="Ashchysay" latitude="43.5537" longitude="68.89792" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1526168" name="Arys" latitude="42.43015" longitude="68.8087" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1526178" name="Arykbalyk" latitude="52.95625" longitude="68.20185" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1526193" name="Arkalyk" latitude="50.25031" longitude="66.90384" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1526265" name="Aral" latitude="46.80174" longitude="61.66312" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1526268" name="Aqtoghay" latitude="46.95068" longitude="79.67621" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1526269" name="Aktau" latitude="50.23466" longitude="73.06662" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526271" name="Aksu" latitude="52.44422" longitude="71.95761" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1526272" name="Aqshataū" latitude="47.98917" longitude="74.0575" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526273" name="Astana" latitude="51.1801" longitude="71.44598" country.iso2="KZ" feature_code="PPLC" state.geoname_id="1538317" timezone="Asia/Almaty" />
+  <City geoname_id="1526274" name="Aqadyr" latitude="48.26014" longitude="72.85851" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526303" name="Andreyevka" latitude="54.51794" longitude="68.27659" country.iso2="KZ" feature_code="PPL" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1526344" name="Amangeldi" latitude="50.18271" longitude="65.18966" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="1526384" name="Almaty" latitude="43.25249" longitude="76.9115" country.iso2="KZ" feature_code="PPLA" state.geoname_id="1526395" timezone="Asia/Almaty" />
+  <City geoname_id="1526443" name="Akkol" latitude="51.99374" longitude="70.94704" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1526447" name="Marqaköl" latitude="48.42648" longitude="85.73474" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1526522" name="Prigorodnoye" latitude="49.69244" longitude="75.58438" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526572" name="Aktogay" latitude="48.31636" longitude="74.98293" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526573" name="Aktogay" latitude="48.16667" longitude="75.3" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526601" name="Aktau" latitude="48.03333" longitude="72.83333" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526619" name="Aktas" latitude="49.77952" longitude="72.96128" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526636" name="Aksu-Ayuly" latitude="48.76788" longitude="73.67272" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526648" name="Aksuat" latitude="48.71667" longitude="83.7" country.iso2="KZ" feature_code="PPL" timezone="Asia/Almaty" />
+  <City geoname_id="1526650" name="Aksuat" latitude="47.76124" longitude="82.80858" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510143" timezone="Asia/Almaty" />
+  <City geoname_id="1526797" name="Akkol’" latitude="53.29617" longitude="69.59997" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1526900" name="Akbakay" latitude="45.1294" longitude="72.67169" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1526970" name="Abay" latitude="49.63539" longitude="72.86523" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1526973" name="Abay" latitude="41.34682" longitude="68.9504" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="1529689" name="Kazakhstan" latitude="43.52007" longitude="77.77509" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1529724" name="Shalqīya" latitude="44.00947" longitude="67.41062" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1532249" name="Birlestik" latitude="53.58414" longitude="68.35382" country.iso2="KZ" feature_code="PPL" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1534565" name="Maleyevsk" latitude="49.81441" longitude="84.29102" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1535059" name="Belköl" latitude="44.81384" longitude="65.58778" country.iso2="KZ" feature_code="PPL" state.geoname_id="1521406" timezone="Asia/Qyzylorda" />
+  <City geoname_id="1535379" name="Novoishimskiy" latitude="53.19806" longitude="66.76944" country.iso2="KZ" feature_code="PPL" state.geoname_id="1519367" timezone="Asia/Almaty" />
+  <City geoname_id="1537253" name="Ozernyy" latitude="46.80714" longitude="75.036" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1537264" name="Atbasar" latitude="51.8" longitude="68.33333" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1537856" name="Chiganak" latitude="44.83056" longitude="70.00194" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524444" timezone="Asia/Almaty" />
+  <City geoname_id="1537909" name="Shubarköl" latitude="48.88222" longitude="68.80722" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="1537922" name="Zhana Kiima" latitude="51.59611" longitude="67.58944" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1537939" name="Stepnogorsk" latitude="52.35062" longitude="71.88161" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1537947" name="Zavodskoy" latitude="52.47031" longitude="72.01514" country.iso2="KZ" feature_code="PPL" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="1537980" name="Ülken" latitude="45.20928" longitude="73.95089" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="1538012" name="Altayskiy" latitude="50.24593" longitude="82.36252" country.iso2="KZ" feature_code="PPL" state.geoname_id="1517381" timezone="Asia/Almaty" />
+  <City geoname_id="1539153" name="Jıbek joly" latitude="43.37484" longitude="76.62436" country.iso2="KZ" feature_code="PPL" state.geoname_id="1537162" timezone="Asia/Almaty" />
+  <City geoname_id="7536148" name="Priozersk" latitude="46.03106" longitude="73.70247" country.iso2="KZ" feature_code="PPL" state.geoname_id="1523401" timezone="Asia/Almaty" />
+  <City geoname_id="9858283" name="Tyuratam" latitude="45.65005" longitude="63.31163" country.iso2="KZ" feature_code="PPL" state.geoname_id="1538316" timezone="Asia/Qostanay" />
+  <City geoname_id="11508441" name="Obaghan" latitude="53.07952" longitude="64.29521" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="1521671" timezone="Asia/Qostanay" />
+  <City geoname_id="12228179" name="Kengir" latitude="47.84" longitude="67.61496" country.iso2="KZ" feature_code="PPL" state.geoname_id="12510145" timezone="Asia/Almaty" />
+  <City geoname_id="12253783" name="Tekeli" latitude="44.86136" longitude="78.77287" country.iso2="KZ" feature_code="PPLA2" state.geoname_id="12510144" timezone="Asia/Almaty" />
+  <City geoname_id="12400523" name="Tasty-Taldy" latitude="50.72817" longitude="66.62033" country.iso2="KZ" feature_code="PPLA3" state.geoname_id="1518003" timezone="Asia/Almaty" />
+  <City geoname_id="13264187" name="Shubarsu" latitude="42.48572" longitude="69.40918" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+  <City geoname_id="13535800" name="Qabilanbek" latitude="41.49407" longitude="69.27649" country.iso2="KZ" feature_code="PPL" state.geoname_id="1524787" timezone="Asia/Almaty" />
+</SeedData>

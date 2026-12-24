@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NZD" name="New Zealand Dollar" />
+  <Country geoname_id="4031074" name="Tokelau" iso2="TK" iso3="TKL" numeric_code="772" currency.code="NZD" continent="OC" dialling_code="690" languages="tkl,en-TK" timezones="Pacific/Fakaofo" />
+  <State geoname_id="4031091" name="Nukunonu" country.iso2="TK" code="TK.N" type="ADM1" latitude="-9.169" longitude="-171.83" />
+  <State geoname_id="4031112" name="Fakaofo" country.iso2="TK" code="TK.F" type="ADM1" latitude="-9.376" longitude="-171.233" />
+  <State geoname_id="4031116" name="Atafu" country.iso2="TK" code="TK.A" type="ADM1" latitude="-8.558" longitude="-172.497" />
+  <City geoname_id="4031110" name="Fale old settlement" latitude="-9.38516" longitude="-171.24675" country.iso2="TK" feature_code="PPLA" state.geoname_id="4031112" timezone="Pacific/Fakaofo" />
+  <City geoname_id="7522181" name="Nukunonu" latitude="-9.20045" longitude="-171.84804" country.iso2="TK" feature_code="PPLA" state.geoname_id="4031091" timezone="Pacific/Fakaofo" />
+  <City geoname_id="7522183" name="Atafu Village" latitude="-8.54212" longitude="-172.51591" country.iso2="TK" feature_code="PPLA" state.geoname_id="4031116" timezone="Pacific/Fakaofo" />
+</SeedData>

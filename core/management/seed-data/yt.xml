@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="1024031" name="Mayotte" iso2="YT" iso3="MYT" numeric_code="175" currency.code="EUR" capital="Mamoudzou" continent="AF" dialling_code="262" languages="fr-YT" timezones="Indian/Mayotte" />
+  <State geoname_id="7521421" name="Acoua" country.iso2="YT" code="YT.97601" type="ADM1" latitude="-12.72215" longitude="45.05811" />
+  <State geoname_id="7521422" name="Bandraboua" country.iso2="YT" code="YT.97602" type="ADM1" latitude="-12.70222" longitude="45.12197" />
+  <State geoname_id="7521423" name="Bandrele" country.iso2="YT" code="YT.97603" type="ADM1" latitude="-12.91113" longitude="45.19389" />
+  <State geoname_id="7521424" name="Bouéni" country.iso2="YT" code="YT.97604" type="ADM1" latitude="-12.9092" longitude="45.07999" />
+  <State geoname_id="7521425" name="Chiconi" country.iso2="YT" code="YT.97605" type="ADM1" latitude="-12.83072" longitude="45.11407" />
+  <State geoname_id="7521426" name="Chirongui" country.iso2="YT" code="YT.97606" type="ADM1" latitude="-12.93497" longitude="45.15106" />
+  <State geoname_id="7521427" name="Dembeni" country.iso2="YT" code="YT.97607" type="ADM1" latitude="-12.84302" longitude="45.18548" />
+  <State geoname_id="7521428" name="Dzaoudzi" country.iso2="YT" code="YT.97608" type="ADM1" latitude="-12.77832" longitude="45.28367" />
+  <State geoname_id="7521429" name="Kani-Kéli" country.iso2="YT" code="YT.97609" type="ADM1" latitude="-12.95471" longitude="45.106" />
+  <State geoname_id="7521430" name="Koungou" country.iso2="YT" code="YT.97610" type="ADM1" latitude="-12.73513" longitude="45.20591" />
+  <State geoname_id="7521431" name="Mamoudzou" country.iso2="YT" code="YT.97611" type="ADM1" latitude="-12.77966" longitude="45.22831" />
+  <State geoname_id="7521432" name="Mtsamboro" country.iso2="YT" code="YT.97612" type="ADM1" latitude="-12.70013" longitude="45.06918" />
+  <State geoname_id="7521433" name="M'Tsangamouji" country.iso2="YT" code="YT.97613" type="ADM1" latitude="-12.75982" longitude="45.08454" />
+  <State geoname_id="7521434" name="Ouangani" country.iso2="YT" code="YT.97614" type="ADM1" latitude="-12.84728" longitude="45.1369" />
+  <State geoname_id="7521435" name="Pamandzi" country.iso2="YT" code="YT.97615" type="ADM1" latitude="-12.79489" longitude="45.28195" />
+  <State geoname_id="7521436" name="Sada" country.iso2="YT" code="YT.97616" type="ADM1" latitude="-12.85046" longitude="45.10291" />
+  <State geoname_id="7521437" name="Tsingoni" country.iso2="YT" code="YT.97617" type="ADM1" latitude="-12.78845" longitude="45.10463" />
+  <City geoname_id="921704" name="Passamainty" latitude="-12.80201" longitude="45.20818" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="921707" name="Pamandzi" latitude="-12.79674" longitude="45.27938" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521435" timezone="Indian/Mayotte" />
+  <City geoname_id="921815" name="Mamoudzou" latitude="-12.78234" longitude="45.22878" country.iso2="YT" feature_code="PPLC" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="921895" name="Dzumogne" latitude="-12.71667" longitude="45.11667" country.iso2="YT" feature_code="PPL" state.geoname_id="7521422" timezone="Indian/Mayotte" />
+  <City geoname_id="921900" name="Dzaoudzi" latitude="-12.78339" longitude="45.25693" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521428" timezone="Indian/Mayotte" />
+  <City geoname_id="921917" name="Dembeni" latitude="-12.8436" longitude="45.18436" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521427" timezone="Indian/Mayotte" />
+  <City geoname_id="921933" name="Combani" latitude="-12.8" longitude="45.16667" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="922015" name="Acoua" latitude="-12.72391" longitude="45.05819" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521421" timezone="Indian/Mayotte" />
+  <City geoname_id="1090103" name="Mtsahara" latitude="-12.68137" longitude="45.08274" country.iso2="YT" feature_code="PPL" state.geoname_id="7521432" timezone="Indian/Mayotte" />
+  <City geoname_id="1090108" name="Handréma" latitude="-12.68112" longitude="45.09965" country.iso2="YT" feature_code="PPL" state.geoname_id="7521422" timezone="Indian/Mayotte" />
+  <City geoname_id="1090117" name="Mtsangamboua" latitude="-12.69033" longitude="45.10926" country.iso2="YT" feature_code="PPL" state.geoname_id="7521422" timezone="Indian/Mayotte" />
+  <City geoname_id="1090119" name="Bandraboua" latitude="-12.7044" longitude="45.12231" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521422" timezone="Indian/Mayotte" />
+  <City geoname_id="1090123" name="Hamjago" latitude="-12.68832" longitude="45.0745" country.iso2="YT" feature_code="PPL" state.geoname_id="7521432" timezone="Indian/Mayotte" />
+  <City geoname_id="1090126" name="Mtsamboro" latitude="-12.69982" longitude="45.06894" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521432" timezone="Indian/Mayotte" />
+  <City geoname_id="1090134" name="Mtsangadoua" latitude="-12.71112" longitude="45.05118" country.iso2="YT" feature_code="PPL" state.geoname_id="7521421" timezone="Indian/Mayotte" />
+  <City geoname_id="1090155" name="Chembényoumba" latitude="-12.76472" longitude="45.07793" country.iso2="YT" feature_code="PPL" state.geoname_id="7521433" timezone="Indian/Mayotte" />
+  <City geoname_id="1090161" name="M'Tsangamouji" latitude="-12.75944" longitude="45.08361" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521433" timezone="Indian/Mayotte" />
+  <City geoname_id="1090177" name="Tsingoni" latitude="-12.78722" longitude="45.10278" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521437" timezone="Indian/Mayotte" />
+  <City geoname_id="1090184" name="Mrowalé" latitude="-12.78867" longitude="45.12798" country.iso2="YT" feature_code="PPL" state.geoname_id="7521437" timezone="Indian/Mayotte" />
+  <City geoname_id="1090186" name="Miréréni" latitude="-12.78867" longitude="45.14113" country.iso2="YT" feature_code="PPL" state.geoname_id="7521437" timezone="Indian/Mayotte" />
+  <City geoname_id="1090191" name="Bouyouni" latitude="-12.73462" longitude="45.13914" country.iso2="YT" feature_code="PPL" state.geoname_id="7521422" timezone="Indian/Mayotte" />
+  <City geoname_id="1090214" name="Longoni" latitude="-12.73426" longitude="45.16298" country.iso2="YT" feature_code="PPL" state.geoname_id="7521430" timezone="Indian/Mayotte" />
+  <City geoname_id="1090221" name="Kangani" latitude="-12.73186" longitude="45.18694" country.iso2="YT" feature_code="PPL" state.geoname_id="7521430" timezone="Indian/Mayotte" />
+  <City geoname_id="1090223" name="Trévani" latitude="-12.73437" longitude="45.19861" country.iso2="YT" feature_code="PPL" state.geoname_id="7521430" timezone="Indian/Mayotte" />
+  <City geoname_id="1090225" name="Koungou" latitude="-12.73361" longitude="45.20417" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521430" timezone="Indian/Mayotte" />
+  <City geoname_id="1090227" name="Majikavo Koropa" latitude="-12.74701" longitude="45.22058" country.iso2="YT" feature_code="PPL" state.geoname_id="7521430" timezone="Indian/Mayotte" />
+  <City geoname_id="1090229" name="Majikavo Lamir" latitude="-12.75572" longitude="45.22968" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090239" name="Kaouéni" latitude="-12.77121" longitude="45.22419" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090240" name="Kavani" latitude="-12.78447" longitude="45.22299" country.iso2="YT" feature_code="PPLX" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090242" name="Mtsapéré" latitude="-12.78636" longitude="45.21732" country.iso2="YT" feature_code="PPLX" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090248" name="Tsoundzou 1" latitude="-12.80615" longitude="45.2023" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090253" name="Tsoundzou 2" latitude="-12.81845" longitude="45.1972" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090254" name="Vahibé" latitude="-12.79024" longitude="45.17707" country.iso2="YT" feature_code="PPL" state.geoname_id="7521431" timezone="Indian/Mayotte" />
+  <City geoname_id="1090266" name="Sohoa" latitude="-12.82233" longitude="45.10552" country.iso2="YT" feature_code="PPL" state.geoname_id="7521425" timezone="Indian/Mayotte" />
+  <City geoname_id="1090275" name="Labattoir" latitude="-12.77698" longitude="45.28234" country.iso2="YT" feature_code="PPL" state.geoname_id="7521428" timezone="Indian/Mayotte" />
+  <City geoname_id="1090304" name="Tsararano" latitude="-12.83528" longitude="45.17355" country.iso2="YT" feature_code="PPL" state.geoname_id="7521427" timezone="Indian/Mayotte" />
+  <City geoname_id="1090308" name="Ongojou" latitude="-12.83883" longitude="45.16012" country.iso2="YT" feature_code="PPL" state.geoname_id="7521427" timezone="Indian/Mayotte" />
+  <City geoname_id="1090310" name="Barakani" latitude="-12.83799" longitude="45.1312" country.iso2="YT" feature_code="PPL" state.geoname_id="7521434" timezone="Indian/Mayotte" />
+  <City geoname_id="1090311" name="Ouangani" latitude="-12.84639" longitude="45.13611" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521434" timezone="Indian/Mayotte" />
+  <City geoname_id="1090314" name="Kahani" latitude="-12.82385" longitude="45.13141" country.iso2="YT" feature_code="PPL" state.geoname_id="7521434" timezone="Indian/Mayotte" />
+  <City geoname_id="1090321" name="Mangajou" latitude="-12.84404" longitude="45.11716" country.iso2="YT" feature_code="PPL" state.geoname_id="7521436" timezone="Indian/Mayotte" />
+  <City geoname_id="1090322" name="Chiconi" latitude="-12.83333" longitude="45.11056" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521425" timezone="Indian/Mayotte" />
+  <City geoname_id="1090340" name="Sada" latitude="-12.85055" longitude="45.10205" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521436" timezone="Indian/Mayotte" />
+  <City geoname_id="1090356" name="Iloni" latitude="-12.84553" longitude="45.19037" country.iso2="YT" feature_code="PPL" state.geoname_id="7521427" timezone="Indian/Mayotte" />
+  <City geoname_id="1090361" name="Hajangoua" latitude="-12.86607" longitude="45.19857" country.iso2="YT" feature_code="PPL" state.geoname_id="7521427" timezone="Indian/Mayotte" />
+  <City geoname_id="1090376" name="Poroani" latitude="-12.89226" longitude="45.14121" country.iso2="YT" feature_code="PPL" state.geoname_id="7521426" timezone="Indian/Mayotte" />
+  <City geoname_id="1090383" name="Miréréni" latitude="-12.90708" longitude="45.15295" country.iso2="YT" feature_code="PPL" state.geoname_id="7521426" timezone="Indian/Mayotte" />
+  <City geoname_id="1090387" name="Hamouro" latitude="-12.8813" longitude="45.21494" country.iso2="YT" feature_code="PPL" state.geoname_id="7521423" timezone="Indian/Mayotte" />
+  <City geoname_id="1090397" name="Bandrele" latitude="-12.91276" longitude="45.19256" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521423" timezone="Indian/Mayotte" />
+  <City geoname_id="1090402" name="Nyambadao" latitude="-12.89346" longitude="45.20214" country.iso2="YT" feature_code="PPL" state.geoname_id="7521423" timezone="Indian/Mayotte" />
+  <City geoname_id="1090407" name="Bambo Est" latitude="-12.92888" longitude="45.17673" country.iso2="YT" feature_code="PPL" state.geoname_id="7521423" timezone="Indian/Mayotte" />
+  <City geoname_id="1090410" name="Malamani" latitude="-12.92049" longitude="45.15836" country.iso2="YT" feature_code="PPL" state.geoname_id="7521426" timezone="Indian/Mayotte" />
+  <City geoname_id="1090412" name="Mramadoudou" latitude="-12.92846" longitude="45.15324" country.iso2="YT" feature_code="PPL" state.geoname_id="7521426" timezone="Indian/Mayotte" />
+  <City geoname_id="1090415" name="Chirongui" latitude="-12.93194" longitude="45.14833" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521426" timezone="Indian/Mayotte" />
+  <City geoname_id="1090425" name="Mtsamoudou" latitude="-12.96232" longitude="45.17449" country.iso2="YT" feature_code="PPL" state.geoname_id="7521423" timezone="Indian/Mayotte" />
+  <City geoname_id="1090434" name="Dapani" latitude="-12.97129" longitude="45.16084" country.iso2="YT" feature_code="PPL" state.geoname_id="7521423" timezone="Indian/Mayotte" />
+  <City geoname_id="1090439" name="Mbouini" latitude="-12.98953" longitude="45.13735" country.iso2="YT" feature_code="PPL" state.geoname_id="7521429" timezone="Indian/Mayotte" />
+  <City geoname_id="1090443" name="Mronabéja" latitude="-12.9795" longitude="45.12386" country.iso2="YT" feature_code="PPL" state.geoname_id="7521429" timezone="Indian/Mayotte" />
+  <City geoname_id="1090449" name="Choungui" latitude="-12.96231" longitude="45.12665" country.iso2="YT" feature_code="PPL" state.geoname_id="7521429" timezone="Indian/Mayotte" />
+  <City geoname_id="1090455" name="Tsimkoura" latitude="-12.93934" longitude="45.13739" country.iso2="YT" feature_code="PPL" state.geoname_id="7521426" timezone="Indian/Mayotte" />
+  <City geoname_id="1090461" name="Mzouazia" latitude="-12.92717" longitude="45.10336" country.iso2="YT" feature_code="PPL" state.geoname_id="7521424" timezone="Indian/Mayotte" />
+  <City geoname_id="1090463" name="Hanyoundrou" latitude="-12.90331" longitude="45.10093" country.iso2="YT" feature_code="PPL" state.geoname_id="7521424" timezone="Indian/Mayotte" />
+  <City geoname_id="1090464" name="Mouanatrindri" latitude="-12.8996" longitude="45.09792" country.iso2="YT" feature_code="PPL" state.geoname_id="7521424" timezone="Indian/Mayotte" />
+  <City geoname_id="1090467" name="Bouéni" latitude="-12.9025" longitude="45.07611" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521424" timezone="Indian/Mayotte" />
+  <City geoname_id="1090476" name="Kani-Kéli" latitude="-12.95361" longitude="45.10333" country.iso2="YT" feature_code="PPLA" state.geoname_id="7521429" timezone="Indian/Mayotte" />
+  <City geoname_id="1090481" name="Kani Bé" latitude="-12.96435" longitude="45.11162" country.iso2="YT" feature_code="PPL" state.geoname_id="7521429" timezone="Indian/Mayotte" />
+</SeedData>

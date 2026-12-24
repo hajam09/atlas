@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="KHR" name="Riel" />
+  <Country geoname_id="1831722" name="Cambodia" iso2="KH" iso3="KHM" numeric_code="116" currency.code="KHR" capital="Phnom Penh" continent="AS" dialling_code="855" languages="km,fr,en" timezones="Asia/Phnom_Penh" neighbours.iso2="LA,TH,VN" latitude="13" longitude="105" />
+  <State geoname_id="1821301" name="Pursat" country.iso2="KH" code="KH.12" type="ADM1" latitude="12.33333" longitude="103.66667" />
+  <State geoname_id="1821310" name="Battambang" country.iso2="KH" code="KH.29" type="ADM1" latitude="12.91667" longitude="103.08333" />
+  <State geoname_id="1821939" name="Takeo" country.iso2="KH" code="KH.19" type="ADM1" latitude="10.91667" longitude="104.83333" />
+  <State geoname_id="1821992" name="Svay Rieng" country.iso2="KH" code="KH.18" type="ADM1" latitude="11.16667" longitude="105.83333" />
+  <State geoname_id="1822028" name="Stung Treng" country.iso2="KH" code="KH.17" type="ADM1" latitude="13.75" longitude="106.25" />
+  <State geoname_id="1822210" name="Ŏtâr Méanchey" country.iso2="KH" code="KH.27" type="ADM1" latitude="14.16667" longitude="103.5" />
+  <State geoname_id="1822213" name="Siem Reap" country.iso2="KH" code="KH.24" type="ADM1" latitude="13.5" longitude="104" />
+  <State geoname_id="1822449" name="Ratanakiri" country.iso2="KH" code="KH.23" type="ADM1" latitude="13.83333" longitude="107.11667" />
+  <State geoname_id="1822609" name="Prey Veng" country.iso2="KH" code="KH.14" type="ADM1" latitude="11.36667" longitude="105.46667" />
+  <State geoname_id="1822676" name="Preah Vihear" country.iso2="KH" code="KH.13" type="ADM1" latitude="13.75" longitude="105" />
+  <State geoname_id="1830103" name="Phnom Penh" country.iso2="KH" code="KH.22" type="ADM1" latitude="11.57489" longitude="104.91394" />
+  <State geoname_id="1830206" name="Pailin" country.iso2="KH" code="KH.30" type="ADM1" latitude="12.86667" longitude="102.6" />
+  <State geoname_id="1830306" name="Mondolkiri" country.iso2="KH" code="KH.10" type="ADM1" latitude="12.75" longitude="107" />
+  <State geoname_id="1830563" name="Kratie" country.iso2="KH" code="KH.09" type="ADM1" latitude="12.66667" longitude="106.08333" />
+  <State geoname_id="1830937" name="Kep" country.iso2="KH" code="KH.26" type="ADM1" latitude="10.5125" longitude="104.31667" />
+  <State geoname_id="1831037" name="Koh Kong" country.iso2="KH" code="KH.08" type="ADM1" latitude="11.5" longitude="103.5" />
+  <State geoname_id="1831095" name="Kandal" country.iso2="KH" code="KH.07" type="ADM1" latitude="11.41667" longitude="105" />
+  <State geoname_id="1831111" name="Kampot" country.iso2="KH" code="KH.21" type="ADM1" latitude="10.83333" longitude="104.33333" />
+  <State geoname_id="1831124" name="Kampong Thom" country.iso2="KH" code="KH.05" type="ADM1" latitude="12.83333" longitude="105" />
+  <State geoname_id="1831132" name="Kampong Speu Province" country.iso2="KH" code="KH.04" type="ADM1" latitude="11.5" longitude="104.33333" />
+  <State geoname_id="1831166" name="Kampong Chhnang" country.iso2="KH" code="KH.03" type="ADM1" latitude="12.16667" longitude="104.55" />
+  <State geoname_id="1831172" name="Kampong Cham" country.iso2="KH" code="KH.02" type="ADM1" latitude="12.05" longitude="105.25" />
+  <State geoname_id="1899262" name="Preah Sihanouk" country.iso2="KH" code="KH.28" type="ADM1" latitude="10.66667" longitude="103.75" />
+  <State geoname_id="1899273" name="Banteay Meanchey" country.iso2="KH" code="KH.25" type="ADM1" latitude="13.75" longitude="103" />
+  <State geoname_id="7647525" name="Tboung Khmum" country.iso2="KH" code="KH.31" type="ADM1" latitude="11.98" longitude="105.65" />
+  <City geoname_id="1821306" name="Phnom Penh" latitude="11.56245" longitude="104.91601" country.iso2="KH" feature_code="PPLC" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821394" name="Veun Sai" latitude="13.97598" longitude="106.81144" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821445" name="Varin" latitude="13.86886" longitude="103.82987" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821453" name="Tuŏl Tumpung" latitude="11.55118" longitude="104.90628" country.iso2="KH" feature_code="PPLX" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821458" name="Boeng Kak Muoy" latitude="11.57933" longitude="104.89817" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821625" name="Tœ̆k L’ák" latitude="11.56717" longitude="104.90472" country.iso2="KH" feature_code="PPLX" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821874" name="Tăng Krâsăng" latitude="12.56743" longitude="105.04559" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821935" name="Ta Khmau" latitude="11.48333" longitude="104.95" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821940" name="Takeo" latitude="10.99081" longitude="104.78498" country.iso2="KH" feature_code="PPLA" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1821993" name="Svay Rieng" latitude="11.08785" longitude="105.79935" country.iso2="KH" feature_code="PPLA" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822003" name="Svay Chek" latitude="13.80539" longitude="102.96184" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822019" name="Suong" latitude="11.91178" longitude="105.65821" country.iso2="KH" feature_code="PPLA" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822029" name="Stung Treng" latitude="13.52586" longitude="105.9683" country.iso2="KH" feature_code="PPLA" state.geoname_id="1822028" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822102" name="Srae Ambel" latitude="11.12212" longitude="103.75383" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822158" name="Snuol" latitude="12.07244" longitude="106.42078" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822207" name="Sisophon" latitude="13.58588" longitude="102.97369" country.iso2="KH" feature_code="PPLA" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822214" name="Siem Reap" latitude="13.36179" longitude="103.86056" country.iso2="KH" feature_code="PPLA" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822216" name="Siem Pang" latitude="14.11728" longitude="106.38838" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822028" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822227" name="Sen Monorom" latitude="12.45583" longitude="107.18811" country.iso2="KH" feature_code="PPLA" state.geoname_id="1830306" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822373" name="Damrei Slab" latitude="12.90202" longitude="104.69335" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822377" name="Andoung Tuek" latitude="11.18369" longitude="103.46352" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822430" name="Rovieng Tboung" latitude="13.34665" longitude="105.11537" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822610" name="Prey Veng" latitude="11.48682" longitude="105.32533" country.iso2="KH" feature_code="PPLA" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822640" name="S’ang" latitude="11.36067" longitude="105.00776" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822644" name="Koah Thum" latitude="11.12421" longitude="105.05722" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822768" name="Pursat" latitude="12.53878" longitude="103.9192" country.iso2="KH" feature_code="PPLA" state.geoname_id="1821301" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822826" name="Phumĭ Yoŭl Toŭng" latitude="12.88339" longitude="105.86107" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822827" name="Phumĭ Yoŭl Toŭng" latitude="11.28233" longitude="104.73796" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822832" name="Yaem" latitude="13.66044" longitude="107.22714" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822839" name="Yeang Dangkum" latitude="13.7547" longitude="102.75564" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822842" name="Yeang" latitude="13.54972" longitude="103.60905" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822895" name="Phumĭ Véal Tônsay" latitude="11.69616" longitude="104.58062" country.iso2="KH" feature_code="PPL" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1822906" name="Phumĭ Véal Srê" latitude="10.98081" longitude="104.77828" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823373" name="Phumĭ Trâpeăng Môntrei" latitude="10.69563" longitude="104.57725" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823453" name="Trapeang Chan" latitude="12.47191" longitude="104.41047" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823628" name="Tuek Kraham" latitude="14.21497" longitude="104.9469" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823673" name="Phumĭ Tnaôt Chŭm" latitude="12.52314" longitude="105.06288" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823687" name="Phumĭ Tnaôt" latitude="12.94731" longitude="104.56914" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823750" name="Bak Khlang" latitude="11.56903" longitude="102.95542" country.iso2="KH" feature_code="PPLA3" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823887" name="Thma Puok" latitude="13.93987" longitude="103.05307" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1823941" name="Kampong Thkov" latitude="13.60001" longitude="103.41678" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824000" name="Phumĭ Ta Vêng" latitude="14.05282" longitude="107.11184" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824110" name="Reaksmei Sameakki" latitude="11.60167" longitude="104.17601" country.iso2="KH" feature_code="PPL" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824149" name="Tang Se" latitude="13.87566" longitude="107.35308" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824235" name="Ta Loas" latitude="12.8079" longitude="103.46023" country.iso2="KH" feature_code="PPLA3" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824513" name="Stueng Chhay" latitude="10.94238" longitude="103.79716" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824601" name="Srae Pok Touch" latitude="13.47394" longitude="106.87103" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824638" name="Phumĭ Srê Kăn" latitude="10.66588" longitude="104.60602" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824664" name="Srae Chan" latitude="11.98329" longitude="104.37484" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1824888" name="Siem Reab" latitude="11.40035" longitude="104.86384" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825034" name="Sangkae" latitude="13.77822" longitude="105.35983" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825093" name="Samraong" latitude="14.18175" longitude="103.51761" country.iso2="KH" feature_code="PPLA" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825125" name="Samraong Kraom" latitude="10.71879" longitude="104.57197" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825200" name="Sala Krau" latitude="12.95612" longitude="102.60891" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830206" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825275" name="Rumchek" latitude="12.09168" longitude="105.51117" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825303" name="Phumĭ Rônteăh" latitude="12.94435" longitude="105.42383" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825319" name="Phumĭ Rôméas" latitude="12.06904" longitude="104.52382" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825322" name="Roluos" latitude="11.44161" longitude="104.86707" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825390" name="Roka Kandal" latitude="12.46134" longitude="106.02807" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825871" name="Phumĭ Prey Chék" latitude="10.65428" longitude="104.57124" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825962" name="Preaek Saman" latitude="12.28412" longitude="106.02723" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1825978" name="Preaek Prasab" latitude="12.35367" longitude="106.03562" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826015" name="Preaek Khsay Kha" latitude="11.26235" longitude="105.28607" country.iso2="KH" feature_code="PPL" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826018" name="Preaek Khsach" latitude="11.25138" longitude="103.06931" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826392" name="Pongro" latitude="12.25652" longitude="105.92166" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826645" name="Phum Pakhlé" latitude="12.95716" longitude="106.35022" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826647" name="Pa Kalan" latitude="13.94862" longitude="106.75922" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826753" name="Ou Krasar" latitude="10.55536" longitude="104.2883" country.iso2="KH" feature_code="PPL" state.geoname_id="1830937" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826755" name="Ou Kanthor" latitude="12.69662" longitude="104.84151" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826789" name="Phumĭ Nĭpéch" latitude="12.9223" longitude="104.78128" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826810" name="Neang Sav" latitude="12.55369" longitude="104.49388" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826877" name="Mlu Prey Muoy" latitude="13.80958" longitude="105.27604" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826926" name="Lvea" latitude="13.48462" longitude="103.71438" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1826955" name="Lung Khung" latitude="13.67157" longitude="107.14581" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827190" name="Krang Pongro" latitude="11.44657" longitude="104.80311" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827256" name="Phum Krâkôr" latitude="12.49519" longitude="106.02248" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827292" name="Kou Loab" latitude="12.54091" longitude="106.06247" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827393" name="Phumĭ Koŭk Kóng" latitude="11.72915" longitude="105.58272" country.iso2="KH" feature_code="PPL" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827458" name="Koun Sat" latitude="10.60058" longitude="104.27964" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827470" name="Kong Thum" latitude="13.67569" longitude="107.32306" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827473" name="Kong Noy" latitude="11.4394" longitude="104.8378" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827499" name="Kokor" latitude="11.94062" longitude="105.37199" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827523" name="Koas Krala" latitude="12.75588" longitude="103.25514" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827558" name="Kien Chrey" latitude="12.06929" longitude="105.49638" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827641" name="Khpob Ateav" latitude="11.06276" longitude="105.19025" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827681" name="Khnach Romeas" latitude="13.26428" longitude="102.95043" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827755" name="Phumĭ Khchau" latitude="11.91556" longitude="105.13711" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827795" name="Kdol" latitude="12.23879" longitude="104.27848" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827893" name="Phumĭ Katê Vat" latitude="13.80575" longitude="107.24607" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827913" name="Phum Kaôh Trŭng" latitude="12.4964" longitude="105.99169" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827947" name="Kaoh Samraong" latitude="12.05816" longitude="105.52438" country.iso2="KH" feature_code="PPL" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1827963" name="Kaoh Peak" latitude="14.02924" longitude="106.90845" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828068" name="Kanhchor" latitude="12.30665" longitude="106.04065" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828090" name="Kandoeng" latitude="11.29163" longitude="104.84103" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828112" name="Roka Khnaor" latitude="12.24616" longitude="105.76142" country.iso2="KH" feature_code="PPL" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828227" name="Kampong Seila" latitude="11.09167" longitude="103.90078" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828374" name="Sakmut Kraom" latitude="13.53329" longitude="107.21387" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828379" name="Ka Lan" latitude="13.95539" longitude="106.79281" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828420" name="Han Chey" latitude="12.25816" longitude="105.94835" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828421" name="Han Chey" latitude="12.14333" longitude="105.52702" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828422" name="Lam" latitude="13.68022" longitude="107.49265" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828431" name="Lech" latitude="12.41642" longitude="104.75247" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828435" name="Doun Yay" latitude="10.77998" longitude="104.44382" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828498" name="Andoung Khmaer" latitude="10.60689" longitude="104.17419" country.iso2="KH" feature_code="PPLX" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828602" name="Damrei Phong" latitude="12.1692" longitude="106.08044" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828611" name="Dang Phlet" latitude="13.90309" longitude="105.45645" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828647" name="Damnak Khchas" latitude="13.49644" longitude="103.40992" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828673" name="Dak Por" latitude="11.4498" longitude="104.18947" country.iso2="KH" feature_code="PPL" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828689" name="Daeum Doung" latitude="10.703" longitude="104.64896" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828733" name="Sdach Kong Khang Cheung" latitude="10.60595" longitude="104.55338" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828744" name="Chrouy Pras" latitude="11.35406" longitude="103.09689" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828973" name="Chhuk" latitude="10.83644" longitude="104.45528" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1828985" name="Chhloung" latitude="12.2561" longitude="105.97004" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829096" name="Chealea" latitude="11.91042" longitude="104.92953" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829178" name="Saom Trak" latitude="13.70917" longitude="107.40606" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829416" name="Boeng Mealea" latitude="13.47052" longitude="104.22903" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829514" name="Bavel" latitude="13.25128" longitude="102.87795" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829516" name="Bavet" latitude="11.06317" longitude="106.13557" country.iso2="KH" feature_code="PPL" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829521" name="Bet Trang" latitude="10.60721" longitude="103.62246" country.iso2="KH" feature_code="PPL" state.geoname_id="1899262" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829595" name="Banteay Srei" latitude="13.59623" longitude="103.9639" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829623" name="Ban Hvang" latitude="13.97585" longitude="106.81805" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829624" name="Ban Pong" latitude="13.96975" longitude="106.84029" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829673" name="Banan" latitude="12.93964" longitude="103.14239" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829719" name="Phum Băh Kê" latitude="13.98623" longitude="106.65386" country.iso2="KH" feature_code="PPL" state.geoname_id="1822028" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829727" name="Phumĭ Âu Lœ̆k" latitude="13.52018" longitude="105.07261" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829733" name="Phumĭ Arâng Khnay" latitude="12.9571" longitude="105.48905" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829734" name="Areaks Tnaot" latitude="12.36698" longitude="105.63799" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829745" name="Anlong Phe" latitude="13.53631" longitude="105.60907" country.iso2="KH" feature_code="PPL" state.geoname_id="1822028" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829773" name="Phum Ânlŭng Vĭl" latitude="13.08339" longitude="103.23503" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829811" name="Anlong Run" latitude="13.16709" longitude="103.02527" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829812" name="Anlong Romiet" latitude="11.4222" longitude="104.80271" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829861" name="Anhchanh Rung" latitude="12.35209" longitude="104.42551" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829872" name="Phumĭ Ânhchaeum" latitude="11.84714" longitude="105.71424" country.iso2="KH" feature_code="PPL" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829914" name="Angkoul" latitude="10.46701" longitude="104.38554" country.iso2="KH" feature_code="PPL" state.geoname_id="1830937" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829917" name="Angkor Sar" latitude="11.25152" longitude="105.62256" country.iso2="KH" feature_code="PPL" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829922" name="Ângkôr Chey" latitude="10.82508" longitude="104.65071" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829924" name="Phumĭ Ângkôr Borei" latitude="10.99497" longitude="104.97477" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829925" name="Angkor Angk" latitude="11.16057" longitude="105.31443" country.iso2="KH" feature_code="PPL" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829962" name="Andoung Trabaek" latitude="11.58003" longitude="105.76523" country.iso2="KH" feature_code="PPL" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829970" name="Phumĭ Ândong Snay" latitude="12.16682" longitude="104.66882" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829981" name="Andoung Pou" latitude="12.28309" longitude="105.12236" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1829982" name="Phumĭ Ândong Poŭthĭ" latitude="11.35975" longitude="105.80812" country.iso2="KH" feature_code="PPL" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830014" name="Ampov Prey" latitude="11.38712" longitude="104.87958" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830038" name="Ampil Pram Daeum" latitude="13.26005" longitude="102.76972" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830040" name="Phumĭ Âmpĭl Leu" latitude="12.00923" longitude="105.43409" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830049" name="Banteay Ampil" latitude="14.23663" longitude="103.12949" country.iso2="KH" feature_code="PPL" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830050" name="Ampil" latitude="14.04652" longitude="103.54616" country.iso2="KH" feature_code="PPL" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830080" name="Phumĭ Achén" latitude="12.87717" longitude="105.93833" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830081" name="Aachar Leak" latitude="12.72553" longitude="104.89426" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830098" name="Tbeng Meanchey" latitude="13.80731" longitude="104.98046" country.iso2="KH" feature_code="PPLA" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830144" name="Ph’av" latitude="12.02816" longitude="104.96478" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830194" name="Paoy Paet" latitude="13.65805" longitude="102.56365" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830205" name="Pailin" latitude="12.84895" longitude="102.60928" country.iso2="KH" feature_code="PPLA" state.geoname_id="1830206" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830221" name="Ou Reang" latitude="12.33283" longitude="107.17018" country.iso2="KH" feature_code="PPL" state.geoname_id="1830306" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830231" name="Ŏdŏngk" latitude="11.82252" longitude="104.74359" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830298" name="Moung Ruessei" latitude="12.77452" longitude="103.44926" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830338" name="Mémót" latitude="11.82883" longitude="106.18206" country.iso2="KH" feature_code="PPL" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830377" name="Lumphat" latitude="13.49146" longitude="106.98022" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830454" name="Kuleaen" latitude="13.82147" longitude="104.69824" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830467" name="Kep" latitude="10.48291" longitude="104.31672" country.iso2="KH" feature_code="PPLA" state.geoname_id="1830937" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830468" name="Koh Kong" latitude="11.61531" longitude="102.9838" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830564" name="Kratié" latitude="12.48811" longitude="106.01879" country.iso2="KH" feature_code="PPLA" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830690" name="Veal Sbov" latitude="11.53525" longitude="104.97595" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830722" name="Rung" latitude="11.73474" longitude="106.21437" country.iso2="KH" feature_code="PPL" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830756" name="Longveaek" latitude="11.8688" longitude="104.75424" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830783" name="Dar" latitude="11.78851" longitude="106.09334" country.iso2="KH" feature_code="PPL" state.geoname_id="7647525" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830784" name="Dangkao" latitude="11.50881" longitude="104.89144" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830799" name="Batheay" latitude="11.98935" longitude="104.94208" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830803" name="Khŭm Ânsaông" latitude="11.12893" longitude="105.544" country.iso2="KH" feature_code="PPL" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1830804" name="Khŭm Ângkôr Ban" latitude="11.95581" longitude="105.20791" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831112" name="Kampot" latitude="10.61041" longitude="104.18145" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831118" name="Kampong Trach" latitude="10.55847" longitude="104.46753" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831120" name="Kampong Trabaek" latitude="11.14379" longitude="105.48275" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831125" name="Kampong Thom" latitude="12.71112" longitude="104.88873" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831133" name="Kampong Speu" latitude="11.45332" longitude="104.52085" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831142" name="Sihanoukville" latitude="10.60932" longitude="103.52958" country.iso2="KH" feature_code="PPLA" state.geoname_id="1899262" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831167" name="Kampong Chhnang" latitude="12.25" longitude="104.66667" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831173" name="Kampong Cham" latitude="11.99339" longitude="105.4635" country.iso2="KH" feature_code="PPLA" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831180" name="Sesan" latitude="13.55329" longitude="106.09224" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822028" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831190" name="Kâmlôt" latitude="11.46608" longitude="103.71276" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831265" name="Hat Pak" latitude="13.8467" longitude="106.69522" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831515" name="Chŏng Kal" latitude="13.95544" longitude="103.57379" country.iso2="KH" feature_code="PPL" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831571" name="Chhnok Tru" latitude="12.51508" longitude="104.45148" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831732" name="Banlung" latitude="13.73939" longitude="106.98727" country.iso2="KH" feature_code="PPLA" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831795" name="Odongk" latitude="11.68267" longitude="104.69945" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831797" name="Battambang" latitude="13.10271" longitude="103.19822" country.iso2="KH" feature_code="PPLA" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831809" name="Baray" latitude="12.39429" longitude="105.07518" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831856" name="Bar Kaev" latitude="13.6862" longitude="107.21417" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831866" name="Pal Hal" latitude="13.79226" longitude="104.97859" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831898" name="Anlong Veaeng" latitude="14.23223" longitude="104.08107" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831940" name="Ângk Tasaôm" latitude="11.0129" longitude="104.67292" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="1831994" name="Âmleăng" latitude="11.7996" longitude="104.34389" country.iso2="KH" feature_code="PPL" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="8403851" name="Sampov Lun" latitude="13.4319" longitude="102.37574" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="8740221" name="Smach Mean Chey" latitude="11.54665" longitude="103.03569" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11320707" name="Phnum Proek" latitude="13.2235" longitude="102.39546" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11320731" name="Kamrieng" latitude="13.08806" longitude="102.49074" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11329561" name="Andaeuk Haeb" latitude="12.85926" longitude="102.97177" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11336111" name="Samlout" latitude="12.61698" longitude="102.85862" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11338459" name="Ou Andoung" latitude="12.93691" longitude="102.56242" country.iso2="KH" feature_code="PPL" state.geoname_id="1830206" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11338545" name="Ou Bei Choan" latitude="13.77363" longitude="102.73731" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11338555" name="Ou Chrov" latitude="13.63885" longitude="102.58356" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11338558" name="Chouk Chey" latitude="13.75895" longitude="102.70541" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11349490" name="Veal Veaeng" latitude="12.30491" longitude="103.1023" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821301" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11349491" name="Anlong Reab" latitude="12.27909" longitude="103.01656" country.iso2="KH" feature_code="PPL" state.geoname_id="1821301" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11369355" name="Ou Char" latitude="13.10691" longitude="103.18723" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11369422" name="Aek Phnum" latitude="13.15993" longitude="103.23134" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11374152" name="Bat Dambang" latitude="13.26298" longitude="103.09037" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11376379" name="Phnum Srok" latitude="13.74403" longitude="103.33892" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11376380" name="Kralanh" latitude="13.60535" longitude="103.41903" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11407734" name="Mongkol Borei" latitude="13.54057" longitude="103.02693" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11407738" name="Preah Netr Preah" latitude="13.62371" longitude="103.18212" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11416658" name="Mondul Seima" latitude="11.62411" longitude="102.95015" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11416661" name="Phum Ti Muoy" latitude="11.5266" longitude="102.98675" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11423896" name="Botum Sakor" latitude="11.1872" longitude="103.47117" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11424629" name="Kantueu Pir" latitude="12.93163" longitude="103.13821" country.iso2="KH" feature_code="PPL" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11424654" name="Sangkae" latitude="13.07943" longitude="103.24454" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821310" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11424848" name="Mittakpheap" latitude="10.62268" longitude="103.52473" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899262" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11440775" name="Ou Bak Roteh" latitude="11.1496" longitude="103.98253" country.iso2="KH" feature_code="PPL" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11441372" name="Thma Bang" latitude="11.62925" longitude="103.52958" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831037" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11441587" name="Phnum Kravanh" latitude="12.35121" longitude="103.7694" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821301" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11448939" name="Srei Snam" latitude="13.8342" longitude="103.51315" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11449306" name="Chum Kiri" latitude="10.92522" longitude="104.42185" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11449343" name="Angkor Meas" latitude="10.76895" longitude="104.3763" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11449421" name="Damnak Sokram" latitude="10.74163" longitude="104.45117" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11449447" name="Kampot" latitude="10.60421" longitude="104.25611" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11449475" name="Damnak Chang’aeur" latitude="10.53021" longitude="104.36881" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830937" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11449480" name="L’ang" latitude="10.74494" longitude="104.34578" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11450607" name="Phnum Sruoch" latitude="11.385" longitude="104.37165" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11450764" name="Thpong" latitude="11.75375" longitude="104.42743" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11450840" name="Anlong Thnaot" latitude="12.528" longitude="104.1999" country.iso2="KH" feature_code="PPL" state.geoname_id="1821301" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11456467" name="Soutr Nikom" latitude="13.23879" longitude="104.13784" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11458564" name="Trapeang Prasat" latitude="14.18689" longitude="104.35533" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11458611" name="Aekakpheap" latitude="14.28975" longitude="104.11973" country.iso2="KH" feature_code="PPL" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459695" name="Sdach Kong Khang Lech" latitude="10.62973" longitude="104.5356" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459697" name="Voat Angk Khang Cheung" latitude="10.74304" longitude="104.5177" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459699" name="Voat Angk Khang Tboung" latitude="10.72095" longitude="104.52964" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459753" name="Kiri Vongs" latitude="10.63781" longitude="104.87319" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459763" name="Trapeang Sala Khang Lech" latitude="10.71711" longitude="104.60013" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459764" name="Trapeang Sala Khang Kaeut" latitude="10.70395" longitude="104.6197" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459773" name="Tuk Meas Khang Kaeut" latitude="10.66505" longitude="104.60902" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459786" name="Banteay Meas Khang Kaeut" latitude="10.62496" longitude="104.65427" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459805" name="Banteay Meas" latitude="10.66781" longitude="104.56026" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459811" name="Sak Sampov" latitude="11.45777" longitude="104.85942" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459812" name="Spean Thma" latitude="11.46702" longitude="104.89139" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459939" name="Kouk Trab" latitude="11.4046" longitude="104.84607" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459958" name="Kandal Stueng" latitude="11.4135" longitude="104.82648" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459959" name="Ta Khmau" latitude="11.44641" longitude="104.94556" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11459970" name="Svay Rumpea" latitude="11.21281" longitude="104.57611" country.iso2="KH" feature_code="PPL" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11460007" name="Otdam Souriya" latitude="11.06365" longitude="104.70636" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11460015" name="Tram Kak" latitude="11.01173" longitude="104.67631" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11460019" name="Basedth" latitude="11.14918" longitude="104.53641" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475204" name="Mukh Kampul" latitude="11.73577" longitude="104.97713" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475218" name="Ponhea Lueu" latitude="11.65577" longitude="104.86684" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475247" name="Chrang Chamreh Muoy" latitude="11.63049" longitude="104.88542" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475248" name="Ruessei Kaev" latitude="11.62439" longitude="104.90941" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475263" name="Ovlaok" latitude="11.5682" longitude="104.75304" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475273" name="Dangkao" latitude="11.56173" longitude="104.85553" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475280" name="Boeng Kak Pir" latitude="11.57269" longitude="104.89022" country.iso2="KH" feature_code="PPL" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11475282" name="Mean Chey" latitude="11.53264" longitude="104.93662" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830103" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11476646" name="Kampong Leaeng" latitude="12.27446" longitude="104.72737" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11476828" name="Damrei Choan Khla" latitude="12.69275" longitude="104.89885" country.iso2="KH" feature_code="PPL" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11476830" name="Stueng Saen" latitude="12.71121" longitude="104.89108" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11476892" name="Stoung" latitude="12.9404" longitude="104.57072" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11477924" name="Chey Chouk" latitude="10.69109" longitude="105.02639" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11477982" name="Kouk Thlok" latitude="10.9033" longitude="105.03308" country.iso2="KH" feature_code="PPL" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11477985" name="Bourei Cholsar" latitude="10.83431" longitude="105.01851" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821939" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478031" name="Preah Sdach" latitude="11.09511" longitude="105.38447" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478169" name="Kang Meas" latitude="11.94627" longitude="105.27491" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478176" name="Kaoh Tontuem" latitude="11.93221" longitude="105.39829" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478177" name="Kaoh Mitt" latitude="11.95241" longitude="105.44447" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478187" name="Kaoh Soutin" latitude="11.88548" longitude="105.42782" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478225" name="Sithor Kandal" latitude="11.77264" longitude="105.38274" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478256" name="Prey Veaeng" latitude="11.57101" longitude="105.42058" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478675" name="Lvea Leu" latitude="12.34494" longitude="105.28478" country.iso2="KH" feature_code="PPL" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478677" name="Chamkar Leu" latitude="12.30851" longitude="105.28186" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478720" name="Cheung Prey" latitude="12.05685" longitude="105.07475" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11478722" name="Prey Chhor" latitude="12.05804" longitude="105.25723" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11481395" name="Sandan" latitude="13.10459" longitude="105.25407" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831124" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11481910" name="Mlu Prey Pir" latitude="13.77737" longitude="105.26942" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11481914" name="Sangkae Pir" latitude="13.75833" longitude="105.29887" country.iso2="KH" feature_code="PPL" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11482105" name="Rumduol" latitude="11.15888" longitude="105.82261" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11482149" name="Svay Teab" latitude="11.05456" longitude="105.88531" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11482204" name="Me Sang" latitude="11.32761" longitude="105.54605" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11482496" name="Stueng Trang" latitude="12.25578" longitude="105.53522" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831172" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11482666" name="Chantrea" latitude="10.98431" longitude="106.12486" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821992" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11482840" name="Kampong Damrei" latitude="12.11433" longitude="106.07727" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11483299" name="Kaev Seima" latitude="12.18739" longitude="106.88061" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830306" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11483430" name="Ou Chum" latitude="13.7978" longitude="106.99378" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11483431" name="Tharang Chong" latitude="13.79348" longitude="106.99363" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11483852" name="Thmei" latitude="13.45907" longitude="107.01345" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11483855" name="Nang Khi Lik" latitude="13.30353" longitude="107.15407" country.iso2="KH" feature_code="PPL" state.geoname_id="1830306" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11483923" name="Andoung Meas" latitude="13.86724" longitude="107.29682" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484015" name="Un" latitude="13.67519" longitude="107.33693" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484016" name="Ou Ya Dav" latitude="13.67061" longitude="107.34701" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484024" name="Ten Ngol" latitude="13.67231" longitude="107.42095" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484028" name="Pak Thum" latitude="13.74294" longitude="107.43584" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484029" name="Saom Klueng" latitude="13.70534" longitude="107.37619" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484047" name="La Pou" latitude="13.74124" longitude="107.00746" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484202" name="Pa Chon Thum" latitude="13.74573" longitude="107.06567" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484204" name="Trom" latitude="13.69145" longitude="107.18104" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484215" name="Sakmut Leu" latitude="13.51756" longitude="107.19037" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11484228" name="Aekapheap" latitude="13.74807" longitude="107.09608" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11502544" name="Sangkom Thmei" latitude="13.58147" longitude="104.91315" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822676" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11503558" name="Peam Ro" latitude="11.30852" longitude="105.28366" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11503566" name="Kampong Leav" latitude="11.49308" longitude="105.34318" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11504394" name="Leuk Daek" latitude="11.1751" longitude="105.2292" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11504398" name="Peam Chor" latitude="11.09877" longitude="105.22114" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822609" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11506732" name="Lvea Sa" latitude="11.45521" longitude="105.18987" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11506734" name="Kaoh Kaev" latitude="11.44004" longitude="105.22589" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11507490" name="Khsach Andaet" latitude="12.2522" longitude="105.86726" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11510088" name="Ou Ruessei" latitude="12.49807" longitude="106.03831" country.iso2="KH" feature_code="PPL" state.geoname_id="1830563" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518404" name="Ou Svay" latitude="13.87993" longitude="106.00218" country.iso2="KH" feature_code="PPL" state.geoname_id="1822028" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518558" name="Phum Muoy" latitude="13.57154" longitude="106.73534" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518571" name="Ou Plong" latitude="13.58459" longitude="106.77739" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518574" name="Koun Mom" latitude="13.57767" longitude="106.77289" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518578" name="Phum Bei" latitude="13.73718" longitude="106.96076" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518579" name="Phum Buon" latitude="13.72642" longitude="106.96871" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518592" name="Pa Tang" latitude="13.53478" longitude="106.97703" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11518597" name="Phum Pir" latitude="13.71435" longitude="106.98947" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11531206" name="Phaknam" latitude="14.00688" longitude="106.91104" country.iso2="KH" feature_code="PPL" state.geoname_id="1822449" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11531574" name="Pechreada" latitude="12.55254" longitude="107.42393" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1830306" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11533007" name="Andoung Thma" latitude="10.66993" longitude="103.79704" country.iso2="KH" feature_code="PPL" state.geoname_id="1899262" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11533018" name="Prey Nob" latitude="10.70939" longitude="103.82091" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1899262" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11538889" name="Bakan" latitude="12.60209" longitude="103.78579" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1821301" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11559400" name="Angkor Thum" latitude="13.48339" longitude="103.87413" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11562962" name="Bakong" latitude="13.34741" longitude="103.98756" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11584517" name="Varin" latitude="13.79322" longitude="103.76085" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11584599" name="Chob Ta Trav" latitude="13.62648" longitude="103.81684" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11586874" name="Angkor Chum" latitude="13.68385" longitude="103.6479" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11591267" name="Ou Smach" latitude="14.42479" longitude="103.69571" country.iso2="KH" feature_code="PPL" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11598806" name="Haong Samnam" latitude="11.57149" longitude="104.23424" country.iso2="KH" feature_code="PPL" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11598833" name="Aoral" latitude="11.68778" longitude="104.12959" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11598978" name="Baribour" latitude="12.43758" longitude="104.46286" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1831166" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11603215" name="Chi Kraeng" latitude="13.12234" longitude="104.34627" country.iso2="KH" feature_code="PPLA2" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="11604958" name="Ou Svay" latitude="14.3265" longitude="104.31952" country.iso2="KH" feature_code="PPL" state.geoname_id="1822210" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13353934" name="Chrak Khley" latitude="10.68466" longitude="104.52579" country.iso2="KH" feature_code="PPL" state.geoname_id="1831111" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13436322" name="Kuttasat" latitude="13.58665" longitude="102.7632" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13436367" name="Ream" latitude="10.58512" longitude="103.64743" country.iso2="KH" feature_code="PPL" state.geoname_id="1899262" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13436750" name="Tien" latitude="11.44015" longitude="104.84615" country.iso2="KH" feature_code="PPL" state.geoname_id="1831095" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13436758" name="Kak" latitude="11.1956" longitude="104.53684" country.iso2="KH" feature_code="PPL" state.geoname_id="1831132" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13437045" name="Dak Dam" latitude="12.42107" longitude="107.30858" country.iso2="KH" feature_code="PPL" state.geoname_id="1830306" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13438310" name="Nokor Pheas" latitude="13.64686" longitude="103.73367" country.iso2="KH" feature_code="PPL" state.geoname_id="1822213" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13733206" name="Prey Chan" latitude="13.81524" longitude="102.74559" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+  <City geoname_id="13733207" name="Boeung Trakoun" latitude="13.98676" longitude="102.85681" country.iso2="KH" feature_code="PPL" state.geoname_id="1899273" timezone="Asia/Phnom_Penh" />
+</SeedData>

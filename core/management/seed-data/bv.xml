@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NOK" name="Norwegian Krone" />
+  <Country geoname_id="3371123" name="Bouvet Island" iso2="BV" iso3="BVT" numeric_code="074" currency.code="NOK" continent="AN" />
+</SeedData>

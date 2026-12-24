@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="4041468" name="Northern Mariana Islands" iso2="MP" iso3="MNP" numeric_code="580" currency.code="USD" capital="Saipan" continent="OC" dialling_code="+1-670" languages="fil,tl,zh,ch-MP,en-MP" timezones="Pacific/Saipan" />
+  <State geoname_id="4041530" name="Rota" country.iso2="MP" code="MP.100" type="ADM1" latitude="14.154" longitude="145.201" />
+  <State geoname_id="4041552" name="Saipan" country.iso2="MP" code="MP.110" type="ADM1" latitude="15.16847" longitude="145.74081" />
+  <State geoname_id="4041650" name="Tinian" country.iso2="MP" code="MP.120" type="ADM1" latitude="15.029" longitude="145.616" />
+  <State geoname_id="7733156" name="Northern Islands" country.iso2="MP" code="MP.085" type="ADM1" latitude="18.11" longitude="145.771" />
+  <City geoname_id="4041579" name="Songsong" latitude="14.13972" longitude="145.14111" country.iso2="MP" feature_code="PPL" state.geoname_id="4041530" timezone="Pacific/Saipan" />
+  <City geoname_id="7267949" name="San Jose Village" latitude="14.96823" longitude="145.61998" country.iso2="MP" feature_code="PPLA" state.geoname_id="4041650" timezone="Pacific/Saipan" />
+  <City geoname_id="7828758" name="Saipan" latitude="15.21233" longitude="145.7545" country.iso2="MP" feature_code="PPLC" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="7828768" name="Capitol Hill Village" latitude="15.20825" longitude="145.75313" country.iso2="MP" feature_code="PPL" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="13237016" name="China Town Village" latitude="15.20294" longitude="145.72211" country.iso2="MP" feature_code="PPLX" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="13527050" name="Garapan" latitude="15.21107" longitude="145.72038" country.iso2="MP" feature_code="PPL" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="13645573" name="Chalan Laulau Village" latitude="15.18078" longitude="145.71382" country.iso2="MP" feature_code="PPL" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="13645574" name="Chalan Piao village" latitude="15.14118" longitude="145.70049" country.iso2="MP" feature_code="PPL" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="13645575" name="Fananganan village" latitude="15.20526" longitude="145.7282" country.iso2="MP" feature_code="PPL" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+  <City geoname_id="13645576" name="I Liyang" latitude="15.19347" longitude="145.71673" country.iso2="MP" feature_code="PPL" state.geoname_id="4041552" timezone="Pacific/Saipan" />
+</SeedData>

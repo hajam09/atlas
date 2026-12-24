@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCG" name="Caribbean Guilder" />
+  <Country geoname_id="7626836" name="Curacao" iso2="CW" iso3="CUW" numeric_code="531" currency.code="XCG" capital=" Willemstad" continent="NA" dialling_code="599" languages="nl,pap" timezones="America/Curacao" />
+  <City geoname_id="3513090" name="Willemstad" latitude="12.12246" longitude="-68.88641" country.iso2="CW" feature_code="PPLC" timezone="America/Curacao" />
+  <City geoname_id="3513221" name="Sint Michiel Liber" latitude="12.15" longitude="-68.98333" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="3513264" name="Santa Rosa" latitude="12.11667" longitude="-68.88333" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="3513301" name="Saliña" latitude="12.1" longitude="-68.9" country.iso2="CW" feature_code="PPLX" timezone="America/Curacao" />
+  <City geoname_id="3513312" name="Sabana Westpunt" latitude="12.37047" longitude="-69.15405" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="3513422" name="Otrabanda" latitude="12.1089" longitude="-68.93826" country.iso2="CW" feature_code="PPLX" timezone="America/Curacao" />
+  <City geoname_id="3513761" name="Dorp Soto" latitude="12.27749" longitude="-69.1125" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="3513861" name="Brievengat" latitude="12.15" longitude="-68.9" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="3513936" name="Barber" latitude="12.29014" longitude="-69.07389" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="3740337" name="Cher Asile" latitude="12.10667" longitude="-68.91528" country.iso2="CW" feature_code="PPLX" timezone="America/Curacao" />
+  <City geoname_id="6692389" name="St. Michiel" latitude="12.14335" longitude="-68.99487" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="8556394" name="Grote Berg" latitude="12.19239" longitude="-68.99826" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="13308487" name="Bandariba" latitude="12.09257" longitude="-68.83092" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="13308488" name="Bandabou" latitude="12.27177" longitude="-69.06533" country.iso2="CW" feature_code="PPL" timezone="America/Curacao" />
+  <City geoname_id="13632006" name="Tera Kora" latitude="12.22365" longitude="-69.02867" country.iso2="CW" feature_code="PPLL" timezone="America/Curacao" />
+</SeedData>

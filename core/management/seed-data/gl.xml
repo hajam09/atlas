@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="DKK" name="Danish Krone" />
+  <Country geoname_id="3425505" name="Greenland" iso2="GL" iso3="GRL" numeric_code="304" currency.code="DKK" capital="Nuuk" continent="NA" dialling_code="299" languages="kl,da-GL,en" timezones="America/Danmarkshavn,America/Nuuk,America/Scoresbysund,America/Thule" />
+  <State geoname_id="7602005" name="Kujalleq" country.iso2="GL" code="GL.04" type="ADM1" latitude="60.71905" longitude="-46.03683" />
+  <State geoname_id="7602006" name="Qeqqata" country.iso2="GL" code="GL.06" type="ADM1" latitude="66.94142" longitude="-53.66374" />
+  <State geoname_id="7602007" name="Sermersooq" country.iso2="GL" code="GL.07" type="ADM1" latitude="64.18284" longitude="-51.71831" />
+  <State geoname_id="11839534" name="Qeqertalik" country.iso2="GL" code="GL.11839534" type="ADM1" latitude="68.70716" longitude="-52.84289" />
+  <State geoname_id="11839537" name="Avannaata" country.iso2="GL" code="GL.11839537" type="ADM1" latitude="69.21536" longitude="-51.08301" />
+  <City geoname_id="3418910" name="Upernavik" latitude="72.78358" longitude="-56.14933" country.iso2="GL" feature_code="PPL" state.geoname_id="11839537" timezone="America/Nuuk" />
+  <City geoname_id="3419714" name="Kangerlussuaq" latitude="67.00876" longitude="-50.68937" country.iso2="GL" feature_code="PPL" state.geoname_id="7602006" timezone="America/Nuuk" />
+  <City geoname_id="3419842" name="Sisimiut" latitude="66.93946" longitude="-53.6735" country.iso2="GL" feature_code="PPLA" state.geoname_id="7602006" timezone="America/Nuuk" />
+  <City geoname_id="3420635" name="Qeqertarsuaq" latitude="69.24721" longitude="-53.53682" country.iso2="GL" feature_code="PPL" state.geoname_id="11839534" timezone="America/Nuuk" />
+  <City geoname_id="3420636" name="Qeqertarsuaq" latitude="62.11667" longitude="-49.78333" country.iso2="GL" feature_code="PPL" state.geoname_id="7602007" timezone="America/Nuuk" />
+  <City geoname_id="3420768" name="Qasigiannguit" latitude="68.81926" longitude="-51.19221" country.iso2="GL" feature_code="PPL" state.geoname_id="11839534" timezone="America/Nuuk" />
+  <City geoname_id="3420846" name="Qaqortoq" latitude="60.71839" longitude="-46.03561" country.iso2="GL" feature_code="PPLA" state.geoname_id="7602005" timezone="America/Nuuk" />
+  <City geoname_id="3421193" name="Paamiut" latitude="61.99402" longitude="-49.66776" country.iso2="GL" feature_code="PPL" state.geoname_id="7602007" timezone="America/Nuuk" />
+  <City geoname_id="3421319" name="Nuuk" latitude="64.18347" longitude="-51.72157" country.iso2="GL" feature_code="PPLC" state.geoname_id="7602007" timezone="America/Nuuk" />
+  <City geoname_id="3421719" name="Narsaq" latitude="60.91298" longitude="-46.05055" country.iso2="GL" feature_code="PPL" state.geoname_id="7602005" timezone="America/Nuuk" />
+  <City geoname_id="3421765" name="Nanortalik" latitude="60.14169" longitude="-45.24069" country.iso2="GL" feature_code="PPL" state.geoname_id="7602005" timezone="America/Nuuk" />
+  <City geoname_id="3421982" name="Maniitsoq" latitude="65.41506" longitude="-52.89822" country.iso2="GL" feature_code="PPL" state.geoname_id="7602006" timezone="America/Nuuk" />
+  <City geoname_id="3422683" name="Kangaatsiaq" latitude="68.30648" longitude="-53.46405" country.iso2="GL" feature_code="PPL" timezone="America/Nuuk" />
+  <City geoname_id="3423146" name="Ilulissat" latitude="69.21981" longitude="-51.09861" country.iso2="GL" feature_code="PPLA" state.geoname_id="11839537" timezone="America/Nuuk" />
+  <City geoname_id="3424607" name="Tasiilaq" latitude="65.61451" longitude="-37.63676" country.iso2="GL" feature_code="PPL" state.geoname_id="7602007" timezone="America/Nuuk" />
+  <City geoname_id="3424901" name="Aasiaat" latitude="68.70869" longitude="-52.86366" country.iso2="GL" feature_code="PPLA" state.geoname_id="11839534" timezone="America/Nuuk" />
+  <City geoname_id="3426193" name="Uummannaq" latitude="70.67442" longitude="-52.12545" country.iso2="GL" feature_code="PPL" state.geoname_id="11839537" timezone="America/Nuuk" />
+  <City geoname_id="3831208" name="Qaanaaq" latitude="77.46666" longitude="-69.23155" country.iso2="GL" feature_code="PPL" state.geoname_id="11839537" timezone="America/Thule" />
+</SeedData>

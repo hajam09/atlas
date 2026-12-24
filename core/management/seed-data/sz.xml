@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SZL" name="Lilangeni" />
+  <Country geoname_id="934841" name="Eswatini" iso2="SZ" iso3="SWZ" numeric_code="748" currency.code="SZL" capital="Mbabane" continent="AF" dialling_code="268" languages="en-SZ,ss-SZ" timezones="Africa/Mbabane" neighbours.iso2="ZA,MZ" latitude="-26.5" longitude="31.5" />
+  <State geoname_id="934867" name="Shiselweni" country.iso2="SZ" code="SZ.04" type="ADM1" latitude="-27.05" longitude="31.4" />
+  <State geoname_id="934994" name="Manzini Region" country.iso2="SZ" code="SZ.03" type="ADM1" latitude="-26.58333" longitude="31.25" />
+  <State geoname_id="935042" name="Lubombo Region" country.iso2="SZ" code="SZ.02" type="ADM1" latitude="-26.5" longitude="31.87" />
+  <State geoname_id="935085" name="Hhohho Region" country.iso2="SZ" code="SZ.01" type="ADM1" latitude="-26.08333" longitude="31.33333" />
+  <City geoname_id="934840" name="Thunzini" latitude="-25.95764" longitude="31.7274" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="934851" name="Siteki" latitude="-26.4525" longitude="31.94722" country.iso2="SZ" feature_code="PPLA" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="934862" name="Sidvokodvo" latitude="-26.6282" longitude="31.42021" country.iso2="SZ" feature_code="PPL" state.geoname_id="934994" timezone="Africa/Mbabane" />
+  <City geoname_id="934881" name="Piggs Peak" latitude="-25.96082" longitude="31.24666" country.iso2="SZ" feature_code="PPLA" state.geoname_id="935085" timezone="Africa/Mbabane" />
+  <City geoname_id="934900" name="Nsoko" latitude="-27.02921" longitude="31.94195" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="934913" name="Nhlangano" latitude="-27.11222" longitude="31.19833" country.iso2="SZ" feature_code="PPLA" state.geoname_id="934867" timezone="Africa/Mbabane" />
+  <City geoname_id="934966" name="Mhlume" latitude="-26.02607" longitude="31.81423" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="934971" name="Mhlambanyatsi" latitude="-26.45174" longitude="31.05248" country.iso2="SZ" feature_code="PPL" state.geoname_id="934994" timezone="Africa/Mbabane" />
+  <City geoname_id="934985" name="Mbabane" latitude="-26.31667" longitude="31.13333" country.iso2="SZ" feature_code="PPLC" state.geoname_id="935085" timezone="Africa/Mbabane" />
+  <City geoname_id="934995" name="Manzini" latitude="-26.49884" longitude="31.38004" country.iso2="SZ" feature_code="PPLA" state.geoname_id="934994" timezone="Africa/Mbabane" />
+  <City geoname_id="935005" name="Malkerns" latitude="-26.52872" longitude="31.19193" country.iso2="SZ" feature_code="PPL" state.geoname_id="934994" timezone="Africa/Mbabane" />
+  <City geoname_id="935048" name="Lobamba" latitude="-26.46667" longitude="31.2" country.iso2="SZ" feature_code="PPLG" state.geoname_id="935085" timezone="Africa/Mbabane" />
+  <City geoname_id="935051" name="Lavumisa" latitude="-27.31005" longitude="31.89198" country.iso2="SZ" feature_code="PPL" state.geoname_id="934867" timezone="Africa/Mbabane" />
+  <City geoname_id="935054" name="Kwaluseni" latitude="-26.47675" longitude="31.33274" country.iso2="SZ" feature_code="PPL" state.geoname_id="934994" timezone="Africa/Mbabane" />
+  <City geoname_id="935055" name="Kubuta" latitude="-26.88026" longitude="31.48097" country.iso2="SZ" feature_code="PPL" state.geoname_id="934867" timezone="Africa/Mbabane" />
+  <City geoname_id="935076" name="Hluti" latitude="-27.221" longitude="31.58685" country.iso2="SZ" feature_code="PPL" state.geoname_id="934867" timezone="Africa/Mbabane" />
+  <City geoname_id="935081" name="Hlathikhulu" latitude="-26.97991" longitude="31.32569" country.iso2="SZ" feature_code="PPL" state.geoname_id="934867" timezone="Africa/Mbabane" />
+  <City geoname_id="935096" name="Ezulwini" latitude="-26.4" longitude="31.16667" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="935106" name="Darkton" latitude="-26.23333" longitude="31.03333" country.iso2="SZ" feature_code="PPL" state.geoname_id="935085" timezone="Africa/Mbabane" />
+  <City geoname_id="935111" name="Bulembu" latitude="-25.95386" longitude="31.12715" country.iso2="SZ" feature_code="PPL" state.geoname_id="935085" timezone="Africa/Mbabane" />
+  <City geoname_id="935114" name="Bhunya" latitude="-26.53847" longitude="31.01176" country.iso2="SZ" feature_code="PPL" state.geoname_id="934994" timezone="Africa/Mbabane" />
+  <City geoname_id="7910862" name="Vuvulane" latitude="-26.07427" longitude="31.87672" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="7932093" name="Ngwenya" latitude="-26.2279" longitude="31.03926" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+  <City geoname_id="9180486" name="Ntfonjeni" latitude="-25.82659" longitude="31.3273" country.iso2="SZ" feature_code="PPLA2" state.geoname_id="935085" timezone="Africa/Mbabane" />
+  <City geoname_id="13645255" name="Big Bend" latitude="-26.7905" longitude="31.93736" country.iso2="SZ" feature_code="PPL" state.geoname_id="935042" timezone="Africa/Mbabane" />
+</SeedData>

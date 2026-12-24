@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XAF" name="CFA Franc BEAC" />
+  <Country geoname_id="2260494" name="Republic of the Congo" iso2="CG" iso3="COG" numeric_code="178" currency.code="XAF" capital="Brazzaville" continent="AF" dialling_code="242" languages="fr-CG,kg,ln-CG" timezones="Africa/Brazzaville" neighbours.iso2="CF,GA,CD,CM,AO" latitude="-1" longitude="15.5" />
+  <State geoname_id="2255329" name="Sangha" country.iso2="CG" code="CG.10" type="ADM1" latitude="1.33333" longitude="15.5" />
+  <State geoname_id="2255404" name="Pool" country.iso2="CG" code="CG.11" type="ADM1" latitude="-4.25" longitude="14.6" />
+  <State geoname_id="2255422" name="Plateaux" country.iso2="CG" code="CG.08" type="ADM1" latitude="-2.38333" longitude="15.15" />
+  <State geoname_id="2256175" name="Niari" country.iso2="CG" code="CG.07" type="ADM1" latitude="-3.01436" longitude="12.34863" />
+  <State geoname_id="2258431" name="Likouala" country.iso2="CG" code="CG.06" type="ADM1" latitude="2" longitude="17.5" />
+  <State geoname_id="2258534" name="Lékoumou" country.iso2="CG" code="CG.05" type="ADM1" latitude="-3.1" longitude="13.53333" />
+  <State geoname_id="2258738" name="Kouilou" country.iso2="CG" code="CG.04" type="ADM1" latitude="-4.19577" longitude="11.99982" />
+  <State geoname_id="2260487" name="Cuvette" country.iso2="CG" code="CG.13" type="ADM1" latitude="-0.5" longitude="16" />
+  <State geoname_id="2260668" name="Bouenza" country.iso2="CG" code="CG.01" type="ADM1" latitude="-4.1629" longitude="13.71094" />
+  <State geoname_id="2572183" name="Brazzaville" country.iso2="CG" code="CG.12" type="ADM1" latitude="-4.2657" longitude="15.28048" />
+  <State geoname_id="2593118" name="Cuvette-Ouest" country.iso2="CG" code="CG.14" type="ADM1" latitude="-0.16667" longitude="14.56667" />
+  <State geoname_id="7280295" name="Pointe-Noire" country.iso2="CG" code="CG.15" type="ADM1" latitude="-4.79029" longitude="11.87622" />
+  <City geoname_id="2254814" name="Zanaga" latitude="-2.85028" longitude="13.82611" country.iso2="CG" feature_code="PPL" state.geoname_id="2258534" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255186" name="Tchikapika" latitude="-1.26444" longitude="16.18028" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255244" name="Souanké" latitude="2.05966" longitude="14.13219" country.iso2="CG" feature_code="PPL" state.geoname_id="2255329" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255285" name="Sibiti" latitude="-3.68192" longitude="13.34985" country.iso2="CG" feature_code="PPLA" state.geoname_id="2258534" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255304" name="Sémbé" latitude="1.64806" longitude="14.58056" country.iso2="CG" feature_code="PPL" state.geoname_id="2255329" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255414" name="Pointe-Noire" latitude="-4.77609" longitude="11.86352" country.iso2="CG" feature_code="PPLA" state.geoname_id="7280295" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255542" name="Owando" latitude="-0.48193" longitude="15.89988" country.iso2="CG" feature_code="PPLA" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255564" name="Ouesso" latitude="1.61361" longitude="16.05167" country.iso2="CG" feature_code="PPLA" state.geoname_id="2255329" timezone="Africa/Brazzaville" />
+  <City geoname_id="2255751" name="Olombo" latitude="-1.2653" longitude="15.89996" country.iso2="CG" feature_code="PPL" state.geoname_id="2255422" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256027" name="Ntokou-Raymondville" latitude="0" longitude="16.39083" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256294" name="Ngo" latitude="-2.48722" longitude="15.75556" country.iso2="CG" feature_code="PPL" state.geoname_id="2255422" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256363" name="Ngabé" latitude="-3.21472" longitude="16.17361" country.iso2="CG" feature_code="PPL" state.geoname_id="2255404" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256481" name="Mvouti" latitude="-4.24639" longitude="12.48889" country.iso2="CG" feature_code="PPL" state.geoname_id="2258738" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256895" name="Mossendjo" latitude="-2.94968" longitude="12.70423" country.iso2="CG" feature_code="PPL" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256900" name="Mossaka" latitude="-1.21982" longitude="16.79921" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2256997" name="Mokéko" latitude="1.56333" longitude="15.94111" country.iso2="CG" feature_code="PPL" state.geoname_id="2255329" timezone="Africa/Brazzaville" />
+  <City geoname_id="2257329" name="Mouyondzi" latitude="-3.99437" longitude="13.92719" country.iso2="CG" feature_code="PPL" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2257389" name="Mbinda" latitude="-2.10778" longitude="12.87083" country.iso2="CG" feature_code="PPL" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2257879" name="Makoua" latitude="0.00694" longitude="15.63333" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2257925" name="Makabana" latitude="-3.46333" longitude="12.60556" country.iso2="CG" feature_code="PPL" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2257990" name="Madingou" latitude="-4.15361" longitude="13.55" country.iso2="CG" feature_code="PPLA" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258016" name="Mabombo" latitude="-3.97611" longitude="13.57694" country.iso2="CG" feature_code="PPL" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258080" name="Loutété" latitude="-4.29611" longitude="13.85083" country.iso2="CG" feature_code="PPL" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258181" name="Loukoléla" latitude="-1.03806" longitude="17.11389" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258248" name="Loudima" latitude="-4.11616" longitude="13.06755" country.iso2="CG" feature_code="PPL" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258261" name="Dolisie" latitude="-4.19834" longitude="12.66664" country.iso2="CG" feature_code="PPLA" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258375" name="Loango" latitude="-4.65602" longitude="11.81032" country.iso2="CG" feature_code="PPLA" state.geoname_id="2258738" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258378" name="Loandjili" latitude="-4.75611" longitude="11.85778" country.iso2="CG" feature_code="PPL" state.geoname_id="7280295" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258575" name="Lékana" latitude="-2.32528" longitude="14.6" country.iso2="CG" feature_code="PPL" state.geoname_id="2255422" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258604" name="Bouansa" latitude="-4.21861" longitude="13.76167" country.iso2="CG" feature_code="PPL" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258803" name="Komono" latitude="-3.2775" longitude="13.22611" country.iso2="CG" feature_code="PPL" state.geoname_id="2258534" timezone="Africa/Brazzaville" />
+  <City geoname_id="2258984" name="Kinkala" latitude="-4.35859" longitude="14.76465" country.iso2="CG" feature_code="PPLA" state.geoname_id="2255404" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259077" name="Kindamba" latitude="-3.7275" longitude="14.52111" country.iso2="CG" feature_code="PPL" state.geoname_id="2255404" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259310" name="Kibangou" latitude="-4.16667" longitude="12.06667" country.iso2="CG" feature_code="PPL" state.geoname_id="2258738" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259360" name="Kellé" latitude="-0.0654" longitude="14.49959" country.iso2="CG" feature_code="PPL" state.geoname_id="2593118" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259383" name="Kayes" latitude="-4.20493" longitude="13.28608" country.iso2="CG" feature_code="PPL" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259655" name="Impfondo" latitude="1.61804" longitude="18.05981" country.iso2="CG" feature_code="PPLA" state.geoname_id="2258431" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259788" name="Hinda" latitude="-4.61333" longitude="12.04361" country.iso2="CG" feature_code="PPL" state.geoname_id="2258738" timezone="Africa/Brazzaville" />
+  <City geoname_id="2259947" name="Gamboma" latitude="-1.87639" longitude="15.86444" country.iso2="CG" feature_code="PPL" state.geoname_id="2255422" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260009" name="Ewo" latitude="-0.87465" longitude="14.81648" country.iso2="CG" feature_code="PPLA" state.geoname_id="2593118" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260014" name="Etoumbi" latitude="0.02889" longitude="14.90556" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260063" name="Epéna" latitude="1.3525" longitude="17.4525" country.iso2="CG" feature_code="PPL" state.geoname_id="2258431" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260070" name="Enyellé" latitude="2.8075" longitude="18.01167" country.iso2="CG" feature_code="PPL" state.geoname_id="2258431" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260329" name="Dongou" latitude="2.04806" longitude="18.05472" country.iso2="CG" feature_code="PPL" state.geoname_id="2258431" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260401" name="Djambala" latitude="-2.54472" longitude="14.75333" country.iso2="CG" feature_code="PPLA" state.geoname_id="2255422" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260409" name="Divenié" latitude="-2.67722" longitude="12.08556" country.iso2="CG" feature_code="PPL" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260535" name="Brazzaville" latitude="-4.26613" longitude="15.28318" country.iso2="CG" feature_code="PPLC" state.geoname_id="2572183" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260591" name="Boundji" latitude="-1.02605" longitude="15.35914" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260649" name="Boukiéro" latitude="-4.19861" longitude="15.285" country.iso2="CG" feature_code="PPL" state.geoname_id="2572183" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260794" name="Boko" latitude="-0.42306" longitude="15.7475" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="2260945" name="Bétou" latitude="3.055" longitude="18.51722" country.iso2="CG" feature_code="PPL" state.geoname_id="2258431" timezone="Africa/Brazzaville" />
+  <City geoname_id="2261008" name="Baratier" latitude="-4.15417" longitude="14.90194" country.iso2="CG" feature_code="PPL" state.geoname_id="2255404" timezone="Africa/Brazzaville" />
+  <City geoname_id="2261420" name="Abala" latitude="-3.36" longitude="15.47583" country.iso2="CG" feature_code="PPL" state.geoname_id="2255404" timezone="Africa/Brazzaville" />
+  <City geoname_id="2565524" name="Mindouli" latitude="3.10278" longitude="18.51111" country.iso2="CG" feature_code="PPL" state.geoname_id="2258431" timezone="Africa/Brazzaville" />
+  <City geoname_id="2565574" name="Pokola" latitude="1.405" longitude="16.31833" country.iso2="CG" feature_code="PPL" state.geoname_id="2255329" timezone="Africa/Brazzaville" />
+  <City geoname_id="2566818" name="Kimongo" latitude="-4.475" longitude="12.9425" country.iso2="CG" feature_code="PPL" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2567121" name="Nzassi" latitude="-4.98111" longitude="12.03972" country.iso2="CG" feature_code="PPL" state.geoname_id="7280295" timezone="Africa/Brazzaville" />
+  <City geoname_id="2569455" name="Nyanga" latitude="-2.91408" longitude="11.88751" country.iso2="CG" feature_code="PPLA2" state.geoname_id="2256175" timezone="Africa/Brazzaville" />
+  <City geoname_id="2569660" name="Oyo" latitude="-1.165" longitude="15.97" country.iso2="CG" feature_code="PPL" state.geoname_id="2260487" timezone="Africa/Brazzaville" />
+  <City geoname_id="8521334" name="Nkayi" latitude="-4.18396" longitude="13.2859" country.iso2="CG" feature_code="PPLA2" state.geoname_id="2260668" timezone="Africa/Brazzaville" />
+</SeedData>

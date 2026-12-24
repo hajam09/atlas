@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BIF" name="Burundi Franc" />
+  <Country geoname_id="433561" name="Burundi" iso2="BI" iso3="BDI" numeric_code="108" currency.code="BIF" capital="Gitega" continent="AF" dialling_code="257" languages="fr-BI,rn" timezones="Africa/Bujumbura" neighbours.iso2="TZ,CD,RW" latitude="-3.35" longitude="29.88333" />
+  <State geoname_id="422233" name="Makamba" country.iso2="BI" code="BI.17" type="ADM1" latitude="-4.16667" longitude="29.75278" />
+  <State geoname_id="423327" name="Bururi" country.iso2="BI" code="BI.10" type="ADM1" latitude="-3.85" longitude="29.63333" />
+  <State geoname_id="425550" name="Muramvya" country.iso2="BI" code="BI.22" type="ADM1" latitude="-3.25" longitude="29.66667" />
+  <State geoname_id="426271" name="Gitega" country.iso2="BI" code="BI.13" type="ADM1" latitude="-3.5" longitude="29.95" />
+  <State geoname_id="426699" name="Ruyigi" country.iso2="BI" code="BI.21" type="ADM1" latitude="-3.45" longitude="30.31667" />
+  <State geoname_id="427700" name="Cankuzo" country.iso2="BI" code="BI.11" type="ADM1" latitude="-3.13333" longitude="30.58333" />
+  <State geoname_id="428514" name="Bubanza" country.iso2="BI" code="BI.09" type="ADM1" latitude="-3.11667" longitude="29.4" />
+  <State geoname_id="430020" name="Cibitoke" country.iso2="BI" code="BI.12" type="ADM1" latitude="-2.88333" longitude="29.25" />
+  <State geoname_id="430567" name="Ngozi" country.iso2="BI" code="BI.19" type="ADM1" latitude="-2.875" longitude="29.925" />
+  <State geoname_id="430951" name="Kayanza" country.iso2="BI" code="BI.15" type="ADM1" latitude="-3.06667" longitude="29.66667" />
+  <State geoname_id="431747" name="Muyinga" country.iso2="BI" code="BI.18" type="ADM1" latitude="-2.83333" longitude="30.33333" />
+  <State geoname_id="432455" name="Kirundo" country.iso2="BI" code="BI.16" type="ADM1" latitude="-2.58333" longitude="30.16667" />
+  <State geoname_id="434147" name="Rutana" country.iso2="BI" code="BI.20" type="ADM1" latitude="-3.86667" longitude="30.1" />
+  <State geoname_id="7303939" name="Bujumbura Mairie" country.iso2="BI" code="BI.24" type="ADM1" latitude="-3.3802" longitude="29.3547" />
+  <State geoname_id="7303940" name="Bujumbura Rural" country.iso2="BI" code="BI.25" type="ADM1" latitude="-3.4627" longitude="29.46259" />
+  <State geoname_id="11184798" name="Rumonge" country.iso2="BI" code="BI.26" type="ADM1" latitude="-3.96478" longitude="29.44765" />
+  <City geoname_id="421722" name="Mabanda" latitude="-4.2743" longitude="29.7749" country.iso2="BI" feature_code="PPL" state.geoname_id="422233" timezone="Africa/Bujumbura" />
+  <City geoname_id="421930" name="Vyanda" latitude="-4.1024" longitude="29.606" country.iso2="BI" feature_code="PPL" state.geoname_id="423327" timezone="Africa/Bujumbura" />
+  <City geoname_id="422232" name="Makamba" latitude="-4.1348" longitude="29.804" country.iso2="BI" feature_code="PPLA" state.geoname_id="422233" timezone="Africa/Bujumbura" />
+  <City geoname_id="422357" name="Kayogoro" latitude="-4.2298" longitude="29.7662" country.iso2="BI" feature_code="PPL" state.geoname_id="422233" timezone="Africa/Bujumbura" />
+  <City geoname_id="423038" name="Matana" latitude="-3.76664" longitude="29.68296" country.iso2="BI" feature_code="PPL" state.geoname_id="423327" timezone="Africa/Bujumbura" />
+  <City geoname_id="423328" name="Bururi" latitude="-3.94877" longitude="29.62438" country.iso2="BI" feature_code="PPLA" state.geoname_id="423327" timezone="Africa/Bujumbura" />
+  <City geoname_id="423549" name="Rumonge" latitude="-3.9736" longitude="29.4386" country.iso2="BI" feature_code="PPLA" state.geoname_id="11184798" timezone="Africa/Bujumbura" />
+  <City geoname_id="423566" name="Manga" latitude="-3.5086" longitude="29.469" country.iso2="BI" feature_code="PPL" state.geoname_id="7303940" timezone="Africa/Bujumbura" />
+  <City geoname_id="423794" name="Mwaro" latitude="-3.51128" longitude="29.70334" country.iso2="BI" feature_code="PPLA2" state.geoname_id="426271" timezone="Africa/Bujumbura" />
+  <City geoname_id="425236" name="Muzinda" latitude="-3.2617" longitude="29.4206" country.iso2="BI" feature_code="PPLA3" state.geoname_id="428514" timezone="Africa/Bujumbura" />
+  <City geoname_id="425309" name="Gatumba" latitude="-3.33333" longitude="29.25" country.iso2="BI" feature_code="PPL" state.geoname_id="7303940" timezone="Africa/Bujumbura" />
+  <City geoname_id="425336" name="Isale" latitude="-3.3489" longitude="29.4839" country.iso2="BI" feature_code="PPLA" state.geoname_id="7303940" timezone="Africa/Bujumbura" />
+  <City geoname_id="425378" name="Bujumbura" latitude="-3.38193" longitude="29.36142" country.iso2="BI" feature_code="PPLA" state.geoname_id="7303939" timezone="Africa/Bujumbura" />
+  <City geoname_id="425418" name="Kanyosha" latitude="-3.4148" longitude="29.4082" country.iso2="BI" feature_code="PPLL" state.geoname_id="7303940" timezone="Africa/Bujumbura" />
+  <City geoname_id="425551" name="Muramvya" latitude="-3.26776" longitude="29.6162" country.iso2="BI" feature_code="PPLA2" state.geoname_id="426271" timezone="Africa/Bujumbura" />
+  <City geoname_id="425897" name="Mugongomanga" latitude="-3.4693" longitude="29.5451" country.iso2="BI" feature_code="PPL" state.geoname_id="7303940" timezone="Africa/Bujumbura" />
+  <City geoname_id="426272" name="Gitega" latitude="-3.42708" longitude="29.92463" country.iso2="BI" feature_code="PPLC" state.geoname_id="426271" timezone="Africa/Bujumbura" />
+  <City geoname_id="426423" name="Zanandore" latitude="-3.2548" longitude="30.11404" country.iso2="BI" feature_code="PPL" state.geoname_id="426271" timezone="Africa/Bujumbura" />
+  <City geoname_id="426700" name="Ruyigi" latitude="-3.47639" longitude="30.24861" country.iso2="BI" feature_code="PPLA" state.geoname_id="426699" timezone="Africa/Bujumbura" />
+  <City geoname_id="427204" name="Cendajuru" latitude="-3.289" longitude="30.6011" country.iso2="BI" feature_code="PPL" state.geoname_id="427700" timezone="Africa/Bujumbura" />
+  <City geoname_id="427701" name="Cankuzo" latitude="-3.2186" longitude="30.5528" country.iso2="BI" feature_code="PPLA" state.geoname_id="427700" timezone="Africa/Bujumbura" />
+  <City geoname_id="428219" name="Karusi" latitude="-3.10139" longitude="30.16278" country.iso2="BI" feature_code="PPLA2" state.geoname_id="426271" timezone="Africa/Bujumbura" />
+  <City geoname_id="428515" name="Bubanza" latitude="-3.0804" longitude="29.391" country.iso2="BI" feature_code="PPLA" state.geoname_id="428514" timezone="Africa/Bujumbura" />
+  <City geoname_id="428632" name="Mpanda" latitude="-3.1703" longitude="29.4026" country.iso2="BI" feature_code="PPL" state.geoname_id="428514" timezone="Africa/Bujumbura" />
+  <City geoname_id="430021" name="Cibitoke" latitude="-2.8869" longitude="29.1248" country.iso2="BI" feature_code="PPLA" state.geoname_id="430020" timezone="Africa/Bujumbura" />
+  <City geoname_id="430086" name="Buganda" latitude="-2.9663" longitude="29.1944" country.iso2="BI" feature_code="PPLA2" state.geoname_id="430020" timezone="Africa/Bujumbura" />
+  <City geoname_id="430569" name="Ngozi" latitude="-2.9075" longitude="29.8306" country.iso2="BI" feature_code="PPLA" state.geoname_id="430567" timezone="Africa/Bujumbura" />
+  <City geoname_id="430952" name="Kayanza" latitude="-2.9221" longitude="29.6293" country.iso2="BI" feature_code="PPLA" state.geoname_id="430951" timezone="Africa/Bujumbura" />
+  <City geoname_id="431417" name="Bwambarangwe" latitude="-2.58314" longitude="30.33284" country.iso2="BI" feature_code="PPL" state.geoname_id="432455" timezone="Africa/Bujumbura" />
+  <City geoname_id="431748" name="Muyinga" latitude="-2.8451" longitude="30.3414" country.iso2="BI" feature_code="PPLA" state.geoname_id="431747" timezone="Africa/Bujumbura" />
+  <City geoname_id="432456" name="Kirundo" latitude="-2.5845" longitude="30.0959" country.iso2="BI" feature_code="PPLA" state.geoname_id="432455" timezone="Africa/Bujumbura" />
+  <City geoname_id="433635" name="Rutana" latitude="-3.9279" longitude="29.992" country.iso2="BI" feature_code="PPLA" state.geoname_id="434147" timezone="Africa/Bujumbura" />
+  <City geoname_id="447830" name="Giteranyi" latitude="-2.48417" longitude="30.465" country.iso2="BI" feature_code="PPL" state.geoname_id="431747" timezone="Africa/Bujumbura" />
+</SeedData>

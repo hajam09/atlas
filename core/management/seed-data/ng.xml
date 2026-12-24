@@ -1,0 +1,973 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NGN" name="Naira" />
+  <Country geoname_id="2328926" name="Nigeria" iso2="NG" iso3="NGA" numeric_code="566" currency.code="NGN" capital="Abuja" continent="AF" dialling_code="234" languages="en-NG,ha,yo,ig,ff" timezones="Africa/Lagos" neighbours.iso2="TD,NE,BJ,CM" latitude="10" longitude="8" />
+  <State geoname_id="2322907" name="Sokoto" country.iso2="NG" code="NG.51" type="ADM1" latitude="13.08333" longitude="5.25" />
+  <State geoname_id="2324433" name="Rivers State" country.iso2="NG" code="NG.50" type="ADM1" latitude="4.74974" longitude="6.82766" />
+  <State geoname_id="2324828" name="Plateau State" country.iso2="NG" code="NG.49" type="ADM1" latitude="9.16667" longitude="9.75" />
+  <State geoname_id="2325190" name="Oyo State" country.iso2="NG" code="NG.32" type="ADM1" latitude="8" longitude="4" />
+  <State geoname_id="2326168" name="Ondo State" country.iso2="NG" code="NG.48" type="ADM1" latitude="7.16667" longitude="5.08333" />
+  <State geoname_id="2327546" name="Ogun State" country.iso2="NG" code="NG.16" type="ADM1" latitude="7" longitude="3.58333" />
+  <State geoname_id="2328925" name="Niger State" country.iso2="NG" code="NG.31" type="ADM1" latitude="10" longitude="6" />
+  <State geoname_id="2332453" name="Lagos" country.iso2="NG" code="NG.05" type="ADM1" latitude="6.53774" longitude="3.3522" />
+  <State geoname_id="2332785" name="Kwara State" country.iso2="NG" code="NG.30" type="ADM1" latitude="8.5" longitude="5" />
+  <State geoname_id="2334797" name="Katsina State" country.iso2="NG" code="NG.24" type="ADM1" latitude="12.25" longitude="7.5" />
+  <State geoname_id="2335196" name="Kano State" country.iso2="NG" code="NG.29" type="ADM1" latitude="11.5" longitude="8.5" />
+  <State geoname_id="2335722" name="Kaduna State" country.iso2="NG" code="NG.23" type="ADM1" latitude="10.33333" longitude="7.75" />
+  <State geoname_id="2337542" name="Imo State" country.iso2="NG" code="NG.28" type="ADM1" latitude="5.5" longitude="7.16667" />
+  <State geoname_id="2345891" name="Cross River State" country.iso2="NG" code="NG.22" type="ADM1" latitude="5.75" longitude="8.5" />
+  <State geoname_id="2346794" name="Borno State" country.iso2="NG" code="NG.27" type="ADM1" latitude="11.5" longitude="13" />
+  <State geoname_id="2347266" name="Benue State" country.iso2="NG" code="NG.26" type="ADM1" latitude="7.33333" longitude="8.75" />
+  <State geoname_id="2347468" name="Bauchi" country.iso2="NG" code="NG.46" type="ADM1" latitude="10.5" longitude="10" />
+  <State geoname_id="2349961" name="Anambra" country.iso2="NG" code="NG.25" type="ADM1" latitude="6.33333" longitude="7" />
+  <State geoname_id="2350813" name="Akwa Ibom State" country.iso2="NG" code="NG.21" type="ADM1" latitude="5" longitude="7.83333" />
+  <State geoname_id="2352776" name="FCT" country.iso2="NG" code="NG.11" type="ADM1" latitude="8.83333" longitude="7.16667" />
+  <State geoname_id="2565340" name="Abia State" country.iso2="NG" code="NG.45" type="ADM1" latitude="5.41667" longitude="7.5" />
+  <State geoname_id="2565341" name="Delta" country.iso2="NG" code="NG.36" type="ADM1" latitude="5.5" longitude="6" />
+  <State geoname_id="2565342" name="Adamawa" country.iso2="NG" code="NG.35" type="ADM1" latitude="9.33333" longitude="12.5" />
+  <State geoname_id="2565343" name="Edo State" country.iso2="NG" code="NG.37" type="ADM1" latitude="6.5" longitude="6" />
+  <State geoname_id="2565344" name="Enugu State" country.iso2="NG" code="NG.47" type="ADM1" latitude="6.5" longitude="7.5" />
+  <State geoname_id="2565345" name="Jigawa State" country.iso2="NG" code="NG.39" type="ADM1" latitude="12.1" longitude="9.56" />
+  <State geoname_id="2595344" name="Bayelsa State" country.iso2="NG" code="NG.52" type="ADM1" latitude="4.75" longitude="6.08333" />
+  <State geoname_id="2595345" name="Ebonyi State" country.iso2="NG" code="NG.53" type="ADM1" latitude="6.25" longitude="8.08333" />
+  <State geoname_id="2595346" name="Ekiti State" country.iso2="NG" code="NG.54" type="ADM1" latitude="7.66667" longitude="5.25" />
+  <State geoname_id="2595347" name="Gombe State" country.iso2="NG" code="NG.55" type="ADM1" latitude="10.25" longitude="11.16667" />
+  <State geoname_id="2595348" name="Nasarawa State" country.iso2="NG" code="NG.56" type="ADM1" latitude="8.5" longitude="8.25" />
+  <State geoname_id="2595349" name="Zamfara State" country.iso2="NG" code="NG.57" type="ADM1" latitude="12.16667" longitude="6.25" />
+  <State geoname_id="2597363" name="Kebbi" country.iso2="NG" code="NG.40" type="ADM1" latitude="11.5" longitude="4" />
+  <State geoname_id="2597364" name="Kogi State" country.iso2="NG" code="NG.41" type="ADM1" latitude="7.75" longitude="6.75" />
+  <State geoname_id="2597365" name="Osun State" country.iso2="NG" code="NG.42" type="ADM1" latitude="7.5" longitude="4.5" />
+  <State geoname_id="2597366" name="Taraba State" country.iso2="NG" code="NG.43" type="ADM1" latitude="8" longitude="10.5" />
+  <State geoname_id="2597367" name="Yobe State" country.iso2="NG" code="NG.44" type="ADM1" latitude="12" longitude="11.5" />
+  <City geoname_id="2317548" name="Zuru" latitude="11.43522" longitude="5.23494" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2317551" name="Zurmi" latitude="12.77675" longitude="6.78404" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2317569" name="Zungeru" latitude="9.80726" longitude="6.15238" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2317630" name="Zonkwa" latitude="9.78453" longitude="8.29056" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2317675" name="Zing" latitude="8.99064" longitude="11.74763" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2317765" name="Zaria" latitude="11.11128" longitude="7.7227" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2317818" name="Zango" latitude="13.05313" longitude="8.48574" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2317887" name="Zalanga" latitude="10.61432" longitude="10.17647" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2317897" name="Zakirai" latitude="12.10033" longitude="8.88524" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2317899" name="Zaki Biam" latitude="7.50671" longitude="9.6104" country.iso2="NG" feature_code="PPL" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2317936" name="Zadawa" latitude="11.4496" longitude="10.3672" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2317982" name="Yuli" latitude="9.69707" longitude="10.2735" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2318044" name="Yola" latitude="9.20839" longitude="12.48146" country.iso2="NG" feature_code="PPLA" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2318123" name="Yenagoa" latitude="4.92675" longitude="6.26764" country.iso2="NG" feature_code="PPLA" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2318152" name="Yelwa" latitude="10.83505" longitude="4.74244" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2318166" name="Yelwa" latitude="8.83333" longitude="9.63333" country.iso2="NG" feature_code="PPL" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2318238" name="Yashikira" latitude="9.76794" longitude="3.398" country.iso2="NG" feature_code="PPL" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2318374" name="Yandev" latitude="7.36308" longitude="9.04235" country.iso2="NG" feature_code="PPL" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2318383" name="Yanda Bayo" latitude="11.5071" longitude="10.7459" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2318399" name="Yamrat" latitude="10.11161" longitude="9.82604" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2318480" name="Yajiwa" latitude="11.38623" longitude="12.71992" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2318514" name="Yabo" latitude="12.72217" longitude="5.01329" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2318534" name="Wuyo" latitude="10.38522" longitude="11.69678" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2318554" name="Wushishi" latitude="9.73035" longitude="6.07305" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2318858" name="Wurno" latitude="13.29048" longitude="5.42373" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2318921" name="Wukari" latitude="7.87139" longitude="9.77786" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2318933" name="Wudil" latitude="11.80937" longitude="8.84422" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2319078" name="Wawa" latitude="9.90347" longitude="4.40816" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2319115" name="Wase" latitude="9.09424" longitude="9.95605" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2319123" name="Wasagu" latitude="11.3764" longitude="5.79536" country.iso2="NG" feature_code="PPL" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2319133" name="Warri" latitude="5.51737" longitude="5.75006" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2319189" name="Wannune" latitude="7.56384" longitude="8.88534" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2319257" name="Wamba" latitude="8.94153" longitude="8.60315" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2319258" name="Wamako" latitude="13.03054" longitude="5.10433" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2319345" name="Wagini" latitude="12.68781" longitude="7.19579" country.iso2="NG" feature_code="PPL" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2319407" name="Vom" latitude="9.7291" longitude="8.79138" country.iso2="NG" feature_code="PPL" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2319450" name="Vandeikya" latitude="6.78481" longitude="9.06799" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2319480" name="Uyo" latitude="5.05127" longitude="7.9335" country.iso2="NG" feature_code="PPLA" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2319522" name="Utu Etim Ekpo" latitude="5.00485" longitude="7.61028" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2319597" name="Ozoro" latitude="5.54692" longitude="6.22649" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2319624" name="Uselu" latitude="6.38429" longitude="5.60984" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2319642" name="Uruobo-Okija" latitude="5.90016" longitude="6.84312" country.iso2="NG" feature_code="PPL" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2319659" name="Urualla" latitude="5.85397" longitude="7.09906" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2319668" name="Uromi" latitude="6.7" longitude="6.33333" country.iso2="NG" feature_code="PPL" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2319695" name="Uquo" latitude="4.65832" longitude="8.05868" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2319701" name="Ukpor" latitude="5.94211" longitude="6.92931" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2320298" name="Ungogo" latitude="12.09171" longitude="8.49531" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2320416" name="Umuneke-Ngor" latitude="5.33558" longitude="7.15187" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2320417" name="Umunede" latitude="6.26549" longitude="6.30962" country.iso2="NG" feature_code="PPL" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2320435" name="Umulona" latitude="6.50789" longitude="7.09743" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2320495" name="Umuelemai" latitude="5.68786" longitude="7.24334" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2320576" name="Umuahia" latitude="5.52491" longitude="7.49461" country.iso2="NG" feature_code="PPLA" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2320693" name="Ukpo" latitude="6.21407" longitude="6.96657" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2320746" name="Ukata" latitude="10.83122" longitude="5.82494" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2320829" name="Ughelli" latitude="5.48956" longitude="6.00407" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2320831" name="Ugep" latitude="5.80865" longitude="8.08098" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2320906" name="Ugba" latitude="7.507" longitude="9.34804" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2320920" name="Uga" latitude="5.93576" longitude="7.0793" country.iso2="NG" feature_code="PPL" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2320966" name="Udi" latitude="6.31592" longitude="7.42086" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2321031" name="Ubiaja" latitude="6.65581" longitude="6.38494" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2321057" name="Uba" latitude="10.45509" longitude="13.22233" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2321176" name="Tureta" latitude="12.59367" longitude="5.54391" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2321636" name="Tudun Wada" latitude="11.24848" longitude="8.40109" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2321688" name="Tube" latitude="6.52716" longitude="2.78169" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2321859" name="Tsanyawa" latitude="12.29559" longitude="7.98654" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2321926" name="Toungo" latitude="8.11733" longitude="12.04611" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2321930" name="Toto" latitude="8.3876" longitude="7.07751" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2321951" name="Toro" latitude="10.05889" longitude="9.0691" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2322021" name="Tokombere" latitude="11.22135" longitude="13.48783" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2322040" name="Tofa" latitude="12.05789" longitude="8.27309" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2322263" name="Tegina" latitude="10.0706" longitude="6.1906" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2322269" name="Tede" latitude="8.55336" longitude="3.44654" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2322305" name="Taura" latitude="12.22712" longitude="9.28306" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2322495" name="Tambuwal" latitude="12.40592" longitude="4.64605" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2322529" name="Talata Mafara" latitude="12.56841" longitude="6.06225" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2322531" name="Talasse" latitude="9.96843" longitude="11.67945" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2322552" name="Takum" latitude="7.26667" longitude="9.98333" country.iso2="NG" feature_code="PPL" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2322587" name="Bunza" latitude="12.08821" longitude="4.0152" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2322592" name="Takai" latitude="11.57569" longitude="9.1088" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2322651" name="Tafawa Balewa" latitude="9.76017" longitude="9.55172" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2322722" name="Suya" latitude="9.4688" longitude="3.18333" country.iso2="NG" feature_code="PPL" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2322733" name="Surulere" latitude="6.50153" longitude="3.35808" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2322784" name="Sumaila" latitude="11.53011" longitude="8.95593" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2322793" name="Sule Tankarkar" latitude="12.66686" longitude="9.22828" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2322794" name="Suleja" latitude="9.18059" longitude="7.17939" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2322880" name="Song" latitude="9.82675" longitude="12.6238" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2322911" name="Sokoto" latitude="13.06269" longitude="5.24322" country.iso2="NG" feature_code="PPLA" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2322957" name="Soba" latitude="10.98133" longitude="8.05749" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2323011" name="Siluko" latitude="6.53589" longitude="5.16005" country.iso2="NG" feature_code="PPL" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2323013" name="Silame" latitude="13.03921" longitude="4.84593" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2323090" name="Shomolu" latitude="6.53891" longitude="3.3742" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2323146" name="Shinkafi" latitude="13.07296" longitude="6.50574" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2323244" name="Shendam" latitude="8.87866" longitude="9.53464" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2323264" name="Shelleng" latitude="9.89647" longitude="12.00572" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2323324" name="Share" latitude="8.82329" longitude="4.97637" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2323338" name="Shanono" latitude="12.05154" longitude="7.992" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2323344" name="Shani" latitude="10.21824" longitude="12.06059" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2323349" name="Shanga" latitude="11.21374" longitude="4.57941" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2323390" name="Saki" latitude="8.66762" longitude="3.39393" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2323409" name="Shagari" latitude="12.62727" longitude="4.99295" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2323411" name="Shagamu" latitude="6.8485" longitude="3.64633" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2323418" name="Shaffa" latitude="10.50673" longitude="12.33315" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2323466" name="Serti" latitude="7.50574" longitude="11.3631" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2323579" name="Sauri" latitude="11.72655" longitude="6.78374" country.iso2="NG" feature_code="PPL" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2323622" name="Sarkin Pawa" latitude="10.02094" longitude="7.11244" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2323675" name="Sapele" latitude="5.89405" longitude="5.67666" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2323709" name="Sankwala" latitude="6.54753" longitude="9.22258" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2323715" name="Sankera" latitude="7.5353" longitude="9.65223" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2323795" name="Sandamu" latitude="12.96163" longitude="8.36017" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2323858" name="Samamiya" latitude="11.34873" longitude="9.63989" country.iso2="NG" feature_code="PPL" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2323955" name="Sakaba" latitude="11.06513" longitude="5.5961" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2323997" name="Sagbama" latitude="5.15915" longitude="6.19666" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2324011" name="Safana" latitude="12.41075" longitude="7.41456" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2324024" name="Sade" latitude="11.3595" longitude="10.6732" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2324038" name="Sabuwa" latitude="11.17372" longitude="7.12113" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2324081" name="Sabongida-Ora" latitude="6.90231" longitude="5.93117" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2324178" name="Sabon Birni" latitude="13.56387" longitude="6.32355" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2324281" name="Runka" latitude="12.44788" longitude="7.30918" country.iso2="NG" feature_code="PPL" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2324325" name="Ruma" latitude="12.8626" longitude="7.23469" country.iso2="NG" feature_code="PPL" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2324401" name="Roni" latitude="12.65862" longitude="8.26505" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2324417" name="Rogo" latitude="11.55237" longitude="7.82253" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2324430" name="Riyom" latitude="9.63681" longitude="8.75694" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2324439" name="Riti" latitude="7.90844" longitude="9.61688" country.iso2="NG" feature_code="PPL" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2324446" name="Ririwai" latitude="10.74025" longitude="8.74128" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2324460" name="Ringim" latitude="12.15143" longitude="9.16216" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2324473" name="Rimin Gado" latitude="11.9672" longitude="8.2476" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2324477" name="Rimi" latitude="12.8503" longitude="7.70974" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2324504" name="Rijau" latitude="11.10389" longitude="5.25556" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2324534" name="Ribah" latitude="11.39637" longitude="5.48631" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2324575" name="Rano" latitude="11.55684" longitude="8.58065" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2324576" name="Rann" latitude="12.26938" longitude="14.46552" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2324623" name="Saminaka" latitude="10.41227" longitude="8.68748" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2324706" name="Rabah" latitude="13.12257" longitude="5.50762" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2324767" name="Potiskum" latitude="11.71391" longitude="11.08108" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2324774" name="Port Harcourt" latitude="4.77742" longitude="7.0134" country.iso2="NG" feature_code="PPLA" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2324857" name="Pindiga" latitude="9.98433" longitude="10.95229" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2324960" name="Patigi" latitude="8.72851" longitude="5.75561" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2324962" name="Patani" latitude="5.22885" longitude="6.19139" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2325032" name="Panyam" latitude="9.40756" longitude="9.21481" country.iso2="NG" feature_code="PPL" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2325042" name="Pantisawa" latitude="8.94504" longitude="11.51176" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2325060" name="Pankshin" latitude="9.32541" longitude="9.4352" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2325132" name="Paiko" latitude="9.43685" longitude="6.63357" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2325161" name="Ozubulu" latitude="5.95753" longitude="6.85305" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2325171" name="Ozezebiri" latitude="4.77264" longitude="6.19878" country.iso2="NG" feature_code="PPLA5" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2325200" name="Oyo" latitude="7.85367" longitude="3.93235" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2325238" name="Oye-Ekiti" latitude="7.79976" longitude="5.33242" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2325249" name="Oyan" latitude="8.05" longitude="4.76667" country.iso2="NG" feature_code="PPL" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2325266" name="Owu-Isin" latitude="8.2809" longitude="5.0194" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2325307" name="Owode" latitude="6.94851" longitude="3.50561" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2325314" name="Owo" latitude="7.1962" longitude="5.58681" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2325330" name="Owerri" latitude="5.48363" longitude="7.03325" country.iso2="NG" feature_code="PPLA" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2325349" name="Owa-Oyibu" latitude="6.18267" longitude="6.19902" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2325415" name="Otuocha" latitude="6.33908" longitude="6.84636" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2325422" name="Otun-Ekiti" latitude="7.98858" longitude="5.12291" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2325437" name="Otukpa" latitude="7.10168" longitude="7.65945" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2325438" name="Otu-Jeremi" latitude="5.43818" longitude="5.87829" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2325442" name="Otor-Udu" latitude="5.45341" longitude="5.8693" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2325450" name="Otu" latitude="8.20639" longitude="3.40786" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2325457" name="Ota" latitude="6.68867" longitude="3.23202" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2325506" name="Otan Ayegbaju" latitude="7.94783" longitude="4.78836" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2325535" name="Osu" latitude="7.58538" longitude="4.62263" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2325590" name="Osogbo" latitude="7.77104" longitude="4.55698" country.iso2="NG" feature_code="PPLA" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2325592" name="Oshodi" latitude="6.55504" longitude="3.34363" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2325659" name="Afor-Oru" latitude="5.5411" longitude="7.26845" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2325688" name="Oron" latitude="4.82171" longitude="8.23504" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2325713" name="Orodo" latitude="5.61667" longitude="7.03333" country.iso2="NG" feature_code="PPL" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2325725" name="Orlu" latitude="5.79565" longitude="7.03513" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2325733" name="Orita-Eruwa" latitude="7.55632" longitude="3.44107" country.iso2="NG" feature_code="PPL" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2325803" name="Orerokpe" latitude="5.63747" longitude="5.89013" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2325821" name="Ore" latitude="6.74716" longitude="4.8761" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2325878" name="Oporoma" latitude="4.80604" longitude="6.08016" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2325891" name="Opobo" latitude="4.51388" longitude="7.53794" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2325894" name="Ikot Abasi" latitude="4.56851" longitude="7.55262" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2325902" name="Opi" latitude="6.78223" longitude="7.43319" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2325948" name="Onyedega" latitude="6.88209" longitude="6.67585" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2326016" name="Onitsha" latitude="6.14978" longitude="6.78569" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2326171" name="Ondo" latitude="7.09316" longitude="4.83528" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2326188" name="Omuo-Ekiti" latitude="7.75833" longitude="5.72227" country.iso2="NG" feature_code="PPL" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2326200" name="Omu-Aran" latitude="8.13385" longitude="5.10029" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2326221" name="Omoku" latitude="5.34388" longitude="6.65684" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2326302" name="Olupona" latitude="7.60039" longitude="4.19264" country.iso2="NG" feature_code="PPL" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2326727" name="Oleh" latitude="5.46186" longitude="6.20624" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2326784" name="Okpoga" latitude="7.03911" longitude="7.81225" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2326790" name="Okwe" latitude="5.77743" longitude="7.21794" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2326811" name="Okuta" latitude="9.21866" longitude="3.20117" country.iso2="NG" feature_code="PPL" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2326899" name="Okrika" latitude="4.74215" longitude="7.08368" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2326935" name="Okpoma" latitude="6.59679" longitude="8.63728" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2326959" name="Okpo" latitude="7.21626" longitude="7.56022" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2327025" name="Okoroete" latitude="4.54077" longitude="7.74858" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2327043" name="Okopedi" latitude="4.84918" longitude="8.12564" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2327089" name="Oko Ita" latitude="5.192" longitude="7.89531" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2327143" name="Okigwe" latitude="5.82917" longitude="7.35056" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2327180" name="Oke-Oyi" latitude="8.58263" longitude="4.71622" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2327220" name="Okene" latitude="7.55122" longitude="6.23589" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2327223" name="Oke Mesi" latitude="7.81667" longitude="4.91667" country.iso2="NG" feature_code="PPL" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2327233" name="Oke Ila" latitude="7.95" longitude="4.98333" country.iso2="NG" feature_code="PPL" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2327236" name="Okeho" latitude="8.03453" longitude="3.34759" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2327245" name="Okehi" latitude="5.13895" longitude="7.13915" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2327283" name="Oke-Agbe" latitude="7.64314" longitude="5.75943" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2327326" name="Okada" latitude="6.73488" longitude="5.39447" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2327332" name="Oka" latitude="7.46012" longitude="5.80174" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2327354" name="Oju" latitude="6.84526" longitude="8.41914" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2327356" name="Ojoto" latitude="6.05842" longitude="6.86124" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2327388" name="Oji River" latitude="6.25563" longitude="7.27025" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2327494" name="Ohafia-Ifigh" latitude="5.61455" longitude="7.81191" country.iso2="NG" feature_code="PPL" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2327513" name="Ogwashi-Uku" latitude="6.17811" longitude="6.52461" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2327521" name="Oguta" latitude="5.71044" longitude="6.80936" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2327523" name="Ogurugu" latitude="6.78636" longitude="6.95017" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2327607" name="Oguma" latitude="7.89635" longitude="7.06229" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2327623" name="Ogu" latitude="4.72247" longitude="7.19859" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2327650" name="Ogoja" latitude="6.6584" longitude="8.79923" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2327689" name="Ogidi" latitude="6.15209" longitude="6.86343" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2327735" name="Ogbomoso" latitude="8.13373" longitude="4.24014" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2327775" name="Ogbere" latitude="6.73948" longitude="4.16102" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2327788" name="Ogbede" latitude="6.67295" longitude="7.37441" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2327827" name="Ogaminana" latitude="7.59383" longitude="6.21798" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2327879" name="Offa" latitude="8.14911" longitude="4.72074" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2327921" name="Odukpani" latitude="5.13375" longitude="8.33814" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2327943" name="Odot" latitude="4.83095" longitude="8.03839" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2327949" name="Odoro Ikpe" latitude="5.35835" longitude="7.75184" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2327992" name="Odogbolu" latitude="6.84035" longitude="3.76285" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2328007" name="Odo-Ere" latitude="8.25091" longitude="5.55122" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2328081" name="Odeda" latitude="7.2313" longitude="3.5246" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2328090" name="Ode" latitude="7.7899" longitude="5.7117" country.iso2="NG" feature_code="PPL" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2328091" name="Ode-Ekiti" latitude="7.64813" longitude="5.54948" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2328113" name="Ochobo" latitude="7.18045" longitude="7.9824" country.iso2="NG" feature_code="PPL" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2328151" name="Obudu" latitude="6.66819" longitude="9.16453" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2328153" name="Obubra" latitude="6.07672" longitude="8.33241" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2328185" name="Obonoma" latitude="4.71131" longitude="6.79084" country.iso2="NG" feature_code="PPL" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2328192" name="Obolo-Eke (1)" latitude="6.88333" longitude="7.63333" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2328194" name="Obollo-Afor" latitude="6.91624" longitude="7.51849" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2328276" name="Obiaruku" latitude="5.84672" longitude="6.1529" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2328290" name="Obi" latitude="8.36922" longitude="8.77383" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2328409" name="Nzam" latitude="6.45296" longitude="6.72882" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2328583" name="Nung Udoe" latitude="4.91657" longitude="7.96314" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2328617" name="Numan" latitude="9.46374" longitude="12.03062" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2328655" name="Nto Edino" latitude="5.25704" longitude="7.57569" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2328664" name="Nteje" latitude="6.2681" longitude="6.92062" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2328684" name="Nsukka" latitude="6.85783" longitude="7.39577" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2328691" name="Isiokpo" latitude="5.00243" longitude="6.87262" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2328765" name="Nnewi" latitude="6.01962" longitude="6.91729" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2328790" name="Nkwerre" latitude="5.75917" longitude="7.10384" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2328811" name="Nkpor" latitude="6.15038" longitude="6.83042" country.iso2="NG" feature_code="PPL" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2328814" name="Mkpat Enin" latitude="4.73478" longitude="7.74897" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2328904" name="Ningi" latitude="11.07837" longitude="9.56886" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2328948" name="Nguzu Edda" latitude="5.75543" longitude="7.81721" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2328952" name="Nguru" latitude="12.87695" longitude="10.45536" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2328960" name="Ngurore" latitude="9.28871" longitude="12.24026" country.iso2="NG" feature_code="PPL" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2329007" name="Ngo" latitude="4.48388" longitude="7.41446" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2329087" name="Ngala" latitude="12.34053" longitude="14.1867" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2329110" name="Wara" latitude="10.22884" longitude="4.62363" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2329114" name="New Shagunnu" latitude="10.33957" longitude="4.4688" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2329132" name="New Bussa" latitude="9.88644" longitude="4.50854" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2329140" name="Neni" latitude="6.09511" longitude="7.02426" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2329150" name="Nembe" latitude="4.53673" longitude="6.40332" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2329336" name="Ndeaboh" latitude="6.03405" longitude="7.56843" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2329419" name="Nasarawa Egon" latitude="8.71226" longitude="8.5406" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2329451" name="Nasarawa" latitude="8.53895" longitude="7.70821" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2329562" name="Nafada" latitude="11.09596" longitude="11.33261" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2329639" name="Mutum Biyu" latitude="8.64138" longitude="10.77355" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2329660" name="Mushin" latitude="6.52799" longitude="3.35411" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2329664" name="Musawa" latitude="12.12949" longitude="7.67023" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2329821" name="Mubi" latitude="10.26858" longitude="13.26701" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2329920" name="Moriki" latitude="12.87405" longitude="6.48754" country.iso2="NG" feature_code="PPL" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2329932" name="Mopa" latitude="8.10076" longitude="5.89314" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2329943" name="Moniya" latitude="7.5283" longitude="3.91156" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2329946" name="Monguno" latitude="12.67059" longitude="13.61224" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2329951" name="Mangu" latitude="9.5206" longitude="9.09769" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2329981" name="Mokwa" latitude="9.29482" longitude="5.05412" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2330028" name="Modakeke" latitude="7.38299" longitude="4.26031" country.iso2="NG" feature_code="PPL" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2330032" name="Bolorunduro" latitude="7.16586" longitude="4.9637" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2330082" name="Misau" latitude="11.3137" longitude="10.46664" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2330087" name="Miringa" latitude="10.73115" longitude="12.14626" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2330100" name="Minna" latitude="9.61524" longitude="6.54776" country.iso2="NG" feature_code="PPLA" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2330102" name="Minjibir" latitude="12.17765" longitude="8.65782" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2330146" name="Miga" latitude="12.2388" longitude="9.71362" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2330157" name="Michika" latitude="10.62042" longitude="13.38928" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2330241" name="Imeko" latitude="7.44888" longitude="2.84289" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2330336" name="Mgbidi" latitude="5.73236" longitude="6.88869" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2330369" name="Mberubu" latitude="6.1731" longitude="7.63017" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2330429" name="Mbalano" latitude="5.73432" longitude="7.50238" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2330543" name="Mayo-Belwa" latitude="9.05421" longitude="12.05794" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2330589" name="Machina" latitude="13.13639" longitude="10.04924" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2330600" name="Matazu" latitude="12.23549" longitude="7.67426" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2330664" name="Mashi" latitude="12.98044" longitude="7.94703" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2330717" name="Maru" latitude="12.3336" longitude="6.40372" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2330719" name="Marte" latitude="12.36532" longitude="13.8293" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2330839" name="Maradun" latitude="12.56704" longitude="6.24407" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2330910" name="Mani" latitude="12.85426" longitude="7.87526" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2330937" name="Mando" latitude="10.71667" longitude="6.56667" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2331005" name="Malumfashi" latitude="11.78935" longitude="7.62061" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2331030" name="Mallam Sidi" latitude="10.4683" longitude="11.29294" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2331037" name="Mallammaduri" latitude="12.56427" longitude="9.95727" country.iso2="NG" feature_code="PPL" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2331140" name="Makurdi" latitude="7.73375" longitude="8.52139" country.iso2="NG" feature_code="PPLA" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2331158" name="Makoko" latitude="6.49611" longitude="3.38778" country.iso2="NG" feature_code="PPLX" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2331189" name="Makera" latitude="10.4714" longitude="7.41026" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2331203" name="Makarfi" latitude="11.37734" longitude="7.88098" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2331267" name="Maiyama" latitude="12.08225" longitude="4.36907" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2331375" name="Maikunkele" latitude="9.6843" longitude="6.47889" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2331408" name="Maiha" latitude="9.99672" longitude="13.21665" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2331421" name="Maigatari" latitude="12.80783" longitude="9.44516" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2331432" name="Maigana" latitude="11.02707" longitude="7.93844" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2331447" name="Maiduguri" latitude="11.84692" longitude="13.15712" country.iso2="NG" feature_code="PPLA" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2331485" name="Mai’Adua" latitude="13.17986" longitude="8.2304" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2331493" name="Mahuta" latitude="11.55338" longitude="4.98138" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2331528" name="Magumeri" latitude="12.11451" longitude="12.8262" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2331628" name="Mafa" latitude="11.92417" longitude="13.60066" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2331648" name="Madobi" latitude="11.77725" longitude="8.28801" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2331686" name="Madara" latitude="11.7798" longitude="10.4479" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2331694" name="Madala" latitude="9.10444" longitude="7.21333" country.iso2="NG" feature_code="PPL" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2331715" name="Madagali" latitude="10.88942" longitude="13.62832" country.iso2="NG" feature_code="PPL" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2331939" name="Lokoja" latitude="7.79688" longitude="6.74048" country.iso2="NG" feature_code="PPLA" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2332079" name="Lere" latitude="10.38584" longitude="8.57286" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2332080" name="Lere" latitude="9.71052" longitude="9.34029" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2332092" name="Lemu" latitude="9.39637" longitude="6.02791" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2332197" name="Lau" latitude="9.20827" longitude="11.27541" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2332249" name="Lapai" latitude="9.04439" longitude="6.57089" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2332280" name="Langtang" latitude="9.14164" longitude="9.79101" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2332316" name="Lamurde" latitude="9.60816" longitude="11.79315" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2332337" name="Lame" latitude="10.44154" longitude="9.23955" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2332357" name="Lalupon" latitude="7.46791" longitude="4.06594" country.iso2="NG" feature_code="PPL" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2332459" name="Lagos" latitude="6.45407" longitude="3.39467" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2332504" name="Lafiagi" latitude="8.85299" longitude="5.41641" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2332515" name="Lafia" latitude="8.4939" longitude="8.51532" country.iso2="NG" feature_code="PPLA" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2332662" name="Kwolla" latitude="8.90361" longitude="9.29086" country.iso2="NG" feature_code="PPL" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2332670" name="Kwoi" latitude="9.45745" longitude="8.00684" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2332718" name="Kwaya Kusar" latitude="10.50296" longitude="11.84331" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2332733" name="Kwatarkwashi" latitude="12.14082" longitude="6.82196" country.iso2="NG" feature_code="PPL" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2332780" name="Kware" latitude="13.21969" longitude="5.26596" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2332865" name="Kwali" latitude="8.88346" longitude="7.01858" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2332871" name="Kwale" latitude="5.70773" longitude="6.43402" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2333045" name="Kutigi" latitude="9.20103" longitude="5.59498" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2333064" name="Kuta" latitude="9.86864" longitude="6.71042" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2333096" name="Kusheriki" latitude="10.53708" longitude="6.43657" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2333111" name="Kusada" latitude="12.4656" longitude="7.97848" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2333238" name="Kurfi" latitude="12.6663" longitude="7.48478" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2333312" name="Kura" latitude="11.77232" longitude="8.42631" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2333399" name="Kunchi" latitude="12.5026" longitude="8.27092" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2333451" name="Kumo" latitude="10.04807" longitude="11.21055" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2333470" name="Kumbotso" latitude="11.89002" longitude="8.503" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2333490" name="Kumagunnam" latitude="13.15498" longitude="10.63468" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2333563" name="Kukawa" latitude="12.92475" longitude="13.56617" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2333604" name="Kuje" latitude="8.87952" longitude="7.22756" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2333606" name="Kujama" latitude="10.45767" longitude="7.63808" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2333794" name="Kpor" latitude="4.65265" longitude="7.28397" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2333884" name="Koton-Karfe" latitude="8.08834" longitude="6.79876" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2333893" name="Kosubosu" latitude="9.55107" longitude="3.22841" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2334008" name="Kontagora" latitude="10.40319" longitude="5.4708" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2334018" name="Konkwesso" latitude="10.84686" longitude="4.09835" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2334044" name="Konduga" latitude="11.65331" longitude="13.41787" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2334153" name="Koko" latitude="6.7185" longitude="2.78879" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2334154" name="Koko" latitude="6.00084" longitude="5.45523" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2334306" name="Kiyawa" latitude="11.78442" longitude="9.6069" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334327" name="Kisi" latitude="9.08297" longitude="3.85196" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2334334" name="Kiru" latitude="11.7021" longitude="8.13481" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2334340" name="Karkarna" latitude="12.76653" longitude="8.50981" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334350" name="Kiri Kasamma" latitude="12.69273" longitude="10.25456" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334369" name="Kirfi" latitude="10.40556" longitude="10.40451" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2334485" name="Auyo" latitude="12.33338" longitude="9.93891" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334502" name="Kibiya" latitude="11.528" longitude="8.66108" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2334592" name="Kende" latitude="11.51966" longitude="4.2603" country.iso2="NG" feature_code="PPL" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2334649" name="Kafin Hausa" latitude="12.23933" longitude="9.91105" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334652" name="Keffi" latitude="8.84651" longitude="7.87354" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2334663" name="Kebbe" latitude="12.12861" longitude="4.73433" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2334664" name="Keana" latitude="8.14724" longitude="8.79601" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2334674" name="Kazaure" latitude="12.64846" longitude="8.41178" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334747" name="Kauru" latitude="10.57601" longitude="8.15096" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2334756" name="Kaura Namoda" latitude="12.59371" longitude="6.58648" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2334775" name="Kaugama" latitude="12.47431" longitude="9.73671" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2334801" name="Katsina-Ala" latitude="7.16938" longitude="9.28465" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2334802" name="Katsina" latitude="12.99082" longitude="7.60177" country.iso2="NG" feature_code="PPLA" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2334829" name="Katcha" latitude="8.76076" longitude="6.312" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2334835" name="Warji" latitude="11.17756" longitude="9.75241" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2334861" name="Katagum" latitude="12.28507" longitude="10.35027" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2335003" name="Karim Lamido" latitude="9.3143" longitude="11.18731" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2335015" name="Kari" latitude="11.2471" longitude="10.561" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2335067" name="Karaye" latitude="11.7836" longitude="8.01504" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2335204" name="Kano" latitude="12.00012" longitude="8.51672" country.iso2="NG" feature_code="PPLA" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2335216" name="Kankia" latitude="12.54637" longitude="7.82254" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2335219" name="Kankara" latitude="11.93114" longitude="7.41115" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2335333" name="Kamba" latitude="11.85172" longitude="3.65478" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2335369" name="Kaltungo" latitude="9.81998" longitude="11.30871" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2335402" name="Kalgo" latitude="12.32666" longitude="4.2004" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2335500" name="Kajuru" latitude="10.32281" longitude="7.68462" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2335556" name="Kaita" latitude="13.08346" longitude="7.74092" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2335568" name="Kangiwa" latitude="12.55339" longitude="3.81814" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2335596" name="Kaiama" latitude="9.6053" longitude="3.94101" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2335597" name="Kaiama" latitude="5.1197" longitude="6.30101" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2335614" name="Kagoro" latitude="9.60776" longitude="8.39043" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2335628" name="Kagarko" latitude="9.4911" longitude="7.69771" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2335637" name="Kagara" latitude="10.18662" longitude="6.25485" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2335648" name="Kafur" latitude="11.64589" longitude="7.69068" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2335665" name="Kafin Madaki" latitude="10.68856" longitude="9.76051" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2335709" name="Kafarati" latitude="10.38304" longitude="11.09567" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2335713" name="Kafanchan" latitude="9.58126" longitude="8.2926" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2335723" name="Lissam" latitude="7.1961" longitude="10.0462" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2335727" name="Kaduna" latitude="10.52641" longitude="7.43879" country.iso2="NG" feature_code="PPLA" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2335798" name="Kachia" latitude="9.87342" longitude="7.95407" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2335830" name="Kabo" latitude="11.85606" longitude="8.1702" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2335843" name="Kabba" latitude="7.82719" longitude="6.07502" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2335953" name="Jos" latitude="9.92849" longitude="8.89212" country.iso2="NG" feature_code="PPLA" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2335996" name="Jobele" latitude="7.76373" longitude="3.91985" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2336056" name="Jimeta" latitude="9.27949" longitude="12.45819" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2336092" name="Jikamshi" latitude="12.17328" longitude="7.77424" country.iso2="NG" feature_code="PPL" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2336137" name="Jibia" latitude="13.09378" longitude="7.22624" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2336237" name="Jega" latitude="12.22336" longitude="4.37971" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2336251" name="Jebba" latitude="9.11972" longitude="4.8236" country.iso2="NG" feature_code="PPL" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2336427" name="Angware" latitude="9.99105" longitude="9.10811" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2336553" name="Jama’are" latitude="11.6698" longitude="9.928" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2336589" name="Jalingo" latitude="8.89367" longitude="11.3596" country.iso2="NG" feature_code="PPLA" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2336600" name="Jakusko" latitude="12.37093" longitude="10.77373" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2336621" name="Jajimaji" latitude="12.8985" longitude="10.80688" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2336624" name="Lajere" latitude="11.98022" longitude="11.44002" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2336641" name="Jahun" latitude="12.07629" longitude="9.62757" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2336696" name="Jada" latitude="8.75682" longitude="12.15537" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2336798" name="Iyesi" latitude="6.66056" longitude="3.1798" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2336813" name="Iye-Ekiti" latitude="7.95457" longitude="5.23314" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2336825" name="Iyara" latitude="7.84325" longitude="5.97061" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2336905" name="Iwo" latitude="7.63527" longitude="4.18156" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2336926" name="Iwere-Ile" latitude="7.99925" longitude="3.08877" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2336984" name="Itu" latitude="5.46395" longitude="7.33078" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2336985" name="Itu" latitude="5.20131" longitude="7.98373" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2336992" name="Itori" latitude="6.93123" longitude="3.22147" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2337014" name="Obarike-Ito" latitude="7.0245" longitude="8.32358" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2337020" name="Itigidi" latitude="5.89147" longitude="8.02187" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2337046" name="Itas" latitude="11.8575" longitude="9.96394" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2337057" name="Ita-Ogbolu" latitude="7.36838" longitude="5.24684" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2337101" name="Isu" latitude="6.15002" longitude="7.80131" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2337104" name="Issele-Uku" latitude="6.31584" longitude="6.47599" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2337132" name="Isiokolo" latitude="5.59586" longitude="6.00028" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2337148" name="Isieke" latitude="6.38186" longitude="8.03736" country.iso2="NG" feature_code="PPL" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2337160" name="Isua" latitude="7.45361" longitude="5.91047" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2337181" name="Iseyin" latitude="7.97022" longitude="3.59626" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2337207" name="Ise-Ekiti" latitude="7.46478" longitude="5.42333" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2337227" name="Isara" latitude="6.98896" longitude="3.68244" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2337235" name="Isanlu-Itedoijowa" latitude="8.27338" longitude="5.83526" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2337236" name="Isanlu" latitude="8.28823" longitude="5.81837" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2337275" name="Isa" latitude="13.20066" longitude="6.40487" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2337313" name="Irewe" latitude="6.41692" longitude="3.14058" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2337319" name="Iresa-Adu" latitude="8.08747" longitude="4.39264" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2337324" name="Ode-Irele" latitude="6.49418" longitude="4.87036" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2337343" name="Iragbiji" latitude="7.904" longitude="4.68705" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337352" name="Ipoti" latitude="7.87377" longitude="5.07691" country.iso2="NG" feature_code="PPL" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2337365" name="Ipokia" latitude="6.52499" longitude="2.84246" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2337372" name="Ipetumodu" latitude="7.52152" longitude="4.44477" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337379" name="Iperu" latitude="6.91002" longitude="3.66557" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2337380" name="Iperindo" latitude="7.50212" longitude="4.82582" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337490" name="Inisa" latitude="7.84855" longitude="4.32981" country.iso2="NG" feature_code="PPL" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337500" name="Ingawa" latitude="12.64138" longitude="8.05162" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2337540" name="Imota" latitude="6.66362" longitude="3.66945" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2337639" name="Ilorin" latitude="8.49664" longitude="4.54214" country.iso2="NG" feature_code="PPLA" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2337652" name="Ilogbo" latitude="6.72211" longitude="3.16189" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2337655" name="Iloffa" latitude="8.09321" longitude="5.14258" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2337659" name="Ilobu" latitude="7.83879" longitude="4.48672" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337666" name="Illushi" latitude="6.67033" longitude="6.62907" country.iso2="NG" feature_code="PPL" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2337680" name="Illela" latitude="13.73064" longitude="5.29777" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2337704" name="Ilesa" latitude="7.62789" longitude="4.74161" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337713" name="Ile-Oluji" latitude="7.21309" longitude="4.86902" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2337722" name="Ilemona" latitude="8.10992" longitude="4.66059" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2337735" name="Ile-Ogbo" latitude="7.62129" longitude="4.24531" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337749" name="Ilawe-Ekiti" latitude="7.59881" longitude="5.1047" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2337759" name="Ilaro" latitude="6.88901" longitude="3.01416" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2337762" name="Ilare" latitude="7.35067" longitude="5.11333" country.iso2="NG" feature_code="PPL" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2337765" name="Ila Orangun" latitude="8.01714" longitude="4.90421" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2337886" name="Ikoyi-Ile" latitude="8.2444" longitude="4.17181" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2337889" name="Ikoyi" latitude="6.45254" longitude="3.43584" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2337902" name="Ikotun" latitude="6.54433" longitude="3.26379" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2338018" name="Ikot Nakanda" latitude="4.88426" longitude="8.48379" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2338057" name="Ikot Ibritam" latitude="4.81171" longitude="7.61401" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2338106" name="Ikot Ekpene" latitude="5.18194" longitude="7.71481" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2338140" name="Afaha Ikot Ebak" latitude="5.12504" longitude="7.65716" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2338229" name="Ikorodu" latitude="6.61526" longitude="3.5069" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2338242" name="Ikom" latitude="5.96669" longitude="8.70632" country.iso2="NG" feature_code="PPL" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2338246" name="Ikole-Ekiti" latitude="7.79148" longitude="5.50865" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2338269" name="Ikirun" latitude="7.91283" longitude="4.66741" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2338273" name="Ikire" latitude="7.36983" longitude="4.1863" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2338287" name="Ikere-Ekiti" latitude="7.49748" longitude="5.23041" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2338300" name="Ikenne" latitude="6.86579" longitude="3.71518" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338305" name="Ikem" latitude="6.77993" longitude="7.71484" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2338313" name="Ikeja" latitude="6.59651" longitude="3.34205" country.iso2="NG" feature_code="PPLA" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2338325" name="Ikare" latitude="7.52591" longitude="5.75342" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2338328" name="Ikara" latitude="11.17511" longitude="8.22466" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2338334" name="Ikang" latitude="4.78978" longitude="8.5316" country.iso2="NG" feature_code="PPL" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2338356" name="River Atuwara" latitude="6.68194" longitude="3.14306" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338371" name="Ijoko" latitude="6.74241" longitude="3.26217" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338385" name="Ijero-Ekiti" latitude="7.81514" longitude="5.06716" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2338393" name="Ijiegwu maa clan" latitude="6.82396" longitude="8.8699" country.iso2="NG" feature_code="PPL" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2338400" name="Ijebu Ode" latitude="6.81944" longitude="3.91731" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338401" name="Ijebu-Jesa" latitude="7.68287" longitude="4.81769" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2338403" name="Ijebu-Igbo" latitude="6.97198" longitude="3.99938" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338404" name="Ijebu-Ife" latitude="6.77837" longitude="4.03386" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338469" name="Iho" latitude="5.58225" longitude="7.09896" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2338497" name="Ihiala" latitude="5.85475" longitude="6.85944" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2338548" name="Iguobazuwa" latitude="6.56585" longitude="5.35455" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2338553" name="Igumale" latitude="6.79792" longitude="7.96794" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2338612" name="Ichemidiara Commuity" latitude="5.66526" longitude="5.76564" country.iso2="NG" feature_code="PPL" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2338630" name="Igede-Ekiti" latitude="7.6685" longitude="5.12627" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2338640" name="Igbo-Ukwu" latitude="6.01798" longitude="7.02027" country.iso2="NG" feature_code="PPL" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2338660" name="Igbor" latitude="7.45123" longitude="8.60805" country.iso2="NG" feature_code="PPL" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2338669" name="Igbo-Ora" latitude="7.43383" longitude="3.28788" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2338701" name="Igbokoda" latitude="6.34842" longitude="4.81135" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2338711" name="Igboho" latitude="8.83784" longitude="3.75628" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2338772" name="Igbeti" latitude="8.74921" longitude="4.13113" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2338775" name="Igbessa" latitude="6.52725" longitude="3.13369" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338789" name="Igbekebo" latitude="6.35894" longitude="4.8652" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2338809" name="Igbara-Oke" latitude="7.41172" longitude="5.05805" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2338810" name="Igbara-Odo" latitude="7.50251" longitude="5.06258" country.iso2="NG" feature_code="PPL" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2338840" name="Igarra" latitude="7.29366" longitude="6.10432" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2338855" name="Igangan" latitude="7.6807" longitude="3.18413" country.iso2="NG" feature_code="PPL" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2338863" name="Igabi" latitude="10.80603" longitude="7.71443" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2338872" name="Ifon" latitude="7.86079" longitude="4.4795" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2338873" name="Ifon" latitude="6.92973" longitude="5.77368" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2338876" name="Ifo" latitude="6.81491" longitude="3.19518" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2338891" name="Ifetedo" latitude="7.18419" longitude="4.70046" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2338900" name="Ile-Ife" latitude="7.4824" longitude="4.56032" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2338908" name="Ifaki" latitude="7.78942" longitude="5.24852" country.iso2="NG" feature_code="PPL" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2338945" name="Idu" latitude="5.03005" longitude="8.01716" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2338981" name="Idogbo" latitude="6.26812" longitude="5.71296" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2339065" name="Idiroko" latitude="6.63187" longitude="2.7472" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2339082" name="Idi-Ayunre" latitude="7.23292" longitude="3.86152" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2339139" name="Ido-Ekiti" latitude="7.84598" longitude="5.18314" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2339142" name="Ido" latitude="7.47103" longitude="3.7574" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2339150" name="Idanre" latitude="7.1127" longitude="5.1159" country.iso2="NG" feature_code="PPL" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2339156" name="Idah" latitude="7.11345" longitude="6.73866" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2339170" name="Icheu" latitude="7.7067" longitude="6.7718" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2339220" name="Ibokun" latitude="7.78737" longitude="4.72958" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2339224" name="Iboko" latitude="6.40655" longitude="8.23329" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2339287" name="Ibi" latitude="8.18122" longitude="9.74431" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2339293" name="Ibeto" latitude="10.48536" longitude="5.14501" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2339318" name="Ibagwa-Aka" latitude="6.91854" longitude="7.39895" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2339354" name="Ibadan" latitude="7.37756" longitude="3.90591" country.iso2="NG" feature_code="PPLA" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2339403" name="Hunkuyi" latitude="11.2668" longitude="7.64916" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2339460" name="Hong" latitude="10.23305" longitude="12.92805" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2339468" name="Holma" latitude="9.89863" longitude="13.0545" country.iso2="NG" feature_code="PPL" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2339483" name="Hinna" latitude="10.30426" longitude="11.49905" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2339631" name="Hadejia" latitude="12.45347" longitude="10.04115" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2339665" name="Gwoza" latitude="11.08313" longitude="13.69595" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2339686" name="Ugwolawo" latitude="7.23672" longitude="6.92302" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2339704" name="Gwiwa" latitude="12.78169" longitude="8.33722" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2339706" name="Gwio Kura" latitude="12.67479" longitude="11.0669" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2339753" name="Gwasoro" latitude="9.48733" longitude="3.50771" country.iso2="NG" feature_code="PPL" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2339756" name="Gwarzo" latitude="11.91597" longitude="7.9337" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2339786" name="Gwaram" latitude="11.27727" longitude="9.88385" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2339789" name="Gwaram" latitude="10.23295" longitude="10.28572" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2339797" name="Gwantu" latitude="9.22899" longitude="8.45807" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2339811" name="Gwandu" latitude="12.50204" longitude="4.64295" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2339863" name="Gwagwalada" latitude="8.94342" longitude="7.08165" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2339892" name="Gwadabawa" latitude="13.35819" longitude="5.23812" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2339914" name="Guyuk" latitude="9.90663" longitude="11.92753" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2339937" name="Gusau" latitude="12.17024" longitude="6.66412" country.iso2="NG" feature_code="PPLA" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2339964" name="Guri" latitude="12.7281" longitude="10.41989" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2340086" name="Gummi" latitude="12.14484" longitude="5.11776" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2340091" name="Gumel" latitude="12.6269" longitude="9.38807" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2340132" name="Gulma" latitude="12.64231" longitude="4.35545" country.iso2="NG" feature_code="PPL" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2340151" name="Gulak" latitude="10.8053" longitude="13.45824" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2340170" name="Gujba" latitude="11.49959" longitude="11.93396" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2340207" name="Gudumbali" latitude="12.94284" longitude="13.17831" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2340249" name="Gubio" latitude="12.49749" longitude="12.78089" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2340323" name="Goronyo" latitude="13.44226" longitude="5.67234" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2340350" name="Gorgoram" latitude="12.63958" longitude="10.70422" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2340389" name="Gora" latitude="11.91294" longitude="7.66531" country.iso2="NG" feature_code="PPL" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2340404" name="Goniri" latitude="11.48451" longitude="12.31264" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2340446" name="Gombi" latitude="10.16756" longitude="12.73684" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2340451" name="Gombe" latitude="10.28969" longitude="11.16729" country.iso2="NG" feature_code="PPLA" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2340576" name="Giwa" latitude="11.31568" longitude="7.44957" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2340618" name="Girei" latitude="9.36526" longitude="12.54621" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2340908" name="Gidan Madi" latitude="13.29575" longitude="4.97467" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2341212" name="Giade" latitude="11.39083" longitude="10.19987" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2341218" name="Gezawa" latitude="12.10157" longitude="8.75029" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2341275" name="Gembu" latitude="6.72556" longitude="11.25652" country.iso2="NG" feature_code="PPL" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2341282" name="Gella" latitude="10.15738" longitude="13.30004" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2341294" name="Geidam" latitude="12.89439" longitude="11.92649" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2341326" name="Buruku" latitude="7.45961" longitude="9.20455" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2341355" name="Gbongan" latitude="7.47734" longitude="4.35351" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2341374" name="Gboko" latitude="7.32275" longitude="9.00108" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2341506" name="Gbajimba" latitude="7.8204" longitude="8.85955" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2341580" name="Gaya" latitude="11.86064" longitude="9.0027" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2341641" name="Gassol" latitude="8.53535" longitude="10.44615" country.iso2="NG" feature_code="PPL" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2341656" name="Gashua" latitude="12.87398" longitude="11.04057" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2341695" name="Garun Malam" latitude="11.68566" longitude="8.36986" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2341756" name="Garko" latitude="11.64974" longitude="8.80328" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2341758" name="Garko" latitude="10.17506" longitude="11.16458" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2341765" name="Garki" latitude="12.43456" longitude="9.19028" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2341926" name="Garaku" latitude="8.84717" longitude="8.13021" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2341955" name="Ganye" latitude="8.43497" longitude="12.05107" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2341969" name="Gantsa" latitude="11.66312" longitude="9.72639" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2342125" name="Gandi" latitude="12.96358" longitude="5.74337" country.iso2="NG" feature_code="PPL" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2342192" name="Gamboru" latitude="12.37299" longitude="14.2069" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2342199" name="Gamawa" latitude="12.13379" longitude="10.53785" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2342291" name="Gakem" latitude="6.76963" longitude="8.9912" country.iso2="NG" feature_code="PPL" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2342294" name="Gajiram" latitude="12.49149" longitude="13.21191" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2342340" name="Gagarawa" latitude="12.40848" longitude="9.52881" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2342406" name="Gada" latitude="13.7543" longitude="5.65723" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2342439" name="Gabarin" latitude="11.1093" longitude="10.4441" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2342490" name="Funtua" latitude="11.52351" longitude="7.31174" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2342512" name="Fugar" latitude="7.09076" longitude="6.49828" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2342513" name="Fufu" latitude="8.44838" longitude="4.72077" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2342515" name="Fufore" latitude="9.22175" longitude="12.64975" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2342622" name="Fika" latitude="11.28674" longitude="11.30772" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2342628" name="Fiditi" latitude="7.71393" longitude="3.91665" country.iso2="NG" feature_code="PPL" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2342687" name="Faskari" latitude="11.72108" longitude="7.02991" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2342883" name="Ezza-Ohu" latitude="6.44094" longitude="8.08432" country.iso2="NG" feature_code="PPL" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2342933" name="Ezzamgbo" latitude="6.39895" longitude="7.96155" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2343057" name="Etinan" latitude="4.84262" longitude="7.85252" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2343073" name="Ete" latitude="7.08956" longitude="7.45341" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2343093" name="Esuk Oron" latitude="4.80293" longitude="8.25341" country.iso2="NG" feature_code="PPL" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2343144" name="Eruwa" latitude="7.53906" longitude="3.42453" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2343252" name="Epe" latitude="6.58412" longitude="3.98336" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2343267" name="Enwang" latitude="4.65643" longitude="8.25206" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2343269" name="Umunze" latitude="5.96694" longitude="7.23664" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2343270" name="Enugu-Ukwu" latitude="6.17146" longitude="7.00525" country.iso2="NG" feature_code="PPL" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2343273" name="Enugu-Ezike" latitude="6.9827" longitude="7.45534" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2343279" name="Enugu" latitude="6.44132" longitude="7.49883" country.iso2="NG" feature_code="PPLA" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2343294" name="Enagi" latitude="9.12734" longitude="5.54387" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2343299" name="Emure-Ekiti" latitude="7.43636" longitude="5.45925" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2343308" name="Emuoha" latitude="4.884" longitude="6.8601" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2343512" name="Elele" latitude="5.1009" longitude="6.81411" country.iso2="NG" feature_code="PPL" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2343641" name="Ekpoma" latitude="6.743" longitude="6.14029" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2343720" name="Eket" latitude="4.64231" longitude="7.92438" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2343725" name="Ekeremor" latitude="5.05805" longitude="5.78048" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2343776" name="Ejirin" latitude="6.61423" longitude="3.90019" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2343784" name="Ejigbo" latitude="7.90303" longitude="4.31364" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2343815" name="Ehor" latitude="6.6155" longitude="5.98238" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2343822" name="Eha Amufu" latitude="6.65915" longitude="7.75961" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2343939" name="Egbeda" latitude="7.3772" longitude="4.04975" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2343943" name="Egbe" latitude="8.21896" longitude="5.50757" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2343982" name="Effurun" latitude="5.55629" longitude="5.78459" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2343983" name="Efon-Alaaye" latitude="7.65649" longitude="4.92235" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2343985" name="Effium" latitude="6.63105" longitude="8.05814" country.iso2="NG" feature_code="PPL" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2343986" name="Effraya" latitude="5.85926" longitude="8.72301" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2344053" name="Ede" latitude="7.73635" longitude="4.43536" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2344078" name="Ebute-Metta" latitude="6.48799" longitude="3.38166" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2344082" name="Ebute Ikorodu" latitude="6.60086" longitude="3.48818" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2344128" name="Eberi" latitude="5.09117" longitude="7.2337" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2344131" name="Ebem Ohafia" latitude="5.63108" longitude="7.83024" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2344217" name="Dutsin-Ma" latitude="12.45392" longitude="7.49723" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2344227" name="Dutsi" latitude="12.82862" longitude="8.1398" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2344229" name="Dutsen Wai" latitude="10.85009" longitude="8.199" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2344245" name="Dutse" latitude="11.75618" longitude="9.33896" country.iso2="NG" feature_code="PPLA" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2344337" name="Malam Madori" latitude="12.56473" longitude="9.88084" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2344415" name="Duku" latitude="11.2361" longitude="4.90727" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2344418" name="Dukku" latitude="10.82379" longitude="10.77221" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2344582" name="Donga" latitude="7.72175" longitude="10.04526" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2344600" name="Doma" latitude="8.39307" longitude="8.35544" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2344760" name="Disina" latitude="11.48135" longitude="9.91903" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2344804" name="Dindima" latitude="10.22629" longitude="10.15132" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2344854" name="Dikwa" latitude="12.03609" longitude="13.91815" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2344861" name="Dikenafai" latitude="5.77015" longitude="7.15473" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2344941" name="Dengi" latitude="9.36872" longitude="9.96223" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2344956" name="Demsa" latitude="9.45566" longitude="12.15249" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565342" timezone="Africa/Lagos" />
+  <City geoname_id="2344981" name="Dekina" latitude="7.68967" longitude="7.0438" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2345003" name="Degema" latitude="4.74807" longitude="6.76618" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2345029" name="Deba" latitude="10.21187" longitude="11.3871" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2345074" name="Dawakin Tofa" latitude="12.10452" longitude="8.32999" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2345077" name="Dawakin Kudu" latitude="11.83727" longitude="8.59699" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2345094" name="Daura" latitude="13.03299" longitude="8.32351" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2345096" name="Daura" latitude="11.5541" longitude="11.406" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2345152" name="Darazo" latitude="10.9992" longitude="10.41062" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2345172" name="Dapchi" latitude="12.49536" longitude="11.49977" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2345213" name="Dan Sadau" latitude="11.29621" longitude="6.4952" country.iso2="NG" feature_code="PPL" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2345219" name="Dan Musa" latitude="12.26157" longitude="7.33409" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2345282" name="Dankama" latitude="13.29782" longitude="7.79492" country.iso2="NG" feature_code="PPL" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2345283" name="Dankalwa" latitude="11.74449" longitude="12.18545" country.iso2="NG" feature_code="PPL" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2345306" name="Danja" latitude="11.3771" longitude="7.56097" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2345336" name="Dan Gora" latitude="11.53485" longitude="8.15224" country.iso2="NG" feature_code="PPL" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2345349" name="Dange" latitude="12.85313" longitude="5.34572" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2345381" name="Dandume" latitude="11.4588" longitude="7.12602" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2345498" name="Damboa" latitude="11.15534" longitude="12.75638" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2345505" name="Dambatta" latitude="12.435" longitude="8.51531" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2345509" name="Dambam" latitude="11.67893" longitude="10.70792" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2345521" name="Damaturu" latitude="11.74697" longitude="11.96083" country.iso2="NG" feature_code="PPLA" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2345526" name="Damasak" latitude="13.10518" longitude="12.50854" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2345550" name="Damagum" latitude="11.67824" longitude="11.33517" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2345643" name="Dakingari" latitude="11.64809" longitude="4.06177" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2345785" name="Dadiya" latitude="9.61947" longitude="11.44118" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2345872" name="Dabai" latitude="11.47651" longitude="5.20625" country.iso2="NG" feature_code="PPL" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2346076" name="Chibok" latitude="10.86949" longitude="12.84657" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2346098" name="Charanchi" latitude="12.67155" longitude="7.72929" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2346199" name="Tsafe" latitude="11.95775" longitude="6.92083" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2346229" name="Calabar" latitude="4.95893" longitude="8.32695" country.iso2="NG" feature_code="PPLA" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2346245" name="Bwari" latitude="9.27995" longitude="7.38045" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2346317" name="Burutu" latitude="5.35328" longitude="5.50826" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2346322" name="Burumburum" latitude="11.39106" longitude="8.72341" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2346399" name="Bununu" latitude="9.88224" longitude="9.68058" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2346401" name="Dass" latitude="10.00065" longitude="9.51596" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2346412" name="Bunkure" latitude="11.69924" longitude="8.54127" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2346416" name="Bungudu" latitude="12.26848" longitude="6.55288" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2346561" name="Bukuru" latitude="9.79399" longitude="8.86397" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2346575" name="Bukkuyum" latitude="12.1372" longitude="5.46821" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2346615" name="Buguma" latitude="4.73614" longitude="6.86236" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2346632" name="Buga" latitude="8.4834" longitude="7.32612" country.iso2="NG" feature_code="PPL" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2346719" name="Briyel" latitude="10.34764" longitude="11.6099" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2346734" name="Twon-Brass" latitude="4.31231" longitude="6.24091" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2346788" name="Bornu Yassu" latitude="12.27503" longitude="12.56856" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2346800" name="Bori" latitude="4.67629" longitude="7.36519" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2346805" name="Ugbokpo" latitude="7.65321" longitude="7.8841" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2346812" name="Bonny" latitude="4.4516" longitude="7.17074" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2346843" name="Bomadi" latitude="5.16073" longitude="5.92375" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2346887" name="Bokkos" latitude="9.29921" longitude="8.99467" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2346893" name="Bokani" latitude="9.43333" longitude="5.2" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2346896" name="Boju" latitude="7.35572" longitude="7.89303" country.iso2="NG" feature_code="PPL" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2346902" name="Boje" latitude="6.28428" longitude="8.92062" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2346906" name="Boi" latitude="9.56109" longitude="9.50154" country.iso2="NG" feature_code="PPL" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2346918" name="Bogoro" latitude="9.66904" longitude="9.60528" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2346945" name="Bodinga" latitude="12.84413" longitude="5.15001" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2346951" name="Bode Saadu" latitude="8.939" longitude="4.78227" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2346954" name="Bode Osi" latitude="7.74874" longitude="4.22833" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2346995" name="Biu" latitude="10.61285" longitude="12.19458" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2347033" name="Mallam Fatori" latitude="13.6746" longitude="13.33952" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2347041" name="Birniwa" latitude="12.7907" longitude="10.23614" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2347057" name="Birnin Kudu" latitude="11.45207" longitude="9.47856" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2347059" name="Birnin Kebbi" latitude="12.45389" longitude="4.1975" country.iso2="NG" feature_code="PPLA" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2347061" name="Sofo-Birnin-Gwari" latitude="11.01537" longitude="6.78036" country.iso2="NG" feature_code="PPL" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2347062" name="Birnin Gwari" latitude="10.66374" longitude="6.54003" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2347109" name="Bin Yauri" latitude="10.7823" longitude="4.81135" country.iso2="NG" feature_code="PPL" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2347116" name="Binji" latitude="13.22294" longitude="4.90888" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2347132" name="Bindawa" latitude="12.66987" longitude="7.80865" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2347154" name="Billiri" latitude="9.89024" longitude="11.21794" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2347155" name="Biliri" latitude="9.86709" longitude="11.22594" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2347209" name="Bida" latitude="9.08044" longitude="6.0099" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2347210" name="Bichi" latitude="12.23385" longitude="8.24063" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2347238" name="Besse" latitude="11.26676" longitude="4.43114" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2347279" name="Benisheikh" latitude="11.80919" longitude="12.49151" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2347283" name="Benin City" latitude="6.33815" longitude="5.62575" country.iso2="NG" feature_code="PPLA" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2347303" name="Bende" latitude="5.55874" longitude="7.63359" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2347304" name="Bena" latitude="11.28444" longitude="5.93472" country.iso2="NG" feature_code="PPL" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2347330" name="Beli" latitude="7.85868" longitude="10.97187" country.iso2="NG" feature_code="PPL" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2347383" name="Bebeji" latitude="11.66768" longitude="8.262" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2347456" name="Baure" latitude="12.83772" longitude="8.74513" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2347470" name="Bauchi" latitude="10.31032" longitude="9.84388" country.iso2="NG" feature_code="PPLA" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2347483" name="Batsari" latitude="12.75551" longitude="7.24809" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2347511" name="Batagarawa" latitude="12.90611" longitude="7.60586" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2347528" name="Bassa" latitude="9.94249" longitude="8.74042" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2347592" name="Baro" latitude="8.61565" longitude="6.4185" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2347712" name="Barkin Ladi" latitude="9.53812" longitude="8.8927" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2347757" name="Bara" latitude="10.93605" longitude="11.68242" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2347758" name="Bara" latitude="10.37444" longitude="10.72884" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2347954" name="Bama" latitude="11.52134" longitude="13.68952" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2348013" name="Balle" latitude="13.47029" longitude="4.68119" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2322907" timezone="Africa/Lagos" />
+  <City geoname_id="2348106" name="Bakura" latitude="12.71141" longitude="5.87367" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2348118" name="Bakori" latitude="11.55559" longitude="7.42419" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2334797" timezone="Africa/Lagos" />
+  <City geoname_id="2348203" name="Bajoga" latitude="10.85152" longitude="11.43169" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2348228" name="Baissa" latitude="7.23087" longitude="10.62444" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="2348253" name="Bagwai" latitude="12.1577" longitude="8.1358" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2348259" name="Bagudo" latitude="11.40351" longitude="4.22571" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2348298" name="Bugana" latitude="7.99917" longitude="7.58361" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2348308" name="Obagaji" latitude="7.89169" longitude="7.90938" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2348365" name="Badeggi" latitude="9.0563" longitude="6.143" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2348395" name="Badagry" latitude="6.41502" longitude="2.88132" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2348419" name="Babura" latitude="12.77256" longitude="9.01525" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="2348455" name="Babban Gida" latitude="12.15482" longitude="11.7709" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="2348507" name="Babana" latitude="10.42949" longitude="3.81495" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2348595" name="Azare" latitude="11.67478" longitude="10.19069" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2348755" name="Awo-Idemili" latitude="5.82648" longitude="6.93374" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2348761" name="Awo" latitude="7.76767" longitude="4.39528" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2348773" name="Awka" latitude="6.21269" longitude="7.07199" country.iso2="NG" feature_code="PPLA" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2348783" name="Awgu" latitude="6.07278" longitude="7.47739" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2348792" name="Awe" latitude="8.10445" longitude="9.14011" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2348874" name="Auna" latitude="10.18805" longitude="4.72318" country.iso2="NG" feature_code="PPL" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2348881" name="Augie" latitude="12.89027" longitude="4.59965" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2348892" name="Auchi" latitude="7.06756" longitude="6.2636" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2349019" name="Atani" latitude="6.01277" longitude="6.74768" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2349030" name="Atan" latitude="6.6647" longitude="3.09166" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2349114" name="Askira" latitude="10.65086" longitude="12.90883" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2349213" name="Azare" latitude="10.52583" longitude="12.29115" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="2349276" name="Asaba" latitude="6.19824" longitude="6.73187" country.iso2="NG" feature_code="PPLA" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2349360" name="Arochukwu" latitude="5.38941" longitude="7.91235" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2349431" name="Argungu" latitude="12.74482" longitude="4.52514" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2349473" name="Araromi-Opin" latitude="8.0652" longitude="5.25575" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2349529" name="Aramoko-Ekiti" latitude="7.70483" longitude="5.04054" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2349558" name="Apomu" latitude="7.35156" longitude="4.18335" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="2349656" name="Apapa" latitude="6.4488" longitude="3.35901" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2349788" name="Ankpa" latitude="7.40249" longitude="7.63196" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2349797" name="Anka" latitude="12.11347" longitude="5.92681" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="2349951" name="Anchau" latitude="10.96245" longitude="8.39233" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="2349964" name="Anaku" latitude="6.46875" longitude="6.92893" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2350027" name="Amper" latitude="9.35509" longitude="9.70121" country.iso2="NG" feature_code="PPL" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="2350090" name="Amaigbo" latitude="5.73016" longitude="7.1151" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2350172" name="Amassoma" latitude="4.97032" longitude="6.10915" country.iso2="NG" feature_code="PPL" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="2350222" name="Umundugba" latitude="5.67597" longitude="7.07184" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="2350249" name="Amaigbo" latitude="5.78917" longitude="7.83829" country.iso2="NG" feature_code="PPL" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2350259" name="Amagunze" latitude="6.33063" longitude="7.65247" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2350394" name="Alkaleri" latitude="10.26688" longitude="10.33238" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2350428" name="Aliero" latitude="12.28835" longitude="4.47139" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597363" timezone="Africa/Lagos" />
+  <City geoname_id="2350434" name="Aliayabiagba" latitude="6.45" longitude="3.33333" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2350436" name="Aliade" latitude="7.29627" longitude="8.48278" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2350476" name="Albasu" latitude="11.67403" longitude="9.14059" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2350523" name="Alasia" latitude="6.47489" longitude="3.16914" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2350592" name="Alapa" latitude="8.61667" longitude="4.38333" country.iso2="NG" feature_code="PPL" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2350785" name="Akwukwu-Igbo" latitude="6.35753" longitude="6.59066" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2350792" name="Akwete" latitude="4.88688" longitude="7.35686" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2350806" name="Akwanga" latitude="8.91077" longitude="8.40655" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="2350841" name="Akure" latitude="7.25256" longitude="5.19312" country.iso2="NG" feature_code="PPLA" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2350886" name="Aku" latitude="6.70902" longitude="7.31826" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2351020" name="Akodo" latitude="6.43787" longitude="3.9309" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2351027" name="Akko" latitude="10.28899" longitude="10.9732" country.iso2="NG" feature_code="PPL" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="2351156" name="Ake-Eze" latitude="5.91677" longitude="7.67615" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2351204" name="Akanran" latitude="7.28075" longitude="4.02557" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2351208" name="Akamkpa" latitude="5.31246" longitude="8.35515" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2351209" name="Akankpa" latitude="5.1264" longitude="8.1898" country.iso2="NG" feature_code="PPL" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2351329" name="Ajingi" latitude="11.96826" longitude="9.03679" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="2351449" name="Ajaawa" latitude="7.93118" longitude="4.12654" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2351461" name="Ajasse Ipo" latitude="8.23333" longitude="4.81667" country.iso2="NG" feature_code="PPL" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2351470" name="Ajaokuta" latitude="7.56229" longitude="6.65497" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2351494" name="Ajalli" latitude="6.04427" longitude="7.20864" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2351504" name="Ajaka" latitude="7.17416" longitude="6.82535" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2351541" name="Ayetoro" latitude="7.24281" longitude="3.02639" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2351549" name="Ayete" latitude="7.54363" longitude="3.22304" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2351657" name="Ahoada" latitude="5.0828" longitude="6.64981" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2351695" name="Agwara" latitude="10.70611" longitude="4.58125" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2351740" name="Agulu" latitude="6.10045" longitude="7.061" country.iso2="NG" feature_code="PPL" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2351762" name="Aguata" latitude="6.01634" longitude="7.08782" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2351810" name="Akpet Central" latitude="5.62105" longitude="8.10163" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2351850" name="Ago-Are" latitude="8.50498" longitude="3.42125" country.iso2="NG" feature_code="PPL" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2351851" name="Ago-Amodu" latitude="8.62314" longitude="3.61419" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="2351927" name="Agenebode" latitude="7.10512" longitude="6.69381" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2351943" name="Agege" latitude="6.61563" longitude="3.33337" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2351979" name="Agbor" latitude="6.25375" longitude="6.1942" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2352040" name="Tse-Agberagba" latitude="7.07668" longitude="8.66551" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2352075" name="Agbani" latitude="6.30669" longitude="7.54862" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2352110" name="Agbabu" latitude="6.58862" longitude="4.8343" country.iso2="NG" feature_code="PPL" state.geoname_id="2326168" timezone="Africa/Lagos" />
+  <City geoname_id="2352175" name="Agaie" latitude="9.0085" longitude="6.31821" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="2352206" name="Afuze" latitude="6.96945" longitude="6.04254" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2352230" name="Afon" latitude="8.31313" longitude="4.52738" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332785" timezone="Africa/Lagos" />
+  <City geoname_id="2352250" name="Afikpo" latitude="5.89258" longitude="7.93534" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2352281" name="Afam" latitude="4.79004" longitude="7.31187" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2352288" name="Afaha Offiong" latitude="4.86226" longitude="7.90626" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2352352" name="Adoru" latitude="6.97694" longitude="7.16262" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2352356" name="Ado-Odo" latitude="6.59546" longitude="2.94176" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2352375" name="Adogo" latitude="7.51004" longitude="6.4798" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2352379" name="Ado-Ekiti" latitude="7.62329" longitude="5.22087" country.iso2="NG" feature_code="PPLA" state.geoname_id="2595346" timezone="Africa/Lagos" />
+  <City geoname_id="2352408" name="Adikpo" latitude="6.89002" longitude="9.23351" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="2352589" name="Adani" latitude="6.73971" longitude="7.01117" country.iso2="NG" feature_code="PPL" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="2352698" name="Achalla" latitude="6.33465" longitude="6.98863" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2352730" name="Abuochiche" latitude="6.69132" longitude="8.94337" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2345891" timezone="Africa/Lagos" />
+  <City geoname_id="2352778" name="Abuja" latitude="9.05785" longitude="7.49508" country.iso2="NG" feature_code="PPLC" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2352789" name="Abudu" latitude="6.29489" longitude="6.02995" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="2352797" name="Abua" latitude="4.85763" longitude="6.64519" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2352804" name="Abraka" latitude="5.79023" longitude="6.10473" country.iso2="NG" feature_code="PPL" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2352824" name="Abonnema" latitude="4.73171" longitude="6.77223" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2352848" name="Aboh" latitude="5.54781" longitude="6.52588" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="2352857" name="Abocho" latitude="7.5677" longitude="6.9863" country.iso2="NG" feature_code="PPL" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2352897" name="Abigi" latitude="6.48676" longitude="4.39531" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2352947" name="Abeokuta" latitude="7.15571" longitude="3.34509" country.iso2="NG" feature_code="PPLA" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="2352958" name="Abejukolo" latitude="7.86808" longitude="7.50907" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="2353099" name="Abakaliki" latitude="6.32485" longitude="8.11368" country.iso2="NG" feature_code="PPLA" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="2353100" name="Abak" latitude="4.98236" longitude="7.78922" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="2353104" name="Abaji" latitude="8.47581" longitude="6.94321" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2352776" timezone="Africa/Lagos" />
+  <City geoname_id="2353122" name="Abagana" latitude="6.19031" longitude="6.99357" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2349961" timezone="Africa/Lagos" />
+  <City geoname_id="2353151" name="Aba" latitude="5.10658" longitude="7.36667" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="2566633" name="Obalende" latitude="6.44694" longitude="3.41528" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2566636" name="Ajegunle" latitude="6.45197" longitude="3.33115" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2566637" name="Aiyetoro" latitude="6.45917" longitude="3.3425" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2566676" name="Alimosho" latitude="6.60656" longitude="3.30235" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2566680" name="Ojota" latitude="6.57806" longitude="3.38686" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2566695" name="Ifako" latitude="6.64423" longitude="3.32488" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2566696" name="Akowonjo" latitude="6.61012" longitude="3.30968" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="2591159" name="Degema Hulk" latitude="4.76145" longitude="6.74957" country.iso2="NG" feature_code="PPL" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="2596820" name="Yana" latitude="11.40724" longitude="10.01345" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347468" timezone="Africa/Lagos" />
+  <City geoname_id="2596833" name="Buni Yadi" latitude="11.27441" longitude="12.00852" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="6776134" name="Banki" latitude="11.66207" longitude="14.02014" country.iso2="NG" feature_code="PPL" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="6834204" name="Obangede" latitude="7.62066" longitude="6.19928" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="6852642" name="Naka" latitude="7.58331" longitude="8.2044" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="6856235" name="Ezillo" latitude="6.4293" longitude="7.81787" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="6974495" name="Koguna" latitude="12.38137" longitude="8.45733" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335196" timezone="Africa/Lagos" />
+  <City geoname_id="7014620" name="Nasko" latitude="10.49539" longitude="4.89904" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="7027846" name="Oghara" latitude="5.93554" longitude="5.6661" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565341" timezone="Africa/Lagos" />
+  <City geoname_id="7054616" name="Abat" latitude="4.61712" longitude="7.86639" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="7073463" name="Urua Inyang" latitude="5.02309" longitude="7.53895" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="7073908" name="Ibiaku Ntok Okpo" latitude="5.30857" longitude="7.71106" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="7081180" name="Irrua" latitude="6.73634" longitude="6.21984" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="7081212" name="Igueben" latitude="6.60183" longitude="6.24276" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565343" timezone="Africa/Lagos" />
+  <City geoname_id="7098609" name="Umumma" latitude="5.7569" longitude="6.94613" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="7101202" name="Akinima" latitude="5.08536" longitude="6.46633" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="7101308" name="Umuguma" latitude="5.46783" longitude="6.96594" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="7732748" name="Lekki" latitude="6.44632" longitude="3.47717" country.iso2="NG" feature_code="PPL" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="8996492" name="Sabon Garin Nangere" latitude="11.84945" longitude="11.0733" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="9181895" name="Aguobu-Owa" latitude="6.37229" longitude="7.27178" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="9269455" name="Ugbodo" latitude="6.51155" longitude="8.12984" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="9274242" name="Onueke" latitude="6.15537" longitude="8.03735" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="9637936" name="Lessel" latitude="7.12729" longitude="9.01981" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2347266" timezone="Africa/Lagos" />
+  <City geoname_id="10009882" name="Festac Town" latitude="6.4697" longitude="3.28299" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="10026295" name="Atan" latitude="6.89456" longitude="4.00715" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="10033048" name="Okuku" latitude="8.01807" longitude="4.67253" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597365" timezone="Africa/Lagos" />
+  <City geoname_id="10149516" name="Iyana-Ofa" latitude="7.50174" longitude="4.08164" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2325190" timezone="Africa/Lagos" />
+  <City geoname_id="10182317" name="Mashegu" latitude="9.97213" longitude="5.77886" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="10182318" name="Bangi" latitude="10.83368" longitude="5.82688" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="10182351" name="Gawu Babangida" latitude="9.27827" longitude="6.99335" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="10182387" name="Sabon Wuse" latitude="9.33424" longitude="7.26114" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2328925" timezone="Africa/Lagos" />
+  <City geoname_id="10194293" name="Birnin Magaji" latitude="12.5592" longitude="6.89459" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595349" timezone="Africa/Lagos" />
+  <City geoname_id="10201931" name="Kaura" latitude="9.66812" longitude="8.45825" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2335722" timezone="Africa/Lagos" />
+  <City geoname_id="10215205" name="Karu" latitude="9.00943" longitude="7.66147" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595348" timezone="Africa/Lagos" />
+  <City geoname_id="10259699" name="Akpafa" latitude="7.47192" longitude="6.14979" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597364" timezone="Africa/Lagos" />
+  <City geoname_id="10270356" name="Nkwo Nike" latitude="6.50921" longitude="7.51006" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565344" timezone="Africa/Lagos" />
+  <City geoname_id="10273507" name="Isiaka" latitude="5.86265" longitude="7.54622" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="10273508" name="Obiozara" latitude="6.04644" longitude="7.77273" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="10273509" name="Onuebonyi Echara" latitude="6.0954" longitude="8.15157" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595345" timezone="Africa/Lagos" />
+  <City geoname_id="10275556" name="Nwaorieubi" latitude="5.58182" longitude="7.01651" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="10275569" name="Aboh" latitude="5.47569" longitude="7.27161" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="10275590" name="Egbema" latitude="5.54435" longitude="6.7609" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="10275683" name="Isinweke" latitude="5.62048" longitude="7.34985" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="10275720" name="Nnenasa" latitude="5.73262" longitude="7.01364" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2337542" timezone="Africa/Lagos" />
+  <City geoname_id="10275755" name="Oke-Ikpe" latitude="4.91301" longitude="7.31936" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="10275756" name="Osisioma" latitude="5.15979" longitude="7.32235" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="10275804" name="Omoba" latitude="5.24268" longitude="7.40623" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="10275805" name="Okpuala-Ngwa" latitude="5.3571" longitude="7.38765" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="10276482" name="Nkwoagu Isuochi" latitude="5.99125" longitude="7.39445" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="10276484" name="Isiala Oboro" latitude="5.40632" longitude="7.56816" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+  <City geoname_id="10276592" name="Ogbia" latitude="4.68836" longitude="6.31525" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595344" timezone="Africa/Lagos" />
+  <City geoname_id="10316974" name="Upenekang" latitude="4.57064" longitude="7.97955" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="10317152" name="Ikot Edibon" latitude="4.77022" longitude="7.931" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="10317153" name="Ikot Akpa Nkuk" latitude="4.87231" longitude="7.56459" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="10317589" name="Eyofin" latitude="4.7516" longitude="8.23056" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="10317749" name="Urue Offong" latitude="4.75275" longitude="8.1677" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2350813" timezone="Africa/Lagos" />
+  <City geoname_id="10322703" name="Mabudi" latitude="8.73037" longitude="9.78512" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="10322706" name="Tunkus" latitude="9.02167" longitude="9.61384" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="10322714" name="Baap" latitude="8.94321" longitude="9.24126" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="10323499" name="Kwal" latitude="9.37128" longitude="9.6192" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324828" timezone="Africa/Lagos" />
+  <City geoname_id="10337122" name="Boh" latitude="9.78187" longitude="11.27882" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2595347" timezone="Africa/Lagos" />
+  <City geoname_id="10337567" name="Kanamma" latitude="13.09969" longitude="12.1079" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597367" timezone="Africa/Lagos" />
+  <City geoname_id="10364493" name="Khaddamari" latitude="11.92589" longitude="13.23062" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2346794" timezone="Africa/Lagos" />
+  <City geoname_id="10370397" name="Sunkani" latitude="8.70298" longitude="11.25757" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2597366" timezone="Africa/Lagos" />
+  <City geoname_id="10370805" name="Saakpenwa" latitude="4.71677" longitude="7.263" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="10371102" name="Nchia" latitude="4.79309" longitude="7.12061" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="10371104" name="Rumuodomaya" latitude="4.89333" longitude="7.00228" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2324433" timezone="Africa/Lagos" />
+  <City geoname_id="12102562" name="Alari-Isadan" latitude="6.73379" longitude="2.78822" country.iso2="NG" feature_code="PPL" state.geoname_id="2327546" timezone="Africa/Lagos" />
+  <City geoname_id="12129605" name="Chakwama" latitude="11.55965" longitude="9.66407" country.iso2="NG" feature_code="PPL" state.geoname_id="2565345" timezone="Africa/Lagos" />
+  <City geoname_id="12359321" name="Lagos Island" latitude="6.46614" longitude="3.41838" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="12359322" name="Eti-Osa" latitude="6.53094" longitude="3.32648" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2332453" timezone="Africa/Lagos" />
+  <City geoname_id="13118710" name="Apumiri" latitude="5.51398" longitude="7.44758" country.iso2="NG" feature_code="PPLA2" state.geoname_id="2565340" timezone="Africa/Lagos" />
+</SeedData>

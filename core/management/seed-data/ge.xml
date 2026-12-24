@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GEL" name="Lari" />
+  <Country geoname_id="614540" name="Georgia" iso2="GE" iso3="GEO" numeric_code="268" currency.code="GEL" capital="Tbilisi" continent="AS" dialling_code="995" languages="ka,ru,hy,az" timezones="Asia/Tbilisi" neighbours.iso2="AM,AZ,TR,RU" latitude="41.99998" longitude="43.4999" />
+  <State geoname_id="611716" name="Tbilisi" country.iso2="GE" code="GE.51" type="ADM1" latitude="41.71667" longitude="44.83333" />
+  <State geoname_id="615929" name="Adjara" country.iso2="GE" code="GE.04" type="ADM1" latitude="41.66667" longitude="42" />
+  <State geoname_id="865536" name="Kvemo Kartli" country.iso2="GE" code="GE.68" type="ADM1" latitude="41.51667" longitude="44.51667" />
+  <State geoname_id="865537" name="Kakheti" country.iso2="GE" code="GE.67" type="ADM1" latitude="41.75" longitude="45.71667" />
+  <State geoname_id="865538" name="Guria" country.iso2="GE" code="GE.65" type="ADM1" latitude="41.96667" longitude="42.2" />
+  <State geoname_id="865539" name="Imereti" country.iso2="GE" code="GE.66" type="ADM1" latitude="42.16667" longitude="42.98333" />
+  <State geoname_id="865540" name="Shida Kartli" country.iso2="GE" code="GE.73" type="ADM1" latitude="42.32" longitude="44.14" />
+  <State geoname_id="865541" name="Mtskheta-Mtianeti" country.iso2="GE" code="GE.69" type="ADM1" latitude="42.28333" longitude="44.75" />
+  <State geoname_id="865542" name="Racha-Lechkhumi and Kvemo Svaneti" country.iso2="GE" code="GE.70" type="ADM1" latitude="42.63333" longitude="43.13333" />
+  <State geoname_id="865543" name="Samegrelo and Zemo Svaneti" country.iso2="GE" code="GE.71" type="ADM1" latitude="42.7" longitude="42.25" />
+  <State geoname_id="865544" name="Samtskhe-Javakheti" country.iso2="GE" code="GE.72" type="ADM1" latitude="41.58333" longitude="43.26667" />
+  <State geoname_id="6643410" name="Abkhazia" country.iso2="GE" code="GE.02" type="ADM1" latitude="43.0005" longitude="41.00501" />
+  <City geoname_id="584502" name="Abastumani" latitude="41.75339" longitude="42.83203" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="610819" name="Zvare" latitude="41.62972" longitude="41.97611" country.iso2="GE" feature_code="PPLA3" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="610824" name="Zugdidi" latitude="42.5084" longitude="41.86796" country.iso2="GE" feature_code="PPLA" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="610830" name="Zovreti" latitude="42.18605" longitude="43.04129" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="610838" name="Znaur" latitude="42.19432" longitude="43.77361" country.iso2="GE" feature_code="PPL" timezone="Asia/Tbilisi" />
+  <City geoname_id="610849" name="Zhinvali" latitude="42.13181" longitude="44.77264" country.iso2="GE" feature_code="PPL" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="610864" name="Zestaponi" latitude="42.10752" longitude="43.03291" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="610906" name="Zemo P’shap’i" latitude="42.88611" longitude="41.14639" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="610910" name="Zemo Orozmani" latitude="41.2984" longitude="44.18141" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="610960" name="Zemo Gulripshi" latitude="42.94916" longitude="41.13684" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="610984" name="Zemo-Barghebi" latitude="42.56661" longitude="41.65418" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="611029" name="Zeda Sakara" latitude="42.1439" longitude="43.06559" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="611093" name="Zahesi" latitude="41.82458" longitude="44.75361" country.iso2="GE" feature_code="PPL" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="611131" name="Vladimirovka" latitude="42.88903" longitude="41.23043" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="611150" name="Zemo Eshera" latitude="43.0747" longitude="40.87855" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="611212" name="Varch’a" latitude="42.844" longitude="41.14361" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="611219" name="Vani" latitude="42.08408" longitude="42.51189" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="611230" name="Vale" latitude="41.61608" longitude="42.88112" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="611274" name="Ureki" latitude="41.99556" longitude="41.77861" country.iso2="GE" feature_code="PPL" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="611283" name="Uplistsikhe" latitude="41.96553" longitude="44.17119" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="611287" name="Ch’iauri" latitude="41.70322" longitude="46.15035" country.iso2="GE" feature_code="PPL" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="611373" name="Tsnori" latitude="41.618" longitude="45.979" country.iso2="GE" feature_code="PPL" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="611398" name="Tsqnet’i" latitude="41.69472" longitude="44.69861" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="611403" name="Ts’khinvali" latitude="42.22764" longitude="43.96861" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="611492" name="Ts’inandali" latitude="41.89315" longitude="45.57129" country.iso2="GE" feature_code="PPL" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="611512" name="Tsikhisdziri" latitude="41.76659" longitude="41.75517" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="611534" name="Ts’avk’isi" latitude="41.66786" longitude="44.743" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="611548" name="Tsalka" latitude="41.59822" longitude="44.09112" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="611551" name="Tsalenjikha" latitude="42.60857" longitude="42.06693" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="611564" name="Tsaghveri" latitude="41.80365" longitude="43.48194" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="611566" name="Tsageri" latitude="42.64534" longitude="42.76911" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865542" timezone="Asia/Tbilisi" />
+  <City geoname_id="611580" name="Trialeti" latitude="41.5427" longitude="44.1083" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="611583" name="Tqvarch'eli" latitude="42.84035" longitude="41.68007" country.iso2="GE" feature_code="PPLA2" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="611584" name="Tqibuli" latitude="42.34781" longitude="42.99774" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="611669" name="Tianeti" latitude="42.10987" longitude="44.96784" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="611674" name="Tetritsqaro" latitude="41.54379" longitude="44.46181" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="611682" name="Terjola" latitude="42.18058" longitude="42.9776" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="611694" name="Telavi" latitude="41.91957" longitude="45.47002" country.iso2="GE" feature_code="PPLA" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="611717" name="Tbilisi" latitude="41.69143" longitude="44.83412" country.iso2="GE" feature_code="PPLC" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="611719" name="Tbeti" latitude="42.23" longitude="43.91292" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="611759" name="Tamarisi" latitude="41.4376" longitude="44.7439" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="611786" name="T’abakhmela" latitude="41.65163" longitude="44.75699" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="611809" name="Surami" latitude="42.02431" longitude="43.55556" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="611815" name="Sulevo" latitude="43.48278" longitude="40.09444" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="611847" name="Sokhumi" latitude="43.00697" longitude="40.9893" country.iso2="GE" feature_code="PPLA" state.geoname_id="6643410" timezone="Europe/Moscow" />
+  <City geoname_id="611849" name="Ponich’ala" latitude="41.63681" longitude="44.9162" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="611888" name="Sioni" latitude="42.60679" longitude="44.5854" country.iso2="GE" feature_code="PPL" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="611902" name="Sighnaghi" latitude="41.61918" longitude="45.92227" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="611936" name="Shuakhevi" latitude="41.62566" longitude="42.18615" country.iso2="GE" feature_code="PPLA2" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="611964" name="Shorapani" latitude="42.09595" longitude="43.08248" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="611986" name="Shindisi" latitude="41.66464" longitude="44.76754" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="611998" name="Shemokmedi" latitude="41.9096" longitude="42.06693" country.iso2="GE" feature_code="PPL" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="612012" name="Shaumiani" latitude="41.35134" longitude="44.7645" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="612053" name="Senaki" latitude="42.27077" longitude="42.06334" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="612076" name="Satkhe" latitude="41.28715" longitude="43.65663" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="612092" name="Sartich’ala" latitude="41.7179" longitude="45.1757" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="612093" name="Sarpi" latitude="41.52139" longitude="41.55194" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="612126" name="Samtredia" latitude="42.1537" longitude="42.33517" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="612128" name="Samtavisi" latitude="42.00758" longitude="44.40999" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="612165" name="Saq’ulia" latitude="42.13674" longitude="42.55377" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="612230" name="Sagarejo" latitude="41.73691" longitude="45.32596" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="612244" name="Sajavakho" latitude="42.10344" longitude="42.29316" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="612251" name="Sadakhlo" latitude="41.2402" longitude="44.7891" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="612256" name="Sachkhere" latitude="42.33594" longitude="43.40575" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="612287" name="Rustavi" latitude="41.56271" longitude="44.9787" country.iso2="GE" feature_code="PPLA" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="612338" name="Kvareli" latitude="41.95493" longitude="45.81716" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="612348" name="Pskhu" latitude="43.39306" longitude="40.81472" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612366" name="Poti" latitude="42.14272" longitude="41.67384" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="612394" name="P’irveli Ot’obaia" latitude="42.48586" longitude="41.62295" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612464" name="P’at’ara Lilo" latitude="41.74458" longitude="44.90708" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="612502" name="Pasanauri" latitude="42.3506" longitude="44.68912" country.iso2="GE" feature_code="PPL" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="612507" name="Parnauti" latitude="42.94294" longitude="41.16637" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612536" name="Ozurgeti" latitude="41.92336" longitude="42.00525" country.iso2="GE" feature_code="PPLA" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="612558" name="Orsant’ia" latitude="42.46777" longitude="41.67377" country.iso2="GE" feature_code="PPL" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="612576" name="Orojalari" latitude="41.30011" longitude="43.61965" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="612592" name="Oni" latitude="42.58453" longitude="43.44356" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865542" timezone="Asia/Tbilisi" />
+  <City geoname_id="612648" name="Ochkhamuri" latitude="41.85713" longitude="41.83219" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="612652" name="Ochamchire" latitude="42.71232" longitude="41.46863" country.iso2="GE" feature_code="PPLA2" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612660" name="Akhali Atoni" latitude="43.08427" longitude="40.8185" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612662" name="Beslakhuba" latitude="42.7575" longitude="41.51444" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612691" name="Ninotsminda" latitude="41.26697" longitude="43.58959" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="612890" name="Mtskheta" latitude="41.84514" longitude="44.71875" country.iso2="GE" feature_code="PPLA" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="612927" name="Mokvi" latitude="42.81396" longitude="41.4813" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="612987" name="Mestia" latitude="43.0438" longitude="42.72368" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="612993" name="Merisi" latitude="41.58541" longitude="42.00896" country.iso2="GE" feature_code="PPLA3" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="613060" name="Mat’ani" latitude="42.07804" longitude="45.19562" country.iso2="GE" feature_code="PPL" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="613065" name="Martvili" latitude="42.41429" longitude="42.37892" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="613071" name="Mart’q’opi" latitude="41.78733" longitude="45.02305" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="613074" name="Marneuli" latitude="41.48758" longitude="44.79845" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="613093" name="Manglisi" latitude="41.697" longitude="44.3845" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="613125" name="Makhinjauri" latitude="41.67385" longitude="41.69401" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="613153" name="Mach’at’ia" latitude="41.44777" longitude="43.51583" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="613156" name="Machara" latitude="42.94444" longitude="41.08944" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613159" name="Likhni" latitude="43.14738" longitude="40.61472" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613195" name="Lidzava" latitude="43.17806" longitude="40.36156" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613220" name="Leselidze" latitude="43.39056" longitude="40.01306" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613226" name="Lentekhi" latitude="42.78888" longitude="42.72228" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865542" timezone="Asia/Tbilisi" />
+  <City geoname_id="613278" name="Laituri" latitude="41.9125" longitude="41.90917" country.iso2="GE" feature_code="PPL" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="613311" name="Lanchkhuti" latitude="42.08744" longitude="42.03611" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="613342" name="Lagodekhi" latitude="41.82747" longitude="46.27495" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="613364" name="Kvishkheti" latitude="41.96761" longitude="43.50165" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="613538" name="Kveda Makhuntseti" latitude="41.56611" longitude="41.83361" country.iso2="GE" feature_code="PPLA3" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="613559" name="Kveda Chkhorots’q’u" latitude="42.49158" longitude="42.1109" country.iso2="GE" feature_code="PPL" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="613607" name="Kutaisi" latitude="42.26791" longitude="42.69459" country.iso2="GE" feature_code="PPLA" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="613623" name="K’urdghelauri" latitude="41.92937" longitude="45.4881" country.iso2="GE" feature_code="PPL" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="613641" name="Kulashi" latitude="42.2064" longitude="42.34606" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="613724" name="K’olkhida" latitude="43.25778" longitude="40.28766" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613742" name="Kojori" latitude="41.65887" longitude="44.70006" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="613762" name="Kobuleti" latitude="41.83283" longitude="41.77823" country.iso2="GE" feature_code="PPLA2" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="613870" name="Khulo" latitude="41.64517" longitude="42.31464" country.iso2="GE" feature_code="PPLA2" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="613902" name="Khoni" latitude="42.32535" longitude="42.42243" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="613906" name="Kholodnaia-Rech’ka" latitude="43.35861" longitude="40.15174" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613918" name="Khobi" latitude="42.31746" longitude="41.9002" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="613961" name="Khet’agurovi" latitude="42.20833" longitude="43.89264" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="613964" name="Khertvisi" latitude="41.47796" longitude="43.2858" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="613971" name="Khelvachauri" latitude="41.58452" longitude="41.6731" country.iso2="GE" feature_code="PPLA2" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="613981" name="Kheivani" latitude="43.3841" longitude="40.04364" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="613988" name="Khashuri" latitude="41.99733" longitude="43.59905" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="614001" name="Kharaula" latitude="41.63212" longitude="42.11013" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="614080" name="Keda" latitude="41.59948" longitude="41.93946" country.iso2="GE" feature_code="PPLA2" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="614084" name="Kazreti" latitude="41.38163" longitude="44.41974" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="614087" name="Stepantsminda" latitude="42.65691" longitude="44.64311" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="614096" name="K’atskhi" latitude="42.28388" longitude="43.20872" country.iso2="GE" feature_code="PPL" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="614104" name="Kaspi" latitude="41.92776" longitude="44.42355" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="614133" name="K’ardenakhi" latitude="41.67364" longitude="45.8893" country.iso2="GE" feature_code="PPL" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="614217" name="Java" latitude="42.38991" longitude="43.92421" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="614351" name="Gurjaani" latitude="41.74384" longitude="45.80246" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="614379" name="Gulripshi" latitude="42.93057" longitude="41.10257" country.iso2="GE" feature_code="PPLA2" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614409" name="Gudauta" latitude="43.10191" longitude="40.62245" country.iso2="GE" feature_code="PPLA2" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614410" name="Gudauri" latitude="42.47797" longitude="44.47616" country.iso2="GE" feature_code="PPL" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="614455" name="Gori" latitude="41.98532" longitude="44.1129" country.iso2="GE" feature_code="PPLA" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="614462" name="Gorelovk’a" latitude="41.21725" longitude="43.69313" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="614520" name="Gldani" latitude="41.82208" longitude="44.83014" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="614575" name="Gardabani" latitude="41.45967" longitude="45.08988" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="614580" name="Gantiadi" latitude="43.38111" longitude="40.07944" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614594" name="Ganakhleba" latitude="42.93472" longitude="41.28194" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614595" name="Ganakhleba" latitude="42.52371" longitude="41.65091" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614613" name="Gali" latitude="42.62705" longitude="41.73645" country.iso2="GE" feature_code="PPLA2" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614622" name="Gagra" latitude="43.27858" longitude="40.27124" country.iso2="GE" feature_code="PPLA2" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614634" name="Gagida" latitude="42.49337" longitude="41.57799" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614666" name="Eshera" latitude="43.04056" longitude="40.93583" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614740" name="Jvari" latitude="42.71693" longitude="42.052" country.iso2="GE" feature_code="PPL" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="614779" name="Jigrasheni" latitude="41.32086" longitude="43.54302" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="614823" name="Dzegvi" latitude="41.84569" longitude="44.60097" country.iso2="GE" feature_code="PPL" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="614843" name="Dusheti" latitude="42.08642" longitude="44.695" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="614863" name="Dranda" latitude="42.87167" longitude="41.15333" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="614874" name="Dologani" latitude="41.54944" longitude="41.78417" country.iso2="GE" feature_code="PPLA3" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="614890" name="Jvara" latitude="41.52514" longitude="44.3472" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="614891" name="Dmanisi" latitude="41.33183" longitude="44.20296" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="614897" name="Diok’nisi" latitude="41.62933" longitude="42.39171" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="614900" name="Dilisk’a" latitude="41.42923" longitude="43.46208" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="614909" name="Dighomi" latitude="41.77278" longitude="44.73208" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="614934" name="Didi Lilo" latitude="41.73611" longitude="44.96472" country.iso2="GE" feature_code="PPL" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="614967" name="Didi Arakali" latitude="41.30517" longitude="43.66093" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615005" name="Dedoplistsqaro" latitude="41.46566" longitude="46.10385" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="615036" name="Dandalo" latitude="41.64464" longitude="42.10223" country.iso2="GE" feature_code="PPLA3" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="615118" name="Chokhatauri" latitude="42.01896" longitude="42.23945" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="615140" name="Chkhorotsqu" latitude="42.51954" longitude="42.12734" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="615190" name="Ch’lou" latitude="42.88333" longitude="41.49483" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615211" name="Chiatura" latitude="42.29806" longitude="43.29889" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="615297" name="Chakvi" latitude="41.72528" longitude="41.73278" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="615321" name="Bzipi" latitude="43.23294" longitude="40.37667" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615403" name="Borjomi" latitude="41.84692" longitude="43.3971" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615419" name="Bolnisi" latitude="41.45124" longitude="44.53835" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865536" timezone="Asia/Tbilisi" />
+  <City geoname_id="615460" name="Bich’vinta" latitude="43.15925" longitude="40.33985" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615532" name="Batumi" latitude="41.64077" longitude="41.6306" country.iso2="GE" feature_code="PPLA" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="615538" name="Besleti" latitude="43.01237" longitude="41.04782" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615583" name="Bakuriani" latitude="41.75303" longitude="43.52907" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615607" name="Baghdati" latitude="42.06943" longitude="42.82505" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="615611" name="Bagdadi" latitude="41.81667" longitude="46.03333" country.iso2="GE" feature_code="PPL" timezone="Asia/Tbilisi" />
+  <City geoname_id="615620" name="Babushara" latitude="42.8677" longitude="41.12413" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615655" name="Atara" latitude="42.87194" longitude="41.27007" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615660" name="Aspindza" latitude="41.57314" longitude="43.24842" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615719" name="Arak’ichi" latitude="42.84476" longitude="41.25271" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615761" name="Anaklia" latitude="42.39302" longitude="41.56227" country.iso2="GE" feature_code="PPL" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="615776" name="Ambrolauri" latitude="42.52322" longitude="43.14982" country.iso2="GE" feature_code="PPLA" state.geoname_id="865542" timezone="Asia/Tbilisi" />
+  <City geoname_id="615791" name="Algiti" latitude="43.12351" longitude="40.57047" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615800" name="Aleksandrovk’a" latitude="43.03625" longitude="41.16067" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615814" name="Alakhadzi" latitude="43.21833" longitude="40.28781" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615818" name="Akvaskia" latitude="42.81983" longitude="41.56645" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615844" name="Akhmeta" latitude="42.03495" longitude="45.20804" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865537" timezone="Asia/Tbilisi" />
+  <City geoname_id="615860" name="Akhaltsikhe" latitude="41.63952" longitude="42.98604" country.iso2="GE" feature_code="PPLA" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615893" name="Akhalkalaki" latitude="41.40514" longitude="43.48629" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615912" name="Stantsiya Novyy Afon" latitude="43.08056" longitude="40.83833" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615914" name="Akhalgori" latitude="42.12433" longitude="44.48314" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865541" timezone="Asia/Tbilisi" />
+  <City geoname_id="615919" name="Akhaldaba" latitude="41.92945" longitude="43.48762" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615921" name="Akhaldaba" latitude="41.65395" longitude="42.15163" country.iso2="GE" feature_code="PPL" state.geoname_id="615929" timezone="Asia/Tbilisi" />
+  <City geoname_id="615931" name="Agudzera" latitude="42.92038" longitude="41.09954" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615933" name="Agubedia" latitude="42.76846" longitude="41.66852" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615937" name="Aghaiani" latitude="41.91438" longitude="44.54318" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="615940" name="Agarak’i" latitude="43.19871" longitude="40.40977" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615943" name="Agara" latitude="42.03761" longitude="43.82382" country.iso2="GE" feature_code="PPL" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="615951" name="Adzyubzha" latitude="42.84129" longitude="41.1787" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615973" name="Adigeni" latitude="41.67555" longitude="42.70291" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="615984" name="Achigvara" latitude="42.68391" longitude="41.63732" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="615990" name="Ach’andara" latitude="43.18872" longitude="40.71931" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="616010" name="Abgharkhuki" latitude="43.11565" longitude="40.70453" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="616022" name="Abasha" latitude="42.20453" longitude="42.20357" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="616032" name="Aats’i" latitude="43.13639" longitude="40.73222" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="798780" name="Ingiri" latitude="42.49632" longitude="41.81218" country.iso2="GE" feature_code="PPL" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="799955" name="P’rimorsk’oe" latitude="43.09236" longitude="40.6965" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="823852" name="Bzibta" latitude="43.2469" longitude="40.35764" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="823854" name="Ipnari" latitude="43.228" longitude="40.333" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="823856" name="Akvara" latitude="43.23889" longitude="40.39472" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="823860" name="At’idzt’a" latitude="43.222" longitude="40.362" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="824131" name="K’ult’ubani" latitude="43.40545" longitude="40.03175" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="824132" name="Ts’alk’ot’i" latitude="43.40001" longitude="40.05248" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="824135" name="Otradnoe" latitude="43.27434" longitude="40.28096" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="824288" name="Tsqaltubo" latitude="42.32858" longitude="42.59808" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="824385" name="Naruja" latitude="41.90694" longitude="41.95417" country.iso2="GE" feature_code="PPL" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="824613" name="Bak’urianis Andezit’i" latitude="41.73371" longitude="43.47242" country.iso2="GE" feature_code="PPL" state.geoname_id="865544" timezone="Asia/Tbilisi" />
+  <City geoname_id="865372" name="Kelasuri" latitude="42.97877" longitude="41.07067" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="865379" name="Merkheuli" latitude="42.97602" longitude="41.12782" country.iso2="GE" feature_code="PPL" timezone="Asia/Tbilisi" />
+  <City geoname_id="865385" name="Zemo-Machara" latitude="43.01069" longitude="41.1926" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="865491" name="Labra" latitude="42.88446" longitude="41.45118" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="865869" name="Vark’etili" latitude="41.69882" longitude="44.88183" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="874068" name="Narazeni" latitude="42.37194" longitude="41.91083" country.iso2="GE" feature_code="PPL" state.geoname_id="865543" timezone="Asia/Tbilisi" />
+  <City geoname_id="874627" name="Gruzinskoye Ushchel’ye" latitude="43.29056" longitude="40.27694" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="874660" name="Meore Bighazhiashta" latitude="42.91444" longitude="41.13167" country.iso2="GE" feature_code="PPL" state.geoname_id="6643410" timezone="Asia/Tbilisi" />
+  <City geoname_id="7667751" name="Kharagauli" latitude="42.02137" longitude="43.19773" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865539" timezone="Asia/Tbilisi" />
+  <City geoname_id="7669163" name="Kareli" latitude="42.0215" longitude="43.89553" country.iso2="GE" feature_code="PPLA2" state.geoname_id="865540" timezone="Asia/Tbilisi" />
+  <City geoname_id="9506676" name="Nasakirali" latitude="41.97305" longitude="42.06509" country.iso2="GE" feature_code="PPL" state.geoname_id="865538" timezone="Asia/Tbilisi" />
+  <City geoname_id="12109753" name="Nasaguri" latitude="41.71279" longitude="44.99429" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="12109754" name="Ts’inubani" latitude="41.70138" longitude="45.01173" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+  <City geoname_id="12109755" name="Okroq’ana" latitude="41.68738" longitude="44.77355" country.iso2="GE" feature_code="PPL" state.geoname_id="611716" timezone="Asia/Tbilisi" />
+</SeedData>

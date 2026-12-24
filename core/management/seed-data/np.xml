@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NPR" name="Nepalese Rupee" />
+  <Country geoname_id="1282988" name="Nepal" iso2="NP" iso3="NPL" numeric_code="524" currency.code="NPR" capital="Kathmandu" continent="AS" dialling_code="977" languages="ne,en" timezones="Asia/Kathmandu" neighbours.iso2="CN,IN" latitude="28" longitude="84" />
+  <State geoname_id="12095447" name="Koshi" country.iso2="NP" code="NP.1" type="ADM1" latitude="27.23006" longitude="87.18018" />
+  <State geoname_id="12095448" name="Madhesh" country.iso2="NP" code="NP.2" type="ADM1" latitude="26.94242" longitude="85.61" />
+  <State geoname_id="12095449" name="Bagmati Province" country.iso2="NP" code="NP.3" type="ADM1" latitude="27.65249" longitude="85.39536" />
+  <State geoname_id="12095450" name="Gandaki Pradesh" country.iso2="NP" code="NP.4" type="ADM1" latitude="28.38431" longitude="84.03806" />
+  <State geoname_id="12095451" name="Lumbini Province" country.iso2="NP" code="NP.5" type="ADM1" latitude="28.09952" longitude="82.524" />
+  <State geoname_id="12095452" name="Karnali Pradesh" country.iso2="NP" code="NP.6" type="ADM1" latitude="29.29913" longitude="82.4769" />
+  <State geoname_id="12095453" name="Sudurpashchim Pradesh" country.iso2="NP" code="NP.7" type="ADM1" latitude="29.32055" longitude="80.92063" />
+  <City geoname_id="1282616" name="Wāliṅ" latitude="27.9837" longitude="83.75925" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282635" name="Tulsi̇̄pur" latitude="28.13328" longitude="82.29803" country.iso2="NP" feature_code="PPL" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282666" name="Ṭikāpur" latitude="28.52819" longitude="81.11828" country.iso2="NP" feature_code="PPL" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282714" name="Tānsen" latitude="27.86655" longitude="83.54587" country.iso2="NP" feature_code="PPLA2" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282770" name="Siraha" latitude="26.65422" longitude="86.20795" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282779" name="Simikoṭ" latitude="29.97142" longitude="81.81968" country.iso2="NP" feature_code="PPL" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282782" name="Silgaḍhi̇̄" latitude="29.2668" longitude="80.9841" country.iso2="NP" feature_code="PPLA2" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282826" name="Salyān" latitude="28.37858" longitude="82.1703" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282878" name="Rāmechhāp" latitude="27.3256" longitude="86.08768" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282884" name="Rājbirāj" latitude="26.53968" longitude="86.74796" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282887" name="Pyūthān" latitude="28.08867" longitude="82.88427" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282898" name="Pokhara" latitude="28.26689" longitude="83.96851" country.iso2="NP" feature_code="PPLA" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282931" name="Pātan" latitude="27.67658" longitude="85.31417" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1282950" name="Panauti̇̄" latitude="27.58447" longitude="85.51487" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283011" name="Namche Bazaar" latitude="27.80528" longitude="86.71058" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283018" name="Nagarkot" latitude="27.71522" longitude="85.52075" country.iso2="NP" feature_code="PPLA4" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283022" name="Mustāng" latitude="29.18321" longitude="83.95634" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283082" name="Malaṅgawā" latitude="26.85622" longitude="85.56032" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283095" name="Bhimdatta" latitude="28.96399" longitude="80.17715" country.iso2="NP" feature_code="PPL" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283119" name="Lobuche" latitude="27.94806" longitude="86.81017" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283150" name="Lamjung" latitude="28.20992" longitude="84.3638" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283161" name="Lahān" latitude="26.72022" longitude="86.48258" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283168" name="Kusma" latitude="28.22266" longitude="83.6826" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283189" name="Kodāri̇̄" latitude="27.96228" longitude="85.95167" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283190" name="Ki̇̄rtipur" latitude="27.67851" longitude="85.27574" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283206" name="Khārpū" latitude="30.04651" longitude="82.15714" country.iso2="NP" feature_code="PPL" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283217" name="Khā̃dbāri̇̄" latitude="27.37647" longitude="87.20773" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283240" name="Kathmandu" latitude="27.70169" longitude="85.3206" country.iso2="NP" feature_code="PPLC" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283268" name="Kalikot District" latitude="29.10201" longitude="81.67982" country.iso2="NP" feature_code="PPLA2" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283285" name="Jumla" latitude="29.27472" longitude="82.18383" country.iso2="NP" feature_code="PPL" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283318" name="Janakpur" latitude="26.72882" longitude="85.92628" country.iso2="NP" feature_code="PPLA" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283323" name="Jaleshwar" latitude="26.64874" longitude="85.79996" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283329" name="Īṭahari̇̄" latitude="26.66371" longitude="87.27403" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283333" name="Ilām" latitude="26.90943" longitude="87.92824" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283339" name="Hetauda" latitude="27.42839" longitude="85.03219" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283368" name="Gulariyā" latitude="28.2058" longitude="81.34532" country.iso2="NP" feature_code="PPL" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283392" name="Ghorahi" latitude="28.04324" longitude="82.48625" country.iso2="NP" feature_code="PPLA2" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283401" name="Gaur" latitude="26.76371" longitude="85.27659" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283448" name="Dhulikhel" latitude="27.6221" longitude="85.54281" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283460" name="Dharān" latitude="26.81436" longitude="87.27972" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283465" name="Dhankutā" latitude="26.98333" longitude="87.33333" country.iso2="NP" feature_code="PPLA" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283467" name="Dhangaḍhi̇̄" latitude="28.70159" longitude="80.58991" country.iso2="NP" feature_code="PPL" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283484" name="Dārchulā" latitude="29.83" longitude="80.55" country.iso2="NP" feature_code="PPL" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283496" name="Dailekh" latitude="28.84434" longitude="81.71011" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283499" name="Amargaḍhi̇̄" latitude="29.29922" longitude="80.58333" country.iso2="NP" feature_code="PPL" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283528" name="Chhibro" latitude="29.92786" longitude="81.83956" country.iso2="NP" feature_code="PPL" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283539" name="Chautārā" latitude="27.7763" longitude="85.7127" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283546" name="Chari̇̄koṭ" latitude="27.66824" longitude="86.0519" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283559" name="Chainpur" latitude="29.55637" longitude="81.19858" country.iso2="NP" feature_code="PPLA2" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283562" name="Butwāl" latitude="27.69121" longitude="83.45251" country.iso2="NP" feature_code="PPL" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283581" name="Birgañj" latitude="27.01736" longitude="84.88047" country.iso2="NP" feature_code="PPL" state.geoname_id="12095448" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283582" name="Biratnagar" latitude="26.45505" longitude="87.27007" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283599" name="Bhojpur" latitude="28.0353" longitude="82.29552" country.iso2="NP" feature_code="PPL" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283600" name="Bhojpur" latitude="27.1715" longitude="87.04607" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283613" name="Bharatpur" latitude="27.68027" longitude="84.43647" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283617" name="Bhaktapur" latitude="27.67298" longitude="85.43005" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283621" name="Siddharthanagar" latitude="27.5" longitude="83.45" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283628" name="Bhadrapur" latitude="26.54404" longitude="88.09436" country.iso2="NP" feature_code="PPL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283662" name="Bardiyā" latitude="28.30058" longitude="81.3536" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283679" name="Banepā" latitude="27.6327" longitude="85.52201" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283711" name="Bāgluṅ" latitude="28.26728" longitude="83.59956" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="1283742" name="Achhām" latitude="29.05" longitude="81.3" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="6254842" name="Besisahar" latitude="28.23111" longitude="84.3775" country.iso2="NP" feature_code="PPL" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="6254843" name="Birendranagar" latitude="28.59669" longitude="81.61658" country.iso2="NP" feature_code="PPLA" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="6254845" name="Dipayal" latitude="29.26083" longitude="80.94" country.iso2="NP" feature_code="PPLA" state.geoname_id="12095453" timezone="Asia/Kathmandu" />
+  <City geoname_id="6941099" name="Nepalgunj" latitude="28.05" longitude="81.61667" country.iso2="NP" feature_code="PPL" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+  <City geoname_id="6941685" name="Pisang" latitude="28.61465" longitude="84.14721" country.iso2="NP" feature_code="PPLA4" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="6941689" name="Chame" latitude="28.55369" longitude="84.25097" country.iso2="NP" feature_code="PPLA4" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="6941690" name="Khudi" latitude="28.28216" longitude="84.35912" country.iso2="NP" feature_code="PPLA4" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="6941691" name="Chitre" latitude="28.42673" longitude="83.69076" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="7649119" name="Surkhet" latitude="28.51746" longitude="81.7787" country.iso2="NP" feature_code="PPLA3" state.geoname_id="12095452" timezone="Asia/Kathmandu" />
+  <City geoname_id="7910491" name="Jomsom" latitude="28.78436" longitude="83.73513" country.iso2="NP" feature_code="PPLA4" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="7963596" name="Panauti" latitude="27.58466" longitude="85.52122" country.iso2="NP" feature_code="PPLL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="7969491" name="Nawal" latitude="28.64831" longitude="84.10279" country.iso2="NP" feature_code="PPLA4" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="7997918" name="Inaruwa" latitude="26.60675" longitude="87.1478" country.iso2="NP" feature_code="PPLL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="8199102" name="kankrabari Dovan" latitude="27.62881" longitude="85.45934" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="8410807" name="Triyuga" latitude="26.7919" longitude="86.699" country.iso2="NP" feature_code="PPLL" state.geoname_id="12095447" timezone="Asia/Kathmandu" />
+  <City geoname_id="8411054" name="Madhyapur Thimi" latitude="27.68056" longitude="85.3875" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="10316796" name="Chapali̇̄ Bhaḍrakāli̇̄" latitude="27.7821" longitude="85.37426" country.iso2="NP" feature_code="PPL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="11154397" name="Bhattarai Danda" latitude="27.88333" longitude="83.93333" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="11523504" name="Dihi" latitude="27.87552" longitude="83.92759" country.iso2="NP" feature_code="PPLL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="11550145" name="Sundar Basti" latitude="27.88316" longitude="83.93274" country.iso2="NP" feature_code="PPL" state.geoname_id="12095450" timezone="Asia/Kathmandu" />
+  <City geoname_id="12060551" name="Chhetrapa1" latitude="27.67633" longitude="86.11662" country.iso2="NP" feature_code="PPLL" state.geoname_id="12095449" timezone="Asia/Kathmandu" />
+  <City geoname_id="13653221" name="Deukhurī" latitude="27.83043" longitude="82.72858" country.iso2="NP" feature_code="PPLA" state.geoname_id="12095451" timezone="Asia/Kathmandu" />
+</SeedData>

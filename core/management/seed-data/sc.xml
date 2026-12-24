@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SCR" name="Seychelles Rupee" />
+  <Country geoname_id="241170" name="Seychelles" iso2="SC" iso3="SYC" numeric_code="690" currency.code="SCR" capital="Victoria" continent="AF" dialling_code="248" languages="en-SC,fr-SC" timezones="Indian/Mahe" latitude="-4.58333" longitude="55.66667" />
+  <State geoname_id="241151" name="Takamaka" country.iso2="SC" code="SC.23" type="ADM1" latitude="-4.78" longitude="55.502" />
+  <State geoname_id="241181" name="Saint Louis" country.iso2="SC" code="SC.22" type="ADM1" latitude="-4.62413" longitude="55.44466" />
+  <State geoname_id="241215" name="Port Glaud" country.iso2="SC" code="SC.27" type="ADM1" latitude="-4.65" longitude="55.4" />
+  <State geoname_id="241221" name="Pointe La Rue" country.iso2="SC" code="SC.20" type="ADM1" latitude="-4.67738" longitude="55.52173" />
+  <State geoname_id="241224" name="Plaisance" country.iso2="SC" code="SC.19" type="ADM1" latitude="-4.65" longitude="55.45833" />
+  <State geoname_id="241251" name="Mont Fleuri" country.iso2="SC" code="SC.18" type="ADM1" latitude="-4.63333" longitude="55.45833" />
+  <State geoname_id="241252" name="Mont Buxton" country.iso2="SC" code="SC.17" type="ADM1" latitude="-4.61766" longitude="55.44096" />
+  <State geoname_id="241302" name="La Rivière Anglaise" country.iso2="SC" code="SC.26" type="ADM1" latitude="-4.61176" longitude="55.45409" />
+  <State geoname_id="241311" name="La Digue and Inner Islands" country.iso2="SC" code="SC.25" type="ADM1" latitude="-4.35833" longitude="55.8375" />
+  <State geoname_id="241330" name="Grand Anse Mahe" country.iso2="SC" code="SC.24" type="ADM1" latitude="-4.68333" longitude="55.45833" />
+  <State geoname_id="241331" name="Grand Anse Praslin" country.iso2="SC" code="SC.14" type="ADM1" latitude="-4.31667" longitude="55.71667" />
+  <State geoname_id="241336" name="Glacis" country.iso2="SC" code="SC.12" type="ADM1" latitude="-4.575" longitude="55.44167" />
+  <State geoname_id="241396" name="Cascade" country.iso2="SC" code="SC.11" type="ADM1" latitude="-4.66667" longitude="55.48333" />
+  <State geoname_id="241424" name="Bel Ombre" country.iso2="SC" code="SC.10" type="ADM1" latitude="-4.61835" longitude="55.41787" />
+  <State geoname_id="241426" name="Bel Air" country.iso2="SC" code="SC.09" type="ADM1" latitude="-4.632" longitude="55.44434" />
+  <State geoname_id="241428" name="Beau Vallon" country.iso2="SC" code="SC.08" type="ADM1" latitude="-4.62014" longitude="55.4316" />
+  <State geoname_id="241438" name="Baie Sainte Anne" country.iso2="SC" code="SC.07" type="ADM1" latitude="-4.31667" longitude="55.73333" />
+  <State geoname_id="241439" name="Baie Lazare" country.iso2="SC" code="SC.06" type="ADM1" latitude="-4.74722" longitude="55.48333" />
+  <State geoname_id="241444" name="Anse Royale" country.iso2="SC" code="SC.05" type="ADM1" latitude="-4.74167" longitude="55.51667" />
+  <State geoname_id="241447" name="Anse Etoile" country.iso2="SC" code="SC.03" type="ADM1" latitude="-4.59167" longitude="55.45" />
+  <State geoname_id="241449" name="Anse Boileau" country.iso2="SC" code="SC.02" type="ADM1" latitude="-4.70833" longitude="55.48333" />
+  <State geoname_id="241450" name="Anse-aux-Pins" country.iso2="SC" code="SC.01" type="ADM1" latitude="-4.68931" longitude="55.51718" />
+  <State geoname_id="448408" name="Les Mamelles" country.iso2="SC" code="SC.29" type="ADM1" latitude="-4.654" longitude="55.478" />
+  <State geoname_id="448409" name="Roche Caiman" country.iso2="SC" code="SC.30" type="ADM1" latitude="-4.651" longitude="55.484" />
+  <State geoname_id="448410" name="Au Cap" country.iso2="SC" code="SC.28" type="ADM1" latitude="-4.7" longitude="55.51667" />
+  <State geoname_id="11876017" name="Outer Islands" country.iso2="SC" code="SC.11876017" type="ADM1" latitude="-9.97242" longitude="51.03403" />
+  <State geoname_id="12200079" name="Ile Perseverance I" country.iso2="SC" code="SC.12200079" type="ADM1" latitude="-4.60799" longitude="55.46611" />
+  <State geoname_id="12200080" name="Ile Perseverance II" country.iso2="SC" code="SC.12200080" type="ADM1" latitude="-4.60222" longitude="55.46315" />
+  <City geoname_id="241131" name="Victoria" latitude="-4.62001" longitude="55.45501" country.iso2="SC" feature_code="PPLC" state.geoname_id="241302" timezone="Indian/Mahe" />
+  <City geoname_id="241150" name="Takamaka" latitude="-4.76667" longitude="55.5" country.iso2="SC" feature_code="PPLA" state.geoname_id="241151" timezone="Indian/Mahe" />
+  <City geoname_id="241214" name="Port Glaud" latitude="-4.66256" longitude="55.41841" country.iso2="SC" feature_code="PPLA" state.geoname_id="241215" timezone="Indian/Mahe" />
+  <City geoname_id="241257" name="Grand'Anse" latitude="-4.66667" longitude="55.46667" country.iso2="SC" feature_code="PPL" state.geoname_id="241330" timezone="Indian/Mahe" />
+  <City geoname_id="241303" name="La Digue" latitude="-4.35544" longitude="55.83527" country.iso2="SC" feature_code="PPL" state.geoname_id="241311" timezone="Indian/Mahe" />
+  <City geoname_id="241395" name="Cascade" latitude="-4.66915" longitude="55.49952" country.iso2="SC" feature_code="PPLA" state.geoname_id="241396" timezone="Indian/Mahe" />
+  <City geoname_id="241423" name="Bel Ombre" latitude="-4.61667" longitude="55.41667" country.iso2="SC" feature_code="PPLA" state.geoname_id="241424" timezone="Indian/Mahe" />
+  <City geoname_id="241427" name="Beau Vallon" latitude="-4.62091" longitude="55.43015" country.iso2="SC" feature_code="PPLA" state.geoname_id="241428" timezone="Indian/Mahe" />
+  <City geoname_id="241443" name="Anse Royale" latitude="-4.73333" longitude="55.51667" country.iso2="SC" feature_code="PPLA" state.geoname_id="241444" timezone="Indian/Mahe" />
+  <City geoname_id="241448" name="Anse Boileau" latitude="-4.71667" longitude="55.48333" country.iso2="SC" feature_code="PPLA" state.geoname_id="241449" timezone="Indian/Mahe" />
+  <City geoname_id="6691843" name="Baie Sainte Anne" latitude="-4.31997" longitude="55.75338" country.iso2="SC" feature_code="PPL" state.geoname_id="241438" timezone="Indian/Mahe" />
+  <City geoname_id="8629285" name="Grand'Anse" latitude="-4.33109" longitude="55.72206" country.iso2="SC" feature_code="PPL" state.geoname_id="241331" timezone="Indian/Mahe" />
+  <City geoname_id="10792304" name="Anse aux Pins" latitude="-4.686" longitude="55.522" country.iso2="SC" feature_code="PPL" state.geoname_id="241450" timezone="Indian/Mahe" />
+  <City geoname_id="10793687" name="Pointe La Rue" latitude="-4.67323" longitude="55.5131" country.iso2="SC" feature_code="PPL" state.geoname_id="241221" timezone="Indian/Mahe" />
+  <City geoname_id="10793745" name="Baie Lazare" latitude="-4.74971" longitude="55.4754" country.iso2="SC" feature_code="PPL" state.geoname_id="241439" timezone="Indian/Mahe" />
+  <City geoname_id="11103219" name="La Passe" latitude="-4.34808" longitude="55.83269" country.iso2="SC" feature_code="PPLA" state.geoname_id="241311" timezone="Indian/Mahe" />
+  <City geoname_id="11395546" name="Glacis" latitude="-4.57578" longitude="55.4368" country.iso2="SC" feature_code="PPL" state.geoname_id="241336" timezone="Indian/Mahe" />
+  <City geoname_id="11694889" name="Bel Air" latitude="-4.62947" longitude="55.44547" country.iso2="SC" feature_code="PPLX" state.geoname_id="241426" timezone="Indian/Mahe" />
+  <City geoname_id="11694891" name="Mont Buxton" latitude="-4.61638" longitude="55.44821" country.iso2="SC" feature_code="PPLX" state.geoname_id="241252" timezone="Indian/Mahe" />
+  <City geoname_id="11694895" name="Saint Louis" latitude="-4.62457" longitude="55.44441" country.iso2="SC" feature_code="PPLX" state.geoname_id="241181" timezone="Indian/Mahe" />
+  <City geoname_id="11694896" name="Roche Caïman" latitude="-4.6401" longitude="55.46879" country.iso2="SC" feature_code="PPL" state.geoname_id="448409" timezone="Indian/Mahe" />
+  <City geoname_id="12718739" name="Perseverance" latitude="-4.60445" longitude="55.46428" country.iso2="SC" feature_code="PPL" timezone="Indian/Mahe" />
+  <City geoname_id="13527028" name="English River" latitude="-4.61365" longitude="55.45475" country.iso2="SC" feature_code="PPL" state.geoname_id="241302" timezone="Indian/Mahe" />
+  <City geoname_id="13527029" name="Mont Fleuri" latitude="-4.62695" longitude="55.45427" country.iso2="SC" feature_code="PPLX" state.geoname_id="241426" timezone="Indian/Mahe" />
+  <City geoname_id="13527030" name="Plaisance" latitude="-4.64085" longitude="55.46179" country.iso2="SC" feature_code="PPLX" state.geoname_id="241251" timezone="Indian/Mahe" />
+  <City geoname_id="13527031" name="Les Mamelles" latitude="-4.64584" longitude="55.46795" country.iso2="SC" feature_code="PPLX" state.geoname_id="448408" timezone="Indian/Mahe" />
+</SeedData>

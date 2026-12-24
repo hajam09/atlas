@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BTN" name="Ngultrum" />
+  <Country geoname_id="1252634" name="Bhutan" iso2="BT" iso3="BTN" numeric_code="064" currency.code="BTN" capital="Thimphu" continent="AS" dialling_code="975" languages="dz" timezones="Asia/Thimphu" neighbours.iso2="CN,IN" latitude="27.5" longitude="90.5" />
+  <State geoname_id="1337278" name="Bumthang District" country.iso2="BT" code="BT.05" type="ADM1" latitude="27.7" longitude="90.78333" />
+  <State geoname_id="1337279" name="Chukha" country.iso2="BT" code="BT.06" type="ADM1" latitude="27" longitude="89.55" />
+  <State geoname_id="1337280" name="Dagana" country.iso2="BT" code="BT.08" type="ADM1" latitude="27.1" longitude="89.86667" />
+  <State geoname_id="1337281" name="Tsirang District" country.iso2="BT" code="BT.07" type="ADM1" latitude="27.03333" longitude="90.16667" />
+  <State geoname_id="1337282" name="Sarpang District" country.iso2="BT" code="BT.09" type="ADM1" latitude="27.03333" longitude="90.41667" />
+  <State geoname_id="1337283" name="Haa" country.iso2="BT" code="BT.10" type="ADM1" latitude="27.33333" longitude="89.18333" />
+  <State geoname_id="1337284" name="Lhuntse" country.iso2="BT" code="BT.11" type="ADM1" latitude="27.75" longitude="91.18333" />
+  <State geoname_id="1337285" name="Mongar" country.iso2="BT" code="BT.12" type="ADM1" latitude="27.25" longitude="91.23333" />
+  <State geoname_id="1337286" name="Paro" country.iso2="BT" code="BT.13" type="ADM1" latitude="27.51667" longitude="89.4" />
+  <State geoname_id="1337287" name="Pemagatshel" country.iso2="BT" code="BT.14" type="ADM1" latitude="27" longitude="91.36667" />
+  <State geoname_id="1337288" name="Punakha" country.iso2="BT" code="BT.15" type="ADM1" latitude="27.7" longitude="89.85" />
+  <State geoname_id="1337289" name="Samtse District" country.iso2="BT" code="BT.16" type="ADM1" latitude="27.03333" longitude="89.08333" />
+  <State geoname_id="1337290" name="Samdrup Jongkhar" country.iso2="BT" code="BT.17" type="ADM1" latitude="26.91667" longitude="91.61667" />
+  <State geoname_id="1337291" name="Zhemgang District" country.iso2="BT" code="BT.18" type="ADM1" latitude="27.08333" longitude="90.85" />
+  <State geoname_id="1337292" name="Trashigang District" country.iso2="BT" code="BT.19" type="ADM1" latitude="27.25" longitude="91.75" />
+  <State geoname_id="1337293" name="Thimphu District" country.iso2="BT" code="BT.20" type="ADM1" latitude="27.6" longitude="89.58333" />
+  <State geoname_id="1337294" name="Tongsa" country.iso2="BT" code="BT.21" type="ADM1" latitude="27.35" longitude="90.53333" />
+  <State geoname_id="1337295" name="Wangdi Phodrang" country.iso2="BT" code="BT.22" type="ADM1" latitude="27.5" longitude="90.13333" />
+  <State geoname_id="7303651" name="Gasa" country.iso2="BT" code="BT.23" type="ADM1" latitude="27.91313" longitude="89.70886" />
+  <State geoname_id="7303653" name="Trashi Yangste" country.iso2="BT" code="BT.24" type="ADM1" latitude="27.58468" longitude="91.45466" />
+  <City geoname_id="1252395" name="Wangdue Phodrang" latitude="27.48615" longitude="89.89915" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337295" timezone="Asia/Thimphu" />
+  <City geoname_id="1252401" name="Ura" latitude="27.41667" longitude="90.91667" country.iso2="BT" feature_code="PPL" state.geoname_id="1337278" timezone="Asia/Thimphu" />
+  <City geoname_id="1252408" name="Trongsa" latitude="27.5026" longitude="90.50716" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337294" timezone="Asia/Thimphu" />
+  <City geoname_id="1252416" name="Thimphu" latitude="27.46609" longitude="89.64191" country.iso2="BT" feature_code="PPLC" state.geoname_id="1337293" timezone="Asia/Thimphu" />
+  <City geoname_id="1252422" name="Trashi Yangtse" latitude="27.6116" longitude="91.498" country.iso2="BT" feature_code="PPLA" state.geoname_id="7303653" timezone="Asia/Thimphu" />
+  <City geoname_id="1252423" name="Trashigang" latitude="27.3331" longitude="91.55424" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337292" timezone="Asia/Thimphu" />
+  <City geoname_id="1252425" name="Tashi Chho Dzong" latitude="27.48333" longitude="89.61667" country.iso2="BT" feature_code="PPL" timezone="Asia/Thimphu" />
+  <City geoname_id="1252433" name="Daga" latitude="27.07529" longitude="89.87688" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337280" timezone="Asia/Thimphu" />
+  <City geoname_id="1252451" name="Shemgang" latitude="27.21689" longitude="90.65793" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337291" timezone="Asia/Thimphu" />
+  <City geoname_id="1252460" name="Sarpang" latitude="26.86395" longitude="90.26745" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337282" timezone="Asia/Thimphu" />
+  <City geoname_id="1252465" name="Samtengang" latitude="27.51792" longitude="89.97923" country.iso2="BT" feature_code="PPL" state.geoname_id="1337295" timezone="Asia/Thimphu" />
+  <City geoname_id="1252479" name="Punākha" latitude="27.59137" longitude="89.87743" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337288" timezone="Asia/Thimphu" />
+  <City geoname_id="1252484" name="Phuntsholing" latitude="26.85164" longitude="89.38837" country.iso2="BT" feature_code="PPL" state.geoname_id="1337279" timezone="Asia/Thimphu" />
+  <City geoname_id="1252490" name="Paro" latitude="27.4305" longitude="89.41334" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337286" timezone="Asia/Thimphu" />
+  <City geoname_id="1252495" name="Pajo" latitude="27.53333" longitude="89.88333" country.iso2="BT" feature_code="PPL" state.geoname_id="1337288" timezone="Asia/Thimphu" />
+  <City geoname_id="1252514" name="Mongar" latitude="27.27471" longitude="91.23963" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337285" timezone="Asia/Thimphu" />
+  <City geoname_id="1252526" name="Lhuentse" latitude="27.66787" longitude="91.18393" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337284" timezone="Asia/Thimphu" />
+  <City geoname_id="1252560" name="Geylegphug" latitude="26.86833" longitude="90.48778" country.iso2="BT" feature_code="PPL" state.geoname_id="1337282" timezone="Asia/Thimphu" />
+  <City geoname_id="1252563" name="Ha" latitude="27.38747" longitude="89.28074" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337283" timezone="Asia/Thimphu" />
+  <City geoname_id="1252578" name="Gasa" latitude="27.90372" longitude="89.72689" country.iso2="BT" feature_code="PPLA" state.geoname_id="7303651" timezone="Asia/Thimphu" />
+  <City geoname_id="1252601" name="Daphu" latitude="26.96667" longitude="89.38333" country.iso2="BT" feature_code="PPL" state.geoname_id="1337279" timezone="Asia/Thimphu" />
+  <City geoname_id="1252608" name="Tsirang" latitude="27.0219" longitude="90.12291" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337281" timezone="Asia/Thimphu" />
+  <City geoname_id="1252610" name="Tsimasham" latitude="27.0989" longitude="89.53604" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337279" timezone="Asia/Thimphu" />
+  <City geoname_id="1337301" name="Jakar" latitude="27.54918" longitude="90.7525" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337278" timezone="Asia/Thimphu" />
+  <City geoname_id="1337356" name="Panbang" latitude="26.86667" longitude="90.98333" country.iso2="BT" feature_code="PPL" state.geoname_id="1337291" timezone="Asia/Thimphu" />
+  <City geoname_id="1337357" name="Nganglam" latitude="26.78333" longitude="91.25" country.iso2="BT" feature_code="PPL" state.geoname_id="1337290" timezone="Asia/Thimphu" />
+  <City geoname_id="1337360" name="Samtse" latitude="26.89903" longitude="89.09951" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337289" timezone="Asia/Thimphu" />
+  <City geoname_id="1337379" name="Pemagatshel" latitude="27.03795" longitude="91.40305" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337287" timezone="Asia/Thimphu" />
+  <City geoname_id="1337386" name="Daifam" latitude="26.9" longitude="92.1" country.iso2="BT" feature_code="PPL" state.geoname_id="1337290" timezone="Asia/Thimphu" />
+  <City geoname_id="1337387" name="Bhangtar" latitude="26.81667" longitude="91.71667" country.iso2="BT" feature_code="PPL" state.geoname_id="1337290" timezone="Asia/Thimphu" />
+  <City geoname_id="1337388" name="Samdrup Jongkhar" latitude="26.80069" longitude="91.50519" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337290" timezone="Asia/Thimphu" />
+  <City geoname_id="1337389" name="Laya" latitude="28.0613" longitude="89.6826" country.iso2="BT" feature_code="PPL" state.geoname_id="7303651" timezone="Asia/Thimphu" />
+  <City geoname_id="7701319" name="Autsho" latitude="27.44309" longitude="91.17485" country.iso2="BT" feature_code="PPL" state.geoname_id="1337284" timezone="Asia/Thimphu" />
+  <City geoname_id="10172752" name="Lungtenzampa" latitude="27.46821" longitude="89.64441" country.iso2="BT" feature_code="PPLA" state.geoname_id="1337293" timezone="Asia/Thimphu" />
+  <City geoname_id="11101594" name="Mebisa" latitude="27.0627" longitude="89.56053" country.iso2="BT" feature_code="PPLL" state.geoname_id="1337279" timezone="Asia/Thimphu" />
+</SeedData>

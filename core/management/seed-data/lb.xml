@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="LBP" name="Lebanese Pound" />
+  <Country geoname_id="272103" name="Lebanon" iso2="LB" iso3="LBN" numeric_code="422" currency.code="LBP" capital="Beirut" continent="AS" dialling_code="961" languages="ar-LB,fr-LB,en,hy" timezones="Asia/Beirut" neighbours.iso2="SY,IL" latitude="33.83333" longitude="35.83333" />
+  <State geoname_id="273607" name="Mount Lebanon" country.iso2="LB" code="LB.05" type="ADM1" latitude="33.91667" longitude="35.66667" />
+  <State geoname_id="276780" name="Beirut" country.iso2="LB" code="LB.04" type="ADM1" latitude="33.88333" longitude="35.5" />
+  <State geoname_id="278297" name="North Lebanon" country.iso2="LB" code="LB.09" type="ADM1" latitude="34.33333" longitude="35.91667" />
+  <State geoname_id="279894" name="South Governorate" country.iso2="LB" code="LB.06" type="ADM1" latitude="33.41667" longitude="35.33333" />
+  <State geoname_id="280282" name="Bekaa" country.iso2="LB" code="LB.08" type="ADM1" latitude="33.66667" longitude="35.83333" />
+  <State geoname_id="444191" name="Nabatieh" country.iso2="LB" code="LB.07" type="ADM1" latitude="33.25" longitude="35.5" />
+  <State geoname_id="6201370" name="Akkar" country.iso2="LB" code="LB.10" type="ADM1" latitude="34.53333" longitude="36.16667" />
+  <State geoname_id="6201371" name="Baalbek-Hermel Governorate" country.iso2="LB" code="LB.11" type="ADM1" latitude="34.20833" longitude="36.3" />
+  <City geoname_id="265846" name="Zghartā" latitude="34.39739" longitude="35.89493" country.iso2="LB" feature_code="PPLA2" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="266045" name="Zahlé" latitude="33.84675" longitude="35.90203" country.iso2="LB" feature_code="PPLA" state.geoname_id="280282" timezone="Asia/Beirut" />
+  <City geoname_id="266826" name="Tripoli" latitude="34.43352" longitude="35.84415" country.iso2="LB" feature_code="PPLA" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="267008" name="Tyre" latitude="33.27333" longitude="35.19389" country.iso2="LB" feature_code="PPLA2" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="267099" name="Srîfa" latitude="33.28095" longitude="35.39599" country.iso2="LB" feature_code="PPL" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="267156" name="Sîr ed Danniyé" latitude="34.38528" longitude="36.03111" country.iso2="LB" feature_code="PPLA2" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="267305" name="Chmistâr" latitude="33.96472" longitude="36.0175" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="267553" name="Chaat" latitude="34.14222" longitude="36.23111" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="268064" name="Sidon" latitude="33.55751" longitude="35.37148" country.iso2="LB" feature_code="PPLA" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="268743" name="Ra’s Bayrūt" latitude="33.9" longitude="35.48333" country.iso2="LB" feature_code="PPLX" state.geoname_id="276780" timezone="Asia/Beirut" />
+  <City geoname_id="269355" name="Qâna" latitude="33.20899" longitude="35.29932" country.iso2="LB" feature_code="PPL" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="271226" name="Marjayoun" latitude="33.36028" longitude="35.59111" country.iso2="LB" feature_code="PPLA2" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="272816" name="Kfar Shouba" latitude="33.32766" longitude="35.69259" country.iso2="LB" feature_code="PPL" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="272849" name="Kfar Kila" latitude="33.27734" longitude="35.55197" country.iso2="LB" feature_code="PPL" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="273140" name="Jounieh" latitude="33.98083" longitude="35.61778" country.iso2="LB" feature_code="PPLA2" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="273185" name="Joubb Jannîne" latitude="33.62694" longitude="35.78417" country.iso2="LB" feature_code="PPLA2" state.geoname_id="280282" timezone="Asia/Beirut" />
+  <City geoname_id="273203" name="Byblos" latitude="34.12111" longitude="35.64806" country.iso2="LB" feature_code="PPLA2" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="273360" name="Jezzine" latitude="33.54167" longitude="35.58444" country.iso2="LB" feature_code="PPLA2" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="273675" name="Aarsâl" latitude="34.17944" longitude="36.42083" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="274313" name="Hasbaya" latitude="33.39778" longitude="35.685" country.iso2="LB" feature_code="PPLA2" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="274499" name="Hrajel" latitude="34.01722" longitude="35.79244" country.iso2="LB" feature_code="PPL" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="274723" name="Halba" latitude="34.54278" longitude="36.07972" country.iso2="LB" feature_code="PPLA" state.geoname_id="6201370" timezone="Asia/Beirut" />
+  <City geoname_id="274874" name="Habboûch" latitude="33.40753" longitude="35.48177" country.iso2="LB" feature_code="PPL" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="275368" name="Fadous" latitude="34.22833" longitude="35.65584" country.iso2="LB" feature_code="PPL" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="275666" name="Deïr el Ahmar" latitude="34.12528" longitude="36.13111" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="276294" name="Boudaï" latitude="34.06111" longitude="36.06111" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="276359" name="Bsharri" latitude="34.25083" longitude="36.01056" country.iso2="LB" feature_code="PPLA2" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="276380" name="Brîtel" latitude="33.93417" longitude="36.14944" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="276592" name="Bent Jbaïl" latitude="33.11864" longitude="35.43344" country.iso2="LB" feature_code="PPLA2" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="276632" name="Bhamdoûn el Mhatta" latitude="33.80861" longitude="35.65972" country.iso2="LB" feature_code="PPL" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="276633" name="Bhamdoun" latitude="33.795" longitude="35.65111" country.iso2="LB" feature_code="PPL" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="276771" name="Beït ed Dîne" latitude="33.69417" longitude="35.58083" country.iso2="LB" feature_code="PPLA2" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="276781" name="Beirut" latitude="33.89332" longitude="35.50157" country.iso2="LB" feature_code="PPLC" state.geoname_id="276780" timezone="Asia/Beirut" />
+  <City geoname_id="277130" name="Baalbek" latitude="34.00583" longitude="36.21806" country.iso2="LB" feature_code="PPLA" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="277226" name="Baabda" latitude="33.8341" longitude="35.54373" country.iso2="LB" feature_code="PPLA" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="277367" name="Aaïtanît" latitude="33.56139" longitude="35.67028" country.iso2="LB" feature_code="PPL" state.geoname_id="280282" timezone="Asia/Beirut" />
+  <City geoname_id="277467" name="Ain Ebel" latitude="33.11023" longitude="35.40251" country.iso2="LB" feature_code="PPL" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="277534" name="Aïnâta" latitude="34.18694" longitude="36.08111" country.iso2="LB" feature_code="PPL" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="278040" name="Sarafand" latitude="33.44948" longitude="35.29948" country.iso2="LB" feature_code="PPL" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="278832" name="En Nâqoûra" latitude="33.11806" longitude="35.13972" country.iso2="LB" feature_code="PPL" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="278913" name="Nabatîyé et Tahta" latitude="33.37889" longitude="35.48389" country.iso2="LB" feature_code="PPLA" state.geoname_id="444191" timezone="Asia/Beirut" />
+  <City geoname_id="278925" name="Aanjar" latitude="33.72778" longitude="35.93111" country.iso2="LB" feature_code="PPL" state.geoname_id="280282" timezone="Asia/Beirut" />
+  <City geoname_id="278936" name="Amioûn" latitude="34.3" longitude="35.80889" country.iso2="LB" feature_code="PPLA2" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="279633" name="Aalma ech Chaab" latitude="33.10454" longitude="35.18195" country.iso2="LB" feature_code="PPL" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="279854" name="Jdaidet el Matn" latitude="33.89056" longitude="35.56639" country.iso2="LB" feature_code="PPLA2" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="279997" name="El Hermel" latitude="34.39417" longitude="36.38472" country.iso2="LB" feature_code="PPLA2" state.geoname_id="6201371" timezone="Asia/Beirut" />
+  <City geoname_id="280155" name="Ghazieh" latitude="33.5175" longitude="35.36889" country.iso2="LB" feature_code="PPL" state.geoname_id="279894" timezone="Asia/Beirut" />
+  <City geoname_id="280328" name="Batroûn" latitude="34.25528" longitude="35.65806" country.iso2="LB" feature_code="PPLA2" state.geoname_id="278297" timezone="Asia/Beirut" />
+  <City geoname_id="280425" name="Aley" latitude="33.80528" longitude="35.6" country.iso2="LB" feature_code="PPLA2" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="280602" name="Aajaltoûn" latitude="33.96528" longitude="35.68278" country.iso2="LB" feature_code="PPL" state.geoname_id="273607" timezone="Asia/Beirut" />
+  <City geoname_id="6253857" name="Râchaïya el Ouadi" latitude="33.50089" longitude="35.8437" country.iso2="LB" feature_code="PPLA2" state.geoname_id="280282" timezone="Asia/Beirut" />
+  <City geoname_id="7869857" name="Tebnine" latitude="33.19399" longitude="35.40967" country.iso2="LB" feature_code="PPL" state.geoname_id="444191" timezone="Asia/Beirut" />
+</SeedData>

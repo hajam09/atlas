@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BZD" name="Belize Dollar" />
+  <Country geoname_id="3582678" name="Belize" iso2="BZ" iso3="BLZ" numeric_code="084" currency.code="BZD" capital="Belmopan" continent="NA" dialling_code="501" languages="en-BZ,es" timezones="America/Belize" neighbours.iso2="GT,MX" latitude="17.25" longitude="-88.75" />
+  <State geoname_id="3580913" name="Toledo District" country.iso2="BZ" code="BZ.06" type="ADM1" latitude="16.33333" longitude="-88.86667" />
+  <State geoname_id="3580975" name="Stann Creek" country.iso2="BZ" code="BZ.05" type="ADM1" latitude="16.83333" longitude="-88.46667" />
+  <State geoname_id="3581511" name="Orange Walk District" country.iso2="BZ" code="BZ.04" type="ADM1" latitude="17.76667" longitude="-88.8" />
+  <State geoname_id="3582302" name="Corozal District" country.iso2="BZ" code="BZ.03" type="ADM1" latitude="18.21667" longitude="-88.31667" />
+  <State geoname_id="3582429" name="Cayo District" country.iso2="BZ" code="BZ.02" type="ADM1" latitude="17" longitude="-88.9" />
+  <State geoname_id="3582676" name="Belize District" country.iso2="BZ" code="BZ.01" type="ADM1" latitude="17.55" longitude="-88.41667" />
+  <City geoname_id="3580772" name="Yo Creek" latitude="18.09098" longitude="-88.64607" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3580799" name="Xaibe" latitude="18.38654" longitude="-88.43393" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3580873" name="Unitedville" latitude="17.21031" longitude="-88.93385" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3580891" name="Trinidad" latitude="18.02356" longitude="-88.68698" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3580895" name="Trial Farm" latitude="18.10124" longitude="-88.56584" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3580937" name="Teakettle Village" latitude="17.2295" longitude="-88.85499" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3580951" name="Swasey Branch Barquedier" latitude="18.1876" longitude="-88.47169" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3580986" name="Spanish Lookout" latitude="17.26278" longitude="-89.00917" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581050" name="Silk Grass" latitude="16.88333" longitude="-88.33333" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581066" name="Shipyard" latitude="17.89382" longitude="-88.65452" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581089" name="Seine Bight Village" latitude="16.56943" longitude="-88.36493" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581112" name="Sarteneja" latitude="18.35334" longitude="-88.14541" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581117" name="Sarawina" latitude="16.97145" longitude="-88.2738" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581129" name="San Victor" latitude="18.25864" longitude="-88.57601" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581142" name="Santa Familia" latitude="17.18594" longitude="-89.07435" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581143" name="Santa Elena" latitude="17.16142" longitude="-89.05462" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581150" name="Santa Cruz" latitude="16.23433" longitude="-89.07661" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581151" name="Santa Clara" latitude="18.29412" longitude="-88.5122" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581163" name="San Pedro" latitude="18.33765" longitude="-88.49491" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581164" name="San Pedro" latitude="17.91598" longitude="-87.9659" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3581166" name="San Pedro" latitude="16.27153" longitude="-88.95437" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581168" name="San Pablo" latitude="18.21061" longitude="-88.56605" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581169" name="San Narciso" latitude="18.30396" longitude="-88.52085" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581172" name="San Miguel" latitude="16.29304" longitude="-88.93197" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581178" name="San Lazaro" latitude="18.03849" longitude="-88.66316" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581184" name="San Jose Soccoths" latitude="17.08454" longitude="-89.13007" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581185" name="San Jose Palmar" latitude="18.06204" longitude="-88.5635" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581187" name="San Jose" latitude="18.1958" longitude="-88.57121" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581190" name="San Jose" latitude="16.26713" longitude="-89.09363" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581193" name="San Joaquin" latitude="18.35271" longitude="-88.44199" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581194" name="San Ignacio" latitude="17.1588" longitude="-89.0696" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581198" name="San Fernando" latitude="18.32133" longitude="-88.35441" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581199" name="San Felipe" latitude="17.873" longitude="-88.77334" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581201" name="San Felipe" latitude="16.13259" longitude="-88.90498" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581203" name="San Estevan" latitude="18.15413" longitude="-88.51129" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581208" name="Sand Hill" latitude="17.64038" longitude="-88.36828" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3581219" name="San Antonio" latitude="18.40175" longitude="-88.3998" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581221" name="San Antonio" latitude="17.07861" longitude="-89.02361" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581222" name="San Antonio" latitude="16.24361" longitude="-89.02417" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581226" name="San Andres" latitude="18.38922" longitude="-88.40939" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581304" name="Roaring Creek" latitude="17.25947" longitude="-88.79617" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581351" name="Red Bank Village" latitude="16.61645" longitude="-88.55911" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581367" name="Ranchito" latitude="18.37753" longitude="-88.41031" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581398" name="Punta Gorda" latitude="16.09835" longitude="-88.8097" country.iso2="BZ" feature_code="PPLA" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581407" name="Pueblo Viejo" latitude="16.20528" longitude="-89.14167" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581416" name="Progresso" latitude="18.23085" longitude="-88.41073" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581436" name="Pomona" latitude="16.99514" longitude="-88.37424" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581447" name="Placencia" latitude="16.51419" longitude="-88.36647" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581490" name="Patchchacan" latitude="18.40056" longitude="-88.4715" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581498" name="Paraiso" latitude="18.40783" longitude="-88.39422" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581514" name="Orange Walk" latitude="18.08124" longitude="-88.56328" country.iso2="BZ" feature_code="PPLA" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3581519" name="Ontario Village" latitude="17.22121" longitude="-88.89189" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3581710" name="Maya Mopan" latitude="16.66018" longitude="-88.52542" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581723" name="Maskall" latitude="17.87788" longitude="-88.31174" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3581776" name="Louisville" latitude="18.31946" longitude="-88.50982" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581782" name="Lord’s Bank" latitude="17.54462" longitude="-88.33328" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3581813" name="Little Belize" latitude="18.198" longitude="-88.40792" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581821" name="Libertad" latitude="18.30791" longitude="-88.45444" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3581851" name="Ladyville" latitude="17.55427" longitude="-88.29" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3581890" name="Jalacte" latitude="16.15806" longitude="-89.14667" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3581905" name="Independence and Mango Creek" latitude="16.5344" longitude="-88.41878" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581922" name="Hopkins" latitude="16.86308" longitude="-88.28437" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3581968" name="Hattieville" latitude="17.44779" longitude="-88.39355" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3581984" name="Guinea Grass" latitude="17.96704" longitude="-88.59837" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3582044" name="Georgeville" latitude="17.19062" longitude="-88.97457" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582045" name="Georgetown" latitude="16.65322" longitude="-88.50783" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3582081" name="Franks Eddy" latitude="17.26091" longitude="-88.63744" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582096" name="Forest Home" latitude="16.13873" longitude="-88.83302" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3582137" name="Esperanza" latitude="17.17453" longitude="-89.04415" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582173" name="Duck Run" latitude="17.21853" longitude="-89.01635" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582185" name="Douglas" latitude="18.23519" longitude="-88.60145" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3582194" name="Double Head Cabbage" latitude="17.54358" longitude="-88.5575" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3582202" name="Dolores" latitude="15.98903" longitude="-89.21085" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3582228" name="Dangriga" latitude="16.9697" longitude="-88.23313" country.iso2="BZ" feature_code="PPLA" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3582258" name="Crooked Tree" latitude="17.77599" longitude="-88.54203" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3582261" name="Cristo Rey" latitude="18.34856" longitude="-88.49545" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582262" name="Cristo Rey" latitude="17.13139" longitude="-89.055" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582287" name="Cowpen" latitude="16.56667" longitude="-88.53333" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="3582294" name="Cotton Tree" latitude="17.27357" longitude="-88.71397" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582305" name="Corozal" latitude="18.39375" longitude="-88.38849" country.iso2="BZ" feature_code="PPLA" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582324" name="Consejo" latitude="18.45736" longitude="-88.30134" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582329" name="Concepcion" latitude="18.32308" longitude="-88.47419" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582373" name="Chunox" latitude="18.29785" longitude="-88.35746" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582392" name="Chan Pine Ridge" latitude="18.03693" longitude="-88.58251" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3582398" name="Chan Chen" latitude="18.43333" longitude="-88.41667" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582431" name="Caye Caulker" latitude="17.73659" longitude="-88.02761" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3582454" name="Carmelita" latitude="18.01306" longitude="-88.5429" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3582482" name="Camelote" latitude="17.23882" longitude="-88.82738" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582484" name="Callac Creek" latitude="17.12749" longitude="-89.1373" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582487" name="Caledonia" latitude="18.22735" longitude="-88.47745" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582490" name="Calcutta" latitude="18.3618" longitude="-88.43878" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582514" name="Burrell Boom" latitude="17.56933" longitude="-88.40527" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3582524" name="Bullet Tree Falls" latitude="17.168" longitude="-89.111" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582535" name="Buena Vista" latitude="18.23688" longitude="-88.52662" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="3582587" name="Blue Creek Village" latitude="17.8932" longitude="-88.88982" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3582627" name="Biscayne" latitude="17.71702" longitude="-88.45723" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3582645" name="Big Fall" latitude="16.25692" longitude="-88.89097" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="3582662" name="Benque Viejo el Carmen" latitude="17.075" longitude="-89.13917" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582672" name="Belmopan" latitude="17.25376" longitude="-88.76401" country.iso2="BZ" feature_code="PPLC" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3582677" name="Belize City" latitude="17.49952" longitude="-88.19756" country.iso2="BZ" feature_code="PPLA" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="3582733" name="August Pine Ridge" latitude="17.9725" longitude="-88.72489" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="3582742" name="El Arenal" latitude="17.02351" longitude="-89.15252" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="3830322" name="Valley of Peace" latitude="17.33472" longitude="-88.83472" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="8695374" name="Santa Rosa Village" latitude="16.6662" longitude="-88.45437" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="8695375" name="San Roman Village" latitude="16.65281" longitude="-88.47416" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="8695405" name="Indian Creek Village" latitude="16.31509" longitude="-88.8317" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="8695455" name="Trio Village" latitude="16.51529" longitude="-88.63577" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="8695460" name="San Juan" latitude="16.56232" longitude="-88.51528" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="8695764" name="San Margos" latitude="16.21675" longitude="-88.90095" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="9253689" name="Seven Miles El Progresso" latitude="17.10218" longitude="-88.94933" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="11049077" name="St. Margaret" latitude="17.09047" longitude="-88.61096" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="11071649" name="Blackman Eddy" latitude="17.2167" longitude="-88.9167" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13118144" name="Armenia" latitude="17.1553" longitude="-88.7464" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286640" name="Neuland" latitude="18.0519" longitude="-88.24824" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582302" timezone="America/Belize" />
+  <City geoname_id="13286649" name="Indian Creek" latitude="17.75224" longitude="-88.71922" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="13286651" name="Santa Martha" latitude="17.97035" longitude="-88.38441" country.iso2="BZ" feature_code="PPL" state.geoname_id="3581511" timezone="America/Belize" />
+  <City geoname_id="13286663" name="Gardenia" latitude="17.67042" longitude="-88.41884" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="13286680" name="Mahogany Heights" latitude="17.33853" longitude="-88.56723" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="13286683" name="Western Paradise" latitude="17.47088" longitude="-88.29546" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582676" timezone="America/Belize" />
+  <City geoname_id="13286684" name="Billy White" latitude="17.21124" longitude="-89.0503" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286685" name="Buena Vista" latitude="17.25053" longitude="-88.94079" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286686" name="Duck Run 2" latitude="17.242" longitude="-89.02705" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286687" name="Duck Run 3" latitude="17.25936" longitude="-89.04043" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286689" name="Los Tambos" latitude="17.32374" longitude="-89.01153" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286690" name="Lower Barton Creek" latitude="17.15841" longitude="-88.91478" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286695" name="St. Matthew's" latitude="17.27431" longitude="-88.64432" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286724" name="Hope Creek" latitude="17.00265" longitude="-88.31251" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="13286729" name="Maya Center" latitude="16.79843" longitude="-88.38235" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="13286761" name="Santa Cruz" latitude="16.6975" longitude="-88.42548" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="13286764" name="Steadfast" latitude="16.99913" longitude="-88.42445" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580975" timezone="America/Belize" />
+  <City geoname_id="13286765" name="Valley Community" latitude="17.0022" longitude="-88.44942" country.iso2="BZ" feature_code="PPL" state.geoname_id="3582429" timezone="America/Belize" />
+  <City geoname_id="13286766" name="Bella Vista" latitude="16.50948" longitude="-88.53169" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286767" name="Bladen" latitude="16.47194" longitude="-88.62452" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286768" name="Eldridgeville" latitude="16.13818" longitude="-88.84068" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286769" name="Hicattee" latitude="16.28294" longitude="-88.87659" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286788" name="New Road Area" latitude="16.10831" longitude="-88.81338" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286795" name="San Isidro" latitude="16.51161" longitude="-88.5447" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286796" name="San Pablo" latitude="16.61218" longitude="-88.58039" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+  <City geoname_id="13286828" name="Silver Creek" latitude="16.27985" longitude="-88.89013" country.iso2="BZ" feature_code="PPL" state.geoname_id="3580913" timezone="America/Belize" />
+</SeedData>

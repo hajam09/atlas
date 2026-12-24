@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MUR" name="Mauritius Rupee" />
+  <Country geoname_id="934292" name="Mauritius" iso2="MU" iso3="MUS" numeric_code="480" currency.code="MUR" capital="Port Louis" continent="AF" dialling_code="230" languages="en-MU,bho,fr" timezones="Indian/Mauritius" latitude="-20.3" longitude="57.58333" />
+  <State geoname_id="448254" name="Agalega Islands" country.iso2="MU" code="MU.21" type="ADM1" latitude="-10.4" longitude="56.61667" />
+  <State geoname_id="934017" name="Savanne" country.iso2="MU" code="MU.20" type="ADM1" latitude="-20.46667" longitude="57.5" />
+  <State geoname_id="934090" name="Rivière du Rempart" country.iso2="MU" code="MU.19" type="ADM1" latitude="-20.05833" longitude="57.64167" />
+  <State geoname_id="934153" name="Port Louis" country.iso2="MU" code="MU.18" type="ADM1" latitude="-20.16667" longitude="57.525" />
+  <State geoname_id="934166" name="Plaines Wilhems" country.iso2="MU" code="MU.17" type="ADM1" latitude="-20.3" longitude="57.48333" />
+  <State geoname_id="934212" name="Pamplemousses" country.iso2="MU" code="MU.16" type="ADM1" latitude="-20.09583" longitude="57.55972" />
+  <State geoname_id="934275" name="Moka" country.iso2="MU" code="MU.15" type="ADM1" latitude="-20.25" longitude="57.56667" />
+  <State geoname_id="934466" name="Grand Port" country.iso2="MU" code="MU.14" type="ADM1" latitude="-20.41667" longitude="57.63333" />
+  <State geoname_id="934522" name="Flacq" country.iso2="MU" code="MU.13" type="ADM1" latitude="-20.23333" longitude="57.71667" />
+  <State geoname_id="934718" name="Black River" country.iso2="MU" code="MU.12" type="ADM1" latitude="-20.33333" longitude="57.41667" />
+  <State geoname_id="1106583" name="Cargados Carajos" country.iso2="MU" code="MU.22" type="ADM1" latitude="-16.57386" longitude="59.70252" />
+  <State geoname_id="1547449" name="Rodrigues" country.iso2="MU" code="MU.23" type="ADM1" latitude="-19.701" longitude="63.416" />
+  <City geoname_id="933933" name="Verdun" latitude="-20.23417" longitude="57.55476" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="933945" name="Vacoas" latitude="-20.29806" longitude="57.47833" country.iso2="MU" feature_code="PPL" state.geoname_id="934166" timezone="Indian/Mauritius" />
+  <City geoname_id="933953" name="Trou aux Biches" latitude="-20.03301" longitude="57.55033" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="933959" name="Triolet" latitude="-20.0576" longitude="57.55025" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="933970" name="The Vale" latitude="-20.03018" longitude="57.60219" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="933974" name="Terre Rouge" latitude="-20.1283" longitude="57.53116" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="933982" name="Tamarin" latitude="-20.32556" longitude="57.37056" country.iso2="MU" feature_code="PPLA" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="933988" name="Surinam" latitude="-20.50972" longitude="57.50528" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="933995" name="Souillac" latitude="-20.51667" longitude="57.51667" country.iso2="MU" feature_code="PPLA" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934013" name="Sebastopol" latitude="-20.2907" longitude="57.68779" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934032" name="Saint Pierre" latitude="-20.2215" longitude="57.53431" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934043" name="Saint Julien" latitude="-20.208" longitude="57.676" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934047" name="Saint Hubert" latitude="-20.36417" longitude="57.63833" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934056" name="Saint Aubin" latitude="-20.496" longitude="57.55" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934058" name="Morcellement Saint André" latitude="-20.07199" longitude="57.56833" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934065" name="Rouge Terre" latitude="-20.04333" longitude="57.56833" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934072" name="Rose Belle" latitude="-20.40028" longitude="57.59667" country.iso2="MU" feature_code="PPLA" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934076" name="Roche Terre" latitude="-20.01861" longitude="57.64472" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934085" name="Roches Noire" latitude="-20.11111" longitude="57.71222" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934089" name="Grande Rivière Noire" latitude="-20.361" longitude="57.373" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934091" name="Rivière du Rempart" latitude="-20.10306" longitude="57.68472" country.iso2="MU" feature_code="PPLA" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934092" name="Rivière du Poste" latitude="-20.42417" longitude="57.56694" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934095" name="Rivière des Anguilles" latitude="-20.493" longitude="57.563" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934126" name="Queen Victoria" latitude="-20.22" longitude="57.7075" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934127" name="Quatre Soeurs" latitude="-20.29917" longitude="57.77056" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934131" name="Quatre Bornes" latitude="-20.26381" longitude="57.4791" country.iso2="MU" feature_code="PPL" state.geoname_id="934166" timezone="Indian/Mauritius" />
+  <City geoname_id="934133" name="Quartier Militaire" latitude="-20.2479" longitude="57.59737" country.iso2="MU" feature_code="PPLA" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934138" name="Providence" latitude="-20.24472" longitude="57.61222" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934144" name="Poudre d’Or" latitude="-20.06" longitude="57.67667" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934149" name="Poste de Flacq" latitude="-20.16306" longitude="57.73056" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934154" name="Port Louis" latitude="-20.16194" longitude="57.49889" country.iso2="MU" feature_code="PPLC" state.geoname_id="934153" timezone="Indian/Mauritius" />
+  <City geoname_id="934169" name="Plaine Magnien" latitude="-20.42967" longitude="57.66968" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934170" name="Plaine des Papayes" latitude="-20.065" longitude="57.5725" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934184" name="Petit Raffray" latitude="-20.02022" longitude="57.62296" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934195" name="Petite Rivière" latitude="-20.19551" longitude="57.44592" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934198" name="Petite Case Noyale" latitude="-20.404" longitude="57.371" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934213" name="Pamplemousses" latitude="-20.10389" longitude="57.57028" country.iso2="MU" feature_code="PPLA" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934219" name="Pailles" latitude="-20.19271" longitude="57.48826" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934225" name="Olivia" latitude="-20.28778" longitude="57.73097" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934229" name="Nouvelle France" latitude="-20.37056" longitude="57.56111" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934232" name="Notre Dame" latitude="-20.14298" longitude="57.55969" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934240" name="New Grove" latitude="-20.40861" longitude="57.61361" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934255" name="Piton" latitude="-20.09028" longitude="57.63028" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934262" name="Montagne Blanche" latitude="-20.28538" longitude="57.65865" country.iso2="MU" feature_code="PPL" timezone="Indian/Mauritius" />
+  <City geoname_id="934277" name="Moka" latitude="-20.21904" longitude="57.51083" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934282" name="Midlands" latitude="-20.338" longitude="57.567" country.iso2="MU" feature_code="PPL" state.geoname_id="934166" timezone="Indian/Mauritius" />
+  <City geoname_id="934288" name="Melrose" latitude="-20.26972" longitude="57.63194" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934322" name="Mahébourg" latitude="-20.40806" longitude="57.7" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934333" name="Long Mountain" latitude="-20.151" longitude="57.573" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934343" name="L’Escalier" latitude="-20.47" longitude="57.61222" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934390" name="Lalmatie" latitude="-20.18972" longitude="57.66111" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934400" name="Dagotière" latitude="-20.24476" longitude="57.56188" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934459" name="Grand Sable" latitude="-20.31417" longitude="57.76444" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934475" name="Grande Rivière Sud Est" latitude="-20.289" longitude="57.784" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934479" name="Grand Gaube" latitude="-20.00639" longitude="57.66083" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934482" name="Grand Baie" latitude="-20.01816" longitude="57.58015" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934485" name="Grand Bois" latitude="-20.41889" longitude="57.54417" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934488" name="Goodlands" latitude="-20.03841" longitude="57.65055" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934513" name="Fond du Sac" latitude="-20.04732" longitude="57.584" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934517" name="Flic en Flac" latitude="-20.278" longitude="57.372" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934533" name="Espérance Trébuchet" latitude="-20.06972" longitude="57.64194" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934570" name="Curepipe" latitude="-20.31628" longitude="57.52594" country.iso2="MU" feature_code="PPL" state.geoname_id="934166" timezone="Indian/Mauritius" />
+  <City geoname_id="934573" name="Crève Coeur" latitude="-20.19346" longitude="57.56328" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934599" name="Clémencia" latitude="-20.26389" longitude="57.70611" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934614" name="Chemin Grenier" latitude="-20.493" longitude="57.469" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934624" name="Chamouny" latitude="-20.486" longitude="57.474" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934626" name="Chamarel" latitude="-20.425" longitude="57.391" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934631" name="Centre de Flacq" latitude="-20.18972" longitude="57.71444" country.iso2="MU" feature_code="PPLA" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934644" name="Cascavelle" latitude="-20.28694" longitude="57.40722" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934649" name="Cap Malheureux" latitude="-19.98417" longitude="57.61417" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934656" name="Camp Thorel" latitude="-20.21472" longitude="57.61611" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="934660" name="Camp Diable" latitude="-20.46278" longitude="57.57889" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934661" name="Camp de Masque" latitude="-20.236" longitude="57.676" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934677" name="Brisée Verdière" latitude="-20.16389" longitude="57.64667" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934693" name="Bon Accueil" latitude="-20.175" longitude="57.672" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934705" name="Bois des Amourettes" latitude="-20.36306" longitude="57.73111" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934731" name="Bel Ombre" latitude="-20.50222" longitude="57.40611" country.iso2="MU" feature_code="PPL" state.geoname_id="934017" timezone="Indian/Mauritius" />
+  <City geoname_id="934735" name="Belle Vue Pilot" latitude="-20.05486" longitude="57.58365" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934736" name="Belle Vue Harel" latitude="-20.06583" longitude="57.59417" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="934739" name="Belle Vue Maurel" latitude="-20.12028" longitude="57.66361" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="934750" name="Bel Air Rivière Sèche" latitude="-20.25777" longitude="57.74976" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="934753" name="Beau Vallon" latitude="-20.42325" longitude="57.70351" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="934765" name="Beau Bassin-Rose Hill" latitude="-20.23325" longitude="57.46609" country.iso2="MU" feature_code="PPLA" state.geoname_id="934166" timezone="Indian/Mauritius" />
+  <City geoname_id="934778" name="Bambous" latitude="-20.25667" longitude="57.40611" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="934812" name="Albion" latitude="-20.20814" longitude="57.40766" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="1106584" name="Laventure" latitude="-20.14583" longitude="57.67667" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="1106589" name="Cluny" latitude="-20.36694" longitude="57.60389" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="1106596" name="Cottage" latitude="-20.063" longitude="57.636" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="1106611" name="Péreybère" latitude="-19.99883" longitude="57.5885" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="1106614" name="Pointe aux Piments" latitude="-20.06494" longitude="57.52347" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="1106616" name="Baie du Tombeau" latitude="-20.11944" longitude="57.49139" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="1106621" name="Congomah" latitude="-20.14889" longitude="57.59083" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="1106630" name="Amaury" latitude="-20.134" longitude="57.666" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="1106631" name="Plaines des Roches" latitude="-20.118" longitude="57.696" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="1106638" name="Mare La Chaux" latitude="-20.19806" longitude="57.74944" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="1106643" name="Quatre Cocos" latitude="-20.20151" longitude="57.77448" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="1106645" name="Camp Ithier" latitude="-20.21583" longitude="57.74556" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="1106660" name="Ecroignard" latitude="-20.229" longitude="57.743" country.iso2="MU" feature_code="PPL" state.geoname_id="934522" timezone="Indian/Mauritius" />
+  <City geoname_id="1106677" name="Bambous Virieux" latitude="-20.34278" longitude="57.7575" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="1106683" name="Petit Bel Air" latitude="-20.39986" longitude="57.69513" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="1106723" name="Bananes" latitude="-20.34667" longitude="57.58861" country.iso2="MU" feature_code="PPL" state.geoname_id="934466" timezone="Indian/Mauritius" />
+  <City geoname_id="1106748" name="Ebene" latitude="-20.24494" longitude="57.49163" country.iso2="MU" feature_code="PPL" state.geoname_id="934166" timezone="Indian/Mauritius" />
+  <City geoname_id="1106763" name="Gros Cailloux" latitude="-20.20722" longitude="57.43" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+  <City geoname_id="1106771" name="Mapou" latitude="-20.07583" longitude="57.60139" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="1106788" name="Dubreuil" latitude="-20.30132" longitude="57.59861" country.iso2="MU" feature_code="PPL" state.geoname_id="934275" timezone="Indian/Mauritius" />
+  <City geoname_id="1106809" name="Le Hochet" latitude="-20.13859" longitude="57.53013" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="1106811" name="Calebasses" latitude="-20.11167" longitude="57.55389" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="1106813" name="Arsenal" latitude="-20.10556" longitude="57.53528" country.iso2="MU" feature_code="PPL" state.geoname_id="934212" timezone="Indian/Mauritius" />
+  <City geoname_id="1545752" name="Port Mathurin" latitude="-19.68333" longitude="63.41667" country.iso2="MU" feature_code="PPLA" state.geoname_id="1547449" timezone="Indian/Mauritius" />
+  <City geoname_id="1547471" name="Baie aux Huîtres" latitude="-19.69444" longitude="63.40833" country.iso2="MU" feature_code="PPL" state.geoname_id="1547449" timezone="Indian/Mauritius" />
+  <City geoname_id="8199111" name="Cargados Carajos" latitude="-16.60329" longitude="59.65851" country.iso2="MU" feature_code="PPLA" state.geoname_id="1106583" timezone="Indian/Mauritius" />
+  <City geoname_id="8643380" name="Calodyne" latitude="-20.00215" longitude="57.64249" country.iso2="MU" feature_code="PPL" state.geoname_id="934090" timezone="Indian/Mauritius" />
+  <City geoname_id="10171149" name="Anse La Raye" latitude="-19.99057" longitude="57.63202" country.iso2="MU" feature_code="PPL" timezone="Indian/Mauritius" />
+  <City geoname_id="11205637" name="Lallmatie" latitude="-20.01839" longitude="57.58017" country.iso2="MU" feature_code="PPL" timezone="Indian/Mauritius" />
+  <City geoname_id="12022106" name="Vingt Cinq" latitude="-10.38803" longitude="56.61795" country.iso2="MU" feature_code="PPLA" state.geoname_id="448254" timezone="Indian/Mauritius" />
+  <City geoname_id="12168288" name="Richelieu" latitude="-20.19324" longitude="57.45952" country.iso2="MU" feature_code="PPL" state.geoname_id="934718" timezone="Indian/Mauritius" />
+</SeedData>

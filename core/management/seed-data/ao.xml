@@ -1,0 +1,592 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AOA" name="Kwanza" />
+  <Country geoname_id="3351879" name="Angola" iso2="AO" iso3="AGO" numeric_code="024" currency.code="AOA" capital="Luanda" continent="AF" dialling_code="244" languages="pt-AO" timezones="Africa/Luanda" neighbours.iso2="CD,NA,ZM,CG" latitude="-12.5" longitude="18.5" />
+  <State geoname_id="145701" name="Lunda Sul" country.iso2="AO" code="AO.18" type="ADM1" latitude="-10.25918" longitude="20.62489" />
+  <State geoname_id="145702" name="Luanda Norte" country.iso2="AO" code="AO.17" type="ADM1" latitude="-8.63543" longitude="19.64852" />
+  <State geoname_id="875996" name="Moxico" country.iso2="AO" code="AO.14" type="ADM1" latitude="-13.36667" longitude="20.16667" />
+  <State geoname_id="2236355" name="Zaire" country.iso2="AO" code="AO.16" type="ADM1" latitude="-6.58717" longitude="13.51966" />
+  <State geoname_id="2236566" name="Uíge" country.iso2="AO" code="AO.15" type="ADM1" latitude="-7.10719" longitude="15.44056" />
+  <State geoname_id="2239858" name="Malanje" country.iso2="AO" code="AO.12" type="ADM1" latitude="-9.67548" longitude="16.82553" />
+  <State geoname_id="2240444" name="Luanda" country.iso2="AO" code="AO.20" type="ADM1" latitude="-8.91667" longitude="13.33924" />
+  <State geoname_id="2241660" name="Cuanza Norte" country.iso2="AO" code="AO.05" type="ADM1" latitude="-8.91136" longitude="14.8887" />
+  <State geoname_id="2243266" name="Cabinda" country.iso2="AO" code="AO.03" type="ADM1" latitude="-4.93423" longitude="12.40532" />
+  <State geoname_id="2243598" name="Bengo" country.iso2="AO" code="AO.19" type="ADM1" latitude="-8.97504" longitude="13.82743" />
+  <State geoname_id="3347016" name="Namibe" country.iso2="AO" code="AO.13" type="ADM1" latitude="-15.33207" longitude="12.66002" />
+  <State geoname_id="3348303" name="Huíla" country.iso2="AO" code="AO.09" type="ADM1" latitude="-14.69531" longitude="15.00014" />
+  <State geoname_id="3348310" name="Huambo" country.iso2="AO" code="AO.08" type="ADM1" latitude="-12.5" longitude="15.66667" />
+  <State geoname_id="3349096" name="Cunene" country.iso2="AO" code="AO.07" type="ADM1" latitude="-16.51009" longitude="15.43526" />
+  <State geoname_id="3349234" name="Kwanza Sul" country.iso2="AO" code="AO.06" type="ADM1" latitude="-10.82696" longitude="15.03197" />
+  <State geoname_id="3351640" name="Bíe" country.iso2="AO" code="AO.02" type="ADM1" latitude="-12.34989" longitude="17.3031" />
+  <State geoname_id="3351660" name="Benguela" country.iso2="AO" code="AO.01" type="ADM1" latitude="-12.85399" longitude="13.92825" />
+  <State geoname_id="13645449" name="Cubango" country.iso2="AO" code="AO.CBG" type="ADM1" latitude="-14.70247" longitude="17.69655" />
+  <State geoname_id="13645450" name="Icolo e Bengo Province" country.iso2="AO" code="AO.ICB" type="ADM1" latitude="-9.10799" longitude="13.69522" />
+  <State geoname_id="13645451" name="Moxico Leste Province" country.iso2="AO" code="AO.MLE" type="ADM1" latitude="-11.90559" longitude="22.89121" />
+  <State geoname_id="13645452" name="Cuando Province" country.iso2="AO" code="AO.CUB" type="ADM1" latitude="-15.79664" longitude="20.36642" />
+  <City geoname_id="145525" name="Sombo" latitude="-8.74482" longitude="20.98344" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="145531" name="Saurimo" latitude="-9.66078" longitude="20.39155" country.iso2="AO" feature_code="PPLA" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="145629" name="Muriege" latitude="-9.90719" longitude="21.21463" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="145659" name="Mona Quimbundo" latitude="-9.91642" longitude="20.01095" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="145709" name="Luia" latitude="-8.16981" longitude="21.55164" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145724" name="Lucapa" latitude="-8.41915" longitude="20.74466" country.iso2="AO" feature_code="PPL" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145739" name="Lóvua" latitude="-7.34225" longitude="20.17227" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145757" name="Dundo" latitude="-7.36643" longitude="20.81557" country.iso2="AO" feature_code="PPLA" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145777" name="Chitato" latitude="-7.34469" longitude="20.82008" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145778" name="Chitato" latitude="-7.3" longitude="20.73333" country.iso2="AO" feature_code="PPL" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145799" name="Chiluage" latitude="-9.51944" longitude="21.79553" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="145872" name="Cassanguidi" latitude="-7.48367" longitude="21.30339" country.iso2="AO" feature_code="PPL" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145884" name="Capaia" latitude="-8.33569" longitude="20.21724" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145889" name="Canzar" latitude="-7.62345" longitude="21.56274" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145895" name="Camissombo" latitude="-8.15633" longitude="20.65638" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145918" name="Caita" latitude="-7.80473" longitude="20.70008" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="145932" name="Cachimo" latitude="-8.35464" longitude="21.3304" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="875627" name="Xamavera" latitude="-17.90497" longitude="20.44034" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="875673" name="Sessa" latitude="-13.91287" longitude="20.79593" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="875820" name="Rivungo" latitude="-16.33422" longitude="22.03579" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="875857" name="Ninda" latitude="-14.80669" longitude="21.38364" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="875914" name="Mussuma Mitete" latitude="-14.20106" longitude="21.91051" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="875941" name="Muié" latitude="-14.35605" longitude="20.41184" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="875957" name="Mucusso" latitude="-18.02078" longitude="21.42566" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="875971" name="Muconda" latitude="-10.59236" longitude="21.31805" country.iso2="AO" feature_code="PPL" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="876019" name="Mavinga" latitude="-15.79347" longitude="20.36374" country.iso2="AO" feature_code="PPLA" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876064" name="Macondo" latitude="-12.58302" longitude="23.75759" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876085" name="Luvuei" latitude="-13.07299" longitude="21.16568" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876093" name="Lutuai" latitude="-12.65836" longitude="20.12994" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876097" name="Lutembo" latitude="-13.48665" longitude="21.37474" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876123" name="Cameia" latitude="-11.55768" longitude="20.78096" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876130" name="Lumbala" latitude="-14.10165" longitude="21.43531" country.iso2="AO" feature_code="PPLQ" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876131" name="Lumbala Caquengue" latitude="-12.64108" longitude="22.58716" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876147" name="Luiana" latitude="-17.50846" longitude="22.72938" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876156" name="Luengue" latitude="-16.70193" longitude="20.25794" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876165" name="Lucusse" latitude="-12.52457" longitude="20.81903" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876177" name="Luau" latitude="-10.70727" longitude="22.22466" country.iso2="AO" feature_code="PPL" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876182" name="Cassongo" latitude="-12.11029" longitude="20.29323" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876200" name="Luacano" latitude="-11.21762" longitude="21.64531" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876205" name="Lóvua do Zambeze" latitude="-11.55572" longitude="23.54642" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876233" name="Léua" latitude="-11.65753" longitude="20.44772" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876235" name="Lago Dilolo" latitude="-11.50438" longitude="22.01459" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876236" name="Nana Candundo" latitude="-11.5158" longitude="23.01579" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876246" name="Jamba" latitude="-17.5" longitude="22.66667" country.iso2="AO" feature_code="PPLL" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876282" name="Cameia" latitude="-11.69055" longitude="20.83922" country.iso2="AO" feature_code="PPL" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876292" name="Dirico" latitude="-17.98378" longitude="20.77762" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876310" name="Dala" latitude="-11.03333" longitude="20.2" country.iso2="AO" feature_code="PPL" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="876312" name="Cutuile" latitude="-15.11873" longitude="20.99865" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876318" name="Cunjamba" latitude="-15.37155" longitude="20.13923" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="876364" name="Chiúme" latitude="-15.13562" longitude="21.17598" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876482" name="Cazombo" latitude="-11.89914" longitude="22.90216" country.iso2="AO" feature_code="PPL" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876485" name="Cazage" latitude="-11.06715" longitude="20.70148" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="876541" name="Cassamba" latitude="-13.13401" longitude="20.29864" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876544" name="Cassai-Sul" latitude="-10.58891" longitude="21.96974" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="876590" name="Cangombe" latitude="-14.43524" longitude="20.03532" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876632" name="Camanongue" latitude="-11.4361" longitude="20.16459" country.iso2="AO" feature_code="PPL" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876640" name="Calunda" latitude="-12.12213" longitude="23.47877" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="876668" name="Caianda" latitude="-11.00625" longitude="23.53118" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="2236274" name="Zenza do Itombe" latitude="-9.28726" longitude="14.21138" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2236354" name="Zala" latitude="-7.83837" longitude="14.06028" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2236360" name="Nzagi" latitude="-8.38549" longitude="15.30126" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2236380" name="Xinge" latitude="-9.77609" longitude="19.13644" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2236395" name="Xandel" latitude="-9.3864" longitude="17.19425" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2236397" name="Xá Muteba" latitude="-9.52337" longitude="17.80839" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2236500" name="Viana" latitude="-8.90553" longitude="13.37499" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2236568" name="Uíge" latitude="-7.60874" longitude="15.06131" country.iso2="AO" feature_code="PPLA" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2236587" name="Úcua" latitude="-8.65157" longitude="14.15653" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2236601" name="Uamba" latitude="-7.31992" longitude="16.1671" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2236677" name="Nsosso" latitude="-6.89832" longitude="15.31704" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2236716" name="Tombôco" latitude="-6.80517" longitude="13.33017" country.iso2="AO" feature_code="PPL" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2236772" name="Terreiro" latitude="-8.43239" longitude="15.10648" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2236850" name="Tango" latitude="-8.09419" longitude="15.6349" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2236852" name="Tando Zinze" latitude="-5.36667" longitude="12.5" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2236913" name="Tabi" latitude="-8.17968" longitude="13.35709" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2236967" name="Soyo" latitude="-6.1349" longitude="12.36894" country.iso2="AO" feature_code="PPL" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2236971" name="Soqueco" latitude="-9.26243" longitude="15.80962" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2236991" name="Songo" latitude="-7.35207" longitude="14.84629" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2237128" name="Sanza Pombo" latitude="-7.31473" longitude="16.0024" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2237145" name="Milunga" latitude="-6.92489" longitude="16.34934" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2237224" name="Samba Lucala" latitude="-8.98994" longitude="15.58408" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2237226" name="Samba Cajú" latitude="-8.76217" longitude="15.4078" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2237288" name="Sacandica" latitude="-5.97785" longitude="15.9571" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2237422" name="Quixico" latitude="-7.98559" longitude="14.4198" country.iso2="AO" feature_code="PPL" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2237601" name="Quisseque" latitude="-7.87903" longitude="15.21566" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2237719" name="Quiquiemba" latitude="-8.3377" longitude="14.9071" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2237764" name="Quipedro" latitude="-6.89604" longitude="15.87943" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2237839" name="Quinzau" latitude="-6.86869" longitude="12.7572" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2237918" name="Quinguengue" latitude="-7.63968" longitude="16.95752" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2238175" name="Quimbele" latitude="-6.52334" longitude="16.21625" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2238331" name="Quilombo quía Puto" latitude="-9.08299" longitude="14.71292" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2238332" name="Quilombo dos Dembos" latitude="-8.91023" longitude="14.7248" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2238361" name="São Pedro da Quilemba" latitude="-9.68346" longitude="14.79116" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2238391" name="Quihuhu" latitude="-7.75371" longitude="16.59221" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2238439" name="Quifangondo" latitude="-8.76514" longitude="13.4331" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2238468" name="Quicunzo" latitude="-8.18193" longitude="14.45127" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2238486" name="Quiculungo" latitude="-8.51929" longitude="15.31155" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2238574" name="Quicabo" latitude="-8.30899" longitude="13.83204" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2238620" name="Quibocolo" latitude="-6.27441" longitude="15.06746" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2238655" name="Quibaxe" latitude="-8.50055" longitude="14.58589" country.iso2="AO" feature_code="PPL" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2238712" name="Quiangombe" latitude="-9.07712" longitude="15.25318" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2238759" name="Quiage" latitude="-8.50671" longitude="14.94982" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2238778" name="Quêssua" latitude="-9.47115" longitude="16.29262" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2238810" name="Quêlo" latitude="-6.44463" longitude="12.7411" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2238815" name="Quela" latitude="-9.2625" longitude="17.07148" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2238828" name="Puri" latitude="-7.69468" longitude="15.65416" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2238832" name="Pungo a Ndongo" latitude="-9.66952" longitude="15.58926" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2238876" name="Piri" latitude="-8.53412" longitude="14.43555" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2238927" name="Pedra do Feitiço" latitude="-5.91869" longitude="12.96274" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2238951" name="Pango Aluquém" latitude="-8.71311" longitude="14.46292" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2239001" name="N'zeto" latitude="-7.228" longitude="12.86956" country.iso2="AO" feature_code="PPL" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2239018" name="Ambiula" latitude="-7.44488" longitude="14.64858" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239020" name="Nóqui" latitude="-5.87503" longitude="13.4322" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2239069" name="Negage" latitude="-7.75938" longitude="15.2722" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239070" name="Necuto" latitude="-4.95" longitude="12.61667" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2239076" name="N'dalatando" latitude="-9.29782" longitude="14.91162" country.iso2="AO" feature_code="PPLA" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2239103" name="Muxima" latitude="-9.51994" longitude="13.95805" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2239106" name="Muxaluando" latitude="-8.12307" longitude="14.28838" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2239108" name="Muvulege" latitude="-8.98335" longitude="18.76788" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2239145" name="Musserra" latitude="-7.61513" longitude="13.03506" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2239149" name="Mussende" latitude="-10.5143" longitude="16.0199" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="2239170" name="Muquixe" latitude="-9.5" longitude="16.65" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239272" name="Mufuma" latitude="-9.10708" longitude="17.04883" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239353" name="Mucaba" latitude="-7.26171" longitude="15.07825" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239456" name="Milando" latitude="-8.81503" longitude="17.55458" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239467" name="Miconje" latitude="-4.45" longitude="12.88333" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2239468" name="Micanda" latitude="-8.51445" longitude="16.36386" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239488" name="Mpala" latitude="-6.13972" longitude="13.74172" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2239520" name="Mbanza Kongo" latitude="-6.26667" longitude="14.23833" country.iso2="AO" feature_code="PPLA" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2239618" name="Mateus" latitude="-7.57289" longitude="15.12065" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239687" name="Massau" latitude="-7.23056" longitude="16.92077" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239700" name="Massango" latitude="-8.0338" longitude="16.3429" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239702" name="Massangano" latitude="-9.6284" longitude="14.2575" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2239707" name="Massabi" latitude="-4.96667" longitude="12.08333" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2239714" name="Marimba" latitude="-8.35998" longitude="17.02277" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239732" name="Maquela do Zombo" latitude="-6.05716" longitude="15.10971" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239788" name="Mangando" latitude="-8.04728" longitude="17.12713" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239852" name="Malembo" latitude="-5.33732" longitude="12.18759" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2239862" name="Malanje" latitude="-9.54015" longitude="16.34096" country.iso2="AO" feature_code="PPLA" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2239888" name="Maianga" latitude="-8.84693" longitude="13.23698" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2239929" name="Madimba" latitude="-6.56728" longitude="14.36847" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2239953" name="Macolo" latitude="-7.08487" longitude="16.72908" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2239957" name="Macocola" latitude="-6.98306" longitude="16.13525" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2240004" name="Mabubas" latitude="-8.52432" longitude="13.68622" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2240007" name="Mabaia" latitude="-6.95808" longitude="14.79173" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2240048" name="Luvo" latitude="-5.84925" longitude="14.08419" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2240061" name="Luvaca" latitude="-5.98333" longitude="14.76667" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2240117" name="Luremo" latitude="-8.51504" longitude="17.82743" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2240232" name="Luinga" latitude="-8.46753" longitude="15.60871" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2240268" name="Lufico" latitude="-6.37092" longitude="13.50602" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2240393" name="Lucala" latitude="-9.27268" longitude="15.25206" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2240416" name="Lubalo" latitude="-9.15445" longitude="19.28136" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2240434" name="Luangue" latitude="-9.53973" longitude="19.61014" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2240449" name="Luanda" latitude="-8.83682" longitude="13.23432" country.iso2="AO" feature_code="PPLC" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2240471" name="Luali" latitude="-5.09142" longitude="12.47432" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2240548" name="Lombe" latitude="-9.48718" longitude="16.15256" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2240608" name="Lêmboa" latitude="-6.84977" longitude="14.91941" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2240624" name="Lemba" latitude="-8.77452" longitude="17.2435" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2240686" name="Kunda dya Baze" latitude="-8.90769" longitude="17.05339" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2240691" name="Quindeje" latitude="-7.15648" longitude="13.63689" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2240721" name="Iongo" latitude="-9.20551" longitude="17.74898" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2240730" name="Inhuca" latitude="-4.85" longitude="12.4" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2240757" name="Icoca" latitude="-6.19901" longitude="16.1959" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2240937" name="Benfica" latitude="-8.94432" longitude="13.16431" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2240958" name="Gombe" latitude="-8.12439" longitude="14.29081" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2240975" name="Golungo Alto" latitude="-9.13333" longitude="14.76667" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2241095" name="Funda" latitude="-8.84379" longitude="13.54805" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2241371" name="Dondo" latitude="-9.68456" longitude="14.42788" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2241372" name="Dondo" latitude="-9.05" longitude="15.31667" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2241384" name="Dombo wa Zanga" latitude="-8.55624" longitude="15.88568" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2241416" name="Dinge" latitude="-5" longitude="12.33333" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2241420" name="Dimuca" latitude="-7.88705" longitude="15.5065" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241463" name="Demba Chio" latitude="-9.85234" longitude="14.03739" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2241474" name="Dange ya Menha" latitude="-9.53172" longitude="14.65325" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2241480" name="Quitexe" latitude="-7.94014" longitude="15.04061" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241496" name="Dambi" latitude="-7.76784" longitude="15.17279" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241502" name="Damba" latitude="-6.67868" longitude="15.13128" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241558" name="Cünga diá Samba" latitude="-8.09635" longitude="14.95233" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241609" name="Culamagia" latitude="-9.8038" longitude="16.8967" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2241623" name="Cuímba" latitude="-6.12085" longitude="14.62086" country.iso2="AO" feature_code="PPL" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2241626" name="Cuilo Pombo" latitude="-7.20344" longitude="15.72256" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241627" name="Cuilo Futa" latitude="-6.42505" longitude="15.72873" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2241635" name="Cuilo" latitude="-8.23619" longitude="19.52566" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2241668" name="Cuango-Luzamba" latitude="-9.14583" longitude="18.04453" country.iso2="AO" feature_code="PPL" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2241680" name="Cuale" latitude="-8.3542" longitude="16.15998" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2241689" name="Coxe" latitude="-8.47825" longitude="14.7902" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2241937" name="Cêrca" latitude="-9.05886" longitude="14.5688" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2241954" name="Cazombo" latitude="-8.73204" longitude="15.37124" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242001" name="Caxito" latitude="-8.57848" longitude="13.66425" country.iso2="AO" feature_code="PPLA" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2242015" name="Caxinga" latitude="-9.5437" longitude="17.02021" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2242031" name="Cavunga" latitude="-8.9233" longitude="14.65251" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242052" name="Caungula" latitude="-8.4223" longitude="18.63557" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2242142" name="Catete" latitude="-9.10567" longitude="13.68816" country.iso2="AO" feature_code="PPLA" state.geoname_id="13645450" timezone="Africa/Luanda" />
+  <City geoname_id="2242166" name="Cateco Cangola" latitude="-8.45986" longitude="15.82614" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2242244" name="Cassoneca" latitude="-9.24347" longitude="13.85292" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2242370" name="Caribo" latitude="-9.65475" longitude="16.6681" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2242385" name="Cariamba" latitude="-8.59871" longitude="15.19786" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242428" name="Capenda Camulemba" latitude="-9.41818" longitude="18.43533" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2242522" name="Canhoca" latitude="-9.25" longitude="14.68333" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242570" name="Cangola" latitude="-7.95934" longitude="15.86431" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2242584" name="Cangandala" latitude="-9.78333" longitude="16.43333" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2242647" name="Canacassala" latitude="-8.16263" longitude="14.11663" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2242772" name="Cambondo" latitude="-9.16273" longitude="14.66393" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242814" name="Cambamba" latitude="-8.16579" longitude="14.76537" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2242839" name="Camaxilo" latitude="-8.3383" longitude="18.91055" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2242847" name="Camatambo" latitude="-6.5054" longitude="15.31514" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2242864" name="Camame" latitude="-8.98772" longitude="14.99133" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242885" name="Camabatela" latitude="-8.18812" longitude="15.37495" country.iso2="AO" feature_code="PPL" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2242906" name="Calumbo" latitude="-9.14692" longitude="13.41936" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2242908" name="Cuango Calumbo" latitude="-7.67712" longitude="15.10682" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2242938" name="Caluca" latitude="-6.78315" longitude="14.1123" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2242942" name="Caluango" latitude="-8.26831" longitude="19.69938" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="2242999" name="Calandula" latitude="-9.08981" longitude="15.95382" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243039" name="Caiongo" latitude="-7.73927" longitude="15.91288" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243092" name="Cage Mazumbo" latitude="-8.29968" longitude="14.34494" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243127" name="Cacuso" latitude="-9.42102" longitude="15.74668" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243151" name="Caculo Cabaça" latitude="-8.7547" longitude="15.27112" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2243153" name="Caculo Cahango" latitude="-9.30063" longitude="14.06824" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243159" name="Caculama" latitude="-9.48333" longitude="16.85" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243173" name="Cacuaco" latitude="-8.7798" longitude="13.37478" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2243181" name="Cacongo" latitude="-5.23864" longitude="12.14428" country.iso2="AO" feature_code="PPL" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2243234" name="Cabuta" latitude="-9.83633" longitude="14.86325" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="2243254" name="Cabombo" latitude="-8.21012" longitude="16.63593" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243257" name="Cabo Ledo" latitude="-9.65556" longitude="13.23917" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243265" name="Cabiri" latitude="-8.92211" longitude="13.65878" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243271" name="Cabinda" latitude="-5.56198" longitude="12.19476" country.iso2="AO" feature_code="PPLA" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2243366" name="Bungo" latitude="-7.43956" longitude="15.38524" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243421" name="Bula Atumba" latitude="-8.67417" longitude="14.797" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243440" name="Buenga-Sul" latitude="-6.94804" longitude="15.86225" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243442" name="Nova Esperança" latitude="-6.73303" longitude="15.88822" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243450" name="Buela" latitude="-5.91667" longitude="14.55" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="2243458" name="Buco Zau" latitude="-4.76667" longitude="12.55" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2243525" name="Bom Jesus" latitude="-9.16667" longitude="13.56667" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243536" name="Bolongongo" latitude="-8.46448" longitude="15.2482" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2243571" name="Bindo" latitude="-8.15334" longitude="15.2099" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2243586" name="Béu" latitude="-6.23047" longitude="15.46687" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243617" name="Bengo" latitude="-8.23577" longitude="15.88785" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243633" name="Bembe" latitude="-7.02893" longitude="14.30681" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243643" name="Cambo Suinginge" latitude="-8.81189" longitude="16.78557" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243646" name="Belize" latitude="-4.65" longitude="12.76667" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="2243654" name="Bela Vista" latitude="-7.81165" longitude="13.79888" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243677" name="Barra do Dande" latitude="-8.47175" longitude="13.37011" country.iso2="AO" feature_code="PPL" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243679" name="Barra do Cuanza" latitude="-9.30864" longitude="13.13714" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2243741" name="Lucunga" latitude="-7.56844" longitude="15.27539" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243753" name="Banza Damba" latitude="-6.88831" longitude="15.01522" country.iso2="AO" feature_code="PPL" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243807" name="Mbanji ya Ngola" latitude="-8.4381" longitude="16.66977" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243813" name="Banga" latitude="-8.73013" longitude="15.1669" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2243866" name="Bailundo" latitude="-9.57499" longitude="15.99442" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2243914" name="Ambriz" latitude="-7.84632" longitude="13.10784" country.iso2="AO" feature_code="PPL" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2243924" name="Alfândega" latitude="-7.53706" longitude="15.83843" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="2243927" name="Aldeía Nova" latitude="-8.61481" longitude="15.10991" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="2591933" name="Gama" latitude="-8.5675" longitude="13.47639" country.iso2="AO" feature_code="PPL" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="2591949" name="Cazenga" latitude="-8.83796" longitude="13.28399" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2591953" name="Golfe" latitude="-8.86639" longitude="13.26173" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2591957" name="Camama" latitude="-8.93611" longitude="13.26518" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2591968" name="Mussulo" latitude="-8.94474" longitude="13.07529" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2591976" name="Talatona" latitude="-8.91783" longitude="13.18562" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="2592073" name="Cambaxe" latitude="-9.40488" longitude="16.48516" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="2592145" name="Buco" latitude="-9.55833" longitude="16.14639" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3345488" name="Xassengue" latitude="-10.45923" longitude="18.53331" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="3345492" name="Xangongo" latitude="-16.7444" longitude="14.97494" country.iso2="AO" feature_code="PPL" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3345495" name="Alto Hama" latitude="-12.23333" longitude="15.55" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3345497" name="Waku Kungo" latitude="-11.35669" longitude="15.11719" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3345517" name="Virei" latitude="-15.727" longitude="12.94961" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3345589" name="Ussoque" latitude="-12.35362" longitude="15.10222" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3345635" name="Umpulo" latitude="-12.70392" longitude="17.6912" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3345668" name="Ucuma" latitude="-12.96121" longitude="15.05958" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3345669" name="Ucu Seles" latitude="-11.41237" longitude="14.30663" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3345790" name="Tômbua" latitude="-15.80394" longitude="11.84485" country.iso2="AO" feature_code="PPL" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3345831" name="Alto Cuito" latitude="-13.43333" longitude="18.86667" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="3345910" name="Chinjenje" latitude="-12.82494" longitude="14.92823" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3346015" name="Sumbe" latitude="-11.20605" longitude="13.84371" country.iso2="AO" feature_code="PPLA" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346051" name="Soma Cuanza" latitude="-13.5055" longitude="17.36439" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3346130" name="Savate" latitude="-16.83338" longitude="17.96231" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3346133" name="Sautar" latitude="-11.18552" longitude="18.44084" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3346236" name="Sanga" latitude="-11.12869" longitude="15.42638" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346247" name="Sande" latitude="-12.30569" longitude="17.35035" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3346278" name="Sambo" latitude="-13.05934" longitude="16.11992" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3346421" name="Rito" latitude="-16.69198" longitude="19.08834" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3346429" name="Ringoma" latitude="-12.39902" longitude="17.54367" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3346468" name="Quitapa" latitude="-10.30066" longitude="18.19894" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="3346475" name="Quissongo" latitude="-10.0425" longitude="15.07956" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346480" name="Cassanje" latitude="-11.05782" longitude="14.95392" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346487" name="Quirimbo" latitude="-10.67373" longitude="14.25832" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346490" name="Quirima" latitude="-10.89535" longitude="18.08381" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3346497" name="Quipungo" latitude="-14.81909" longitude="14.53504" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3346508" name="Quipeio" latitude="-12.43333" longitude="15.5" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3346540" name="Quimbango" latitude="-10.96384" longitude="17.57469" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3346557" name="Quilengues" latitude="-14.07526" longitude="14.07642" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3346559" name="Quilenda" latitude="-11.46667" longitude="14.13333" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346564" name="Quihita" latitude="-15.38022" longitude="13.96436" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3346569" name="Quenha" latitude="-10.14586" longitude="15.45353" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346579" name="Quicombo" latitude="-11.31944" longitude="13.81671" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346598" name="Quibala" latitude="-10.73366" longitude="14.97995" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346661" name="Porto Amboim" latitude="-10.73251" longitude="13.76844" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346761" name="Pambangala" latitude="-11.707" longitude="15.2486" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346803" name="Otchindjau" latitude="-16.50253" longitude="13.92376" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3346821" name="Ondjiva" latitude="-17.06667" longitude="15.73333" country.iso2="AO" feature_code="PPLA" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3346942" name="Nharêa" latitude="-11.47512" longitude="16.96496" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3346962" name="Gangula" latitude="-11.00531" longitude="13.91254" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3346978" name="Nehone" latitude="-16.63681" longitude="16.03045" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3346983" name="Negola" latitude="-14.14025" longitude="14.49384" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3346998" name="Naulila" latitude="-17.20189" longitude="14.68076" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3347006" name="Nancova" latitude="-16.38995" longitude="18.98676" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3347019" name="Mossamedes" latitude="-15.19611" longitude="12.15222" country.iso2="AO" feature_code="PPLA" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3347029" name="Namacunde" latitude="-17.30632" longitude="15.84505" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3347046" name="Mutumbo" latitude="-13.18144" longitude="17.39704" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3347092" name="Mupa" latitude="-16.17679" longitude="15.74622" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3347103" name="Munhango" latitude="-12.15846" longitude="18.5555" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3347111" name="Mungo" latitude="-11.83268" longitude="16.23613" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3347115" name="Munenga" latitude="-10.02337" longitude="14.63706" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3347127" name="Mumbué" latitude="-13.89541" longitude="17.2974" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3347128" name="Mumbondo" latitude="-10.19916" longitude="14.12037" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="3347134" name="Mulondo" latitude="-15.64289" longitude="15.19739" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3347193" name="Mucope" latitude="-16.38632" longitude="14.88779" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3347255" name="Monte Belo" latitude="-12.41869" longitude="14.39219" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3347260" name="Môngua" latitude="-16.72627" longitude="15.35487" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3347353" name="Menongue" latitude="-14.6585" longitude="17.69099" country.iso2="AO" feature_code="PPLA" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3347395" name="Maué" latitude="-16.91506" longitude="19.31266" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3347424" name="Matala" latitude="-14.73272" longitude="15.03479" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3347496" name="Mamué" latitude="-13.79962" longitude="13.11829" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3347507" name="Malengue" latitude="-13.91978" longitude="16.81816" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3347585" name="Luvemba" latitude="-11.9557" longitude="15.44431" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3347615" name="Luquembo" latitude="-10.73912" longitude="17.71766" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3347625" name="Lupire" latitude="-14.64048" longitude="19.60348" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="3347650" name="Lunge" latitude="-12.21462" longitude="16.10762" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3347685" name="Luma Cassai" latitude="-11.23196" longitude="19.78053" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="3347719" name="Luena" latitude="-11.78333" longitude="19.91667" country.iso2="AO" feature_code="PPLA" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="3347739" name="Lucira" latitude="-13.8655" longitude="12.52481" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3347759" name="Lúbia" latitude="-11.02072" longitude="17.09554" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3347762" name="Lubango" latitude="-14.91717" longitude="13.4925" country.iso2="AO" feature_code="PPLA" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3347792" name="Luando" latitude="-11.61512" longitude="18.46716" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3347853" name="Longonjo" latitude="-12.90795" longitude="15.24845" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3347874" name="Longa" latitude="-14.60564" longitude="18.47849" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3347880" name="Londuimbali" latitude="-12.23712" longitude="15.31697" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3347928" name="Lola" latitude="-14.30496" longitude="13.60725" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3347939" name="Lobito" latitude="-12.3644" longitude="13.53601" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3348011" name="Lépi" latitude="-12.87461" longitude="15.39322" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3348076" name="Cuvango" latitude="-14.46571" longitude="16.29246" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348078" name="Cuíto" latitude="-12.38333" longitude="16.93333" country.iso2="AO" feature_code="PPLA" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3348094" name="Catchiungo" latitude="-12.56598" longitude="16.22589" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3348147" name="Jau" latitude="-15.22321" longitude="13.51471" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348174" name="Jamba Mineira" latitude="-14.68733" longitude="16.03419" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348213" name="Iona" latitude="-16.88318" longitude="12.57034" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3348243" name="Impulo" latitude="-13.90155" longitude="13.67659" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348287" name="Humpata" latitude="-15.01036" longitude="13.37661" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348297" name="Humbe" latitude="-16.6864" longitude="14.90317" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3348305" name="Huila" latitude="-15.05041" longitude="13.54438" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348313" name="Huambo" latitude="-12.77611" longitude="15.73917" country.iso2="AO" feature_code="PPLA" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3348320" name="Hoque" latitude="-14.66332" longitude="13.8978" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348355" name="Hengue" latitude="-11.65" longitude="15.65" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3348400" name="Gungue" latitude="-13.73366" longitude="15.40872" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348408" name="Gungo" latitude="-11.81338" longitude="14.14867" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348409" name="Lonhe" latitude="-10.82562" longitude="15.55151" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348581" name="Ganda" latitude="-13.01592" longitude="14.63502" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3348597" name="Gamba" latitude="-11.75109" longitude="17.11153" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3348605" name="Galangue" latitude="-13.79443" longitude="16.10631" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348607" name="Galanga" latitude="-12.06254" longitude="15.13819" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3348613" name="Gabela" latitude="-10.85147" longitude="14.37993" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348707" name="Evale" latitude="-16.55266" longitude="15.74021" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3348774" name="Ecunna" latitude="-12.67889" longitude="15.50556" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3348777" name="Egito Praia" latitude="-11.9623" longitude="13.76438" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3348794" name="Ebo" latitude="-11.05" longitude="14.71667" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348795" name="Ebo" latitude="-11.04501" longitude="14.69501" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348842" name="Dumbi" latitude="-11.6883" longitude="14.85274" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348847" name="Dumba Cambango" latitude="-10.34823" longitude="17.42602" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3348875" name="Dongo" latitude="-14.59525" longitude="15.71868" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348896" name="Dombe Grande" latitude="-12.95167" longitude="13.1025" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3348916" name="Dinde" latitude="-14.2702" longitude="13.69289" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3348949" name="Dando" latitude="-11.24286" longitude="17.41514" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3348963" name="Dala Cachibo" latitude="-10.4652" longitude="14.64595" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3348966" name="Dala" latitude="-13.78333" longitude="16.71667" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3348990" name="Cuvelai" latitude="-15.66359" longitude="15.80314" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3349009" name="Cutenda" latitude="-14.3709" longitude="15.07324" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349017" name="Cutato" latitude="-14.37334" longitude="16.49315" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3349018" name="Cutato" latitude="-12.38463" longitude="16.43717" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349037" name="Cusse" latitude="-13.51029" longitude="15.18492" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349074" name="Cunjo" latitude="-11.15782" longitude="14.56367" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3349080" name="Cunhinga" latitude="-12.23333" longitude="16.78333" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349119" name="Cumbira" latitude="-12.17928" longitude="15.14446" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3349149" name="Cuíto Cuanavale" latitude="-15.16549" longitude="19.17405" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="3349164" name="Cuima" latitude="-13.24588" longitude="15.63664" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3349181" name="Cuemba" latitude="-12.15" longitude="18.08333" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349190" name="Cucumbi" latitude="-10.27971" longitude="19.05018" country.iso2="AO" feature_code="PPLA3" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="3349201" name="Cuchi" latitude="-14.64978" longitude="16.89929" country.iso2="AO" feature_code="PPL" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3349222" name="Cubal do Lumbo" latitude="-12.31261" longitude="14.1265" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3349229" name="Cubal" latitude="-13.03865" longitude="14.2455" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3349236" name="Cuanza" latitude="-11.99387" longitude="17.65971" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349245" name="Cuangar" latitude="-17.61055" longitude="18.62157" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3349253" name="Ombala yo Mungu" latitude="-17.08305" longitude="15.12694" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3349319" name="Condé" latitude="-10.84542" longitude="14.67635" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3349324" name="Conda" latitude="-11.10862" longitude="14.33621" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3349406" name="Chongoroi" latitude="-13.57418" longitude="13.94062" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3349435" name="Chivaúlo" latitude="-11.64008" longitude="16.46057" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349466" name="Chiuca" latitude="-11.49715" longitude="18.55" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349515" name="Chitembo" latitude="-13.55" longitude="16.63333" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349531" name="Chitado" latitude="-17.31325" longitude="13.90509" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3349580" name="Chissamba" latitude="-12.16667" longitude="17.33333" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349649" name="Chipindo" latitude="-13.81419" longitude="15.79041" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349651" name="Chipeta" latitude="-12.26439" longitude="17.12919" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349711" name="Chinhama" latitude="-13.10471" longitude="16.43079" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3349723" name="Chinguar" latitude="-12.55708" longitude="16.33805" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349724" name="Chinguanja" latitude="-15.03013" longitude="16.93568" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3349730" name="Chingo" latitude="-14.22046" longitude="12.89616" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3349746" name="Chindumbo" latitude="-11.95" longitude="14.46667" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3349870" name="Chila" latitude="-12.06937" longitude="14.48665" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3349889" name="Chiéde" latitude="-17.17262" longitude="15.9938" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3349901" name="Chicungo" latitude="-14.87709" longitude="14.19093" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349914" name="Chicuma" latitude="-12.19136" longitude="14.12648" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3349930" name="Tchicuaqueia" latitude="-14.61603" longitude="14.30164" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349950" name="Chicomba" latitude="-14.13333" longitude="14.91667" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349987" name="Chicala" latitude="-12.80289" longitude="17.059" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3349997" name="Chibia" latitude="-15.18315" longitude="13.69909" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3349999" name="Chibemba" latitude="-15.75313" longitude="14.07631" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3350010" name="Chiange" latitude="-15.73677" longitude="13.89179" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3350123" name="Cela" latitude="-11.42173" longitude="15.12345" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3350246" name="Catumbela" latitude="-12.43002" longitude="13.54677" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3350311" name="Catengue" latitude="-13.02973" longitude="13.73774" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3350330" name="Catata" latitude="-13.39692" longitude="15.41585" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3350372" name="Catabola" latitude="-12.15" longitude="17.28333" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3350378" name="Cassumbe" latitude="-11.14231" longitude="16.59963" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3350389" name="Cassongue" latitude="-11.85" longitude="15.05" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3350424" name="Cassinga" latitude="-15.11761" longitude="16.08639" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3350430" name="Cacimbas" latitude="-14.06983" longitude="13.59039" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3350515" name="Cariango" latitude="-10.58061" longitude="15.32969" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3350541" name="Capupa" latitude="-13.44249" longitude="14.27974" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3350544" name="Capunda Cavilongo" latitude="-14.96667" longitude="13.98333" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3350550" name="Capunda" latitude="-11.13333" longitude="14.46667" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3350551" name="Capunda" latitude="-10.67751" longitude="17.36834" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3350571" name="Capolo" latitude="-10.39093" longitude="13.98592" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3350602" name="Capelongo" latitude="-14.88495" longitude="15.08229" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3350625" name="Capangombe" latitude="-15.09703" longitude="13.13645" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3350725" name="Cangumbe" latitude="-11.95662" longitude="19.20339" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="3350737" name="Cangote" latitude="-12.7313" longitude="16.63138" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3350775" name="Cangamba" latitude="-13.69775" longitude="19.85962" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="3350867" name="Camucuio" latitude="-14.11382" longitude="13.24061" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3350917" name="Cambundi Catembo" latitude="-10.07531" longitude="17.55058" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="3350976" name="Cambândua" latitude="-12.50999" longitude="17.3238" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3351014" name="Camacupa" latitude="-12.01667" longitude="17.48333" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3351023" name="Caluquembe" latitude="-13.86667" longitude="14.43333" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3351064" name="Calulo" latitude="-10.00055" longitude="14.89519" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3351089" name="Calucinga" latitude="-11.32281" longitude="16.19588" country.iso2="AO" feature_code="PPLQ" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3351198" name="Calandula" latitude="-13.46667" longitude="19.61667" country.iso2="AO" feature_code="PPL" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="3351215" name="Calai" latitude="-17.88896" longitude="19.7706" country.iso2="AO" feature_code="PPL" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3351225" name="Caiundo" latitude="-15.70008" longitude="17.45781" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3351229" name="Caitou" latitude="-14.48333" longitude="13.08333" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3351257" name="Cainde" latitude="-15.49764" longitude="13.36999" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3351268" name="Caimbambo" latitude="-13.02172" longitude="14.00283" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351284" name="Caiave" latitude="-12.83631" longitude="13.99039" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351307" name="Cahama" latitude="-16.28556" longitude="14.30962" country.iso2="AO" feature_code="PPL" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="3351362" name="Cacula" latitude="-14.49556" longitude="14.11626" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3351380" name="Caconda" latitude="-13.73564" longitude="15.0618" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3351390" name="Cacolo" latitude="-10.14503" longitude="19.26598" country.iso2="AO" feature_code="PPL" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="3351418" name="Cachingues" latitude="-13.07281" longitude="16.75062" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3351474" name="Bondo Caíla" latitude="-17.31667" longitude="18.35" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3351500" name="Caála" latitude="-12.8525" longitude="15.56056" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3351564" name="Botera" latitude="-11.61623" longitude="14.26277" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3351593" name="Bolonguera" latitude="-13.54492" longitude="13.57744" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351599" name="Bocoio" latitude="-12.47017" longitude="14.13688" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351604" name="Boa Entrada" latitude="-10.86541" longitude="14.32964" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3351615" name="Biópio" latitude="-12.46672" longitude="13.73695" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351632" name="Bimbe" latitude="-11.81667" longitude="15.83333" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3351647" name="Bibala" latitude="-14.7665" longitude="13.34912" country.iso2="AO" feature_code="PPL" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3351657" name="Bentiaba" latitude="-14.25812" longitude="12.39075" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="3351663" name="Benguela" latitude="-12.57674" longitude="13.40268" country.iso2="AO" feature_code="PPLA" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351675" name="Belo Horizonte" latitude="-11.91357" longitude="16.89973" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3351739" name="Bambi" latitude="-14.0511" longitude="15.57183" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="3351764" name="Balombo" latitude="-12.35426" longitude="14.77232" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351780" name="Baixo Longa" latitude="-15.71349" longitude="18.63997" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="3351784" name="Bailundo" latitude="-12.2" longitude="15.86667" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="3351786" name="Baía Farta" latitude="-12.60417" longitude="13.19667" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351801" name="Babaera" latitude="-12.89916" longitude="14.80476" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3351829" name="Assango" latitude="-10.98158" longitude="14.41069" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3351884" name="Andulo" latitude="-11.48676" longitude="16.69663" country.iso2="AO" feature_code="PPL" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="3351903" name="Amboíva" latitude="-11.52653" longitude="14.7374" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3351920" name="Alto Chicapa" latitude="-10.93164" longitude="19.15132" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="3351955" name="Atóme" latitude="-11.74828" longitude="14.49801" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="3371641" name="Canjala" latitude="-12.00961" longitude="13.96989" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="3371860" name="Sacomar" latitude="-15.12051" longitude="12.14925" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3347016" timezone="Africa/Luanda" />
+  <City geoname_id="7663330" name="Cuilo Camboso" latitude="-5.91615" longitude="16.51271" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="7669378" name="Nzaji" latitude="-7.68896" longitude="21.36201" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="7698481" name="Máua" latitude="-8.28099" longitude="15.3122" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2241660" timezone="Africa/Luanda" />
+  <City geoname_id="7745410" name="Cambundi" latitude="-7.46856" longitude="17.03769" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="7750253" name="Quivuenga" latitude="-7.09214" longitude="14.8538" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="7750307" name="Uando Mucaba" latitude="-7.04802" longitude="14.99668" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="7758769" name="Sequele" latitude="-8.80686" longitude="13.45634" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="7758790" name="Kikolo" latitude="-8.7815" longitude="13.33384" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="7763809" name="Paredes" latitude="-8.60694" longitude="14.66701" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="7768218" name="Cassanje Calucala" latitude="-8.91079" longitude="17.64378" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="7768322" name="Cafunfo" latitude="-8.7672" longitude="17.99572" country.iso2="AO" feature_code="PPL" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="7771683" name="Cota" latitude="-9.26734" longitude="16.09595" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="7782737" name="Quixinge" latitude="-9.9607" longitude="14.4238" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="7789910" name="Muangueji" latitude="-9.60581" longitude="20.41618" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="7855993" name="Santa Clara" latitude="-10.19156" longitude="15.43408" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="7859128" name="Quilenda" latitude="-10.64116" longitude="14.33579" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="7860624" name="Quissecula" latitude="-11.39223" longitude="15.09201" country.iso2="AO" feature_code="PPL" state.geoname_id="3349234" timezone="Africa/Luanda" />
+  <City geoname_id="7868120" name="Vista Alegre" latitude="-7.60598" longitude="15.76108" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="7868461" name="Moma" latitude="-10.35394" longitude="17.49701" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="7868497" name="Cunga Palanga" latitude="-10.36719" longitude="17.04237" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="7892503" name="Casseche" latitude="-7.57894" longitude="14.96352" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236566" timezone="Africa/Luanda" />
+  <City geoname_id="7900710" name="Cambundi" latitude="-10.89481" longitude="17.76402" country.iso2="AO" feature_code="PPL" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="7901850" name="Caiuera" latitude="-11.92116" longitude="17.26422" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="7903048" name="Chindumbo" latitude="-12.46776" longitude="14.94646" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="7905765" name="Lumbala Nguimbo" latitude="-14.13295" longitude="21.38269" country.iso2="AO" feature_code="PPLA2" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="8307074" name="Mulenvos" latitude="-8.86695" longitude="13.3344" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="8537437" name="Ucuma" latitude="-12.85083" longitude="15.06429" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="8634754" name="Praia Bebe" latitude="-12.40959" longitude="13.50349" country.iso2="AO" feature_code="PPL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="9376229" name="Chela" latitude="-12.30261" longitude="15.43358" country.iso2="AO" feature_code="PPL" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="9383266" name="Chinjenje" latitude="-12.93244" longitude="14.99238" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="10402606" name="Kilamba" latitude="-8.84861" longitude="13.275" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="10627325" name="Ingombota" latitude="-8.81806" longitude="13.22889" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="11592397" name="Nova Vida" latitude="-8.90552" longitude="13.22213" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="11592398" name="Zango" latitude="-9.01212" longitude="13.38437" country.iso2="AO" feature_code="PPL" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="12170526" name="Vila Flor" latitude="-8.98007" longitude="13.30781" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="12236158" name="Liangongo" latitude="-11.65929" longitude="20.693" country.iso2="AO" feature_code="PPLA3" state.geoname_id="875996" timezone="Africa/Luanda" />
+  <City geoname_id="12246814" name="Camboio" latitude="-12.92651" longitude="14.09888" country.iso2="AO" feature_code="PPLL" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="12247734" name="Cacoma" latitude="-12.59518" longitude="15.20776" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="12280908" name="Iambala" latitude="-13.36569" longitude="14.503" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="12327349" name="Camuine" latitude="-13.75981" longitude="14.34239" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="12327683" name="Uaba" latitude="-13.87429" longitude="14.88976" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="12328043" name="Mundundo" latitude="-13.02247" longitude="15.07358" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="12328812" name="Calonamba" latitude="-13.77395" longitude="15.09111" country.iso2="AO" feature_code="PPL" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="12333110" name="Mauengue" latitude="-14.34785" longitude="14.26148" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="12333115" name="Viti Vivali" latitude="-14.43747" longitude="14.04122" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="12383183" name="Muinha" latitude="-11.86434" longitude="17.51437" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="12413019" name="Palanca" latitude="-15.04422" longitude="13.45099" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+  <City geoname_id="12954372" name="Zone (Zona) E" latitude="-12.56734" longitude="13.41132" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="13546341" name="Rangel" latitude="-8.82644" longitude="13.26285" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13546342" name="Samba" latitude="-8.88001" longitude="13.19617" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13546343" name="Sambizanga" latitude="-8.78883" longitude="13.27506" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13607957" name="Mbave" latitude="-12.4447" longitude="15.89156" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="13607958" name="Chilata" latitude="-13.26051" longitude="15.1556" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="13607963" name="Maca Mombolo" latitude="-12.14043" longitude="14.70374" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="13607978" name="Navegantes" latitude="-12.58997" longitude="13.39123" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="13608014" name="Jamba Cueio" latitude="-15.42468" longitude="17.97644" country.iso2="AO" feature_code="PPLA3" timezone="Africa/Luanda" />
+  <City geoname_id="13608118" name="Oncócua" latitude="-16.65574" longitude="13.42341" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="13608157" name="Xipundo" latitude="-16.67089" longitude="22.22069" country.iso2="AO" feature_code="PPLA2" state.geoname_id="13645452" timezone="Africa/Luanda" />
+  <City geoname_id="13608165" name="Kima Kieza" latitude="-8.83411" longitude="13.29517" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13608190" name="Mussungue" latitude="-7.41428" longitude="20.79124" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145702" timezone="Africa/Luanda" />
+  <City geoname_id="13608193" name="Sachinemuna" latitude="-11.651" longitude="17.974" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="13608194" name="Caieie" latitude="-12.20889" longitude="16.99261" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="13608240" name="Viangombe" latitude="-13.032" longitude="14.12639" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="13608320" name="Canhamela" latitude="-13.25761" longitude="14.08789" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351660" timezone="Africa/Luanda" />
+  <City geoname_id="13608490" name="Tchimporo-Yonde" latitude="-16.32056" longitude="16.69633" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="13608491" name="Chissuata" latitude="-15.34711" longitude="16.88137" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3349096" timezone="Africa/Luanda" />
+  <City geoname_id="13608502" name="Vissati" latitude="-14.20704" longitude="16.74095" country.iso2="AO" feature_code="PPLA3" state.geoname_id="13645449" timezone="Africa/Luanda" />
+  <City geoname_id="13608505" name="Mavengue" latitude="-17.14034" longitude="19.61844" country.iso2="AO" feature_code="PPLA2" timezone="Africa/Luanda" />
+  <City geoname_id="13608621" name="Liambo" latitude="-5.55709" longitude="12.28254" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="13608622" name="Sende" latitude="-5.64469" longitude="12.21272" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243266" timezone="Africa/Luanda" />
+  <City geoname_id="13608802" name="Serra de Canda" latitude="-6.29888" longitude="14.78761" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="13608975" name="Quibala Norte" latitude="-7.18714" longitude="13.86032" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2236355" timezone="Africa/Luanda" />
+  <City geoname_id="13631344" name="Cazuangongo" latitude="-8.19239" longitude="14.47169" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="13631347" name="Panguíla" latitude="-8.69335" longitude="13.44914" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="13631349" name="Cabolombo" latitude="-8.99414" longitude="13.18104" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13631350" name="Ramiros" latitude="-9.06259" longitude="13.0456" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13631351" name="Hoji ya Henda" latitude="-8.80523" longitude="13.2897" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2240444" timezone="Africa/Luanda" />
+  <City geoname_id="13631375" name="Caxicane" latitude="-9.22098" longitude="13.72536" country.iso2="AO" feature_code="PPLA3" state.geoname_id="2243598" timezone="Africa/Luanda" />
+  <City geoname_id="13631573" name="Kiwaba Nzoji" latitude="-8.94592" longitude="16.50846" country.iso2="AO" feature_code="PPLA2" state.geoname_id="2239858" timezone="Africa/Luanda" />
+  <City geoname_id="13631598" name="Cassengo" latitude="-9.68199" longitude="20.40373" country.iso2="AO" feature_code="PPLA2" state.geoname_id="145701" timezone="Africa/Luanda" />
+  <City geoname_id="13631656" name="Chitembo" latitude="-13.51393" longitude="16.75666" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="13631658" name="Cunje" latitude="-12.34199" longitude="16.9542" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3351640" timezone="Africa/Luanda" />
+  <City geoname_id="13631663" name="Calima" latitude="-12.88136" longitude="15.83187" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="13631670" name="Cambuengo" latitude="-11.61129" longitude="16.08556" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="13631671" name="Chiaca" latitude="-12.70946" longitude="14.84234" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="13631672" name="Samboto" latitude="-13.32172" longitude="16.01016" country.iso2="AO" feature_code="PPLA3" state.geoname_id="3348310" timezone="Africa/Luanda" />
+  <City geoname_id="13631738" name="Caluquembe" latitude="-13.78712" longitude="14.6887" country.iso2="AO" feature_code="PPLA2" state.geoname_id="3348303" timezone="Africa/Luanda" />
+</SeedData>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="2110425" name="Nauru" iso2="NR" iso3="NRU" numeric_code="520" currency.code="AUD" capital="Yaren" continent="OC" dialling_code="674" languages="na,en-NR" timezones="Pacific/Nauru" latitude="-0.517" longitude="166.933" />
+  <State geoname_id="2110418" name="Yaren District" country.iso2="NR" code="NR.14" type="ADM1" latitude="-0.54724" longitude="166.91599" />
+  <State geoname_id="2110420" name="Uaboe District" country.iso2="NR" code="NR.13" type="ADM1" latitude="-0.51399" longitude="166.9258" />
+  <State geoname_id="2110423" name="Nibok District" country.iso2="NR" code="NR.12" type="ADM1" latitude="-0.51725" longitude="166.9223" />
+  <State geoname_id="2110431" name="Meneng District" country.iso2="NR" code="NR.11" type="ADM1" latitude="-0.55242" longitude="166.93788" />
+  <State geoname_id="2110432" name="Ijuw District" country.iso2="NR" code="NR.10" type="ADM1" latitude="-0.52141" longitude="166.95798" />
+  <State geoname_id="2110435" name="Ewa District" country.iso2="NR" code="NR.09" type="ADM1" latitude="-0.5033" longitude="166.93453" />
+  <State geoname_id="2110437" name="Denigomodu District" country.iso2="NR" code="NR.08" type="ADM1" latitude="-0.52187" longitude="166.91632" />
+  <State geoname_id="2110440" name="Buada District" country.iso2="NR" code="NR.07" type="ADM1" latitude="-0.53532" longitude="166.92086" />
+  <State geoname_id="2110441" name="Boe District" country.iso2="NR" code="NR.06" type="ADM1" latitude="-0.54158" longitude="166.91421" />
+  <State geoname_id="2110442" name="Baiti District" country.iso2="NR" code="NR.05" type="ADM1" latitude="-0.50754" longitude="166.92969" />
+  <State geoname_id="2110445" name="Anibare District" country.iso2="NR" code="NR.04" type="ADM1" latitude="-0.53459" longitude="166.95032" />
+  <State geoname_id="2110448" name="Anetan District" country.iso2="NR" code="NR.03" type="ADM1" latitude="-0.5035" longitude="166.94348" />
+  <State geoname_id="2110449" name="Anabar District" country.iso2="NR" code="NR.02" type="ADM1" latitude="-0.50742" longitude="166.9524" />
+  <State geoname_id="2110451" name="Aiwo District" country.iso2="NR" code="NR.01" type="ADM1" latitude="-0.53422" longitude="166.90994" />
+  <City geoname_id="2110419" name="Yangor" latitude="-0.53536" longitude="166.91048" country.iso2="NR" feature_code="PPLA" state.geoname_id="2110451" timezone="Pacific/Nauru" />
+  <City geoname_id="2110421" name="Uaboe" latitude="-0.51393" longitude="166.92384" country.iso2="NR" feature_code="PPLA" state.geoname_id="2110420" timezone="Pacific/Nauru" />
+  <City geoname_id="2110422" name="Ronave" latitude="-0.50352" longitude="166.9433" country.iso2="NR" feature_code="PPL" state.geoname_id="2110448" timezone="Pacific/Nauru" />
+  <City geoname_id="2110427" name="Baiti" latitude="-0.50803" longitude="166.92945" country.iso2="NR" feature_code="PPLA" state.geoname_id="2110442" timezone="Pacific/Nauru" />
+  <City geoname_id="2110433" name="Ijuw" latitude="-0.521" longitude="166.95813" country.iso2="NR" feature_code="PPLA" state.geoname_id="2110432" timezone="Pacific/Nauru" />
+  <City geoname_id="2110444" name="Arubo" latitude="-0.50489" longitude="166.9323" country.iso2="NR" feature_code="PPL" state.geoname_id="2110435" timezone="Pacific/Nauru" />
+  <City geoname_id="2110447" name="Anibare" latitude="-0.52792" longitude="166.95249" country.iso2="NR" feature_code="PPLA" state.geoname_id="2110445" timezone="Pacific/Nauru" />
+  <City geoname_id="2110450" name="Anabar" latitude="-0.50845" longitude="166.95326" country.iso2="NR" feature_code="PPLA" state.geoname_id="2110449" timezone="Pacific/Nauru" />
+  <City geoname_id="7626461" name="Yaren" latitude="-0.55085" longitude="166.9252" country.iso2="NR" feature_code="PPLC" state.geoname_id="2110418" timezone="Pacific/Nauru" />
+  <City geoname_id="7626485" name="Arijejen" latitude="-0.52545" longitude="166.91247" country.iso2="NR" feature_code="PPL" state.geoname_id="2110451" timezone="Pacific/Nauru" />
+  <City geoname_id="7626489" name="Arenibek" latitude="-0.53307" longitude="166.92378" country.iso2="NR" feature_code="PPL" state.geoname_id="2110440" timezone="Pacific/Nauru" />
+  <City geoname_id="11695309" name="Boe" latitude="-0.54098" longitude="166.91305" country.iso2="NR" feature_code="PPL" state.geoname_id="2110441" timezone="Pacific/Nauru" />
+  <City geoname_id="11695310" name="Menen" latitude="-0.54539" longitude="166.94871" country.iso2="NR" feature_code="PPL" state.geoname_id="2110431" timezone="Pacific/Nauru" />
+  <City geoname_id="11695311" name="Nibok" latitude="-0.51757" longitude="166.92056" country.iso2="NR" feature_code="PPL" state.geoname_id="2110423" timezone="Pacific/Nauru" />
+  <City geoname_id="12129637" name="Denigomodu" latitude="-0.52574" longitude="166.91259" country.iso2="NR" feature_code="PPL" state.geoname_id="2110437" timezone="Pacific/Nauru" />
+</SeedData>

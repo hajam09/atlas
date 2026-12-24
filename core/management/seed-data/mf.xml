@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3578421" name="Saint Martin" iso2="MF" iso3="MAF" numeric_code="663" currency.code="EUR" capital="Marigot" continent="NA" dialling_code="590" languages="fr" timezones="America/Marigot" neighbours.iso2="SX" />
+  <City geoname_id="3578434" name="Saint-James" latitude="18.06454" longitude="-63.08554" country.iso2="MF" feature_code="PPL" timezone="America/Marigot" />
+  <City geoname_id="3578556" name="Colombier" latitude="18.07193" longitude="-63.0601" country.iso2="MF" feature_code="PPL" timezone="America/Marigot" />
+  <City geoname_id="3578557" name="Quartier d’Orléans" latitude="18.06912" longitude="-63.03542" country.iso2="MF" feature_code="PPLL" timezone="America/Marigot" />
+  <City geoname_id="3578851" name="Marigot" latitude="18.06819" longitude="-63.08302" country.iso2="MF" feature_code="PPLC" timezone="America/Marigot" />
+  <City geoname_id="3579247" name="Grand-Case" latitude="18.10476" longitude="-63.05358" country.iso2="MF" feature_code="PPLL" timezone="America/Marigot" />
+  <City geoname_id="6984545" name="Sandy Ground" latitude="18.05851" longitude="-63.09944" country.iso2="MF" feature_code="PPL" timezone="America/Marigot" />
+  <City geoname_id="6984577" name="Concordia" latitude="18.06489" longitude="-63.07794" country.iso2="MF" feature_code="PPL" timezone="America/Marigot" />
+  <City geoname_id="6984581" name="Agrément" latitude="18.07514" longitude="-63.07826" country.iso2="MF" feature_code="PPL" timezone="America/Marigot" />
+  <City geoname_id="13535720" name="Oyster Pond" latitude="18.05947" longitude="-63.01626" country.iso2="MF" feature_code="PPL" timezone="America/Marigot" />
+</SeedData>

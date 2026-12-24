@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="UYU" name="Peso Uruguayo" />
+  <Country geoname_id="3439705" name="Uruguay" iso2="UY" iso3="URY" numeric_code="858" currency.code="UYU" capital="Montevideo" continent="SA" dialling_code="598" languages="es-UY" timezones="America/Montevideo" neighbours.iso2="BR,AR" latitude="-33" longitude="-56" />
+  <State geoname_id="3439780" name="Treinta y Tres Department" country.iso2="UY" code="UY.19" type="ADM1" latitude="-33" longitude="-54.25" />
+  <State geoname_id="3440033" name="Tacuarembó Department" country.iso2="UY" code="UY.18" type="ADM1" latitude="-32.08333" longitude="-55.75" />
+  <State geoname_id="3440054" name="Soriano" country.iso2="UY" code="UY.17" type="ADM1" latitude="-33.5" longitude="-57.75" />
+  <State geoname_id="3440645" name="San José Department" country.iso2="UY" code="UY.16" type="ADM1" latitude="-34.25" longitude="-56.75" />
+  <State geoname_id="3440711" name="Salto Department" country.iso2="UY" code="UY.15" type="ADM1" latitude="-31.41667" longitude="-57" />
+  <State geoname_id="3440771" name="Rocha Department" country.iso2="UY" code="UY.14" type="ADM1" latitude="-34" longitude="-54" />
+  <State geoname_id="3440780" name="Rivera Department" country.iso2="UY" code="UY.13" type="ADM1" latitude="-31.5" longitude="-55.25" />
+  <State geoname_id="3440789" name="Río Negro Department" country.iso2="UY" code="UY.12" type="ADM1" latitude="-32.75" longitude="-57.33333" />
+  <State geoname_id="3441242" name="Paysandú Department" country.iso2="UY" code="UY.11" type="ADM1" latitude="-32.08333" longitude="-57.25" />
+  <State geoname_id="3441572" name="Montevideo Department" country.iso2="UY" code="UY.10" type="ADM1" latitude="-34.825" longitude="-56.2" />
+  <State geoname_id="3441890" name="Maldonado" country.iso2="UY" code="UY.09" type="ADM1" latitude="-34.58333" longitude="-54.83333" />
+  <State geoname_id="3442007" name="Lavalleja" country.iso2="UY" code="UY.08" type="ADM1" latitude="-34" longitude="-55" />
+  <State geoname_id="3442584" name="Florida" country.iso2="UY" code="UY.07" type="ADM1" latitude="-33.83333" longitude="-55.91667" />
+  <State geoname_id="3442587" name="Flores Department" country.iso2="UY" code="UY.06" type="ADM1" latitude="-33.58333" longitude="-56.83333" />
+  <State geoname_id="3442720" name="Durazno Department" country.iso2="UY" code="UY.05" type="ADM1" latitude="-33.08333" longitude="-56.08333" />
+  <State geoname_id="3443025" name="Colonia" country.iso2="UY" code="UY.04" type="ADM1" latitude="-34.16667" longitude="-57.66667" />
+  <State geoname_id="3443173" name="Cerro Largo" country.iso2="UY" code="UY.03" type="ADM1" latitude="-32.33333" longitude="-54.33333" />
+  <State geoname_id="3443411" name="Canelones" country.iso2="UY" code="UY.02" type="ADM1" latitude="-34.53333" longitude="-55.91667" />
+  <State geoname_id="3443756" name="Artigas" country.iso2="UY" code="UY.01" type="ADM1" latitude="-30.58333" longitude="-57" />
+  <City geoname_id="3439497" name="Zapicán" latitude="-33.52284" longitude="-54.94221" country.iso2="UY" feature_code="PPL" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="3439525" name="Young" latitude="-32.69844" longitude="-57.62693" country.iso2="UY" feature_code="PPL" state.geoname_id="3440789" timezone="America/Montevideo" />
+  <City geoname_id="3439590" name="Villa Sara" latitude="-33.2534" longitude="-54.41947" country.iso2="UY" feature_code="PPL" state.geoname_id="3439780" timezone="America/Montevideo" />
+  <City geoname_id="3439598" name="Villa del Carmen" latitude="-33.23943" longitude="-56.00936" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3439619" name="Vichadero" latitude="-31.77794" longitude="-54.69183" country.iso2="UY" feature_code="PPL" state.geoname_id="3440780" timezone="America/Montevideo" />
+  <City geoname_id="3439622" name="Vergara" latitude="-32.94419" longitude="-53.9381" country.iso2="UY" feature_code="PPL" state.geoname_id="3439780" timezone="America/Montevideo" />
+  <City geoname_id="3439652" name="Velázquez" latitude="-34.03631" longitude="-54.28054" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3439659" name="25 de Mayo" latitude="-34.18917" longitude="-56.33944" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3439661" name="25 de Agosto" latitude="-34.41167" longitude="-56.40222" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3439696" name="Colonia Valdense" latitude="-34.33957" longitude="-57.26246" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3439725" name="Tupambaé" latitude="-32.83333" longitude="-54.76667" country.iso2="UY" feature_code="PPL" state.geoname_id="3443173" timezone="America/Montevideo" />
+  <City geoname_id="3439748" name="Trinidad" latitude="-33.5165" longitude="-56.89957" country.iso2="UY" feature_code="PPLA" state.geoname_id="3442587" timezone="America/Montevideo" />
+  <City geoname_id="3439781" name="Treinta y Tres" latitude="-33.231" longitude="-54.38577" country.iso2="UY" feature_code="PPLA" state.geoname_id="3439780" timezone="America/Montevideo" />
+  <City geoname_id="3439787" name="Tranqueras" latitude="-31.2" longitude="-55.75" country.iso2="UY" feature_code="PPL" state.geoname_id="3440780" timezone="America/Montevideo" />
+  <City geoname_id="3439831" name="Tomás Gomensoro" latitude="-30.4287" longitude="-57.43609" country.iso2="UY" feature_code="PPL" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="3439838" name="Toledo" latitude="-34.73807" longitude="-56.09469" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3439902" name="Tarariras" latitude="-34.26555" longitude="-57.61866" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3439925" name="Tambores" latitude="-31.87743" longitude="-56.24438" country.iso2="UY" feature_code="PPL" state.geoname_id="3440033" timezone="America/Montevideo" />
+  <City geoname_id="3440021" name="Tala" latitude="-34.34349" longitude="-55.76375" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440034" name="Tacuarembó" latitude="-31.71882" longitude="-55.97925" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440033" timezone="America/Montevideo" />
+  <City geoname_id="3440055" name="Villa Soriano" latitude="-33.39811" longitude="-58.32177" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3440063" name="Solís de Mataojo" latitude="-34.59951" longitude="-55.46808" country.iso2="UY" feature_code="PPL" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="3440076" name="Soca" latitude="-34.68432" longitude="-55.702" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440092" name="Pueblo Sequeira" latitude="-30.9892" longitude="-56.87044" country.iso2="UY" feature_code="PPL" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="3440379" name="Sauce" latitude="-34.65191" longitude="-56.06431" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440394" name="Sarandí Grande" latitude="-33.73333" longitude="-56.33333" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3440400" name="Sarandí del Yi" latitude="-33.35" longitude="-55.63333" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3440541" name="Santiago Vázquez" latitude="-34.79028" longitude="-56.35" country.iso2="UY" feature_code="PPL" state.geoname_id="3441572" timezone="America/Montevideo" />
+  <City geoname_id="3440549" name="Santa Teresa" latitude="-34.43333" longitude="-57.71667" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3440554" name="Santa Rosa" latitude="-34.49819" longitude="-56.03795" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440571" name="Santa Lucía" latitude="-34.45333" longitude="-56.39056" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440577" name="Santa Clara de Olimar" latitude="-32.92254" longitude="-54.94447" country.iso2="UY" feature_code="PPL" state.geoname_id="3439780" timezone="America/Montevideo" />
+  <City geoname_id="3440580" name="Santa Catalina" latitude="-33.791" longitude="-57.48824" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3440581" name="Santa Bernardina" latitude="-33.3536" longitude="-56.52498" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3440596" name="San Ramón" latitude="-34.29155" longitude="-55.95571" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440639" name="San José de Mayo" latitude="-34.33898" longitude="-56.71339" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3440653" name="San Javier" latitude="-32.66523" longitude="-58.1332" country.iso2="UY" feature_code="PPL" state.geoname_id="3440789" timezone="America/Montevideo" />
+  <City geoname_id="3440654" name="San Jacinto" latitude="-34.54465" longitude="-55.87151" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440656" name="San Gregorio de Polanco" latitude="-32.61667" longitude="-55.83333" country.iso2="UY" feature_code="PPL" state.geoname_id="3440033" timezone="America/Montevideo" />
+  <City geoname_id="3440684" name="San Félix" latitude="-32.34631" longitude="-58.10094" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3440696" name="San Carlos" latitude="-34.79123" longitude="-54.91824" country.iso2="UY" feature_code="PPL" state.geoname_id="3441890" timezone="America/Montevideo" />
+  <City geoname_id="3440698" name="San Bautista" latitude="-34.44016" longitude="-55.95861" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440705" name="San Antonio" latitude="-34.4513" longitude="-56.08036" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440714" name="Salto" latitude="-31.38811" longitude="-57.95983" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440711" timezone="America/Montevideo" />
+  <City geoname_id="3440722" name="Salinas" latitude="-34.77731" longitude="-55.83954" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440747" name="Rosario" latitude="-34.31667" longitude="-57.35" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3440762" name="Rodríguez" latitude="-34.381" longitude="-56.53797" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3440777" name="Rocha" latitude="-34.47995" longitude="-54.33064" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3440781" name="Rivera" latitude="-30.90534" longitude="-55.55076" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440780" timezone="America/Montevideo" />
+  <City geoname_id="3440791" name="Río Branco" latitude="-32.59802" longitude="-53.38583" country.iso2="UY" feature_code="PPL" state.geoname_id="3443173" timezone="America/Montevideo" />
+  <City geoname_id="3440878" name="Raigón" latitude="-34.34024" longitude="-56.66299" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3440879" name="Rafael Perazza" latitude="-34.52335" longitude="-56.7971" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3440925" name="Quebracho" latitude="-31.93526" longitude="-57.9014" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3440939" name="Punta del Este" latitude="-34.94747" longitude="-54.93382" country.iso2="UY" feature_code="PPL" state.geoname_id="3441890" timezone="America/Montevideo" />
+  <City geoname_id="3440959" name="Pueblo Centenario" latitude="-32.86667" longitude="-56.46667" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3440963" name="Progreso" latitude="-34.66737" longitude="-56.21758" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3440984" name="Porvenir" latitude="-32.39273" longitude="-57.96961" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3440985" name="Estación Porvenir" latitude="-32.37085" longitude="-57.85371" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3441074" name="Piriápolis" latitude="-34.86287" longitude="-55.27471" country.iso2="UY" feature_code="PPL" state.geoname_id="3441890" timezone="America/Montevideo" />
+  <City geoname_id="3441114" name="Piedras Coloradas" latitude="-32.37183" longitude="-57.60901" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3441243" name="Paysandú" latitude="-32.3171" longitude="-58.08072" country.iso2="UY" feature_code="PPLA" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3441273" name="Paso de los Toros" latitude="-32.81667" longitude="-56.51667" country.iso2="UY" feature_code="PPL" state.geoname_id="3440033" timezone="America/Montevideo" />
+  <City geoname_id="3441292" name="Paso de Carrasco" latitude="-34.86028" longitude="-56.05222" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3441354" name="Pando" latitude="-34.71716" longitude="-55.9584" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3441358" name="Pan de Azúcar" latitude="-34.7787" longitude="-55.23582" country.iso2="UY" feature_code="PPL" state.geoname_id="3441890" timezone="America/Montevideo" />
+  <City geoname_id="3441377" name="Palmitas" latitude="-33.50719" longitude="-57.80079" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3441442" name="Ombúes de Lavalle" latitude="-33.93783" longitude="-57.80959" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3441476" name="Nuevo Berlín" latitude="-32.97974" longitude="-58.05858" country.iso2="UY" feature_code="PPL" state.geoname_id="3440789" timezone="America/Montevideo" />
+  <City geoname_id="3441481" name="Nueva Palmira" latitude="-33.87031" longitude="-58.41176" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3441483" name="Nueva Helvecia" latitude="-34.3" longitude="-57.23333" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3441575" name="Montevideo" latitude="-34.90328" longitude="-56.18816" country.iso2="UY" feature_code="PPLC" state.geoname_id="3441572" timezone="America/Montevideo" />
+  <City geoname_id="3441577" name="Montes" latitude="-34.49339" longitude="-55.56219" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3441659" name="Minas de Corrales" latitude="-31.57375" longitude="-55.47075" country.iso2="UY" feature_code="PPL" state.geoname_id="3440780" timezone="America/Montevideo" />
+  <City geoname_id="3441665" name="Minas" latitude="-34.37589" longitude="-55.23771" country.iso2="UY" feature_code="PPLA" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="3441674" name="Migues" latitude="-34.48759" longitude="-55.62793" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3441679" name="Miguelete" latitude="-34.00646" longitude="-57.64792" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3441681" name="Merinos" latitude="-32.38486" longitude="-56.90429" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3441684" name="Mercedes" latitude="-33.2524" longitude="-58.03047" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3441702" name="Melo" latitude="-32.3682" longitude="-54.16409" country.iso2="UY" feature_code="PPLA" state.geoname_id="3443173" timezone="America/Montevideo" />
+  <City geoname_id="3441803" name="Mariscala" latitude="-34.04085" longitude="-54.77732" country.iso2="UY" feature_code="PPL" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="3441894" name="Maldonado" latitude="-34.89791" longitude="-54.95021" country.iso2="UY" feature_code="PPLA" state.geoname_id="3441890" timezone="America/Montevideo" />
+  <City geoname_id="3441954" name="Los Cerrillos" latitude="-34.605" longitude="-56.35639" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3441988" name="Libertad" latitude="-34.63459" longitude="-56.61739" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3442050" name="Las Toscas" latitude="-34.73333" longitude="-55.71667" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442057" name="Las Piedras" latitude="-34.7302" longitude="-56.21915" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442058" name="Las Piedras" latitude="-30.26204" longitude="-57.58174" country.iso2="UY" feature_code="PPLX" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="3442071" name="Lascano" latitude="-33.67235" longitude="-54.2065" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3442098" name="La Paz" latitude="-34.76031" longitude="-56.2259" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442105" name="La Paloma" latitude="-34.66268" longitude="-54.16452" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3442106" name="La Paloma" latitude="-32.72689" longitude="-55.5827" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3442138" name="La Floresta" latitude="-34.75572" longitude="-55.68141" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442151" name="La Coronilla" latitude="-33.55791" longitude="-53.85803" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3442206" name="Juan L. Lacaze" latitude="-34.41888" longitude="-57.45285" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3442221" name="José Pedro Varela" latitude="-33.45451" longitude="-54.53586" country.iso2="UY" feature_code="PPL" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="3442231" name="José Enrique Rodó" latitude="-33.69618" longitude="-57.53153" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3442233" name="José Batlle y Ordóñez" latitude="-33.474" longitude="-55.146" country.iso2="UY" feature_code="PPL" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="3442236" name="Joaquín Suárez" latitude="-34.73501" longitude="-56.0347" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442238" name="Juanicó" latitude="-34.59454" longitude="-56.25334" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442249" name="Ituzaingó" latitude="-34.42028" longitude="-56.42488" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3442299" name="Isidoro Noblía" latitude="-31.96218" longitude="-54.12309" country.iso2="UY" feature_code="PPL" state.geoname_id="3443173" timezone="America/Montevideo" />
+  <City geoname_id="3442398" name="Guichón" latitude="-32.35846" longitude="-57.19778" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3442528" name="General Enrique Martínez" latitude="-33.20388" longitude="-53.80524" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3442564" name="Fray Marcos" latitude="-34.19388" longitude="-55.7345" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3442568" name="Fray Bentos" latitude="-33.11651" longitude="-58.31067" country.iso2="UY" feature_code="PPLA" state.geoname_id="3440789" timezone="America/Montevideo" />
+  <City geoname_id="3442582" name="Fraile Muerto" latitude="-32.51667" longitude="-54.53333" country.iso2="UY" feature_code="PPL" state.geoname_id="3443173" timezone="America/Montevideo" />
+  <City geoname_id="3442585" name="Florida" latitude="-34.10032" longitude="-56.21477" country.iso2="UY" feature_code="PPLA" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3442597" name="Florencio Sánchez" latitude="-33.87785" longitude="-57.37166" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3442683" name="Empalme Olmos" latitude="-34.69753" longitude="-55.89268" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3442716" name="Ecilda Paullier" latitude="-34.35778" longitude="-57.04883" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3442727" name="Durazno" latitude="-33.38063" longitude="-56.52312" country.iso2="UY" feature_code="PPLA" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3442750" name="Dolores" latitude="-33.53009" longitude="-58.21701" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3442766" name="Dieciocho de Julio" latitude="-33.68216" longitude="-53.55325" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3442778" name="Delta del Tigre" latitude="-34.76488" longitude="-56.3645" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3442803" name="Curtina" latitude="-32.15" longitude="-56.11667" country.iso2="UY" feature_code="PPL" state.geoname_id="3440033" timezone="America/Montevideo" />
+  <City geoname_id="3442939" name="Villa Constitución" latitude="-31.06913" longitude="-57.84946" country.iso2="UY" feature_code="PPL" state.geoname_id="3440711" timezone="America/Montevideo" />
+  <City geoname_id="3442993" name="Colonia Lavalleja" latitude="-31.09386" longitude="-57.02332" country.iso2="UY" feature_code="PPL" state.geoname_id="3440711" timezone="America/Montevideo" />
+  <City geoname_id="3443013" name="Colonia del Sacramento" latitude="-34.46262" longitude="-57.83976" country.iso2="UY" feature_code="PPLA" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3443061" name="Chui" latitude="-33.69792" longitude="-53.45926" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3443112" name="Chapicuy" latitude="-31.66048" longitude="-57.88809" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+  <City geoname_id="3443183" name="Alejandro Gallinal" latitude="-33.86252" longitude="-55.54264" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3443256" name="Cebollatí" latitude="-33.26703" longitude="-53.79425" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3443280" name="Casupá" latitude="-34.09994" longitude="-55.64811" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3443289" name="Castillos" latitude="-34.19871" longitude="-53.85919" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3443341" name="Carmelo" latitude="-34.00023" longitude="-58.28402" country.iso2="UY" feature_code="PPL" state.geoname_id="3443025" timezone="America/Montevideo" />
+  <City geoname_id="3443342" name="Carlos Reyles" latitude="-33.05658" longitude="-56.47652" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3443352" name="Cardona" latitude="-33.87049" longitude="-57.36954" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3443356" name="Cardal" latitude="-34.29056" longitude="-56.38889" country.iso2="UY" feature_code="PPL" state.geoname_id="3442584" timezone="America/Montevideo" />
+  <City geoname_id="3443377" name="Capurro" latitude="-34.43662" longitude="-56.46447" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3443413" name="Canelones" latitude="-34.52381" longitude="-56.28215" country.iso2="UY" feature_code="PPLA" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3443588" name="Blanquillo" latitude="-32.76667" longitude="-55.63333" country.iso2="UY" feature_code="PPL" state.geoname_id="3442720" timezone="America/Montevideo" />
+  <City geoname_id="3443631" name="Bella Unión" latitude="-30.25966" longitude="-57.59919" country.iso2="UY" feature_code="PPL" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="3443644" name="Belén" latitude="-30.78716" longitude="-57.77577" country.iso2="UY" feature_code="PPL" state.geoname_id="3440711" timezone="America/Montevideo" />
+  <City geoname_id="3443676" name="Barra del Chuy" latitude="-33.74911" longitude="-53.37935" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="3443697" name="Baltasar Brum" latitude="-30.71905" longitude="-57.32596" country.iso2="UY" feature_code="PPL" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="3443737" name="Atlántida" latitude="-34.7719" longitude="-55.7584" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3443758" name="Artigas" latitude="-30.40431" longitude="-56.46926" country.iso2="UY" feature_code="PPLA" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="3443880" name="Algorta" latitude="-32.42124" longitude="-57.38929" country.iso2="UY" feature_code="PPL" state.geoname_id="3440789" timezone="America/Montevideo" />
+  <City geoname_id="3443896" name="Albisu" latitude="-31.38411" longitude="-57.81469" country.iso2="UY" feature_code="PPL" state.geoname_id="3440711" timezone="America/Montevideo" />
+  <City geoname_id="3443909" name="Aiguá" latitude="-34.20498" longitude="-54.75665" country.iso2="UY" feature_code="PPL" state.geoname_id="3441890" timezone="America/Montevideo" />
+  <City geoname_id="3443928" name="Aguas Corrientes" latitude="-34.52194" longitude="-56.39361" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3443939" name="Agraciada" latitude="-33.80981" longitude="-58.26669" country.iso2="UY" feature_code="PPL" state.geoname_id="3440054" timezone="America/Montevideo" />
+  <City geoname_id="3443952" name="Aceguá" latitude="-31.87178" longitude="-54.16351" country.iso2="UY" feature_code="PPL" state.geoname_id="3443173" timezone="America/Montevideo" />
+  <City geoname_id="3480812" name="Puntas de Valdéz" latitude="-34.5855" longitude="-56.70097" country.iso2="UY" feature_code="PPL" state.geoname_id="3440645" timezone="America/Montevideo" />
+  <City geoname_id="3480817" name="Abayuba" latitude="-34.76417" longitude="-56.21389" country.iso2="UY" feature_code="PPL" state.geoname_id="3441572" timezone="America/Montevideo" />
+  <City geoname_id="3480820" name="Colonia Nicolich" latitude="-34.81516" longitude="-56.02435" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3480822" name="Barra de Carrasco" latitude="-34.87722" longitude="-56.02972" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="3480825" name="Pajas Blancas" latitude="-34.80167" longitude="-56.33417" country.iso2="UY" feature_code="PPL" state.geoname_id="3441572" timezone="America/Montevideo" />
+  <City geoname_id="7645440" name="Costa Azul" latitude="-34.62925" longitude="-54.15307" country.iso2="UY" feature_code="PPL" state.geoname_id="3440771" timezone="America/Montevideo" />
+  <City geoname_id="8057961" name="Ingeniero Agrónomo Alfredo Mones Quintela" latitude="-30.37375" longitude="-57.66376" country.iso2="UY" feature_code="PPL" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="8358381" name="Cuareim" latitude="-30.22519" longitude="-57.56802" country.iso2="UY" feature_code="PPL" state.geoname_id="3443756" timezone="America/Montevideo" />
+  <City geoname_id="10098279" name="Barros Blancos" latitude="-34.7524" longitude="-56.00259" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="10174965" name="Paso Bonilla" latitude="-31.80763" longitude="-55.97929" country.iso2="UY" feature_code="PPL" state.geoname_id="3440033" timezone="America/Montevideo" />
+  <City geoname_id="10636508" name="Puimayen" latitude="-33.77411" longitude="-53.40925" country.iso2="UY" feature_code="PPL" state.geoname_id="3442007" timezone="America/Montevideo" />
+  <City geoname_id="10861467" name="Marindia" latitude="-34.77433" longitude="-55.82406" country.iso2="UY" feature_code="PPL" state.geoname_id="3443411" timezone="America/Montevideo" />
+  <City geoname_id="10866292" name="Gallinal" latitude="-31.8847" longitude="-57.48016" country.iso2="UY" feature_code="PPL" state.geoname_id="3441242" timezone="America/Montevideo" />
+</SeedData>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TTD" name="Trinidad and Tobago Dollar" />
+  <Country geoname_id="3573591" name="Trinidad and Tobago" iso2="TT" iso3="TTO" numeric_code="780" currency.code="TTD" capital="Port of Spain" continent="NA" dialling_code="+1-868" languages="en-TT,hns,fr,es,zh" timezones="America/Port_of_Spain" latitude="11" longitude="-61" />
+  <State geoname_id="3573606" name="Tobago" country.iso2="TT" code="TT.11" type="ADM1" latitude="11.25" longitude="-60.66667" />
+  <State geoname_id="3573739" name="San Fernando" country.iso2="TT" code="TT.10" type="ADM1" latitude="10.28127" longitude="-61.45037" />
+  <State geoname_id="3573891" name="Port of Spain" country.iso2="TT" code="TT.05" type="ADM1" latitude="10.66389" longitude="-61.51667" />
+  <State geoname_id="3574155" name="Mayaro" country.iso2="TT" code="TT.03" type="ADM1" latitude="10.16667" longitude="-61.08333" />
+  <State geoname_id="3575052" name="Borough of Arima" country.iso2="TT" code="TT.01" type="ADM1" latitude="10.625" longitude="-61.27917" />
+  <State geoname_id="7521937" name="Chaguanas" country.iso2="TT" code="TT.CHA" type="ADM1" latitude="10.51718" longitude="-61.41503" />
+  <State geoname_id="7521938" name="Couva-Tabaquite-Talparo" country.iso2="TT" code="TT.CTT" type="ADM1" latitude="10.41792" longitude="-61.45117" />
+  <State geoname_id="7521939" name="Diego Martin Regional Corporation" country.iso2="TT" code="TT.DMN" type="ADM1" latitude="10.7005" longitude="-61.53417" />
+  <State geoname_id="7521941" name="Penal/Debe" country.iso2="TT" code="TT.PED" type="ADM1" latitude="10.16778" longitude="-61.46524" />
+  <State geoname_id="7521942" name="Princes Town" country.iso2="TT" code="TT.PRT" type="ADM1" latitude="10.26746" longitude="-61.38182" />
+  <State geoname_id="7521943" name="Point Fortin" country.iso2="TT" code="TT.PTF" type="ADM1" latitude="10.184" longitude="-61.68197" />
+  <State geoname_id="7521944" name="Sangre Grande Regional Corporation" country.iso2="TT" code="TT.SGE" type="ADM1" latitude="10.5835" longitude="-61.11772" />
+  <State geoname_id="7521945" name="Siparia Regional Corporation" country.iso2="TT" code="TT.SIP" type="ADM1" latitude="10.13382" longitude="-61.50121" />
+  <State geoname_id="7521946" name="San Juan/Laventille" country.iso2="TT" code="TT.SJL" type="ADM1" latitude="10.64964" longitude="-61.49752" />
+  <State geoname_id="7521947" name="Tunapuna/Piarco" country.iso2="TT" code="TT.TUP" type="ADM1" latitude="10.63387" longitude="-61.38182" />
+  <City geoname_id="3573576" name="Tunapuna" latitude="10.65245" longitude="-61.38878" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521947" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573638" name="Talparo" latitude="10.5" longitude="-61.26667" country.iso2="TT" feature_code="PPL" state.geoname_id="7521938" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573650" name="Tabaquite" latitude="10.38824" longitude="-61.29704" country.iso2="TT" feature_code="PPL" state.geoname_id="7521938" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573681" name="Siparia" latitude="10.14525" longitude="-61.5074" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521945" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573703" name="Scarborough" latitude="11.18229" longitude="-60.73525" country.iso2="TT" feature_code="PPLA" state.geoname_id="3573606" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573732" name="Sangre Grande" latitude="10.58705" longitude="-61.13008" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521944" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573738" name="San Fernando" latitude="10.27969" longitude="-61.46835" country.iso2="TT" feature_code="PPLA" state.geoname_id="3573739" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573840" name="Rio Claro" latitude="10.30594" longitude="-61.17556" country.iso2="TT" feature_code="PPLA" state.geoname_id="3574155" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573882" name="Princes Town" latitude="10.27184" longitude="-61.37103" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521942" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573890" name="Port of Spain" latitude="10.66668" longitude="-61.51889" country.iso2="TT" feature_code="PPLC" state.geoname_id="3573891" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573899" name="Point Fortin" latitude="10.17411" longitude="-61.68407" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521943" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573935" name="Petit Valley" latitude="10.69974" longitude="-61.54717" country.iso2="TT" feature_code="PPL" state.geoname_id="7521939" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573965" name="Peñal" latitude="10.16667" longitude="-61.46667" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521941" timezone="America/Port_of_Spain" />
+  <City geoname_id="3573989" name="Paradise" latitude="10.65298" longitude="-61.36298" country.iso2="TT" feature_code="PPL" state.geoname_id="7521947" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574069" name="Mucurapo" latitude="10.66253" longitude="-61.53697" country.iso2="TT" feature_code="PPL" state.geoname_id="3573891" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574116" name="Mon Repos" latitude="10.27979" longitude="-61.4459" country.iso2="TT" feature_code="PPL" state.geoname_id="3573739" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574194" name="Marabella" latitude="10.30618" longitude="-61.44671" country.iso2="TT" feature_code="PPL" state.geoname_id="3573739" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574309" name="Laventille" latitude="10.64917" longitude="-61.49889" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521946" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574524" name="Gasparillo" latitude="10.31704" longitude="-61.42603" country.iso2="TT" feature_code="PPL" state.geoname_id="7521938" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574636" name="Diego Martin" latitude="10.72081" longitude="-61.56616" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521939" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574659" name="Debe" latitude="10.20846" longitude="-61.45273" country.iso2="TT" feature_code="PPL" state.geoname_id="7521941" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574724" name="Couva" latitude="10.42248" longitude="-61.46748" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521938" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574773" name="Claxton Bay" latitude="10.36637" longitude="-61.45985" country.iso2="TT" feature_code="PPL" state.geoname_id="7521938" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574810" name="Chaguanas" latitude="10.51667" longitude="-61.41667" country.iso2="TT" feature_code="PPLA" state.geoname_id="7521937" timezone="America/Port_of_Spain" />
+  <City geoname_id="3574895" name="California" latitude="10.40923" longitude="-61.47288" country.iso2="TT" feature_code="PPL" state.geoname_id="7521938" timezone="America/Port_of_Spain" />
+  <City geoname_id="3575039" name="Arouca" latitude="10.62877" longitude="-61.33487" country.iso2="TT" feature_code="PPL" state.geoname_id="7521947" timezone="America/Port_of_Spain" />
+  <City geoname_id="3575051" name="Arima" latitude="10.63737" longitude="-61.28228" country.iso2="TT" feature_code="PPLA" state.geoname_id="3575052" timezone="America/Port_of_Spain" />
+</SeedData>

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TMT" name="Turkmenistan Manat" />
+  <Country geoname_id="1218197" name="Turkmenistan" iso2="TM" iso3="TKM" numeric_code="795" currency.code="TMT" capital="Ashgabat" continent="AS" dialling_code="993" languages="tk,ru,uz" timezones="Asia/Ashgabat" neighbours.iso2="AF,IR,UZ,KZ" latitude="39.75" longitude="59.66667" />
+  <State geoname_id="162152" name="Balkan" country.iso2="TM" code="TM.02" type="ADM1" latitude="40" longitude="54.5" />
+  <State geoname_id="162181" name="Ahal" country.iso2="TM" code="TM.01" type="ADM1" latitude="38.25" longitude="59.75" />
+  <State geoname_id="162182" name="Ashgabat" country.iso2="TM" code="TM.S" type="ADM1" latitude="37.95" longitude="58.38333" />
+  <State geoname_id="601465" name="Dasoguz" country.iso2="TM" code="TM.03" type="ADM1" latitude="41" longitude="58.5" />
+  <State geoname_id="1218666" name="Mary" country.iso2="TM" code="TM.05" type="ADM1" latitude="37" longitude="62.5" />
+  <State geoname_id="1219651" name="Lebap" country.iso2="TM" code="TM.04" type="ADM1" latitude="39" longitude="63" />
+  <City geoname_id="161370" name="Etrek" latitude="37.66157" longitude="54.76395" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161371" name="Esenguly" latitude="37.46797" longitude="53.97951" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161376" name="Ýuwangala" latitude="38.44526" longitude="56.50009" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161398" name="Ýasga" latitude="39.70768" longitude="55.5576" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161399" name="Ýaşlyk" latitude="37.78014" longitude="58.88904" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161402" name="Ýartygala" latitude="38.16208" longitude="56.23846" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161407" name="Ýaňgala" latitude="38.12317" longitude="57.9471" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161434" name="Gulmaç" latitude="39.05832" longitude="55.93576" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161455" name="Tutlygala" latitude="38.40839" longitude="56.72821" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161529" name="Şorgala" latitude="38.10758" longitude="58.03077" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161538" name="Gyzylbaýyr" latitude="38.21994" longitude="55.65308" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161583" name="Paraw" latitude="39.03174" longitude="56.06065" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161597" name="Ekerem" latitude="38.06616" longitude="53.84091" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161603" name="Oglanly" latitude="39.84849" longitude="54.4943" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161609" name="Nowata" latitude="38.08318" longitude="57.96868" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161611" name="Nohur" latitude="38.48157" longitude="57.03319" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161616" name="Balkanabat" latitude="39.51075" longitude="54.36713" country.iso2="TM" feature_code="PPLA" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161622" name="Näre" latitude="38.44922" longitude="56.35912" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161647" name="Mehinli" latitude="37.46612" longitude="59.41618" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161672" name="Gyzylymam" latitude="38.14662" longitude="56.03957" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161701" name="Kuruždeý" latitude="38.3411" longitude="56.74242" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161707" name="Türkmenistan" latitude="38.19906" longitude="57.94987" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161730" name="Könegümmez" latitude="38.38434" longitude="56.95768" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161754" name="Gyzylsuw" latitude="39.79766" longitude="53.01155" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161772" name="Hurmantgökje" latitude="38.07254" longitude="58.01733" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161773" name="Hudaýberdi" latitude="39.94198" longitude="54.78217" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161784" name="Hojagala" latitude="38.711" longitude="56.3399" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161785" name="Hojagala" latitude="38.25177" longitude="56.80995" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161820" name="Könekesir" latitude="38.22038" longitude="56.92498" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161825" name="Kelejar" latitude="38.09858" longitude="58.04953" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161877" name="Garagöl" latitude="39.37982" longitude="53.17342" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161901" name="Kaka" latitude="37.34821" longitude="59.61431" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161908" name="Yzgant" latitude="38.18249" longitude="58.11344" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161931" name="Gyzylarbat" latitude="38.97723" longitude="56.27778" country.iso2="TM" feature_code="PPLA2" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161940" name="Gämi" latitude="37.90735" longitude="58.47039" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161943" name="Gumdag" latitude="39.20237" longitude="54.58746" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161950" name="Gökdepe" latitude="38.15863" longitude="57.96072" country.iso2="TM" feature_code="PPLA2" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161957" name="Gäwers" latitude="37.79405" longitude="58.72702" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161963" name="Gökdepe obasy" latitude="38.23454" longitude="57.96951" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="161974" name="Bereket" latitude="39.24463" longitude="55.51536" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161980" name="Magtymguly" latitude="38.43637" longitude="56.28401" country.iso2="TM" feature_code="PPLA2" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161997" name="Jebel" latitude="39.63101" longitude="54.23758" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="161999" name="Janahyr" latitude="38.97276" longitude="56.22742" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162005" name="Duzlydepe" latitude="38.30157" longitude="56.74472" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162011" name="Durdyhan" latitude="38.38284" longitude="56.73811" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162037" name="Daýna" latitude="38.19219" longitude="57.00729" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162079" name="Hazar" latitude="39.4036" longitude="53.126" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162080" name="Çukurýurt" latitude="38.23081" longitude="56.89382" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162099" name="Büzmeýin" latitude="38.05415" longitude="58.19721" country.iso2="TM" feature_code="PPL" state.geoname_id="162182" timezone="Asia/Ashgabat" />
+  <City geoname_id="162106" name="Bugdaýly" latitude="38.49373" longitude="54.37778" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162118" name="Bokurdak" latitude="38.76307" longitude="58.49269" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162121" name="Ahal" latitude="38.21978" longitude="58.01605" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162141" name="Belek" latitude="39.93853" longitude="53.84731" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="162158" name="Bäherden" latitude="38.43624" longitude="57.43158" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162160" name="Babaarap" latitude="38.09737" longitude="58.1083" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162163" name="Berkarar" latitude="37.64929" longitude="59.14795" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162183" name="Ashgabat" latitude="37.95" longitude="58.38333" country.iso2="TM" feature_code="PPLC" state.geoname_id="162182" timezone="Asia/Ashgabat" />
+  <City geoname_id="162192" name="Arçman" latitude="38.54346" longitude="57.15711" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162197" name="Arapgala" latitude="37.34566" longitude="59.52993" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162199" name="Änew" latitude="37.88754" longitude="58.51596" country.iso2="TM" feature_code="PPLA" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162234" name="Akdepe" latitude="38.30815" longitude="57.59756" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="162239" name="Ak" latitude="38.14726" longitude="56.11912" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="162245" name="Ajyýap" latitude="37.41972" longitude="54.15833" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="442578" name="Garadepe" latitude="38.0321" longitude="54.03432" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="442580" name="Gamyşlyja" latitude="38.39325" longitude="54.01664" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="442582" name="Gögerendag" latitude="38.88337" longitude="54.33214" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="442587" name="Şahman" latitude="38.40578" longitude="54.46111" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="601432" name="Yylanly" latitude="41.83333" longitude="59.65" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601442" name="Ýaňyajy" latitude="40.02051" longitude="53.32675" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="601460" name="Gubadag" latitude="42.07948" longitude="59.94964" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601475" name="Görogly" latitude="41.65041" longitude="59.9164" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601532" name="Saparmyrat Türkmenbaşy" latitude="42.37986" longitude="58.814" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601534" name="Oýrat" latitude="41.9458" longitude="59.90885" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601551" name="Akdepe" latitude="42.05513" longitude="59.37877" country.iso2="TM" feature_code="PPLA2" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601571" name="Guwlymaýak" latitude="40.24698" longitude="52.74096" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="601594" name="Türkmenbaşy" latitude="40.02216" longitude="52.95517" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="601608" name="Köneürgenç" latitude="42.32613" longitude="59.15307" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601661" name="Boldumsaz" latitude="42.12763" longitude="59.6723" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601665" name="Türkmenbaşy" latitude="40.00857" longitude="53.11245" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="601705" name="Gyzylgaýa" latitude="40.62135" longitude="55.46694" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="601734" name="Daşoguz" latitude="41.83625" longitude="59.96661" country.iso2="TM" feature_code="PPLA" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="601744" name="Çagyl" latitude="40.78463" longitude="55.38126" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="601758" name="Garabogaz" latitude="41.54013" longitude="52.57344" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218021" name="Yolöten" latitude="37.29886" longitude="62.35975" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218089" name="Garlyk" latitude="37.5899" longitude="66.34081" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218110" name="Ýagtyýol" latitude="37.80344" longitude="62.02294" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218176" name="Bagtyýarlyk" latitude="38.08881" longitude="62.79582" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218195" name="Türkmengala" latitude="37.42469" longitude="62.33821" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218239" name="Tejen" latitude="37.38338" longitude="60.50545" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218243" name="Gaňňaly" latitude="37.03417" longitude="60.79656" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218292" name="Tallymerjen" latitude="38.15686" longitude="65.50297" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218401" name="Şatlyk" latitude="37.60724" longitude="61.59394" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218420" name="Seýdi" latitude="39.4816" longitude="62.91374" country.iso2="TM" feature_code="PPLA3" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218436" name="Saýat" latitude="38.78393" longitude="63.88035" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218456" name="Sarahs" latitude="36.52381" longitude="61.21477" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218472" name="Sakarçäge" latitude="37.66351" longitude="61.66007" country.iso2="TM" feature_code="PPLA2" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218495" name="Berkarar" latitude="37.95334" longitude="62.66572" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218612" name="Murgap" latitude="37.49656" longitude="61.97142" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218640" name="Serhetçi" latitude="35.29111" longitude="62.39472" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218656" name="Mekan" latitude="38.27337" longitude="64.57907" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218667" name="Mary" latitude="37.59378" longitude="61.83031" country.iso2="TM" feature_code="PPLA" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218780" name="Künjek" latitude="37.56329" longitude="66.42197" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218853" name="Garaşsyzlyk" latitude="37.39188" longitude="60.4349" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218856" name="Kommunizm" latitude="37.61185" longitude="61.92482" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218928" name="Hojambaz" latitude="38.11635" longitude="65.00347" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218943" name="Hojeýpil" latitude="37.9475" longitude="66.64303" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1218987" name="Halaç" latitude="38.07201" longitude="64.87938" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219000" name="Kerkiçi" latitude="37.85075" longitude="65.2433" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219002" name="Kerki" latitude="37.84079" longitude="65.20639" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219148" name="Karabekaul" latitude="38.48457" longitude="64.15149" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219369" name="Deňizhan" latitude="37.23554" longitude="61.24546" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219377" name="Serhetabat" latitude="35.27992" longitude="62.34383" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219392" name="Magdanly" latitude="37.80725" longitude="66.05688" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219431" name="Farap" latitude="39.17037" longitude="63.61165" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219501" name="Duşak" latitude="37.19518" longitude="60.02469" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219513" name="Dostluk" latitude="37.74548" longitude="65.33761" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219525" name="Dänew" latitude="39.26284" longitude="63.18429" country.iso2="TM" feature_code="PPLA2" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219638" name="Çaşgyn" latitude="37.79729" longitude="61.54905" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219647" name="Köýtendag" latitude="37.51557" longitude="66.01348" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219649" name="Türkmenabat" latitude="39.07328" longitude="63.57861" country.iso2="TM" feature_code="PPLA" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219688" name="Burdalyk" latitude="38.45272" longitude="64.37514" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219762" name="Bayramaly" latitude="37.61852" longitude="62.16715" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219811" name="Babadaykhan" latitude="37.68333" longitude="60.43333" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219812" name="Babadaýhan" latitude="37.68995" longitude="60.39416" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219855" name="Astanababa" latitude="37.90206" longitude="65.12503" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219915" name="Alnyş" latitude="37.26089" longitude="62.38501" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219916" name="Akgüzer" latitude="37.29577" longitude="62.26562" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="1219964" name="Çaçe" latitude="36.75594" longitude="60.47195" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="1465090" name="Oguzhan" latitude="37.31817" longitude="61.08618" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1465114" name="Tagtabazar" latitude="35.95531" longitude="62.91739" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="1514745" name="Şabat" latitude="41.83271" longitude="60.12932" country.iso2="TM" feature_code="PPL" timezone="Asia/Ashgabat" />
+  <City geoname_id="1514768" name="Lebap" latitude="41.04939" longitude="61.8824" country.iso2="TM" feature_code="PPLA3" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1514792" name="Gazojak" latitude="41.18746" longitude="61.4036" country.iso2="TM" feature_code="PPLA3" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="1514801" name="Darganata" latitude="40.48204" longitude="62.1586" country.iso2="TM" feature_code="PPLA2" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="8701627" name="Gargyly" latitude="38.24009" longitude="56.83312" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="8707480" name="Garakel" latitude="38.42783" longitude="56.33216" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="8707481" name="Sakgar" latitude="38.43158" longitude="56.39387" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="8756059" name="Parahat" latitude="37.83351" longitude="59.03755" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8769688" name="Ýaşyldepe" latitude="37.80344" longitude="58.84373" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8770087" name="Gulangyrlan" latitude="37.9319" longitude="58.90859" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8773776" name="Balykçy" latitude="37.69859" longitude="59.1093" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8774639" name="Bereket" latitude="37.83644" longitude="58.90772" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8999450" name="Öňaldy" latitude="37.99786" longitude="58.60531" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8999943" name="Täzedurmuş" latitude="37.93282" longitude="58.58545" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="8999965" name="Magtymguly" latitude="37.88341" longitude="58.51573" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="9642356" name="Bowga" latitude="38.1239" longitude="57.99944" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="9642358" name="Bükri" latitude="38.1064" longitude="57.97853" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="9643348" name="Tozanly" latitude="38.05305" longitude="58.45328" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="9643371" name="Talhanly" latitude="38.1082" longitude="58.20235" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="9643374" name="Orazow" latitude="38.11936" longitude="58.34878" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="12226650" name="Hasan" latitude="40.18009" longitude="53.53447" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="12226652" name="Akdaş" latitude="40.04231" longitude="53.12677" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="12226687" name="Isgender" latitude="39.07695" longitude="55.9288" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="12226690" name="Uzboý" latitude="39.33845" longitude="54.14929" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="12233939" name="Gyzylgaýa" latitude="38.7964" longitude="63.91661" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="12233963" name="Garaköl" latitude="36.84757" longitude="62.47731" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="12233993" name="Çarwadar" latitude="40.85694" longitude="61.9792" country.iso2="TM" feature_code="PPLA3" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="13526673" name="Arkadag" latitude="38.06969" longitude="58.06777" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13562180" name="Bereketli zaman" latitude="37.79884" longitude="58.7103" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13562181" name="Gäwers bekedi" latitude="37.82942" longitude="58.75113" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13562212" name="Altyn asyr" latitude="37.28158" longitude="60.70432" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13562325" name="Aşyr Kakabaýew" latitude="42.28167" longitude="58.71935" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="13562365" name="Täze eýýam" latitude="38.17249" longitude="58.04702" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13580010" name="Bagtyýarlyk" latitude="37.41207" longitude="60.43535" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13580562" name="Parahat" latitude="37.51151" longitude="61.03786" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="13580852" name="Lälezar" latitude="37.31136" longitude="62.25485" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="13589074" name="Çärjew" latitude="39.09159" longitude="63.49338" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="13590046" name="Gökçäge" latitude="42.01702" longitude="59.85543" country.iso2="TM" feature_code="PPL" state.geoname_id="601465" timezone="Asia/Ashgabat" />
+  <City geoname_id="13608018" name="Döwletli" latitude="38.01102" longitude="65.56839" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="13645711" name="Gökdepe" latitude="37.51497" longitude="62.02253" country.iso2="TM" feature_code="PPL" state.geoname_id="1218666" timezone="Asia/Ashgabat" />
+  <City geoname_id="13645737" name="Zynhary" latitude="38.11031" longitude="64.74511" country.iso2="TM" feature_code="PPL" state.geoname_id="1219651" timezone="Asia/Ashgabat" />
+  <City geoname_id="13697466" name="Ýankel" latitude="38.42885" longitude="56.35923" country.iso2="TM" feature_code="PPL" state.geoname_id="162152" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713005" name="Bugdaýly" latitude="37.85102" longitude="58.74784" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713006" name="Saryk" latitude="37.97307" longitude="58.79572" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713007" name="Derýa" latitude="37.88513" longitude="58.75323" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713010" name="Akýaýla" latitude="37.78466" longitude="58.97483" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713012" name="Garagum" latitude="37.84866" longitude="59.1026" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713013" name="Sähra" latitude="37.88679" longitude="58.83623" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713014" name="Täzeoba" latitude="37.98173" longitude="58.8631" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713026" name="Toraňňyly" latitude="38.14036" longitude="58.39828" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713027" name="Nazarly" latitude="38.16142" longitude="58.38644" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+  <City geoname_id="13713047" name="Akgoňur" latitude="38.09071" longitude="58.06091" country.iso2="TM" feature_code="PPL" state.geoname_id="162181" timezone="Asia/Ashgabat" />
+</SeedData>

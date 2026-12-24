@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="1546748" name="French Southern Territories" iso2="TF" iso3="ATF" numeric_code="260" currency.code="EUR" capital="Port-aux-Francais" continent="AN" languages="fr" timezones="Indian/Kerguelen" />
+  <State geoname_id="936339" name="Crozet" country.iso2="TF" code="TF.02" type="ADM1" latitude="-46.41667" longitude="51" />
+  <State geoname_id="1546558" name="Kerguelen" country.iso2="TF" code="TF.03" type="ADM1" latitude="-49.25" longitude="69.16667" />
+  <State geoname_id="1547221" name="Saint-Paul-et-Amsterdam" country.iso2="TF" code="TF.01" type="ADM1" latitude="-37.83333" longitude="77.55" />
+  <State geoname_id="6690916" name="Îles Éparses" country.iso2="TF" code="TF.05" type="ADM1" latitude="-17.04333" longitude="42.7448" />
+  <State geoname_id="6690917" name="Terre-Adélie" country.iso2="TF" code="TF.04" type="ADM1" latitude="-59.99856" longitude="138.9913" />
+  <City geoname_id="1546102" name="Port-aux-Français" latitude="-49.34916" longitude="70.21937" country.iso2="TF" feature_code="PPLC" state.geoname_id="1546558" timezone="Indian/Kerguelen" />
+</SeedData>

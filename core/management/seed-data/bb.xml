@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BBD" name="Barbados Dollar" />
+  <Country geoname_id="3374084" name="Barbados" iso2="BB" iso3="BRB" numeric_code="052" currency.code="BBD" capital="Bridgetown" continent="NA" dialling_code="+1-246" languages="en-BB" timezones="America/Barbados" latitude="13.16453" longitude="-59.55165" />
+  <State geoname_id="3373551" name="Saint Thomas" country.iso2="BB" code="BB.11" type="ADM1" latitude="13.17932" longitude="-59.58787" />
+  <State geoname_id="3373553" name="Saint Philip" country.iso2="BB" code="BB.10" type="ADM1" latitude="13.1339" longitude="-59.46402" />
+  <State geoname_id="3373554" name="Saint Peter" country.iso2="BB" code="BB.09" type="ADM1" latitude="13.26096" longitude="-59.61585" />
+  <State geoname_id="3373557" name="Saint Michael" country.iso2="BB" code="BB.08" type="ADM1" latitude="13.12633" longitude="-59.59817" />
+  <State geoname_id="3373565" name="Saint Lucy" country.iso2="BB" code="BB.07" type="ADM1" latitude="13.30728" longitude="-59.61937" />
+  <State geoname_id="3373568" name="Saint Joseph" country.iso2="BB" code="BB.06" type="ADM1" latitude="13.2056" longitude="-59.54418" />
+  <State geoname_id="3373569" name="Saint John" country.iso2="BB" code="BB.05" type="ADM1" latitude="13.17581" longitude="-59.50303" />
+  <State geoname_id="3373570" name="Saint James" country.iso2="BB" code="BB.04" type="ADM1" latitude="13.21183" longitude="-59.61956" />
+  <State geoname_id="3373572" name="Saint George" country.iso2="BB" code="BB.03" type="ADM1" latitude="13.13933" longitude="-59.54345" />
+  <State geoname_id="3373580" name="Saint Andrew" country.iso2="BB" code="BB.02" type="ADM1" latitude="13.23986" longitude="-59.5783" />
+  <State geoname_id="3373988" name="Christ Church" country.iso2="BB" code="BB.01" type="ADM1" latitude="13.08734" longitude="-59.52418" />
+  <City geoname_id="3373419" name="White Hill" latitude="13.21373" longitude="-59.58111" country.iso2="BB" feature_code="PPL" state.geoname_id="3373580" timezone="America/Barbados" />
+  <City geoname_id="3373430" name="Welchman Hall" latitude="13.18676" longitude="-59.57663" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373551" timezone="America/Barbados" />
+  <City geoname_id="3373477" name="Crane" latitude="13.10487" longitude="-59.44861" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373553" timezone="America/Barbados" />
+  <City geoname_id="3373505" name="Speightstown" latitude="13.25072" longitude="-59.64396" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373554" timezone="America/Barbados" />
+  <City geoname_id="3373515" name="Six Cross Roads" latitude="13.11772" longitude="-59.477" country.iso2="BB" feature_code="PPL" state.geoname_id="3373988" timezone="America/Barbados" />
+  <City geoname_id="3373652" name="Oistins" latitude="13.07067" longitude="-59.54637" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373988" timezone="America/Barbados" />
+  <City geoname_id="3373689" name="Mile and a Quarter" latitude="13.26597" longitude="-59.62207" country.iso2="BB" feature_code="PPL" state.geoname_id="3373554" timezone="America/Barbados" />
+  <City geoname_id="3373790" name="Holetown" latitude="13.18672" longitude="-59.63808" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373570" timezone="America/Barbados" />
+  <City geoname_id="3373805" name="Hastings" latitude="13.07513" longitude="-59.59688" country.iso2="BB" feature_code="PPL" state.geoname_id="3373988" timezone="America/Barbados" />
+  <City geoname_id="3373831" name="Greenland" latitude="13.25808" longitude="-59.57763" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373580" timezone="America/Barbados" />
+  <City geoname_id="3373877" name="Four Cross Roads" latitude="13.17018" longitude="-59.52186" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373569" timezone="America/Barbados" />
+  <City geoname_id="3373942" name="Crab Hill" latitude="13.3196" longitude="-59.63831" country.iso2="BB" feature_code="PPL" state.geoname_id="3373565" timezone="America/Barbados" />
+  <City geoname_id="3373993" name="Checker Hall" latitude="13.28445" longitude="-59.64223" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373565" timezone="America/Barbados" />
+  <City geoname_id="3374036" name="Bridgetown" latitude="13.10732" longitude="-59.62021" country.iso2="BB" feature_code="PPLC" state.geoname_id="3373557" timezone="America/Barbados" />
+  <City geoname_id="3374056" name="Blackmans" latitude="13.18501" longitude="-59.54519" country.iso2="BB" feature_code="PPL" state.geoname_id="3373568" timezone="America/Barbados" />
+  <City geoname_id="3374083" name="Bathsheba" latitude="13.21133" longitude="-59.52596" country.iso2="BB" feature_code="PPLA" state.geoname_id="3373568" timezone="America/Barbados" />
+</SeedData>

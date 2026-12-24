@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="HTG" name="Gourde" />
+  <Country geoname_id="3723988" name="Haiti" iso2="HT" iso3="HTI" numeric_code="332" currency.code="HTG" capital="Port-au-Prince" continent="NA" dialling_code="509" languages="ht,fr-HT" timezones="America/Port-au-Prince" neighbours.iso2="DO" latitude="19.07582" longitude="-72.29616" />
+  <State geoname_id="3716950" name="Sud-Est" country.iso2="HT" code="HT.13" type="ADM1" latitude="18.3" longitude="-72.4" />
+  <State geoname_id="3716952" name="Sud" country.iso2="HT" code="HT.12" type="ADM1" latitude="18.3" longitude="-73.73333" />
+  <State geoname_id="3719432" name="Ouest" country.iso2="HT" code="HT.11" type="ADM1" latitude="18.66381" longitude="-72.29141" />
+  <State geoname_id="3719536" name="Nord-Ouest" country.iso2="HT" code="HT.03" type="ADM1" latitude="19.83333" longitude="-73" />
+  <State geoname_id="3719540" name="Nord-Est" country.iso2="HT" code="HT.10" type="ADM1" latitude="19.48897" longitude="-71.85713" />
+  <State geoname_id="3719543" name="Nord" country.iso2="HT" code="HT.09" type="ADM1" latitude="19.6" longitude="-72.3" />
+  <State geoname_id="3724613" name="Grand'Anse" country.iso2="HT" code="HT.14" type="ADM1" latitude="18.5" longitude="-74.08333" />
+  <State geoname_id="3728069" name="Centre" country.iso2="HT" code="HT.07" type="ADM1" latitude="19" longitude="-72" />
+  <State geoname_id="3731053" name="Artibonite" country.iso2="HT" code="HT.06" type="ADM1" latitude="19.33333" longitude="-72.5" />
+  <State geoname_id="7115999" name="Nippes" country.iso2="HT" code="HT.15" type="ADM1" latitude="18.44835" longitude="-73.4285" />
+  <City geoname_id="3716044" name="Verrettes" latitude="19.0505" longitude="-72.46585" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716224" name="Trou du Nord" latitude="19.61668" longitude="-72.02442" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716403" name="Torbeck" latitude="18.16338" longitude="-73.80949" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716619" name="Tiburon" latitude="18.32589" longitude="-74.39598" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716663" name="Thomonde" latitude="19.0173" longitude="-71.96235" country.iso2="HT" feature_code="PPL" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716667" name="Thomazeau" latitude="18.65297" longitude="-72.09391" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716669" name="Thomassique" latitude="19.08209" longitude="-71.83855" country.iso2="HT" feature_code="PPL" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716679" name="Thiotte" latitude="18.24384" longitude="-71.84157" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716737" name="Terrier Rouge" latitude="19.63634" longitude="-71.95483" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716785" name="Terre Neuve" latitude="19.59946" longitude="-72.78088" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3716980" name="Sources Chaudes" latitude="18.48392" longitude="-74.28673" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717546" name="Saint-Raphaël" latitude="19.43877" longitude="-72.1991" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717560" name="Saint-Michel de l'Atalaye" latitude="19.37084" longitude="-72.33472" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717588" name="Saint-Marc" latitude="19.11136" longitude="-72.70078" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717596" name="Saint-Louis du Sud" latitude="18.26241" longitude="-73.54603" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717600" name="Saint-Louis du Nord" latitude="19.93397" longitude="-72.72138" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717617" name="Saint-Jean du Sud" latitude="18.07611" longitude="-73.81254" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3717916" name="Roche-à-Bateau" latitude="18.18182" longitude="-74.00345" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718199" name="Ranquitte" latitude="19.41327" longitude="-72.08077" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718278" name="Quartier Morin" latitude="19.69696" longitude="-72.15712" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718411" name="Port-Margot" latitude="19.7518" longitude="-72.43006" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718420" name="Port-de-Paix" latitude="19.93984" longitude="-72.83037" country.iso2="HT" feature_code="PPLA" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718426" name="Port-au-Prince" latitude="18.54349" longitude="-72.33881" country.iso2="HT" feature_code="PPLC" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718431" name="Port-à-Piment" latitude="18.24963" longitude="-74.0971" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718666" name="Plaisance" latitude="19.59795" longitude="-72.46994" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718707" name="Plaine du Nord" latitude="19.67707" longitude="-72.26969" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718826" name="Pilate" latitude="19.66745" longitude="-72.55229" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718834" name="Pignon" latitude="19.33594" longitude="-72.11662" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718924" name="Phaëton" latitude="19.67525" longitude="-71.89691" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718938" name="Petit Trou de Nippes" latitude="18.52535" longitude="-73.50815" country.iso2="HT" feature_code="PPL" state.geoname_id="7115999" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718962" name="Tigwav" latitude="18.43117" longitude="-72.86521" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3718975" name="Petite Rivière de Nippes" latitude="18.47611" longitude="-73.23495" country.iso2="HT" feature_code="PPL" state.geoname_id="7115999" timezone="America/Port-au-Prince" />
+  <City geoname_id="3719008" name="Petite Anse" latitude="19.63011" longitude="-73.15499" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3719028" name="Pétionville" latitude="18.5125" longitude="-72.28528" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3719099" name="Perches" latitude="19.52201" longitude="-71.92323" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3719436" name="Ouanaminthe" latitude="19.54934" longitude="-71.72475" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3720455" name="Moron" latitude="18.56039" longitude="-74.25777" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3720667" name="Montòrganize" latitude="19.40815" longitude="-71.78132" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3720765" name="Môle Saint-Nicolas" latitude="19.80794" longitude="-73.37786" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3720811" name="Mirebalais" latitude="18.83455" longitude="-72.1048" country.iso2="HT" feature_code="PPL" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3720824" name="Miragoâne" latitude="18.44599" longitude="-73.08957" country.iso2="HT" feature_code="PPLA" state.geoname_id="7115999" timezone="America/Port-au-Prince" />
+  <City geoname_id="3720854" name="Milot" latitude="19.60837" longitude="-72.21319" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3721280" name="Marmelade" latitude="19.51736" longitude="-72.36133" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3721313" name="Marigot" latitude="18.23167" longitude="-72.32289" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3721711" name="Mayisad" latitude="19.17607" longitude="-72.13958" country.iso2="HT" feature_code="PPL" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722110" name="Limonade" latitude="19.67014" longitude="-72.1243" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722124" name="Lenbe" latitude="19.70603" longitude="-72.40336" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722239" name="Les Irois" latitude="18.4049" longitude="-74.4528" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722253" name="Les Anglais" latitude="18.3054" longitude="-74.21968" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722286" name="Léogâne" latitude="18.5111" longitude="-72.63343" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722339" name="Borgne" latitude="19.84507" longitude="-72.52349" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722563" name="L'Asile" latitude="18.38398" longitude="-73.41435" country.iso2="HT" feature_code="PPL" state.geoname_id="7115999" timezone="America/Port-au-Prince" />
+  <City geoname_id="3722579" name="Lascahobas" latitude="18.83047" longitude="-71.93563" country.iso2="HT" feature_code="PPL" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3723440" name="Kenscoff" latitude="18.44773" longitude="-72.28398" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3723593" name="Jérémie" latitude="18.65" longitude="-74.11667" country.iso2="HT" feature_code="PPLA" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3723618" name="Jean-Rabel" latitude="19.85379" longitude="-73.19131" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3723779" name="Jacmel" latitude="18.23569" longitude="-72.53686" country.iso2="HT" feature_code="PPLA" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3723841" name="Hinche" latitude="19.1409" longitude="-72.01194" country.iso2="HT" feature_code="PPLA" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724145" name="Gros Morne" latitude="19.6708" longitude="-72.67808" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724233" name="Gressier" latitude="18.54091" longitude="-72.52679" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724331" name="Grand Gosier" latitude="18.18543" longitude="-71.9182" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724337" name="Grangwav" latitude="18.4259" longitude="-72.76995" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724432" name="Grande Saline" latitude="19.26513" longitude="-72.76897" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724439" name="Grande Rivière du Nord" latitude="19.57744" longitude="-72.16872" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3724696" name="Gonaïves" latitude="19.44755" longitude="-72.68928" country.iso2="HT" feature_code="PPLA" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725170" name="Fort Liberté" latitude="19.66254" longitude="-71.8351" country.iso2="HT" feature_code="PPLA" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725222" name="Fonds Verrettes" latitude="18.39566" longitude="-71.85634" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725276" name="Fond Parisien" latitude="18.50547" longitude="-71.98122" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725364" name="Fond des Blancs" latitude="18.27782" longitude="-73.12733" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725416" name="Fond Bassin Bleu" latitude="19.79445" longitude="-72.79949" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725519" name="Ferrier" latitude="19.61549" longitude="-71.77792" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3725663" name="Ennery" latitude="19.48342" longitude="-72.48537" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3726263" name="Dondon" latitude="19.52734" longitude="-72.24337" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3726540" name="Dessalines" latitude="19.26177" longitude="-72.51611" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3726674" name="Désarmes" latitude="18.99345" longitude="-72.39058" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3726728" name="Dérac" latitude="19.65476" longitude="-71.81451" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3726786" name="Delmas" latitude="18.54478" longitude="-72.30036" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727055" name="Dame-Marie" latitude="18.56107" longitude="-74.42167" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727135" name="Croix-des-Bouquets" latitude="18.57677" longitude="-72.22625" country.iso2="HT" feature_code="PPLA2" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727287" name="Kotdefè" latitude="18.18872" longitude="-73.00287" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727297" name="Koto" latitude="18.20601" longitude="-74.04013" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727327" name="Cornillon" latitude="18.67546" longitude="-71.95271" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727398" name="Corail" latitude="18.56766" longitude="-73.88942" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727902" name="Chardonnière" latitude="18.27484" longitude="-74.16613" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727944" name="Chantal" latitude="18.20169" longitude="-73.88957" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3727984" name="Chambellan" latitude="18.55037" longitude="-74.31317" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728054" name="Cerca la Source" latitude="19.16696" longitude="-71.79015" country.iso2="HT" feature_code="PPL" state.geoname_id="3728069" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728093" name="Cayes-Jacmel" latitude="18.2311" longitude="-72.39545" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728097" name="Les Cayes" latitude="18.19199" longitude="-73.74948" country.iso2="HT" feature_code="PPLA" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728122" name="Cavaillon" latitude="18.29987" longitude="-73.65455" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728386" name="Carice" latitude="19.37795" longitude="-71.8303" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728428" name="Caracol" latitude="19.69274" longitude="-72.01733" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728474" name="Cap-Haïtien" latitude="19.75938" longitude="-72.19815" country.iso2="HT" feature_code="PPLA" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728562" name="Camp Perrin" latitude="18.32648" longitude="-73.86734" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3728964" name="Cabaret" latitude="18.73582" longitude="-72.41929" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3729548" name="Bombardopolis" latitude="19.69142" longitude="-73.33769" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3730363" name="Belle-Anse" latitude="18.23768" longitude="-72.06638" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3730800" name="Baradères" latitude="18.48255" longitude="-73.63884" country.iso2="HT" feature_code="PPL" state.geoname_id="7115999" timezone="America/Port-au-Prince" />
+  <City geoname_id="3730932" name="Baie de Henne" latitude="19.66307" longitude="-73.20943" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3730937" name="Bahon" latitude="19.46959" longitude="-72.11466" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731087" name="Arcahaie" latitude="19.81667" longitude="-72.91667" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731088" name="Arcahaie" latitude="18.77019" longitude="-72.51226" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731095" name="Aquin" latitude="18.27974" longitude="-73.39433" country.iso2="HT" feature_code="PPL" state.geoname_id="3716952" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731105" name="Anse Rouge" latitude="19.63382" longitude="-73.0553" country.iso2="HT" feature_code="PPL" state.geoname_id="3731053" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731123" name="Anse-à-Veau" latitude="18.5011" longitude="-73.3449" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731126" name="Anse-à-Pitre" latitude="18.05" longitude="-71.75" country.iso2="HT" feature_code="PPL" state.geoname_id="3716950" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731132" name="Anse à Galets" latitude="18.83449" longitude="-72.86644" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731230" name="Acul Samedi" latitude="19.51881" longitude="-71.88214" country.iso2="HT" feature_code="PPL" state.geoname_id="3719540" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731233" name="Acul du Nord" latitude="19.68075" longitude="-72.31978" country.iso2="HT" feature_code="PPL" state.geoname_id="3719543" timezone="America/Port-au-Prince" />
+  <City geoname_id="3731257" name="Les Abricots" latitude="18.64901" longitude="-74.30786" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+  <City geoname_id="3740007" name="Cité Soleil" latitude="18.58028" longitude="-72.33806" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="3740016" name="Ti Port-de-Paix" latitude="19.93333" longitude="-72.83333" country.iso2="HT" feature_code="PPL" state.geoname_id="3719536" timezone="America/Port-au-Prince" />
+  <City geoname_id="6201369" name="Carrefour" latitude="18.53333" longitude="-72.4" country.iso2="HT" feature_code="PPL" state.geoname_id="3719432" timezone="America/Port-au-Prince" />
+  <City geoname_id="12558105" name="Sassier" latitude="18.58336" longitude="-74.11833" country.iso2="HT" feature_code="PPL" state.geoname_id="3724613" timezone="America/Port-au-Prince" />
+</SeedData>

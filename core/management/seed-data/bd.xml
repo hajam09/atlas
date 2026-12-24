@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BDT" name="Taka" />
+  <Country geoname_id="1210997" name="Bangladesh" iso2="BD" iso3="BGD" numeric_code="050" currency.code="BDT" capital="Dhaka" continent="AS" dialling_code="880" languages="bn-BD,en" timezones="Asia/Dhaka" neighbours.iso2="MM,IN" latitude="24" longitude="90" />
+  <State geoname_id="1337166" name="Rajshahi Division" country.iso2="BD" code="BD.83" type="ADM1" latitude="24.63333" longitude="89" />
+  <State geoname_id="1337179" name="Dhaka Division" country.iso2="BD" code="BD.81" type="ADM1" latitude="23.83333" longitude="90.25" />
+  <State geoname_id="1337200" name="Chittagong" country.iso2="BD" code="BD.84" type="ADM1" latitude="22.91667" longitude="91.5" />
+  <State geoname_id="1337210" name="Khulna Division" country.iso2="BD" code="BD.82" type="ADM1" latitude="22.91667" longitude="89.33333" />
+  <State geoname_id="1337229" name="Barisal Division" country.iso2="BD" code="BD.85" type="ADM1" latitude="22.5" longitude="90.33333" />
+  <State geoname_id="1477362" name="Sylhet Division" country.iso2="BD" code="BD.86" type="ADM1" latitude="24.66667" longitude="91.66667" />
+  <State geoname_id="7671048" name="Rangpur Division" country.iso2="BD" code="BD.87" type="ADM1" latitude="25.83333" longitude="89" />
+  <State geoname_id="11287936" name="Mymensingh Division" country.iso2="BD" code="BD.H" type="ADM1" latitude="24.72937" longitude="90.38109" />
+  <City geoname_id="1185092" name="Thākurgaon" latitude="26.03097" longitude="88.46989" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185095" name="Teknāf" latitude="20.85829" longitude="92.29773" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185098" name="Tungi" latitude="23.89154" longitude="90.40232" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185099" name="Sylhet" latitude="24.89904" longitude="91.87198" country.iso2="BD" feature_code="PPLA" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185100" name="Dohār" latitude="23.59311" longitude="90.14251" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185105" name="Sunāmganj" latitude="25.06889" longitude="91.40243" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185106" name="Jamālpur" latitude="24.91965" longitude="89.94812" country.iso2="BD" feature_code="PPLA2" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1185107" name="Shibganj" latitude="25.00146" longitude="89.32266" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185108" name="Shibganj" latitude="24.68501" longitude="88.15638" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185111" name="Sātkhira" latitude="22.70817" longitude="89.07185" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185115" name="Sirajganj" latitude="24.45771" longitude="89.70802" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185116" name="Netrakona" latitude="24.88352" longitude="90.72898" country.iso2="BD" feature_code="PPLA2" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1185117" name="Narsingdi" latitude="23.92298" longitude="90.71768" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185120" name="Sandwīp" latitude="22.51409" longitude="91.45491" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185121" name="Shāhzādpur" latitude="24.17687" longitude="89.5988" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185127" name="Rāmganj" latitude="23.1006" longitude="90.84989" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185128" name="Rajshahi" latitude="24.374" longitude="88.60114" country.iso2="BD" feature_code="PPLA" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185133" name="Purbadhala" latitude="24.94077" longitude="90.60025" country.iso2="BD" feature_code="PPLA3" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1185138" name="Pirojpur" latitude="22.57965" longitude="89.97521" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1185141" name="Panchagarh" latitude="26.33338" longitude="88.55777" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185148" name="Patiya" latitude="22.29543" longitude="91.979" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185149" name="Parbatipur" latitude="25.66369" longitude="88.93093" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185155" name="Narayanganj" latitude="23.61352" longitude="90.50298" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185156" name="Nālchiti" latitude="22.63696" longitude="90.27195" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1185159" name="Nāgarpur" latitude="24.05783" longitude="89.87696" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185160" name="Nageswari" latitude="25.96817" longitude="89.69153" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185162" name="Mymensingh" latitude="24.75636" longitude="90.40646" country.iso2="BD" feature_code="PPLA" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1185164" name="Muktāgācha" latitude="24.76484" longitude="90.25698" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1185165" name="Mirzāpur" latitude="24.10287" longitude="90.09841" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185166" name="Maulavi Bāzār" latitude="24.48888" longitude="91.77075" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185167" name="Morrelgonj" latitude="22.45566" longitude="89.85584" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185171" name="Mehendiganj" latitude="22.82257" longitude="90.52859" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1185173" name="Mathba" latitude="22.28616" longitude="89.95883" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1185181" name="Lalmonirhat" latitude="25.91719" longitude="89.44595" country.iso2="BD" feature_code="PPLA2" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185183" name="Lākshām" latitude="23.24018" longitude="91.12143" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185186" name="Comilla" latitude="23.46186" longitude="91.18503" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185188" name="Rangpur" latitude="25.74664" longitude="89.25166" country.iso2="BD" feature_code="PPLA" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185191" name="Kushtia" latitude="23.9028" longitude="89.11943" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185199" name="Kālīganj" latitude="23.40964" longitude="89.13801" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185204" name="Jhingergācha" latitude="23.11134" longitude="89.09061" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185206" name="Joypur Hāt" latitude="25.10147" longitude="89.02734" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185207" name="Ishwardi" latitude="24.12858" longitude="89.06573" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1185209" name="Habiganj" latitude="24.38044" longitude="91.41299" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185210" name="Gaurnadi" latitude="22.97372" longitude="90.22376" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1185218" name="Gafargaon" latitude="24.432" longitude="90.5585" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1185224" name="Feni" latitude="23.0144" longitude="91.3966" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185236" name="Rāipur" latitude="23.0391" longitude="90.76808" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185239" name="Sarankhola" latitude="22.31006" longitude="89.79113" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185240" name="Ramna Maidan" latitude="23.73333" longitude="90.4" country.iso2="BD" feature_code="PPLX" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185241" name="Dhaka" latitude="23.7104" longitude="90.40744" country.iso2="BD" feature_code="PPLC" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185247" name="Chilmāri" latitude="25.55613" longitude="89.67097" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185249" name="Chhāgalnāiya" latitude="23.02475" longitude="91.51091" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185251" name="Lālmohan" latitude="22.33774" longitude="90.73708" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1185252" name="Khagrachhari" latitude="23.10787" longitude="91.97007" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185254" name="Chhātak" latitude="25.03852" longitude="91.66958" country.iso2="BD" feature_code="PPLA3" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185260" name="Bhātpāra Abhaynagar" latitude="23.01472" longitude="89.43936" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185262" name="Bherāmāra" latitude="24.02452" longitude="88.99234" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185263" name="Bhairab Bāzār" latitude="24.0524" longitude="90.9764" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185270" name="Bāndarban" latitude="22.19534" longitude="92.21946" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1185272" name="Kālia" latitude="23.043" longitude="89.63094" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185274" name="Baniachang" latitude="24.51863" longitude="91.35787" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185276" name="Bājitpur" latitude="24.21623" longitude="90.95002" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185281" name="Bagerhat" latitude="22.65657" longitude="89.79123" country.iso2="BD" feature_code="PPLA2" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185283" name="Badarganj" latitude="25.67419" longitude="89.05377" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1185287" name="Ajmiriganj" latitude="24.5573" longitude="91.24176" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1185293" name="Narail" latitude="23.15509" longitude="89.49515" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185384" name="West Hetālia" latitude="22.34254" longitude="90.30275" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1185920" name="Tungipara" latitude="22.89983" longitude="89.90326" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1185999" name="Tola Nurpur" latitude="23.20128" longitude="89.18382" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1186692" name="Tājpur" latitude="23.95384" longitude="90.32295" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1186744" name="Shyampur" latitude="24.66473" longitude="91.20227" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1186765" name="Shyāmnagar" latitude="23.2443" longitude="89.19362" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1186869" name="Surjya Narayanpur" latitude="24.11801" longitude="90.5208" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1187426" name="South Galāibhānga" latitude="22.94857" longitude="90.40811" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1187530" name="Sonārgaon" latitude="23.65" longitude="90.61667" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1187805" name="Singārbīl" latitude="23.90704" longitude="91.21707" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1188204" name="Shāhbāzpur Town" latitude="24.05296" longitude="91.17193" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1188215" name="Shāhānpur" latitude="23.75272" longitude="89.10804" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1188569" name="Sarishābāri" latitude="24.75127" longitude="89.83126" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1188692" name="Sāphāisri" latitude="24.1146" longitude="90.57447" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1188741" name="Sāntala" latitude="23.20701" longitude="89.17694" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1188852" name="Samonta Bazar" latitude="23.24784" longitude="88.78382" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1188932" name="Salta" latitude="23.24871" longitude="89.20706" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1189056" name="Sakhipur" latitude="24.31988" longitude="90.16943" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1189222" name="Sahardīghi" latitude="24.83781" longitude="89.33258" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1189607" name="Rāynanda" latitude="24.10465" longitude="90.57936" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1189638" name="Raojān" latitude="22.53511" longitude="91.91919" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1189640" name="Rāutkona" latitude="24.108" longitude="90.54857" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1190038" name="Rāmkrishnapur" latitude="23.22187" longitude="89.25685" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1190121" name="Rāmdāsdi" latitude="23.19833" longitude="90.64914" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1190284" name="Rājāsan" latitude="23.84522" longitude="90.27363" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1190458" name="Rahelāpur" latitude="23.22638" longitude="89.21991" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1190723" name="Purba Narsinghapur" latitude="23.94183" longitude="90.30937" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1191139" name="Phultala" latitude="22.71673" longitude="89.51194" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1191152" name="Phuljhuri" latitude="22.2" longitude="90.06667" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1191368" name="Pālang" latitude="23.21824" longitude="90.35076" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1191658" name="Pābur" latitude="24.0885" longitude="90.54217" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1192366" name="Pār Naogaon" latitude="24.80418" longitude="88.94875" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1193058" name="Nawāb Char" latitude="23.71461" longitude="90.36684" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1193079" name="Nātna" latitude="23.75483" longitude="89.01517" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1193247" name="Narayanpur" latitude="23.64995" longitude="91.15776" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1193534" name="Nalua" latitude="22.49292" longitude="90.41245" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1193745" name="Nagar Naluākot" latitude="24.15608" longitude="90.7728" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1193823" name="Nabīnagar" latitude="23.88791" longitude="90.96792" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1193946" name="Ramnagar" latitude="23.7772" longitude="90.17604" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1194041" name="Mohammadpur" latitude="24.89843" longitude="88.52844" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1194398" name="Mirāpur" latitude="23.23051" longitude="89.18554" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1194575" name="Mātuail" latitude="23.71211" longitude="90.45983" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1195434" name="Maijdi" latitude="22.86667" longitude="91.1" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1196287" name="Lakshmipur" latitude="23.17581" longitude="90.65326" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1196292" name="Lakshmīpur" latitude="22.9443" longitude="90.83005" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1196453" name="Kutubpur" latitude="22.93049" longitude="90.38115" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1196868" name="Krishnapur" latitude="24.69149" longitude="91.22335" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1196961" name="Kotrabad" latitude="23.19363" longitude="90.65267" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1197137" name="Kismat Rājāpur" latitude="23.25224" longitude="89.24675" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1197159" name="Kismat Ināyetpur" latitude="23.24285" longitude="89.20728" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1197205" name="Kifājtnagar" latitude="23.23922" longitude="89.20617" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1197342" name="Khojārhāt" latitude="23.22788" longitude="89.19695" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1197352" name="Khudādia" latitude="24.09872" longitude="90.56803" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1197685" name="Khalitākhāli" latitude="23.83102" longitude="90.25552" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1197895" name="Kesabpur" latitude="22.90725" longitude="89.21954" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1198030" name="Kāyetkhāli" latitude="23.20995" longitude="89.24656" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1198237" name="Kāsipur" latitude="23.61222" longitude="90.48268" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1198268" name="Kashimpur" latitude="23.23237" longitude="89.20247" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1198385" name="Karnapāra" latitude="23.8267" longitude="90.25513" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1198689" name="Kardania" latitude="24.09012" longitude="90.5674" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1198732" name="Kānār" latitude="24.82712" longitude="89.31798" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1199444" name="Kaichar" latitude="24.83387" longitude="89.31998" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1199456" name="Kahitkul" latitude="24.82844" longitude="89.3362" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1199503" name="Kafrul" latitude="23.78822" longitude="90.37359" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1199691" name="Junia" latitude="24.11092" longitude="90.57209" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1199862" name="Jirāba" latitude="23.91072" longitude="90.32154" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1200109" name="Gazipur" latitude="23.99844" longitude="90.42234" country.iso2="BD" feature_code="PPLA2" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1200292" name="Jāmsing" latitude="23.86471" longitude="90.25993" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1200303" name="Jāmirdia" latitude="24.29429" longitude="90.39535" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1200398" name="Jaleshwar" latitude="23.85" longitude="90.26667" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1200474" name="Jahedpur" latitude="24.83333" longitude="91.65" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="1200738" name="Indurkani" latitude="22.4875" longitude="89.96869" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1200782" name="Imandipur" latitude="23.83915" longitude="90.26754" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1200863" name="Ichhāli" latitude="23.22915" longitude="89.24107" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1201082" name="Hatalia" latitude="22.46839" longitude="89.99351" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1201285" name="Hashimpur" latitude="23.21784" longitude="89.23471" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1201753" name="Hājīganj" latitude="23.25191" longitude="90.85508" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1201792" name="Habirbāri" latitude="24.31667" longitude="90.4" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1202120" name="Gopālganj" latitude="23.22348" longitude="90.06041" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1202570" name="Ghona" latitude="23.22697" longitude="89.18135" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1202702" name="Genda" latitude="23.82837" longitude="90.26316" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1203344" name="Farīdpur" latitude="23.60612" longitude="89.84064" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1203363" name="Fānpor" latitude="24.8455" longitude="89.32332" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1203420" name="Enayetnagar" latitude="23.62077" longitude="90.47852" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1203605" name="Dasyu Nārāyanpur" latitude="24.1349" longitude="90.54448" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1203762" name="Dukuria" latitude="23.71095" longitude="90.37414" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1203878" name="Dohazāri" latitude="22.16385" longitude="92.07333" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1203891" name="Dinajpur" latitude="25.62745" longitude="88.63779" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1203914" name="Dihi Kanejpur" latitude="23.21618" longitude="89.19864" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1204097" name="Diakhāli" latitude="23.94453" longitude="90.32354" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1204453" name="Dhanāid" latitude="23.94926" longitude="90.31472" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1204868" name="Daulatdihi" latitude="23.233" longitude="89.17303" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1204967" name="Dashtika" latitude="24.90085" longitude="89.33714" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1205399" name="Dakshin Māgura" latitude="23.77842" longitude="89.00764" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1205481" name="Uttar Char Fasson" latitude="22.22647" longitude="90.71275" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1205540" name="Dakshinpāra" latitude="20.75729" longitude="92.33341" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1205566" name="Dākātia" latitude="23.20445" longitude="89.19627" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1205599" name="Dahārpāra" latitude="23.24299" longitude="89.18393" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1205704" name="Chouhāt" latitude="24.02326" longitude="90.07604" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1205733" name="Chattogram" latitude="22.3384" longitude="91.83168" country.iso2="BD" feature_code="PPLA" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1206720" name="Uttar Char Lakshmi" latitude="21.94714" longitude="90.55137" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1207047" name="Char Bhadrāsan" latitude="23.30916" longitude="90.22698" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1207073" name="Chārbaria" latitude="24.1" longitude="90.58333" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1207144" name="Charāmaddi" latitude="22.642" longitude="90.42598" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1207337" name="Chāndpur" latitude="23.22714" longitude="90.65433" country.iso2="BD" feature_code="PPLA2" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1207512" name="Chāndāi" latitude="24.84569" longitude="89.31391" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1208011" name="Burirchar" latitude="22.13991" longitude="90.20636" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1208731" name="Bijaynagar" latitude="23.21626" longitude="89.18076" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1209106" name="Bhatara" latitude="23.8" longitude="90.45" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1209218" name="Bhangarmona" latitude="22.91743" longitude="90.3815" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1209562" name="Bera" latitude="24.07821" longitude="89.63262" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1210038" name="Bārun" latitude="24.07957" longitude="90.56077" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1210282" name="Bara Pātār Char" latitude="22.9498" longitude="90.39094" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1210324" name="Nachnapāra" latitude="22.17201" longitude="89.96931" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1210426" name="Barajona" latitude="24.0869" longitude="90.57612" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1210519" name="Bāraibhog" latitude="23.61798" longitude="90.48384" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1210565" name="Burhānuddin" latitude="22.49518" longitude="90.72391" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1211056" name="Bandhugaon" latitude="25.73193" longitude="88.48968" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1211115" name="Bānār Hāola" latitude="24.1104" longitude="90.56487" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1211189" name="Bamangrām" latitude="23.76871" longitude="89.02413" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1211255" name="Ballabhpur" latitude="24.66957" longitude="91.14314" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1211791" name="Bahālnagar" latitude="23.24921" longitude="89.19675" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1212221" name="Ayla Patakata" latitude="22.21726" longitude="90.20959" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1212324" name="Ātgāon" latitude="25.77171" longitude="88.50297" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1212405" name="Ashuganj City" latitude="24.04016" longitude="91.0117" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1212445" name="Āsānnagar" latitude="23.74437" longitude="89.03825" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1212479" name="Arpāra" latitude="23.76186" longitude="89.02078" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1212590" name="Ārāpāra" latitude="23.85529" longitude="90.24981" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1212746" name="Ānandapur" latitude="23.83542" longitude="90.26073" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1213161" name="Aich Noadda Shahibag" latitude="23.85" longitude="90.26667" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1213265" name="Ādampur" latitude="24.64973" longitude="91.13566" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1336133" name="Sātkania" latitude="22.07639" longitude="92.04955" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1336134" name="Cox’s Bāzār" latitude="21.43973" longitude="92.00955" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1336135" name="Khulna" latitude="22.80979" longitude="89.56439" country.iso2="BD" feature_code="PPLA" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1336136" name="Bhola" latitude="22.68759" longitude="90.64403" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1336137" name="Barishal" latitude="22.70497" longitude="90.37013" country.iso2="BD" feature_code="PPLA" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="1336139" name="Rangamati" latitude="22.64317" longitude="92.19186" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1336140" name="Jessore" latitude="23.16971" longitude="89.21371" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="1336142" name="Brāhmanbāria" latitude="23.97464" longitude="91.11228" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1336143" name="Pābna" latitude="24.00644" longitude="89.2372" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1336144" name="Tangail" latitude="24.24984" longitude="89.91655" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1337233" name="Bogura" latitude="24.85098" longitude="89.37108" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1337239" name="Pīrgaaj" latitude="25.85587" longitude="88.35943" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="1337240" name="Nawābganj" latitude="24.59025" longitude="88.27444" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="1337245" name="Madaripur" latitude="23.17097" longitude="90.20935" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1337248" name="Sherpur" latitude="25.01881" longitude="90.01751" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="1337249" name="Kishorganj" latitude="24.43944" longitude="90.78291" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1348441" name="Mānikganj" latitude="23.85768" longitude="90.00957" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1349452" name="Savar" latitude="23.84858" longitude="90.25002" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="1462674" name="Hāthazāri" latitude="22.50515" longitude="91.81339" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1462681" name="Manikchari" latitude="22.83957" longitude="91.84128" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="1477498" name="Bhāndāria" latitude="22.48898" longitude="90.06273" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="6414184" name="Bibir Hat" latitude="22.68347" longitude="91.79058" country.iso2="BD" feature_code="PPLA3" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="6415294" name="Lāma" latitude="21.77439" longitude="92.21907" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="6545349" name="Saidpur" latitude="25.77769" longitude="88.89169" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7105824" name="Matizāpur" latitude="25.80903" longitude="88.50759" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7475837" name="Natun Pallānpāra" latitude="20.86521" longitude="92.29194" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7475865" name="Mahishkhālipāra" latitude="20.86022" longitude="92.27381" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7475871" name="Godārbīl" latitude="20.85865" longitude="92.28368" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7475889" name="Taluker Char Doani" latitude="22.14002" longitude="89.94137" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7476154" name="Mathapanichara" latitude="20.88393" longitude="92.25705" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7476228" name="Nāzirpāra" latitude="20.84869" longitude="92.30405" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7476237" name="Natona" latitude="22.05128" longitude="90.03197" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="7476384" name="Bāhārchara" latitude="20.83625" longitude="92.28488" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7476411" name="Acharbania" latitude="20.82268" longitude="92.3119" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7476446" name="Dailpāra" latitude="20.81373" longitude="92.31014" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="7476508" name="East Hetālia" latitude="22.34187" longitude="90.3122" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7478839" name="Manoharpur" latitude="23.23481" longitude="89.24109" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7479685" name="Jalkar" latitude="23.21401" longitude="89.26903" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7481843" name="Paharpur" latitude="25.02691" longitude="88.97592" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="7483743" name="Puthia" latitude="24.36537" longitude="88.83431" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="7483813" name="Natore" latitude="24.41112" longitude="88.98673" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="7484099" name="Ujalpur" latitude="23.80562" longitude="88.62444" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7484878" name="Nowlamary" latitude="23.67346" longitude="88.98885" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7485692" name="Char Para" latitude="23.76591" longitude="89.10634" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7487792" name="Deokhāra" latitude="25.79038" longitude="88.44321" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487796" name="Pariālpur" latitude="25.80146" longitude="88.42681" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487797" name="Behagaon" latitude="25.80619" longitude="88.43286" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487883" name="Ratanda" latitude="25.81932" longitude="88.45238" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487889" name="Mohanpur" latitude="25.81959" longitude="88.47742" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487890" name="Harishchandrapur" latitude="25.81487" longitude="88.47579" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487891" name="Chāpāitor" latitude="25.80929" longitude="88.49303" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487893" name="Rāmdāspara" latitude="25.80719" longitude="88.44595" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487894" name="Karāi" latitude="25.80409" longitude="88.44312" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487895" name="Setabganj" latitude="25.80548" longitude="88.45944" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487897" name="Akhapur" latitude="25.79729" longitude="88.47862" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487900" name="Jālgaon" latitude="25.7906" longitude="88.46661" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487903" name="Bajania" latitude="25.78079" longitude="88.48052" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487907" name="Chota Bālihāra" latitude="25.76308" longitude="88.45983" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487911" name="Alampur" latitude="25.75544" longitude="88.48814" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487912" name="Bara Bālihāra" latitude="25.75503" longitude="88.46368" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487966" name="Baragaon" latitude="25.73998" longitude="88.46807" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487969" name="Barua" latitude="25.73873" longitude="88.48433" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7487976" name="Dakkhingaon" latitude="25.72794" longitude="88.49268" country.iso2="BD" feature_code="PPL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7488270" name="Biral" latitude="25.63212" longitude="88.54776" country.iso2="BD" feature_code="PPLA4" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7646709" name="Srimangal" latitude="24.30652" longitude="91.72955" country.iso2="BD" feature_code="PPL" state.geoname_id="1477362" timezone="Asia/Dhaka" />
+  <City geoname_id="7646711" name="Patuakhali" latitude="22.36833" longitude="90.3458" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+  <City geoname_id="7646714" name="Nilphamari" latitude="25.94167" longitude="88.84667" country.iso2="BD" feature_code="PPLA2" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7649230" name="Magura" latitude="23.48702" longitude="89.41592" country.iso2="BD" feature_code="PPLA2" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="7683974" name="Dhanmondi" latitude="23.742" longitude="90.369" country.iso2="BD" feature_code="PPLX" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="7696679" name="Pallabi" latitude="23.825" longitude="90.37" country.iso2="BD" feature_code="PPLX" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="7701354" name="Azimpur" latitude="23.7298" longitude="90.3854" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="7733115" name="Demra" latitude="23.71" longitude="90.482" country.iso2="BD" feature_code="PPLX" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="7921384" name="Gaibandha" latitude="25.3297" longitude="89.5435" country.iso2="BD" feature_code="PPLA2" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="7926419" name="Paotana Hat" latitude="25.66473" longitude="89.5026" country.iso2="BD" feature_code="PPLL" state.geoname_id="7671048" timezone="Asia/Dhaka" />
+  <City geoname_id="8299875" name="Karnaphuli" latitude="22.69056" longitude="92.23472" country.iso2="BD" feature_code="PPL" state.geoname_id="1337200" timezone="Asia/Dhaka" />
+  <City geoname_id="8355758" name="Lakshmipur" latitude="23.75961" longitude="89.12023" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="8430420" name="Srīpur" latitude="24.2" longitude="90.47314" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="8430421" name="Kapasia" latitude="24.11404" longitude="90.56148" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="8740356" name="Bhanga" latitude="23.39194" longitude="89.98389" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="9171969" name="Kaliakair" latitude="24.06956" longitude="90.22212" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="9283213" name="Mahasthangarh" latitude="24.96111" longitude="89.34278" country.iso2="BD" feature_code="PPL" state.geoname_id="1337166" timezone="Asia/Dhaka" />
+  <City geoname_id="9794295" name="Green Model Town" latitude="23.7283" longitude="90.4518" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="9827976" name="Paltan" latitude="23.73625" longitude="90.41426" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="11395976" name="Mirpur Model Thana" latitude="23.80931" longitude="90.36093" country.iso2="BD" feature_code="PPLX" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="11609634" name="Singair" latitude="23.78771" longitude="90.16472" country.iso2="BD" feature_code="PPLL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="11609980" name="Khanbaniara" latitude="23.78225" longitude="90.18382" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="11745960" name="Sayani" latitude="23.79119" longitude="90.16972" country.iso2="BD" feature_code="PPLF" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="11876505" name="Gulshan" latitude="23.78971" longitude="90.41043" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="13589478" name="Motijheel" latitude="23.72772" longitude="90.41919" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="13715450" name="Jessore Cantonment" latitude="23.18369" longitude="89.17639" country.iso2="BD" feature_code="PPL" state.geoname_id="1337210" timezone="Asia/Dhaka" />
+  <City geoname_id="13731759" name="Kutubpur" latitude="24.68127" longitude="91.20628" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731760" name="Kalyanpur" latitude="24.68395" longitude="91.21365" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731761" name="Muslimpur" latitude="24.67542" longitude="91.20154" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731762" name="Zaherpur" latitude="24.68214" longitude="91.17969" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731763" name="Nazirpur" latitude="24.66143" longitude="91.2163" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731764" name="Muradpur" latitude="24.64741" longitude="91.19983" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731765" name="Beri Daulatpur" latitude="24.67361" longitude="91.18972" country.iso2="BD" feature_code="PPL" state.geoname_id="11287936" timezone="Asia/Dhaka" />
+  <City geoname_id="13731988" name="Bank Colony" latitude="23.84406" longitude="90.25299" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="13731989" name="Bank Town" latitude="23.82109" longitude="90.26002" country.iso2="BD" feature_code="PPL" state.geoname_id="1337179" timezone="Asia/Dhaka" />
+  <City geoname_id="13733139" name="Char Lakkhipur" latitude="22.9007" longitude="90.37919" country.iso2="BD" feature_code="PPL" state.geoname_id="1337229" timezone="Asia/Dhaka" />
+</SeedData>

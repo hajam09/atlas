@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="PGK" name="Kina" />
+  <Country geoname_id="2088628" name="Papua New Guinea" iso2="PG" iso3="PNG" numeric_code="598" currency.code="PGK" capital="Port Moresby" continent="OC" dialling_code="675" languages="en-PG,ho,meu,tpi" timezones="Pacific/Bougainville,Pacific/Port_Moresby" neighbours.iso2="ID" latitude="-6" longitude="147" />
+  <State geoname_id="2083546" name="West New Britain Province" country.iso2="PG" code="PG.17" type="ADM1" latitude="-5.87833" longitude="149.82605" />
+  <State geoname_id="2083549" name="Western Province" country.iso2="PG" code="PG.06" type="ADM1" latitude="-7.5" longitude="142" />
+  <State geoname_id="2083551" name="Western Highlands Province" country.iso2="PG" code="PG.16" type="ADM1" latitude="-5.75" longitude="144.25" />
+  <State geoname_id="2086331" name="Southern Highlands Province" country.iso2="PG" code="PG.05" type="ADM1" latitude="-6.5" longitude="143.58333" />
+  <State geoname_id="2087246" name="Sandaun Province" country.iso2="PG" code="PG.18" type="ADM1" latitude="-3.5" longitude="142" />
+  <State geoname_id="2089470" name="Bougainville" country.iso2="PG" code="PG.07" type="ADM1" latitude="-6" longitude="155" />
+  <State geoname_id="2089478" name="Oro Province" country.iso2="PG" code="PG.04" type="ADM1" latitude="-9" longitude="148.5" />
+  <State geoname_id="2089693" name="New Ireland" country.iso2="PG" code="PG.15" type="ADM1" latitude="-3" longitude="151.5" />
+  <State geoname_id="2089856" name="National Capital" country.iso2="PG" code="PG.20" type="ADM1" latitude="-9.41667" longitude="147.16667" />
+  <State geoname_id="2090468" name="Morobe Province" country.iso2="PG" code="PG.14" type="ADM1" latitude="-7.0106" longitude="146.9672" />
+  <State geoname_id="2091495" name="Manus Province" country.iso2="PG" code="PG.13" type="ADM1" latitude="-2" longitude="147" />
+  <State geoname_id="2091993" name="Madang Province" country.iso2="PG" code="PG.12" type="ADM1" latitude="-5" longitude="145.5" />
+  <State geoname_id="2096633" name="Gulf Province" country.iso2="PG" code="PG.02" type="ADM1" latitude="-7.7246" longitude="145.08545" />
+  <State geoname_id="2097655" name="Enga Province" country.iso2="PG" code="PG.19" type="ADM1" latitude="-5.5" longitude="143.5" />
+  <State geoname_id="2097846" name="East Sepik Province" country.iso2="PG" code="PG.11" type="ADM1" latitude="-4" longitude="143.75" />
+  <State geoname_id="2097853" name="East New Britain Province" country.iso2="PG" code="PG.10" type="ADM1" latitude="-4.61283" longitude="151.88775" />
+  <State geoname_id="2097855" name="Eastern Highlands Province" country.iso2="PG" code="PG.09" type="ADM1" latitude="-6.5" longitude="145.58333" />
+  <State geoname_id="2098593" name="Chimbu Province" country.iso2="PG" code="PG.08" type="ADM1" latitude="-6.25" longitude="144.83333" />
+  <State geoname_id="2132895" name="Milne Bay Province" country.iso2="PG" code="PG.03" type="ADM1" latitude="-10.55262" longitude="150.31494" />
+  <State geoname_id="2133763" name="Central Province" country.iso2="PG" code="PG.01" type="ADM1" latitude="-10" longitude="148" />
+  <State geoname_id="8521658" name="Hela Province" country.iso2="PG" code="PG.21" type="ADM1" latitude="-6.29824" longitude="142.84424" />
+  <State geoname_id="8521660" name="Jiwaka Province" country.iso2="PG" code="PG.22" type="ADM1" latitude="-5.90224" longitude="144.67278" />
+  <City geoname_id="2083537" name="Wewak" latitude="-3.54964" longitude="143.63229" country.iso2="PG" feature_code="PPLA" state.geoname_id="2097846" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2083653" name="Wau" latitude="-7.342" longitude="146.724" country.iso2="PG" feature_code="PPL" state.geoname_id="2090468" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2084041" name="Wakunai" latitude="-5.87005" longitude="155.20961" country.iso2="PG" feature_code="PPL" state.geoname_id="2089470" timezone="Pacific/Bougainville" />
+  <City geoname_id="2084246" name="Wabag" latitude="-5.49119" longitude="143.72151" country.iso2="PG" feature_code="PPLA" state.geoname_id="2097655" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2084442" name="Vanimo" latitude="-2.68372" longitude="141.30195" country.iso2="PG" feature_code="PPLA" state.geoname_id="2087246" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2084559" name="Uritai" latitude="-8.20571" longitude="146.14344" country.iso2="PG" feature_code="PPL" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2084906" name="Uamai Number 1" latitude="-8.05" longitude="145.88333" country.iso2="PG" feature_code="PPL" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2085772" name="Tari" latitude="-5.845" longitude="142.94667" country.iso2="PG" feature_code="PPLA" state.geoname_id="8521658" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2086709" name="Silo Number 1" latitude="-8.03727" longitude="145.88479" country.iso2="PG" feature_code="PPL" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2087894" name="Rabaul" latitude="-4.20037" longitude="152.16297" country.iso2="PG" feature_code="PPL" state.geoname_id="2097853" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2088122" name="Port Moresby" latitude="-9.47723" longitude="147.15089" country.iso2="PG" feature_code="PPLC" state.geoname_id="2089856" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2088143" name="Porgera" latitude="-5.463" longitude="143.148" country.iso2="PG" feature_code="PPL" state.geoname_id="2097655" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2088163" name="Popondetta" latitude="-8.76536" longitude="148.23252" country.iso2="PG" feature_code="PPLA" state.geoname_id="2089478" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2088165" name="Popo" latitude="-8.18333" longitude="146.28333" country.iso2="PG" feature_code="PPL" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2088659" name="Panguna" latitude="-6.31639" longitude="155.48483" country.iso2="PG" feature_code="PPL" state.geoname_id="2089470" timezone="Pacific/Bougainville" />
+  <City geoname_id="2089137" name="Olsobip" latitude="-5.38729" longitude="141.51666" country.iso2="PG" feature_code="PPL" state.geoname_id="2083549" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2090020" name="Namatanai" latitude="-3.66372" longitude="152.44101" country.iso2="PG" feature_code="PPL" state.geoname_id="2089693" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2090409" name="Mount Hagen" latitude="-5.85746" longitude="144.23058" country.iso2="PG" feature_code="PPLA" state.geoname_id="2083551" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2090495" name="Morehead" latitude="-8.71065" longitude="141.63668" country.iso2="PG" feature_code="PPL" state.geoname_id="2083549" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2090763" name="Minj" latitude="-5.90752" longitude="144.69159" country.iso2="PG" feature_code="PPLA2" state.geoname_id="8521660" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2090990" name="Mendi" latitude="-6.14755" longitude="143.65633" country.iso2="PG" feature_code="PPLA" state.geoname_id="2086331" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2091502" name="Manumu" latitude="-9.07104" longitude="147.57064" country.iso2="PG" feature_code="PPL" state.geoname_id="2133763" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2091996" name="Madang" latitude="-5.22152" longitude="145.78695" country.iso2="PG" feature_code="PPLA" state.geoname_id="2091993" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092164" name="Lorengau" latitude="-2.0341" longitude="147.27173" country.iso2="PG" feature_code="PPLA" state.geoname_id="2091495" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092188" name="Londolovit" latitude="-3.06767" longitude="152.637" country.iso2="PG" feature_code="PPL" state.geoname_id="2089693" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092437" name="Lelefiru" latitude="-8.08444" longitude="146.062" country.iso2="PG" feature_code="PPL" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092705" name="Laiagam" latitude="-5.33105" longitude="143.79052" country.iso2="PG" feature_code="PPL" state.geoname_id="2097655" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092740" name="Lae" latitude="-6.72333" longitude="146.99611" country.iso2="PG" feature_code="PPLA" state.geoname_id="2090468" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092807" name="Kwikila" latitude="-9.81847" longitude="147.65968" country.iso2="PG" feature_code="PPLA2" state.geoname_id="2133763" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2092952" name="Kurumul" latitude="-5.855" longitude="144.63111" country.iso2="PG" feature_code="PPLA" state.geoname_id="8521660" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093059" name="Kundiawa" latitude="-6.01972" longitude="144.96917" country.iso2="PG" feature_code="PPLA" state.geoname_id="2098593" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093177" name="Kulumadau" latitude="-9.08511" longitude="152.7185" country.iso2="PG" feature_code="PPL" state.geoname_id="2132895" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093222" name="Kukipi" latitude="-8.2092" longitude="146.14434" country.iso2="PG" feature_code="PPL" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093685" name="Kokopo" latitude="-4.3432" longitude="152.26867" country.iso2="PG" feature_code="PPLA" state.geoname_id="2097853" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093691" name="Kokoda" latitude="-8.87778" longitude="147.73642" country.iso2="PG" feature_code="PPLA2" state.geoname_id="2089478" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093846" name="Kiunga" latitude="-6.12193" longitude="141.29061" country.iso2="PG" feature_code="PPL" state.geoname_id="2083549" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2093967" name="Kimbe" latitude="-5.55085" longitude="150.13766" country.iso2="PG" feature_code="PPLA" state.geoname_id="2083546" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2094027" name="Kieta" latitude="-6.21462" longitude="155.63251" country.iso2="PG" feature_code="PPL" state.geoname_id="2089470" timezone="Pacific/Bougainville" />
+  <City geoname_id="2094144" name="Kerema" latitude="-7.96028" longitude="145.77278" country.iso2="PG" feature_code="PPLA" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2094342" name="Kavieng" latitude="-2.57337" longitude="150.79516" country.iso2="PG" feature_code="PPLA" state.geoname_id="2089693" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2094746" name="Kandrian" latitude="-6.20655" longitude="149.54744" country.iso2="PG" feature_code="PPL" state.geoname_id="2083546" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2095038" name="Kainantu" latitude="-6.28872" longitude="145.86548" country.iso2="PG" feature_code="PPL" state.geoname_id="2097855" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2095746" name="Ihu" latitude="-7.89569" longitude="145.39405" country.iso2="PG" feature_code="PPLA3" state.geoname_id="2096633" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2095925" name="Ialibu" latitude="-6.28208" longitude="143.99354" country.iso2="PG" feature_code="PPL" state.geoname_id="2086331" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2096742" name="Goroka" latitude="-6.085" longitude="145.38667" country.iso2="PG" feature_code="PPLA" state.geoname_id="2097855" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2097418" name="Finschhafen" latitude="-6.604" longitude="147.848" country.iso2="PG" feature_code="PPL" state.geoname_id="2090468" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2098329" name="Daru" latitude="-9.07786" longitude="143.20893" country.iso2="PG" feature_code="PPLA" state.geoname_id="2083549" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2098869" name="Bulolo" latitude="-7.2036" longitude="146.64014" country.iso2="PG" feature_code="PPL" state.geoname_id="2090468" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2098923" name="Buin" latitude="-6.74864" longitude="155.69147" country.iso2="PG" feature_code="PPL" state.geoname_id="2089470" timezone="Pacific/Bougainville" />
+  <City geoname_id="2099612" name="Bereina" latitude="-8.63173" longitude="146.50719" country.iso2="PG" feature_code="PPL" state.geoname_id="2133763" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2100633" name="Arawa" latitude="-6.22977" longitude="155.56598" country.iso2="PG" feature_code="PPLA2" state.geoname_id="2089470" timezone="Pacific/Bougainville" />
+  <City geoname_id="2100763" name="Angoram Village" latitude="-4.0518" longitude="144.0728" country.iso2="PG" feature_code="PPLA2" state.geoname_id="2097846" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2100933" name="Ambunti" latitude="-4.21717" longitude="142.81832" country.iso2="PG" feature_code="PPL" state.geoname_id="2097846" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2101169" name="Aitape" latitude="-3.13697" longitude="142.34913" country.iso2="PG" feature_code="PPL" state.geoname_id="2087246" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2132606" name="Samarai" latitude="-10.61038" longitude="150.66207" country.iso2="PG" feature_code="PPL" state.geoname_id="2132895" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="2133990" name="Alotau" latitude="-10.31509" longitude="150.45742" country.iso2="PG" feature_code="PPLA" state.geoname_id="2132895" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="8520810" name="Tabubil" latitude="-5.27379" longitude="141.22921" country.iso2="PG" feature_code="PPLL" state.geoname_id="2083549" timezone="Pacific/Port_Moresby" />
+  <City geoname_id="8714539" name="Buka" latitude="-5.43261" longitude="154.67098" country.iso2="PG" feature_code="PPLA" state.geoname_id="2089470" timezone="Pacific/Bougainville" />
+  <City geoname_id="9881549" name="Rauna" latitude="-5.7359" longitude="144.28834" country.iso2="PG" feature_code="PPLA3" state.geoname_id="2083551" timezone="Pacific/Port_Moresby" />
+</SeedData>

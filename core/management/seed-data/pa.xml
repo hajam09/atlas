@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="PAB" name="Balboa" />
+  <Country geoname_id="3703430" name="Panama" iso2="PA" iso3="PAN" numeric_code="591" currency.code="PAB" capital="Panama City" continent="NA" dialling_code="507" languages="es-PA,en" timezones="America/Panama" neighbours.iso2="CR,CO" latitude="9" longitude="-80" />
+  <State geoname_id="3700159" name="Veraguas Province" country.iso2="PA" code="PA.10" type="ADM1" latitude="8.25" longitude="-81.13333" />
+  <State geoname_id="3701537" name="Guna Yala" country.iso2="PA" code="PA.09" type="ADM1" latitude="9.25" longitude="-78.25" />
+  <State geoname_id="3703433" name="Panamá" country.iso2="PA" code="PA.08" type="ADM1" latitude="9.08333" longitude="-78.9" />
+  <State geoname_id="3704961" name="Los Santos Province" country.iso2="PA" code="PA.07" type="ADM1" latitude="7.58333" longitude="-80.33333" />
+  <State geoname_id="3708710" name="Herrera Province" country.iso2="PA" code="PA.06" type="ADM1" latitude="7.83333" longitude="-80.75" />
+  <State geoname_id="3711671" name="Darién" country.iso2="PA" code="PA.05" type="ADM1" latitude="8.08333" longitude="-77.88333" />
+  <State geoname_id="3712073" name="Colón" country.iso2="PA" code="PA.04" type="ADM1" latitude="9.16667" longitude="-80" />
+  <State geoname_id="3712162" name="Coclé" country.iso2="PA" code="PA.03" type="ADM1" latitude="8.56667" longitude="-80.41667" />
+  <State geoname_id="3712410" name="Chiriquí Province" country.iso2="PA" code="PA.02" type="ADM1" latitude="8.5" longitude="-82.41667" />
+  <State geoname_id="3713954" name="Bocas del Toro Province" country.iso2="PA" code="PA.01" type="ADM1" latitude="9.2" longitude="-82.46667" />
+  <State geoname_id="7303686" name="Embera" country.iso2="PA" code="PA.11" type="ADM1" latitude="8.15236" longitude="-77.52502" />
+  <State geoname_id="7303688" name="Ngöbe-Buglé Comarca" country.iso2="PA" code="PA.12" type="ADM1" latitude="8.48621" longitude="-81.73081" />
+  <State geoname_id="11353126" name="Panamá Oeste Province" country.iso2="PA" code="PA.13" type="ADM1" latitude="8.8" longitude="-79.9" />
+  <State geoname_id="12508964" name="Naso Tjër Di" country.iso2="PA" code="PA.NT" type="ADM1" latitude="9.30882" longitude="-82.752" />
+  <City geoname_id="3699915" name="Zapotillo" latitude="8.00719" longitude="-81.50917" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3699946" name="Las Zangüengas" latitude="8.95811" longitude="-79.86979" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3699980" name="Yaviza" latitude="8.15835" longitude="-77.69276" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3699984" name="Yape" latitude="8.09839" longitude="-77.59817" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303686" timezone="America/Panama" />
+  <City geoname_id="3700017" name="Volcán" latitude="8.78046" longitude="-82.63896" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700033" name="Vista Hermosa" latitude="8.52687" longitude="-80.37486" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700038" name="Vista Alegre" latitude="8.92923" longitude="-79.69964" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3700070" name="Villa Rosario" latitude="8.77972" longitude="-79.87351" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3700080" name="Villa Carmen" latitude="8.80337" longitude="-79.86791" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3700081" name="Villa Alondra" latitude="9.38912" longitude="-79.78216" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3700085" name="Viguí" latitude="8.3399" longitude="-81.49752" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3700103" name="Viento Frío" latitude="9.58263" longitude="-79.4069" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3700164" name="Veracruz" latitude="8.89319" longitude="-79.62338" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3700198" name="Veladero" latitude="8.42836" longitude="-82.56738" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700199" name="Veladero" latitude="8.23455" longitude="-81.65246" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700212" name="Vaquilla" latitude="8.69607" longitude="-80.19753" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700218" name="Vallerriquito" latitude="7.62227" longitude="-80.31656" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3700221" name="Valle Rico" latitude="7.62011" longitude="-80.35076" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3700261" name="Utirá" latitude="7.9749" longitude="-81.21726" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3700269" name="Ustupo" latitude="9.13112" longitude="-77.9262" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3700317" name="Ualá" latitude="8.98572" longitude="-78.06078" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3700336" name="Turega" latitude="8.61219" longitude="-80.19513" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700381" name="Tucutí" latitude="7.96014" longitude="-77.9322" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3700391" name="Tubualá" latitude="8.92098" longitude="-77.72394" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3700393" name="Tubualá" latitude="9.50959" longitude="-79.04492" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3700429" name="Tríbique" latitude="7.99498" longitude="-81.31518" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3700433" name="Tres Quebradas" latitude="7.84018" longitude="-80.4074" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3700486" name="Toza" latitude="8.34524" longitude="-80.64114" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700538" name="Tonosí" latitude="7.40718" longitude="-80.43936" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3700559" name="Tolé" latitude="8.2433" longitude="-81.66973" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700563" name="Tocumen" latitude="9.08939" longitude="-79.3831" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3700572" name="Tobobe" latitude="9.12079" longitude="-81.828" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3700579" name="Toabré" latitude="8.65073" longitude="-80.32119" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700609" name="Tinajas" latitude="8.5592" longitude="-82.46217" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700620" name="Tijeras" latitude="8.46926" longitude="-82.54838" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700732" name="Tebujo" latitude="8.39593" longitude="-81.7263" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3700740" name="Tebario" latitude="7.7192" longitude="-80.97464" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3700742" name="Tavidal Arriba" latitude="8.67398" longitude="-80.17357" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700773" name="Tambo" latitude="8.6622" longitude="-80.2942" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700788" name="Pueblo Nuevo" latitude="8.15362" longitude="-78.24442" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3700802" name="San Pedro" latitude="8.79462" longitude="-79.55475" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3700871" name="Sortová" latitude="8.55109" longitude="-82.65094" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700878" name="Sorá" latitude="8.63451" longitude="-80.0093" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3700888" name="Soná" latitude="8.00877" longitude="-81.31727" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3700892" name="Soloy" latitude="8.49692" longitude="-82.07202" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3700912" name="Sófre" latitude="8.61881" longitude="-80.21893" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3700921" name="Sitio Prado" latitude="8.37281" longitude="-81.57998" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3700931" name="Sioguí Arriba" latitude="8.53914" longitude="-82.68358" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700933" name="Sioguí Abajo" latitude="8.48141" longitude="-82.66303" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3700992" name="Setegantí" latitude="8.29398" longitude="-78.08924" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3701058" name="Sardinilla" latitude="9.30311" longitude="-79.63616" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701088" name="San Vicente de Bique" latitude="8.91605" longitude="-79.67227" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701090" name="San Vicente" latitude="9.11541" longitude="-79.59929" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701091" name="San Vicente" latitude="8.59199" longitude="-82.63686" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701093" name="Santo Tomás" latitude="8.39702" longitude="-82.64769" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701101" name="Santo Domingo" latitude="8.5104" longitude="-82.71365" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701103" name="Santo Domingo" latitude="7.74856" longitude="-80.2414" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3701117" name="Santiago de Veraguas" latitude="8.1" longitude="-80.98333" country.iso2="PA" feature_code="PPLA" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701131" name="Santa Rosa Número Uno" latitude="8.86834" longitude="-80.09771" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701132" name="Santa Rosa" latitude="8.60306" longitude="-82.68456" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701148" name="Santa Rita" latitude="8.85968" longitude="-79.88039" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701150" name="Santa Rita" latitude="8.49613" longitude="-80.19038" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3701163" name="Santa Marta" latitude="8.52289" longitude="-82.70113" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701174" name="Santa María" latitude="8.11402" longitude="-80.66464" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3701186" name="Santa Isabel" latitude="9.53922" longitude="-79.1957" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701195" name="Santa Fé" latitude="8.65841" longitude="-78.15886" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3701196" name="Santa Fe" latitude="8.51185" longitude="-81.07789" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701227" name="Santa Cruz" latitude="8.6463" longitude="-82.76055" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701231" name="Santa Cruz" latitude="8.23534" longitude="-81.91268" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701239" name="Santa Clara" latitude="9.03386" longitude="-79.75341" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701240" name="Santa Clara" latitude="8.8348" longitude="-82.78189" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701242" name="Santa Clara" latitude="8.38245" longitude="-80.1086" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3701256" name="Santa Catalina" latitude="8.78112" longitude="-81.33507" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3701258" name="Santa Catalina" latitude="7.6317" longitude="-81.25377" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701264" name="Santa Ana Arriba" latitude="7.93457" longitude="-80.36378" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3701290" name="San Pedro del Espino" latitude="8.13868" longitude="-81.08205" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701292" name="San Pedro" latitude="8.72554" longitude="-80.22218" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3701312" name="San Pablo Viejo Arriba" latitude="8.48323" longitude="-82.50401" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701313" name="San Pablo Viejo Abajo" latitude="8.45461" longitude="-82.50487" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701317" name="San Pablo Nuevo" latitude="8.42771" longitude="-82.50012" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701329" name="San Miguelito" latitude="9.05032" longitude="-79.47068" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701330" name="San Miguel del Yuco" latitude="8.54404" longitude="-82.62442" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701343" name="San Miguel" latitude="9.22574" longitude="-79.2551" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701345" name="San Miguel" latitude="8.45685" longitude="-78.93695" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701356" name="San Marcelo" latitude="8.27229" longitude="-81.14648" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701371" name="San Lorenzo" latitude="8.30942" longitude="-82.10256" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701381" name="San Juan del Tejal" latitude="8.48746" longitude="-82.49124" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701424" name="San Juan" latitude="8.3032" longitude="-81.01346" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701426" name="San Juan" latitude="8.27962" longitude="-81.99544" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701449" name="San José" latitude="8.92703" longitude="-79.73359" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701451" name="San José" latitude="8.53542" longitude="-79.92357" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701454" name="San José" latitude="8.46578" longitude="-80.80365" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701455" name="San José" latitude="8.37052" longitude="-81.41527" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701457" name="San José" latitude="7.95526" longitude="-80.84825" country.iso2="PA" feature_code="PPL" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3701459" name="San José" latitude="7.67704" longitude="-80.24339" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3701466" name="San Ignacio de Tupile" latitude="9.29505" longitude="-78.15501" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3701469" name="San Francisco" latitude="8.99235" longitude="-79.50818" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701482" name="San Francisco" latitude="8.63404" longitude="-82.72818" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701483" name="San Francisco" latitude="8.24541" longitude="-80.97368" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701484" name="San Francisco" latitude="8.05836" longitude="-81.37431" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701491" name="San Félix" latitude="8.29325" longitude="-81.86916" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701493" name="San Felipe" latitude="8.95118" longitude="-79.53726" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701526" name="San Carlos" latitude="8.5205" longitude="-82.50465" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701527" name="San Carlos" latitude="8.47343" longitude="-79.95645" country.iso2="PA" feature_code="PPLA2" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701530" name="San Carlitos" latitude="8.49096" longitude="-82.45503" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701544" name="San Bartolo" latitude="8.21275" longitude="-81.27633" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701565" name="San Antonio" latitude="8.0722" longitude="-80.92971" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701578" name="San Andrés" latitude="8.6022" longitude="-82.72449" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701603" name="Salud" latitude="9.2067" longitude="-80.13205" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701649" name="Salamanca" latitude="9.33632" longitude="-79.60297" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701663" name="Sajalices" latitude="8.68188" longitude="-79.86764" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701682" name="Sabanitas" latitude="9.34521" longitude="-79.80543" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701703" name="Sabana Grande" latitude="7.88069" longitude="-80.63817" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3701704" name="Sabana Grande" latitude="7.83876" longitude="-80.36595" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3701727" name="Rovira Arriba" latitude="8.6389" longitude="-82.50341" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701766" name="Rodeo Viejo" latitude="8.11506" longitude="-81.31593" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701784" name="Valle de Riscó" latitude="9.23118" longitude="-82.42969" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3701810" name="Río Sereno" latitude="8.81952" longitude="-82.86044" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701816" name="Río Rita" latitude="9.30854" longitude="-79.79096" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701820" name="Río Potrero" latitude="8.95927" longitude="-79.69508" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701856" name="Río Hondo" latitude="7.71429" longitude="-80.35734" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3701861" name="Río Hato" latitude="8.3794" longitude="-80.16621" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3701867" name="Río Grande" latitude="8.61713" longitude="-81.3033" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3701868" name="Río Grande" latitude="8.43189" longitude="-80.48699" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3701869" name="Río Grande" latitude="7.71907" longitude="-81.33423" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701870" name="Gatún" latitude="9.2891" longitude="-79.76799" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701874" name="Río Duque" latitude="9.26117" longitude="-79.67858" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701882" name="Río de Jesús" latitude="7.9839" longitude="-81.16141" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701889" name="Río Congo" latitude="8.96733" longitude="-79.76017" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3701914" name="Río Alejandro" latitude="9.3735" longitude="-79.78901" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3701917" name="Río Abajo" latitude="9.02397" longitude="-79.49361" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3701928" name="Rincón Largo" latitude="8.52363" longitude="-82.40865" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701933" name="Rincón Largo" latitude="7.94614" longitude="-81.0645" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3701934" name="Rincón Hondo" latitude="7.84213" longitude="-80.60296" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3701939" name="Rincón de Las Palmas" latitude="8.55534" longitude="-80.25429" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3701951" name="Rincón" latitude="8.46603" longitude="-82.28104" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3701994" name="Remedios" latitude="8.22541" longitude="-81.82923" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702029" name="Rancho Café" latitude="9.12696" longitude="-79.37494" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3702057" name="Arco Iris" latitude="9.33818" longitude="-79.89245" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3702098" name="Querévalo" latitude="8.37236" longitude="-82.51989" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702156" name="Quebrada Pastor" latitude="9.20777" longitude="-82.36673" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3702232" name="Quebrada de Piedra" latitude="8.0954" longitude="-81.68291" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702238" name="Quebrada de Oro" latitude="8.03548" longitude="-81.38692" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3702240" name="Quebrada del Rosario Arriba" latitude="7.71758" longitude="-80.73888" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3702245" name="Quebrada de Loro" latitude="8.35442" longitude="-81.91803" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3702269" name="Canoa" latitude="8.43858" longitude="-81.77933" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3702276" name="Quebrada Bonita Adentro" latitude="9.29648" longitude="-79.70628" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3702313" name="Punta Róbalo" latitude="9.03793" longitude="-82.2477" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3702321" name="Punta Laurel" latitude="9.14124" longitude="-82.12696" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3702332" name="Punta Peña" latitude="8.91659" longitude="-82.18488" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3702338" name="Punta Delgadita" latitude="8.11016" longitude="-80.94281" country.iso2="PA" feature_code="PPLX" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3702342" name="Burica" latitude="8.03389" longitude="-82.86866" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702358" name="Punta Alegre" latitude="8.29525" longitude="-78.25409" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3702371" name="Puerto Vidal" latitude="8.04934" longitude="-81.60454" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3702382" name="Puerto Piña" latitude="7.58297" longitude="-78.17777" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3702384" name="Puerto Pilón" latitude="9.36316" longitude="-79.79333" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3702390" name="Puerto Obaldía" latitude="8.66632" longitude="-77.41922" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3702412" name="Puerto Escondido" latitude="9.19419" longitude="-80.09566" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3702427" name="Puerto Caimito" latitude="8.87392" longitude="-79.71572" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3702431" name="Puerto Armuelles" latitude="8.27775" longitude="-82.86206" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702448" name="Pueblo Viejo" latitude="8.25081" longitude="-81.66259" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702464" name="Pueblo Nuevo" latitude="8.58399" longitude="-82.42282" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702469" name="Pueblo Nuevo" latitude="8.3909" longitude="-80.20478" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3702470" name="Pueblo Nuevo" latitude="8.3029" longitude="-82.10006" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702494" name="Pueblito de San Juan" latitude="8.2637" longitude="-81.97478" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702498" name="Púcuro" latitude="7.97876" longitude="-77.48758" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3702509" name="Progreso" latitude="8.44669" longitude="-82.83859" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702534" name="Potuga" latitude="8.06588" longitude="-80.6209" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3702538" name="Potrero Grande" latitude="8.88305" longitude="-79.83006" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3702542" name="Potrero de Caña" latitude="8.29102" longitude="-81.69698" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3702548" name="Potrerillos Arriba" latitude="8.68832" longitude="-82.4924" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702550" name="Potrerillos Abajo" latitude="8.6452" longitude="-82.48567" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702570" name="Portón" latitude="8.56538" longitude="-82.78561" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702577" name="Portobelo" latitude="9.55303" longitude="-79.65693" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3702579" name="Portobelillo" latitude="8.01746" longitude="-80.59781" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3702584" name="Portachuelo" latitude="8.47718" longitude="-82.42096" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702601" name="Ponuga" latitude="7.88273" longitude="-80.97709" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3702631" name="Pocrí" latitude="8.25639" longitude="-80.54626" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3702632" name="Pocrí" latitude="7.66022" longitude="-80.11946" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3702637" name="Plaza de Caisán" latitude="8.74346" longitude="-82.82066" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3702647" name="Playón Chico" latitude="9.31128" longitude="-78.2327" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3702661" name="Playa Leona" latitude="8.78868" longitude="-79.77237" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3702688" name="Playa Chiquita" latitude="9.5662" longitude="-79.29185" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3702748" name="Plan de Chorcha" latitude="8.46507" longitude="-82.16439" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3702818" name="Pinogana" latitude="8.11724" longitude="-77.68307" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3702882" name="Piedras Gordas" latitude="8.63886" longitude="-80.51137" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3702883" name="Piedras Gordas" latitude="8.52625" longitude="-80.91031" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3702901" name="Piedra Roja" latitude="8.5703" longitude="-81.74661" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3702921" name="Piedra Candela" latitude="8.87551" longitude="-82.77789" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703011" name="Pesé" latitude="7.90863" longitude="-80.61433" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3703059" name="Perales" latitude="7.77687" longitude="-80.3214" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703068" name="Penonomé" latitude="8.51889" longitude="-80.35727" country.iso2="PA" feature_code="PPLA" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3703093" name="Peñas Chatas" latitude="8.01788" longitude="-80.80217" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3703102" name="Peña Prieta" latitude="8.36876" longitude="-81.71975" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3703125" name="Peña Blanca" latitude="8.47011" longitude="-81.68797" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3703126" name="Peña Blanca" latitude="7.72035" longitude="-80.2837" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703227" name="Pedregal" latitude="9.0661" longitude="-79.42577" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3703229" name="Pedregal" latitude="8.37698" longitude="-82.42947" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703239" name="Pedasí" latitude="7.53034" longitude="-80.02699" country.iso2="PA" feature_code="PPL" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703250" name="Paya" latitude="7.90575" longitude="-77.40374" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3703327" name="Paso Blanco" latitude="9.12767" longitude="-79.24468" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3703346" name="Parque Lefevre" latitude="9.02266" longitude="-79.47864" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3703349" name="Paritilla" latitude="7.62928" longitude="-80.1742" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703354" name="Parita" latitude="7.99609" longitude="-80.52001" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3703358" name="París" latitude="8.05267" longitude="-80.55379" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3703373" name="Paraíso" latitude="9.03315" longitude="-79.62749" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3703374" name="Paraíso" latitude="8.66271" longitude="-82.59078" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703375" name="Paraíso" latitude="7.68714" longitude="-80.15896" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703443" name="Panama City" latitude="8.9936" longitude="-79.51973" country.iso2="PA" feature_code="PPLC" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3703451" name="Palo Verde" latitude="8.38779" longitude="-80.19722" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3703478" name="Palo Grande" latitude="8.35163" longitude="-82.60639" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703494" name="Palmarito" latitude="8.82438" longitude="-82.82262" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703497" name="Palmira Centro" latitude="8.74156" longitude="-82.4505" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703503" name="Palmira" latitude="9.54686" longitude="-79.21541" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703505" name="Palmira" latitude="8.73401" longitude="-82.45887" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703507" name="Palmira" latitude="7.66347" longitude="-80.35728" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703523" name="Palmas Bellas" latitude="9.22838" longitude="-80.08503" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703573" name="Palenque" latitude="9.57353" longitude="-79.35761" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703574" name="Palenque" latitude="9.20928" longitude="-79.67702" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703592" name="Pajonal Abajo" latitude="8.58479" longitude="-80.26354" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3703616" name="Paja de Sombrero" latitude="8.68609" longitude="-82.32155" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703647" name="Pacora" latitude="9.08252" longitude="-79.28957" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3703707" name="Orillas del Río" latitude="8.36119" longitude="-82.50791" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3703745" name="Olá" latitude="8.42024" longitude="-80.65051" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3703786" name="Ocú" latitude="7.94525" longitude="-80.7773" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3703807" name="Nutiví" latitude="8.87064" longitude="-81.84103" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3703818" name="Nuevo Vigía" latitude="9.2442" longitude="-79.60873" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703820" name="Nuevo San Juan" latitude="9.22552" longitude="-79.66559" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703826" name="Nuevo Guararé" latitude="8.9444" longitude="-79.71945" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3703828" name="Nuevo Emperador" latitude="9.00282" longitude="-79.73038" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3703831" name="Nuevo Chagres" latitude="9.23979" longitude="-80.08267" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703833" name="Nuevo Arraiján" latitude="8.92643" longitude="-79.72023" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3703837" name="Nueva Providencia" latitude="9.26333" longitude="-79.81556" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703839" name="Nueva Gorgona" latitude="8.55479" longitude="-79.87427" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3703843" name="Nueva Arenosa" latitude="8.8697" longitude="-79.99655" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3703847" name="Nuestro Amo" latitude="8.44835" longitude="-80.59356" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3703854" name="Nuario" latitude="7.52707" longitude="-80.31998" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3703876" name="Nombre de Dios" latitude="9.58154" longitude="-79.46846" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3703938" name="Natá" latitude="8.33588" longitude="-80.5213" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3703946" name="Narganá" latitude="9.44394" longitude="-78.58666" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3703972" name="Naranjal" latitude="9.13292" longitude="-79.22899" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3704029" name="Mulatupo" latitude="8.94672" longitude="-77.7508" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3704073" name="Mortí" latitude="8.84246" longitude="-77.97539" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3704075" name="Mortí" latitude="8.85266" longitude="-77.9169" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3704118" name="Montilla" latitude="8.46478" longitude="-82.47798" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3704123" name="Montijo" latitude="7.99179" longitude="-81.05546" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3704138" name="Monte Lirio" latitude="8.7933" longitude="-82.82453" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3704154" name="La Montañuela" latitude="8.0244" longitude="-80.8568" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3704174" name="Monjarás" latitude="8.37167" longitude="-80.86573" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3704187" name="Monagrillo" latitude="7.98262" longitude="-80.43302" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3704231" name="Mogollón" latitude="7.64923" longitude="-80.45718" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3704237" name="Mocambo Arriba" latitude="9.07844" longitude="-79.56874" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3704255" name="Miramar" latitude="9.57544" longitude="-79.33573" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3704256" name="Miramar" latitude="8.9975" longitude="-82.24344" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3704264" name="Miraflores" latitude="8.62507" longitude="-80.27693" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3704308" name="Miguel de La Borda" latitude="9.15398" longitude="-80.30595" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3704327" name="Metetí" latitude="8.49909" longitude="-77.97897" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3704348" name="Mendoza" latitude="9.01589" longitude="-79.84856" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3704368" name="Membrillo" latitude="8.58313" longitude="-80.21975" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3704460" name="Mata del Nance" latitude="8.45169" longitude="-82.4003" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3704471" name="Mata Ahogado" latitude="8.62764" longitude="-80.09683" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3704547" name="María Chiquita" latitude="9.44289" longitude="-79.75301" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3704550" name="Mariabé" latitude="7.58343" longitude="-80.06419" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3704571" name="Margarita" latitude="9.32603" longitude="-79.89028" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3704612" name="Maraca" latitude="8.37613" longitude="-81.73334" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3704781" name="Majagual" latitude="8.33074" longitude="-82.76336" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3704794" name="Mague" latitude="8.66699" longitude="-82.36454" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3704832" name="Machuca" latitude="8.62561" longitude="-80.54623" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3704874" name="Macaracas" latitude="7.73168" longitude="-80.55364" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3704929" name="Los Valles" latitude="8.44613" longitude="-81.19663" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3704935" name="Los Uveros" latitude="8.53363" longitude="-80.39424" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3704964" name="Los Santos" latitude="7.93445" longitude="-80.41218" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705001" name="Los Remedios" latitude="8.14315" longitude="-81.02362" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705024" name="Los Pozos" latitude="7.78805" longitude="-80.64569" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705131" name="Los Olivos" latitude="7.91852" longitude="-80.48801" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705156" name="Los Naranjos" latitude="8.79419" longitude="-82.44557" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3705229" name="Los Lotes" latitude="9.12542" longitude="-79.29101" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3705238" name="Los Llanitos" latitude="8.59853" longitude="-80.0932" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3705280" name="Los Higos" latitude="8.20553" longitude="-80.86022" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705298" name="Los Hatillos" latitude="7.93466" longitude="-80.53797" country.iso2="PA" feature_code="PPL" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705371" name="Los Corotúes" latitude="8.41171" longitude="-81.0997" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705394" name="Los Chiricanos" latitude="8.97805" longitude="-82.21438" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3705403" name="Los Cerros de Paja" latitude="7.72064" longitude="-80.67081" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705417" name="Los Cerritos" latitude="7.79952" longitude="-80.60641" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705445" name="Los Castillos" latitude="8.02459" longitude="-81.11667" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705446" name="Los Castillos" latitude="7.98744" longitude="-80.61926" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705464" name="Los Canelos" latitude="8.12217" longitude="-80.70526" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705493" name="Los Boquerones" latitude="8.08196" longitude="-80.8529" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705533" name="Los Asientos" latitude="7.51848" longitude="-80.13289" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705542" name="Los Ángeles" latitude="8.52571" longitude="-82.20286" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3705544" name="Los Ángeles" latitude="7.88463" longitude="-80.35497" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705549" name="Los Anastacios" latitude="8.53027" longitude="-82.42295" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3705562" name="Los Algarrobos" latitude="8.49674" longitude="-82.42417" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3705563" name="Los Algarrobos" latitude="8.11291" longitude="-81.01524" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705620" name="Loma de San Pedro" latitude="8.43188" longitude="-82.55204" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3705666" name="Lolá" latitude="8.09263" longitude="-81.46653" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705678" name="Llano Tugrí" latitude="8.47927" longitude="-81.71211" country.iso2="PA" feature_code="PPLA" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3705684" name="Llano Sánchez" latitude="8.20148" longitude="-80.70487" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3705688" name="Llano Ñopo" latitude="8.42412" longitude="-81.61598" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3705691" name="Llano Marín" latitude="8.48847" longitude="-80.32928" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3705702" name="Llano Largo" latitude="8.84258" longitude="-79.80144" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3705710" name="Llano Largo" latitude="7.90859" longitude="-80.42397" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705712" name="Llano Junco" latitude="8.35317" longitude="-81.75445" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3705720" name="Llano Grande" latitude="8.63465" longitude="-80.43986" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3705721" name="Llano Grande" latitude="8.62787" longitude="-79.93129" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3705725" name="Llano Grande" latitude="8.45505" longitude="-80.23041" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3705735" name="Llano Grande" latitude="8.07559" longitude="-81.13475" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705737" name="Llano Grande" latitude="7.97438" longitude="-80.70933" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705741" name="Llano de Santa Rosa" latitude="8.76059" longitude="-79.86309" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3705743" name="Llano de Piedra" latitude="7.66573" longitude="-80.56253" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705768" name="Llano de La Cruz" latitude="7.95634" longitude="-80.64061" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705779" name="Llano Bonito" latitude="7.97404" longitude="-80.42091" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705800" name="Llano Abajo" latitude="7.79387" longitude="-80.40763" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3705836" name="Limones" latitude="8.10094" longitude="-82.86591" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3705840" name="Limón de Tijeras" latitude="7.82269" longitude="-80.91598" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705894" name="Lídice" latitude="8.74869" longitude="-79.90974" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3705906" name="Leones Arriba" latitude="7.77035" longitude="-80.85126" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3705907" name="Leones Arriba" latitude="7.75415" longitude="-81.11556" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3705969" name="La Yeguada" latitude="8.43186" longitude="-80.85667" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706043" name="La Tronosa" latitude="7.43618" longitude="-80.58971" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706052" name="La Trinidad" latitude="7.91635" longitude="-80.70397" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3706091" name="La Tiza" latitude="7.75284" longitude="-80.28837" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706155" name="Las Uvas" latitude="8.46132" longitude="-79.99613" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706185" name="Las Trancas" latitude="7.73643" longitude="-80.37259" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706208" name="Las Tablas" latitude="7.7665" longitude="-80.27798" country.iso2="PA" feature_code="PPLA" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706214" name="Las Sabanas" latitude="8.58284" longitude="-80.68049" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706278" name="Las Palmitas" latitude="7.76697" longitude="-80.29035" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706292" name="Las Palmas" latitude="8.13623" longitude="-81.4541" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706294" name="Las Palmas" latitude="7.68314" longitude="-80.49728" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706300" name="La Sonadora" latitude="8.55319" longitude="-80.32911" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706305" name="Las Ollas Arriba" latitude="8.81282" longitude="-79.90055" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706306" name="Las Ollas Abajo" latitude="8.84178" longitude="-79.90524" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706312" name="La Soledad" latitude="8.13604" longitude="-80.98963" country.iso2="PA" feature_code="PPLX" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706313" name="La Soledad" latitude="7.87885" longitude="-81.26793" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706346" name="Las Minas" latitude="8.6421" longitude="-80.40036" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706347" name="Las Minas" latitude="7.79947" longitude="-80.74573" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3706374" name="La Mata" latitude="8.47239" longitude="-80.09644" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706375" name="Las Matas" latitude="8.30632" longitude="-81.86637" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3706386" name="Las Marias" latitude="8.89007" longitude="-80.22004" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706396" name="Las Margaritas" latitude="9.19181" longitude="-79.08672" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3706409" name="Las Lomas" latitude="8.50732" longitude="-80.37628" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706410" name="Las Lomas" latitude="8.42897" longitude="-82.38901" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3706431" name="Lajas de Tolé" latitude="8.16994" longitude="-81.69654" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3706455" name="Las Lajas" latitude="8.55267" longitude="-79.93315" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706459" name="Las Lajas" latitude="8.2452" longitude="-81.87006" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3706482" name="Las Huacas del Quije" latitude="8.46702" longitude="-80.75089" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706493" name="Las Huacas" latitude="7.9033" longitude="-81.14002" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706519" name="Las Guabas" latitude="8.388" longitude="-80.4477" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706520" name="Las Guabas" latitude="7.91059" longitude="-80.80535" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3706521" name="Las Guabas" latitude="7.81469" longitude="-80.50155" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706562" name="Las Delicias" latitude="8.54112" longitude="-80.36612" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706567" name="Las Cumbres" latitude="9.09211" longitude="-79.53895" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3706575" name="Altos de San Francisco" latitude="8.86167" longitude="-79.79" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706584" name="Las Cruces" latitude="7.8272" longitude="-80.42973" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3706590" name="Las Colinas" latitude="8.55" longitude="-80.08333" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706614" name="Las Cabras" latitude="7.87704" longitude="-80.54811" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3706629" name="Las Barreras" latitude="8.10475" longitude="-80.99738" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706658" name="Salitrosa" latitude="8.21066" longitude="-80.63674" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706724" name="La Raya de Santa María" latitude="8.16636" longitude="-80.81638" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706727" name="La Raya de Calobre" latitude="8.22062" longitude="-80.8256" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706765" name="Gobernadora" latitude="7.55931" longitude="-81.18553" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3706845" name="Pitaloza Arriba" latitude="7.64208" longitude="-80.66903" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3706893" name="La Pita" latitude="8.81499" longitude="-79.84649" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3706931" name="La Pintada" latitude="8.59616" longitude="-80.44693" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3706974" name="La Peña" latitude="8.13413" longitude="-81.02821" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707006" name="La Pasera" latitude="7.798" longitude="-80.30438" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707058" name="La Palma" latitude="8.40498" longitude="-78.14041" country.iso2="PA" feature_code="PPLA" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3707063" name="La Palma" latitude="7.72857" longitude="-80.38226" country.iso2="PA" feature_code="PPL" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707064" name="La Palma" latitude="7.69185" longitude="-80.19202" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707150" name="La Mitra" latitude="8.84261" longitude="-79.78445" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707198" name="La Miel" latitude="7.56022" longitude="-80.32736" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707207" name="La Meseta" latitude="8.5533" longitude="-82.59266" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3707220" name="La Mesa" latitude="9.17573" longitude="-79.27235" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3707227" name="La Mesa" latitude="8.14947" longitude="-81.18427" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707228" name="La Mesa" latitude="7.66161" longitude="-80.61902" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707249" name="La Mata" latitude="8.08944" longitude="-80.87963" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707311" name="La Loma" latitude="8.1664" longitude="-80.63617" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3707318" name="Quebro" latitude="7.43867" longitude="-80.88592" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707380" name="La Laja" latitude="7.73378" longitude="-80.25069" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707392" name="La Laguna" latitude="9.04426" longitude="-79.83907" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707393" name="La Laguna" latitude="8.60598" longitude="-80.04721" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707398" name="La Laguna" latitude="8.34088" longitude="-80.72931" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707461" name="Lajas Adentro" latitude="8.24933" longitude="-81.87966" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3707467" name="Lajamina" latitude="7.59019" longitude="-80.13236" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707568" name="La Herradura" latitude="8.85182" longitude="-79.80612" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707590" name="La Guinea" latitude="8.34267" longitude="-78.93" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3707659" name="Lagarterita" latitude="9.07944" longitude="-79.91389" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707674" name="La Garceana" latitude="7.94061" longitude="-81.01511" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707736" name="La Estrella" latitude="8.51814" longitude="-82.67039" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3707752" name="La Espigadilla" latitude="7.88778" longitude="-80.38893" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707758" name="La Esperanza" latitude="8.40608" longitude="-82.79014" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3707762" name="La Esmeralda" latitude="8.26817" longitude="-78.9246" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3707770" name="La Ermita" latitude="8.46071" longitude="-80.07105" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707778" name="La Ensenada" latitude="8.36618" longitude="-78.84606" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3707784" name="La Enea" latitude="7.83227" longitude="-80.27314" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707794" name="La Encantada" latitude="9.09705" longitude="-80.19306" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3707899" name="La Concepción" latitude="8.51667" longitude="-82.62393" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3707919" name="La Colorada" latitude="8.98021" longitude="-79.91872" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707921" name="La Colorada" latitude="8.01472" longitude="-80.98432" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3707924" name="La Colorada" latitude="7.82754" longitude="-80.55704" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3707961" name="La Chorrera" latitude="8.87763" longitude="-79.78007" country.iso2="PA" feature_code="PPLA" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3707999" name="La Carrillo" latitude="7.97016" longitude="-80.88166" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3708020" name="La Candelaria" latitude="8.43916" longitude="-80.49005" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3708062" name="La Cabuya" latitude="7.98516" longitude="-80.76414" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3708066" name="La Cabima" latitude="9.118" longitude="-79.53324" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3708107" name="La Boca del Guásimo" latitude="9.05829" longitude="-80.33142" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3708171" name="La Arena" latitude="7.9694" longitude="-80.46152" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3708175" name="La Arena" latitude="7.75128" longitude="-80.59208" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3708267" name="Juay" latitude="8.2869" longitude="-81.94759" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708288" name="Juan Gil" latitude="9.1806" longitude="-79.25622" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3708306" name="Juan Díaz" latitude="9.04059" longitude="-79.44083" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3708307" name="Juan Díaz" latitude="8.46069" longitude="-80.28532" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3708425" name="Jaramillo Arriba" latitude="8.78621" longitude="-82.4231" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708432" name="Jaqué" latitude="7.51826" longitude="-78.16343" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3708456" name="Jacú" latitude="8.48361" longitude="-82.81641" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708484" name="Isla Tigre" latitude="9.43177" longitude="-78.52139" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3708558" name="Icantí" latitude="9.21444" longitude="-78.68333" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3708616" name="Horconcitos" latitude="8.31466" longitude="-82.15334" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708704" name="Hicaco" latitude="7.6547" longitude="-81.20307" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3708728" name="Hato Pilón" latitude="8.40172" longitude="-81.86809" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3708731" name="Hato Montaña" latitude="8.91938" longitude="-79.73915" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3708735" name="Hato Julí" latitude="8.35259" longitude="-81.84839" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3708737" name="Hato Jobo" latitude="8.41025" longitude="-81.89239" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3708742" name="Hato Culantro" latitude="8.47209" longitude="-81.86204" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3708745" name="Hato Corotú" latitude="8.33516" longitude="-81.9703" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3708747" name="Hato Chamí" latitude="8.44853" longitude="-81.77025" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3708772" name="Guzmán" latitude="8.52264" longitude="-80.58554" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3708796" name="Las Guías Abajo" latitude="8.19838" longitude="-80.75699" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3708844" name="Guayabito" latitude="8.54994" longitude="-80.01271" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3708853" name="Guayabal" latitude="8.61788" longitude="-82.57915" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708854" name="Guayabal" latitude="8.45986" longitude="-82.35146" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708892" name="Guarumal" latitude="8.34787" longitude="-82.52977" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708894" name="Guarumal" latitude="7.79886" longitude="-81.25846" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3708904" name="Guararé Arriba" latitude="7.80798" longitude="-80.35919" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3708911" name="Guararé" latitude="7.8198" longitude="-80.2809" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3708948" name="Gualaca" latitude="8.53006" longitude="-82.29971" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708954" name="Guadalupe" latitude="8.86064" longitude="-79.81184" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3708974" name="Guacá Arriba" latitude="8.53952" longitude="-82.49408" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3708989" name="Guabito" latitude="9.49437" longitude="-82.61152" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3708999" name="Guabas Arriba" latitude="8.46759" longitude="-80.26181" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3709011" name="Guabal" latitude="8.57466" longitude="-82.5373" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3709218" name="Gonzalo Vásquez" latitude="8.41976" longitude="-78.45189" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3709228" name="Gómez" latitude="8.56485" longitude="-82.74019" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3709242" name="Gobea" latitude="9.16794" longitude="-80.25383" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3709285" name="Gatuncillo" latitude="9.24475" longitude="-79.64588" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3709296" name="Gatú" latitude="8.52817" longitude="-80.95721" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3709332" name="Puerto Lindo" latitude="9.60539" longitude="-79.58564" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3709348" name="Gariché" latitude="8.48333" longitude="-82.78333" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3709361" name="Garachiné" latitude="8.06684" longitude="-78.36436" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3709509" name="Flores" latitude="7.48657" longitude="-80.40594" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3709561" name="Finca Corredor" latitude="8.34568" longitude="-82.87399" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3709569" name="Finca Blanco" latitude="8.38263" longitude="-82.87405" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3709703" name="Espavé" latitude="8.66339" longitude="-79.8725" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3709742" name="Escobal" latitude="9.14758" longitude="-79.9638" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3709823" name="El Valle de La Unión" latitude="9.23804" longitude="-79.65955" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3709830" name="El Uvito" latitude="8.12017" longitude="-80.98392" country.iso2="PA" feature_code="PPLX" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3709853" name="El Toro" latitude="7.75338" longitude="-80.86918" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3709902" name="El Tejar" latitude="8.43186" longitude="-82.56908" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3709939" name="El Silencio" latitude="9.38557" longitude="-82.53365" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3709945" name="El Sesteadero" latitude="7.746" longitude="-80.25079" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3709949" name="El Santo" latitude="8.56507" longitude="-82.67772" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3710026" name="El Roble" latitude="8.16883" longitude="-80.66022" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710038" name="El Rincón" latitude="8.18437" longitude="-81.43156" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710040" name="El Rincón" latitude="8.11961" longitude="-80.6151" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3710045" name="El Retiro" latitude="8.47725" longitude="-80.15732" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710058" name="El Real de Santa María" latitude="8.108" longitude="-77.734" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3710066" name="El Quiteño" latitude="8.46974" longitude="-82.39365" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3710087" name="El Progreso" latitude="9.25737" longitude="-79.11488" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3710089" name="El Prado" latitude="8.23667" longitude="-81.50097" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710107" name="El Potrero" latitude="8.52199" longitude="-80.5209" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710108" name="El Potrero" latitude="8.38498" longitude="-80.80074" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710114" name="El Porvenir" latitude="9.55276" longitude="-78.9523" country.iso2="PA" feature_code="PPLA" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3710152" name="El Piro" latitude="8.21185" longitude="-81.5315" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3710171" name="Pilón" latitude="7.95679" longitude="-81.07226" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710177" name="El Picador" latitude="8.37954" longitude="-81.25496" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710211" name="El Peñón" latitude="8.35084" longitude="-80.97446" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710225" name="El Pedregoso" latitude="7.93961" longitude="-80.63757" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3710226" name="El Pedregoso" latitude="7.69468" longitude="-80.32708" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710230" name="Pedernal" latitude="8.14494" longitude="-80.784" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710277" name="El Pantano" latitude="8.5347" longitude="-81.06936" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710304" name="El Pájaro" latitude="7.9567" longitude="-81.11836" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710305" name="El Pájaro" latitude="7.94741" longitude="-80.57407" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3710367" name="El Nancito" latitude="8.24124" longitude="-81.73207" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3710372" name="El Nance" latitude="8.47092" longitude="-79.96581" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3710377" name="El Muñoz" latitude="7.67623" longitude="-80.32063" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710417" name="El María" latitude="8.02905" longitude="-81.44384" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710424" name="El Marañón" latitude="8.03645" longitude="-81.21473" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710439" name="El Manantial" latitude="7.78394" longitude="-80.24247" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710470" name="Salto Dupí" latitude="8.35043" longitude="-81.88822" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3710481" name="El Macano" latitude="7.68778" longitude="-80.40533" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710534" name="El Limón" latitude="8.05889" longitude="-80.77205" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3710540" name="Líbano" latitude="8.61865" longitude="-79.83191" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3710668" name="El Higo" latitude="8.45034" longitude="-80.03671" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3710694" name="El Hato" latitude="7.79553" longitude="-80.38281" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710761" name="El Guásimo" latitude="7.80936" longitude="-80.52698" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710785" name="El Guabo" latitude="9.08504" longitude="-80.08429" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3710808" name="El Giral" latitude="9.24509" longitude="-79.69266" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3710847" name="El Flor" latitude="8.57126" longitude="-82.43903" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3710855" name="Farallón" latitude="8.35658" longitude="-80.13723" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710864" name="El Espino de Santa Rosa" latitude="8.09286" longitude="-80.8238" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710867" name="El Espino Amarillo" latitude="7.67605" longitude="-80.43644" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710875" name="El Espino" latitude="8.83919" longitude="-79.84671" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3710877" name="El Espino" latitude="8.4845" longitude="-80.02094" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3710882" name="El Espino" latitude="8.19469" longitude="-80.95956" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3710887" name="El Espinal" latitude="7.86669" longitude="-80.32195" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710910" name="Entradero" latitude="8.56674" longitude="-80.21255" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710920" name="El Empalme" latitude="9.41468" longitude="-82.52244" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3710923" name="El Ejido" latitude="7.91724" longitude="-80.382" country.iso2="PA" feature_code="PPL" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3710961" name="El Cristo" latitude="8.2535" longitude="-80.62035" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710978" name="El Cortezo" latitude="8.34617" longitude="-80.58705" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3710981" name="El Cortezo" latitude="7.42906" longitude="-80.63256" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3711009" name="El Copé" latitude="8.62036" longitude="-80.58433" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3711011" name="El Copé" latitude="8.43927" longitude="-80.68009" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3711056" name="El Coco" latitude="8.87692" longitude="-79.80806" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3711059" name="El Coco" latitude="8.39595" longitude="-80.35449" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3711068" name="El Cocla" latitude="8.32179" longitude="-80.91809" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3711073" name="El Cocal" latitude="7.73848" longitude="-80.27892" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3711125" name="El Chorrillo" latitude="8.94964" longitude="-79.54715" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3711133" name="El Chirú" latitude="8.40307" longitude="-80.18991" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3711182" name="El Cedro" latitude="7.68744" longitude="-80.65817" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3711211" name="El Carate" latitude="7.73198" longitude="-80.2954" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3711223" name="El Capurí" latitude="7.72598" longitude="-80.64352" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3711240" name="El Caño" latitude="8.40784" longitude="-80.51722" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3711249" name="El Cañafístulo" latitude="7.62097" longitude="-80.23161" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3711272" name="El Calabacito" latitude="7.72053" longitude="-80.59716" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3711302" name="Cacao" latitude="8.76016" longitude="-80.01342" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3711308" name="El Cacao" latitude="7.44928" longitude="-80.40355" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3711347" name="El Bongo" latitude="7.94858" longitude="-81.04838" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3711371" name="El Bebedero" latitude="7.41414" longitude="-80.4574" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3711381" name="El Barrito" latitude="7.95897" longitude="-80.94822" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3711410" name="El Barrero" latitude="8.15581" longitude="-80.6901" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3711416" name="El Barrero" latitude="7.93352" longitude="-80.52043" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3711437" name="El Banco" latitude="8.68939" longitude="-82.51104" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711438" name="Cerro Banco" latitude="8.4603" longitude="-82.03186" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3711454" name="El Bale" latitude="8.346" longitude="-81.37156" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3711513" name="Alto de Capira" latitude="8.73653" longitude="-79.88313" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3711514" name="El Alto" latitude="8.51178" longitude="-81.0364" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3711571" name="Dos Ríos Arriba" latitude="8.55166" longitude="-82.39811" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711572" name="Dos Ríos" latitude="8.53316" longitude="-82.3848" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711618" name="Dolega District" latitude="8.56667" longitude="-82.41407" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711631" name="Divalá" latitude="8.41289" longitude="-82.71367" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711668" name="David" latitude="8.42729" longitude="-82.43085" country.iso2="PA" feature_code="PPLA" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711694" name="Kusapín" latitude="9.18157" longitude="-81.88788" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3711699" name="Curundú" latitude="8.97092" longitude="-79.54612" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3711723" name="Llano Culebra" latitude="8.30388" longitude="-81.61455" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3711738" name="Cuipo" latitude="9.08048" longitude="-80.05391" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3711749" name="Cucunatí" latitude="8.57906" longitude="-78.25579" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3711796" name="Cuango" latitude="9.56872" longitude="-79.31065" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3711828" name="Cristóbal" latitude="9.35222" longitude="-79.90444" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3711923" name="Corozal" latitude="8.08092" longitude="-81.43504" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3711968" name="Cordillera" latitude="8.70851" longitude="-82.60118" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712007" name="El Congo" latitude="8.44339" longitude="-80.42128" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712069" name="Coloncito" latitude="8.56284" longitude="-79.89502" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3712076" name="Colón" latitude="9.36025" longitude="-79.90019" country.iso2="PA" feature_code="PPLA" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3712104" name="Gannirdup" latitude="8.90308" longitude="-77.69567" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3712158" name="Coclé del Norte" latitude="9.0754" longitude="-80.57177" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3712161" name="Coclecito" latitude="8.81006" longitude="-80.55609" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3712164" name="Coclé" latitude="8.46515" longitude="-80.41547" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712168" name="Angostura de Cochea Arriba" latitude="8.5412" longitude="-82.37627" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712169" name="Cochea Abajo" latitude="8.50702" longitude="-82.36041" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712212" name="Ciruelito" latitude="8.45572" longitude="-80.44973" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712225" name="Ciricito de Los Sotos" latitude="8.97582" longitude="-80.09253" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3712280" name="Churuquita Grande" latitude="8.59941" longitude="-80.27064" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712281" name="Churuquita Chiquita" latitude="8.57347" longitude="-80.27652" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712285" name="Churubé Abajo" latitude="8.39889" longitude="-80.54156" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712291" name="Chupampa" latitude="8.07714" longitude="-80.77832" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3712296" name="Chupá" latitude="7.80223" longitude="-80.57278" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3712319" name="Chumical" latitude="7.84639" longitude="-80.73661" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3712320" name="Barrio Guadalupe" latitude="8.86964" longitude="-82.56226" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712384" name="Chitré" latitude="7.96011" longitude="-80.42876" country.iso2="PA" feature_code="PPLA" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3712401" name="Chiriquí Grande" latitude="8.94938" longitude="-82.11707" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3712419" name="Chiriquí" latitude="8.39707" longitude="-82.32162" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712448" name="Chimán" latitude="8.71596" longitude="-78.63335" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3712455" name="Chilibre" latitude="9.15403" longitude="-79.62019" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3712459" name="Chiguirí Arriba" latitude="8.67545" longitude="-80.18906" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712462" name="Chigoré" latitude="8.53035" longitude="-80.35117" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3712481" name="Chichica" latitude="8.36446" longitude="-81.66715" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712505" name="Chepo" latitude="9.17019" longitude="-79.10083" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3712510" name="Chepillo" latitude="8.95396" longitude="-79.12856" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3712514" name="Chepigana" latitude="8.28445" longitude="-78.04189" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3712560" name="Changuinola" latitude="9.43" longitude="-82.52" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3712579" name="Chame" latitude="8.58148" longitude="-79.88433" country.iso2="PA" feature_code="PPLA2" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3712602" name="Chacarero" latitude="8.49255" longitude="-82.5996" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712614" name="Cerro Viejo" latitude="8.25399" longitude="-81.57524" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712616" name="Cerro Venado" latitude="8.22818" longitude="-81.57421" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712628" name="Cerro Silvestre" latitude="8.9402" longitude="-79.67991" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3712636" name="Cerro Punta" latitude="8.85217" longitude="-82.57363" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712643" name="Cerro Plata" latitude="8.47733" longitude="-81.54585" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712644" name="Cerro Plata" latitude="8.28607" longitude="-81.36602" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3712673" name="Cerro Mosquito" latitude="8.35275" longitude="-81.68975" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712692" name="Cerro Largo" latitude="7.83898" longitude="-80.83082" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3712698" name="Cerro Iglesia" latitude="8.29122" longitude="-81.79701" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712699" name="Cerro Iglesia" latitude="8.29048" longitude="-81.56557" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712761" name="Cerro Caña" latitude="8.34883" longitude="-81.61539" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712763" name="Cerro Campana" latitude="8.70686" longitude="-79.91219" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3712765" name="Cerro Cama" latitude="9.02802" longitude="-79.90744" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3712786" name="Cerro Azul" latitude="9.15735" longitude="-79.42097" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3712809" name="Cermeño" latitude="8.74243" longitude="-79.84367" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3712828" name="Celmira" latitude="8.54508" longitude="-82.80207" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3712862" name="Cauchero" latitude="9.15226" longitude="-82.2645" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3712884" name="Cativá" latitude="9.36218" longitude="-79.83232" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3712938" name="Cascabel" latitude="8.52723" longitude="-81.87593" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3712951" name="Cartí Sugtupu" latitude="9.47065" longitude="-78.96119" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3713047" name="Capira" latitude="8.7584" longitude="-79.8776" country.iso2="PA" feature_code="PPLA2" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3713051" name="Capellanía" latitude="8.30222" longitude="-80.55326" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3713058" name="San Isidro" latitude="8.53368" longitude="-82.83086" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713065" name="Canto del Llano" latitude="8.12307" longitude="-80.96422" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713077" name="Kankintú" latitude="8.84627" longitude="-81.81272" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3713131" name="Cañita" latitude="9.22236" longitude="-78.89509" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713189" name="Cañazas" latitude="8.9008" longitude="-78.22487" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713196" name="Cañazas" latitude="8.32004" longitude="-81.21152" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713197" name="Cañazas Abajo" latitude="8.14693" longitude="-80.71882" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713208" name="Cañaveral" latitude="8.51667" longitude="-80.43044" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3713212" name="Cañas Gordas" latitude="8.74716" longitude="-82.9172" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713224" name="Cañas" latitude="7.44808" longitude="-80.26276" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3713339" name="Cambutal" latitude="7.26573" longitude="-80.48725" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3713349" name="Camarón Arriba" latitude="8.38774" longitude="-81.9965" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3713381" name="Calzada Larga" latitude="9.17447" longitude="-79.56259" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713390" name="Calovébora" latitude="8.78703" longitude="-81.21056" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713396" name="Calobre" latitude="8.32078" longitude="-80.84104" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713415" name="Calidonia" latitude="8.96726" longitude="-79.53586" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713416" name="Calidonia" latitude="7.95756" longitude="-81.38633" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713430" name="Caldera" latitude="8.65419" longitude="-82.37991" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713465" name="Calabacito" latitude="8.24545" longitude="-81.07978" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713489" name="Caimito" latitude="8.81564" longitude="-79.94661" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3713490" name="Caimito" latitude="8.62454" longitude="-80.2385" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3713491" name="Caimito" latitude="8.54658" longitude="-82.42088" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713499" name="Caimitillo" latitude="9.15912" longitude="-79.53656" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713523" name="Cacique" latitude="9.6118" longitude="-79.61581" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3713571" name="Cabuya" latitude="8.57656" longitude="-79.92335" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3713573" name="Cabuya" latitude="8.54703" longitude="-80.16756" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3713575" name="Cabuya" latitude="8.03097" longitude="-80.63108" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3713588" name="Cabra Número Uno" latitude="9.1121" longitude="-79.33447" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713637" name="Caballero" latitude="8.54507" longitude="-80.19718" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3713648" name="Burunga" latitude="8.96185" longitude="-79.67228" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3713664" name="Bugabita Arriba" latitude="8.52573" longitude="-82.63834" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713667" name="Bugaba" latitude="8.48606" longitude="-82.62023" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713669" name="Buen Retiro" latitude="8.41774" longitude="-80.23462" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3713678" name="Buenos Aires" latitude="8.63146" longitude="-79.94775" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3713682" name="Buenos Aires" latitude="8.41453" longitude="-81.47993" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3713715" name="Buena Vista" latitude="9.27389" longitude="-79.6958" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3713768" name="Brujas" latitude="8.5861" longitude="-78.53145" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3713783" name="Breñón" latitude="8.62626" longitude="-82.81349" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713843" name="Boró" latitude="8.17201" longitude="-81.30121" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713860" name="Boquete" latitude="8.78024" longitude="-82.44136" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713873" name="Boquerón" latitude="8.50773" longitude="-82.5707" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3713875" name="Boquerón" latitude="8.24351" longitude="-80.85837" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3713959" name="Bocas del Toro" latitude="9.34031" longitude="-82.24204" country.iso2="PA" feature_code="PPLA" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3714000" name="Boca de Parita" latitude="8.01114" longitude="-80.45065" country.iso2="PA" feature_code="PPL" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="3714013" name="Boca de Río Indio" latitude="9.19273" longitude="-80.19068" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3714014" name="Boca de Río Chiriquí" latitude="8.84065" longitude="-81.56461" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3714021" name="Boca del Monte" latitude="8.35644" longitude="-82.11687" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714043" name="Boca de Cupe" latitude="8.03464" longitude="-77.58614" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="3714063" name="Boca Chica" latitude="8.22038" longitude="-82.21852" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714098" name="Bisvalles" latitude="8.18465" longitude="-81.22107" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3714101" name="Bisira" latitude="8.9008" longitude="-81.86358" country.iso2="PA" feature_code="PPLA2" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3714123" name="Bijagual" latitude="8.51486" longitude="-82.33361" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714125" name="Bijagual" latitude="8.37399" longitude="-80.26105" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3714134" name="Betania" latitude="9.01156" longitude="-79.52763" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3714166" name="Bella Vista" latitude="8.98475" longitude="-79.52538" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3714176" name="Bella Vista" latitude="7.74307" longitude="-80.23428" country.iso2="PA" feature_code="PPL" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714201" name="Bejuco" latitude="8.60501" longitude="-79.88654" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3714231" name="Bayano" latitude="7.6381" longitude="-80.38466" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714260" name="Isla Bastimentos" latitude="9.3" longitude="-82.13333" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3714263" name="Bastimentos" latitude="9.34862" longitude="-82.21091" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3714334" name="Barranco Colorado" latitude="8.38777" longitude="-80.63673" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3714336" name="Barranco" latitude="9.51984" longitude="-82.70424" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3714347" name="Barnizal" latitude="8.4046" longitude="-80.77765" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3714426" name="Balboa" latitude="8.94814" longitude="-79.56672" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3714439" name="Bajos de Güera" latitude="7.54424" longitude="-80.62623" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714504" name="Bajo Corral" latitude="7.60637" longitude="-80.25857" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714513" name="Bajo Boquete" latitude="8.77058" longitude="-82.43306" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714536" name="Bahía Honda" latitude="7.70901" longitude="-80.45139" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714538" name="Bahía Azul" latitude="9.14176" longitude="-81.89425" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3714543" name="Bágala" latitude="8.46711" longitude="-82.52688" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714579" name="Ave María" latitude="7.32481" longitude="-80.45361" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714598" name="Atalaya" latitude="8.04358" longitude="-80.92482" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3714611" name="Aserrío de Gariché" latitude="8.48641" longitude="-82.78932" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714637" name="Arraiján" latitude="8.9398" longitude="-79.64038" country.iso2="PA" feature_code="PPLA2" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3714641" name="Arosemena" latitude="8.97343" longitude="-79.96527" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3714646" name="Armila" latitude="8.66269" longitude="-77.45142" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3714658" name="La Arenosa" latitude="9.04223" longitude="-79.94958" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3714672" name="Arenas" latitude="7.37003" longitude="-80.85949" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="3714710" name="Antón" latitude="8.39677" longitude="-80.26499" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3714734" name="Ancón" latitude="8.96015" longitude="-79.5514" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3714771" name="Altos de Güera" latitude="7.53123" longitude="-80.62094" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3714776" name="Alto Quiel" latitude="8.80773" longitude="-82.47073" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714784" name="Alto Lino" latitude="8.80043" longitude="-82.4365" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714830" name="Alto del Espino" latitude="8.8472" longitude="-79.84105" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="3714849" name="Alto de La Estancia" latitude="8.59234" longitude="-80.17643" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3714873" name="Alto Caballero" latitude="8.29324" longitude="-81.67511" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3714875" name="Alto Boquete" latitude="8.73615" longitude="-82.43331" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714896" name="Almirante" latitude="9.30091" longitude="-82.4018" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="3714932" name="Alcalde Díaz" latitude="9.12273" longitude="-79.55667" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3714939" name="Alanje" latitude="8.39997" longitude="-82.55873" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3714956" name="Ailigandí" latitude="9.2281" longitude="-78.02778" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3715008" name="Aguas Blancas" latitude="8.50704" longitude="-80.3079" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3715042" name="Aguadulce" latitude="8.24146" longitude="-80.53978" country.iso2="PA" feature_code="PPLA2" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="3715049" name="Agua de Salud" latitude="8.5" longitude="-81.464" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="3715088" name="Aguacatal" latitude="8.4667" longitude="-82.45559" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="3715111" name="Agua Buena" latitude="7.83682" longitude="-80.39965" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="3715156" name="Achutupo" latitude="9.19827" longitude="-77.98729" country.iso2="PA" feature_code="PPL" state.geoname_id="3701537" timezone="America/Panama" />
+  <City geoname_id="3715161" name="Achiote" latitude="9.22237" longitude="-80.01889" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="3764110" name="Pásiga" latitude="8.94079" longitude="-78.90895" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3764114" name="Ipetí Chocó" latitude="8.96991" longitude="-78.51469" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="3764191" name="Jingurudo" latitude="7.87747" longitude="-78.08388" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303686" timezone="America/Panama" />
+  <City geoname_id="3764343" name="Santa Rita Arriba" latitude="9.33263" longitude="-79.79159" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="7543540" name="Lajas Blancas" latitude="8.415" longitude="-77.80872" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303686" timezone="America/Panama" />
+  <City geoname_id="8581466" name="Unión Chocó" latitude="8.08404" longitude="-77.53507" country.iso2="PA" feature_code="PPLA" state.geoname_id="7303686" timezone="America/Panama" />
+  <City geoname_id="8643384" name="Sambú" latitude="8.0254" longitude="-78.20927" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="9252016" name="Puerto Indio" latitude="8.02171" longitude="-78.20528" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="9409143" name="Howard" latitude="8.93942" longitude="-79.59097" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10179199" name="La Tollosa" latitude="7.99016" longitude="-81.32575" country.iso2="PA" feature_code="PPL" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="10179291" name="Villa Lourdes" latitude="7.80985" longitude="-80.4723" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="10179292" name="Cedro Arriba" latitude="7.78146" longitude="-80.53109" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="10179345" name="San Juan Bautista" latitude="7.96466" longitude="-80.41622" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="10179348" name="Oria Arriba" latitude="7.50749" longitude="-80.20603" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="10179832" name="Nuevo Tonosí" latitude="9.55576" longitude="-79.61259" country.iso2="PA" feature_code="PPL" state.geoname_id="3712073" timezone="America/Panama" />
+  <City geoname_id="10180007" name="Villa Unida" latitude="9.19176" longitude="-79.62368" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10180024" name="San Antonio" latitude="9.1729" longitude="-79.54743" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10180075" name="Gonzalillo" latitude="9.09779" longitude="-79.51313" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10180082" name="Nuevo Belén" latitude="9.08929" longitude="-79.39177" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10180086" name="La Colorada" latitude="9.10876" longitude="-79.41438" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10180900" name="Las Tablas Abajo" latitude="7.79376" longitude="-80.25254" country.iso2="PA" feature_code="PPL" state.geoname_id="3704961" timezone="America/Panama" />
+  <City geoname_id="10181512" name="Vista Hermosa" latitude="9.11521" longitude="-79.35914" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10181534" name="Nueva Esperanza" latitude="9.10538" longitude="-79.33258" country.iso2="PA" feature_code="PPLX" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10181567" name="Unión de Azuero" latitude="9.15771" longitude="-79.16783" country.iso2="PA" feature_code="PPL" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10194186" name="Tortí" latitude="8.92151" longitude="-78.39845" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10194271" name="Barriales" latitude="8.59396" longitude="-78.38409" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194273" name="Platanillo" latitude="8.81962" longitude="-78.38267" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194321" name="Zapallal" latitude="8.64945" longitude="-78.12862" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194322" name="Quebrada Honda" latitude="8.63607" longitude="-78.11224" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194335" name="Villa Darién" latitude="8.54518" longitude="-78.00797" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194746" name="Pueblo Nuevo" latitude="8.15155" longitude="-77.69198" country.iso2="PA" feature_code="PPL" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194748" name="Camogantí" latitude="8.04171" longitude="-77.88682" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10194758" name="Corozal" latitude="8.20108" longitude="-77.59637" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303686" timezone="America/Panama" />
+  <City geoname_id="10194898" name="Agua Fría Número Uno" latitude="8.85957" longitude="-78.19776" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3711671" timezone="America/Panama" />
+  <City geoname_id="10202392" name="Bayamón" latitude="7.96817" longitude="-78.21648" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303686" timezone="America/Panama" />
+  <City geoname_id="10206727" name="Unión Santeña" latitude="8.83502" longitude="-78.6489" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10206733" name="Contadora" latitude="8.62483" longitude="-79.03748" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3703433" timezone="America/Panama" />
+  <City geoname_id="10211037" name="Cayo de Agua" latitude="9.15247" longitude="-82.05801" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10211038" name="Isla Tigre" latitude="9.17561" longitude="-82.0822" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10211084" name="San Cristóbal" latitude="9.28129" longitude="-82.26763" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10211093" name="Norteño" latitude="9.00308" longitude="-82.31476" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10211138" name="Nuevo Paraíso" latitude="9.28607" longitude="-82.41064" country.iso2="PA" feature_code="PPLX" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10211200" name="Barranco Adentro" latitude="9.53163" longitude="-82.72867" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10211213" name="La Mesa" latitude="9.49587" longitude="-82.67534" country.iso2="PA" feature_code="PPL" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10346879" name="Quebrada del Rosario" latitude="7.71238" longitude="-80.74222" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3708710" timezone="America/Panama" />
+  <City geoname_id="10347245" name="Alto Quiel" latitude="8.72881" longitude="-82.88839" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347249" name="La Bonita" latitude="8.61903" longitude="-82.76392" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347253" name="El Roble" latitude="8.5075" longitude="-82.77577" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347255" name="Paso Canoas Arriba" latitude="8.56516" longitude="-82.82214" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347257" name="Cuervito Abajo" latitude="8.46397" longitude="-82.84121" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347259" name="Santa María" latitude="8.44836" longitude="-82.84289" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347263" name="Chuchupate" latitude="8.43592" longitude="-82.86219" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347264" name="Finca Balsa" latitude="8.42891" longitude="-82.89726" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347282" name="El Palmar" latitude="8.30563" longitude="-82.85081" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347283" name="Agua Buena" latitude="8.30002" longitude="-82.87038" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347288" name="Monte Verde" latitude="8.2762" longitude="-82.87135" country.iso2="PA" feature_code="PPLX" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347297" name="Berba" latitude="8.38391" longitude="-82.81417" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347301" name="San Valentín" latitude="8.36725" longitude="-82.77959" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347303" name="Manaca Norte" latitude="8.33976" longitude="-82.80862" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347304" name="Manaca Civil" latitude="8.32548" longitude="-82.81807" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347308" name="Pueblo Nuevo" latitude="8.53586" longitude="-82.50606" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347320" name="Los Algarrobos Arriba" latitude="8.52001" longitude="-82.42451" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347321" name="Nuevo San Carlitos" latitude="8.46153" longitude="-82.44183" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347337" name="Rambala" latitude="8.92617" longitude="-82.18378" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3713954" timezone="America/Panama" />
+  <City geoname_id="10347339" name="Pueblo Nuevo" latitude="8.8807" longitude="-82.22411" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347348" name="Valle de Las Minas" latitude="8.66405" longitude="-82.22196" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347377" name="Quebrada Tula" latitude="8.83988" longitude="-81.9974" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347390" name="Boca de Balsa" latitude="8.52995" longitude="-82.03132" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347421" name="Coronte" latitude="8.74" longitude="-81.786" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347473" name="Oma" latitude="8.34565" longitude="-81.79827" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347474" name="Cerro Ceniza" latitude="8.34217" longitude="-81.7656" country.iso2="PA" feature_code="PPL" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347484" name="Cabecera de Cerro Puerco" latitude="8.30678" longitude="-81.7555" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347489" name="El Porvenir" latitude="8.232" longitude="-81.83353" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347490" name="Santa Lucía" latitude="8.23199" longitude="-81.82611" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347491" name="El Puerto" latitude="8.2152" longitude="-81.81001" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347496" name="Mirones" latitude="8.55735" longitude="-81.7275" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10347864" name="Bajo Solís" latitude="8.32708" longitude="-81.53306" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347868" name="Bella Vista" latitude="8.21474" longitude="-81.61984" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10347870" name="Llano Limón" latitude="8.2493" longitude="-81.65498" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10348000" name="Cerro Pelado" latitude="8.16247" longitude="-81.53917" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10348027" name="Miraflores" latitude="8.84375" longitude="-82.83172" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10348109" name="Lajero" latitude="8.29003" longitude="-81.77012" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10348128" name="San Bartolo Línea" latitude="8.31417" longitude="-82.88106" country.iso2="PA" feature_code="PPL" state.geoname_id="3712410" timezone="America/Panama" />
+  <City geoname_id="10348333" name="Loma Yuca" latitude="8.72184" longitude="-81.40208" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10348468" name="Los Pollos" latitude="8.40698" longitude="-80.15715" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="10348472" name="San Miguel Centro" latitude="8.74369" longitude="-80.18542" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="10348488" name="San Juan de Dios" latitude="8.55119" longitude="-80.22623" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="10348504" name="Marica Abajo" latitude="8.54263" longitude="-80.40679" country.iso2="PA" feature_code="PPL" state.geoname_id="3712162" timezone="America/Panama" />
+  <City geoname_id="10348600" name="Río Luís" latitude="8.68267" longitude="-81.21948" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="10348668" name="Güibale" latitude="8.51398" longitude="-81.35948" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10348671" name="Paredón Arriba" latitude="8.45455" longitude="-81.19375" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10348681" name="Guayabito" latitude="8.53956" longitude="-81.48209" country.iso2="PA" feature_code="PPLA3" state.geoname_id="7303688" timezone="America/Panama" />
+  <City geoname_id="10348753" name="Alto de Jesús" latitude="8.26152" longitude="-81.48412" country.iso2="PA" feature_code="PPLA3" state.geoname_id="3700159" timezone="America/Panama" />
+  <City geoname_id="11398367" name="La Pesa" latitude="8.85371" longitude="-79.82462" country.iso2="PA" feature_code="PPLX" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="11398371" name="Monte Claro" latitude="8.92874" longitude="-79.66831" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="11398374" name="La Cresta" latitude="8.63805" longitude="-79.88031" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="11398376" name="Cerro El Castillo" latitude="8.96105" longitude="-79.67876" country.iso2="PA" feature_code="PPL" state.geoname_id="11353126" timezone="America/Panama" />
+  <City geoname_id="11398385" name="Ciricito Abajo" latitude="8.8204" longitude="-80.06866" country.iso2="PA" feature_code="PPLA3" state.geoname_id="11353126" timezone="America/Panama" />
+</SeedData>

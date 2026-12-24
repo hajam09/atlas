@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MZN" name="Mozambique Metical" />
+  <Country geoname_id="1036973" name="Mozambique" iso2="MZ" iso3="MOZ" numeric_code="508" currency.code="MZN" capital="Maputo" continent="AF" dialling_code="258" languages="pt-MZ,vmw" timezones="Africa/Maputo" neighbours.iso2="ZW,TZ,SZ,ZA,ZM,MW" latitude="-18.25" longitude="35" />
+  <State geoname_id="1024312" name="Zambezia Province" country.iso2="MZ" code="MZ.09" type="ADM1" latitude="-17" longitude="37" />
+  <State geoname_id="1026010" name="Tete" country.iso2="MZ" code="MZ.08" type="ADM1" latitude="-15.5" longitude="33" />
+  <State geoname_id="1026804" name="Sofala" country.iso2="MZ" code="MZ.05" type="ADM1" latitude="-19.2" longitude="34.8" />
+  <State geoname_id="1030006" name="Niassa Province" country.iso2="MZ" code="MZ.07" type="ADM1" latitude="-13" longitude="36.7" />
+  <State geoname_id="1033354" name="Nampula" country.iso2="MZ" code="MZ.06" type="ADM1" latitude="-15" longitude="39" />
+  <State geoname_id="1040649" name="Maputo Province" country.iso2="MZ" code="MZ.04" type="ADM1" latitude="-25.5" longitude="32.33333" />
+  <State geoname_id="1040947" name="Manica" country.iso2="MZ" code="MZ.10" type="ADM1" latitude="-19" longitude="33.5" />
+  <State geoname_id="1045110" name="Inhambane Province" country.iso2="MZ" code="MZ.03" type="ADM1" latitude="-23" longitude="34.5" />
+  <State geoname_id="1046058" name="Gaza Province" country.iso2="MZ" code="MZ.02" type="ADM1" latitude="-23.5" longitude="33" />
+  <State geoname_id="1051823" name="Cabo Delgado Province" country.iso2="MZ" code="MZ.01" type="ADM1" latitude="-12.5" longitude="39.4" />
+  <State geoname_id="1105845" name="Maputo City" country.iso2="MZ" code="MZ.11" type="ADM1" latitude="-25.96528" longitude="32.58917" />
+  <City geoname_id="1024552" name="Xai-Xai" latitude="-25.05194" longitude="33.64417" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1024680" name="Gorongosa" latitude="-18.67556" longitude="34.07278" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1024683" name="Vilankulo" latitude="-22" longitude="35.31667" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1024685" name="Moatize" latitude="-16.11528" longitude="33.72944" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026010" timezone="Africa/Maputo" />
+  <City geoname_id="1024687" name="Nhamatanda" latitude="-19.26917" longitude="34.21278" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1024688" name="Marracuene" latitude="-25.73694" longitude="32.67639" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1024692" name="Caia" latitude="-17.82028" longitude="35.34417" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1024694" name="Mocuba" latitude="-16.8375" longitude="36.98556" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1024695" name="Ibo" latitude="-12.3426" longitude="40.5859" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1024696" name="Dondo" latitude="-19.60944" longitude="34.74306" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1024697" name="Chinde" latitude="-18.58111" longitude="36.45861" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1024699" name="Mocímboa da Praia" latitude="-11.35172" longitude="40.35158" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1024701" name="Macia" latitude="-25.02694" longitude="33.09889" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1024703" name="Maganja" latitude="-17.31197" longitude="37.50784" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1025104" name="Ulongué" latitude="-14.72278" longitude="34.36083" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026010" timezone="Africa/Maputo" />
+  <City geoname_id="1026014" name="Tete" latitude="-16.15639" longitude="33.58667" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1026010" timezone="Africa/Maputo" />
+  <City geoname_id="1026755" name="Songo" latitude="-15.59583" longitude="32.76472" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026010" timezone="Africa/Maputo" />
+  <City geoname_id="1028079" name="Ressano Garcia" latitude="-25.44278" longitude="31.99528" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1028307" name="Quissico" latitude="-24.72028" longitude="34.7425" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1028434" name="Quelimane" latitude="-17.87861" longitude="36.88833" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1028576" name="Bilene" latitude="-25.27264" longitude="33.24205" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1028918" name="Pemba" latitude="-12.97395" longitude="40.51775" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1028970" name="Pebane" latitude="-17.26417" longitude="38.135" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1029537" name="Nova Mambone" latitude="-20.98806" longitude="35.02222" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1033356" name="Nampula" latitude="-15.11646" longitude="39.2666" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1033797" name="Namialo" latitude="-14.92056" longitude="39.98361" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1033827" name="Nametil" latitude="-15.72028" longitude="39.3425" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1034311" name="Namacurra" latitude="-17.49194" longitude="37.02889" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1034421" name="Namaacha" latitude="-25.97502" longitude="32.01897" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1035025" name="Nacala" latitude="-14.56257" longitude="40.68538" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1035471" name="Murrupula" latitude="-15.45694" longitude="38.67722" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1036263" name="Mueda" latitude="-11.66278" longitude="39.55056" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1037021" name="Mossuril" latitude="-14.96778" longitude="40.66389" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1037042" name="Morrumbene" latitude="-23.65778" longitude="35.345" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1037044" name="Morrumbala" latitude="-17.32694" longitude="35.58417" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1037125" name="Montepuez" latitude="-13.12556" longitude="38.99972" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1037180" name="Monapo" latitude="-14.91694" longitude="40.30222" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1037370" name="Mocímboa" latitude="-11.31667" longitude="40.35" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1037390" name="Mozambique" latitude="-15.03466" longitude="40.73447" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1037408" name="Moamba" latitude="-25.60268" longitude="32.24607" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1037721" name="Milange" latitude="-16.09861" longitude="35.77" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1037792" name="Micolene" latitude="-16.73333" longitude="39.23333" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1039536" name="Maxixe" latitude="-23.85972" longitude="35.34722" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1039854" name="Matola" latitude="-25.96222" longitude="32.45889" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1040201" name="Massinga" latitude="-23.32917" longitude="35.38139" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1040370" name="Marrupa" latitude="-13.18877" longitude="37.50453" country.iso2="MZ" feature_code="PPL" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="1040397" name="Marromeu" latitude="-18.29083" longitude="35.94528" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1040652" name="Maputo" latitude="-25.96553" longitude="32.58322" country.iso2="MZ" feature_code="PPLC" state.geoname_id="1105845" timezone="Africa/Maputo" />
+  <City geoname_id="1040937" name="Manjacaze" latitude="-24.72389" longitude="33.85639" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1040950" name="Manica" latitude="-18.93444" longitude="32.87556" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040947" timezone="Africa/Maputo" />
+  <City geoname_id="1040989" name="Manhiça" latitude="-25.40222" longitude="32.80722" country.iso2="MZ" feature_code="PPLA2" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1041190" name="Mandimba" latitude="-14.3525" longitude="35.65056" country.iso2="MZ" feature_code="PPL" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="1041867" name="Magude" latitude="-25.02306" longitude="32.64806" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1042456" name="Macomia" latitude="-12.24667" longitude="40.12083" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1043458" name="Luabo" latitude="-18.39278" longitude="36.10528" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1043893" name="Lichinga" latitude="-13.31278" longitude="35.24056" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="1044995" name="Inhassoro" latitude="-21.53472" longitude="35.20222" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1045007" name="Inharrime" latitude="-24.47694" longitude="35.03028" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1045088" name="Inhaminga" latitude="-18.41528" longitude="35.0225" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1045114" name="Inhambane" latitude="-23.865" longitude="35.38333" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1045449" name="Homoíne" latitude="-23.88444" longitude="35.15139" country.iso2="MZ" feature_code="PPL" state.geoname_id="1045110" timezone="Africa/Maputo" />
+  <City geoname_id="1045512" name="Gurúè" latitude="-15.46694" longitude="36.97778" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1045826" name="Gondola" latitude="-19.08833" longitude="33.64861" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040947" timezone="Africa/Maputo" />
+  <City geoname_id="1046919" name="Nhamayabué" latitude="-17.42056" longitude="35.06583" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026010" timezone="Africa/Maputo" />
+  <City geoname_id="1047660" name="Cuamba" latitude="-14.80306" longitude="36.53722" country.iso2="MZ" feature_code="PPL" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="1048364" name="Chokwé" latitude="-24.53333" longitude="32.98333" country.iso2="MZ" feature_code="PPLA2" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1048468" name="Chiúre" latitude="-13.3825" longitude="39.78167" country.iso2="MZ" feature_code="PPL" state.geoname_id="1051823" timezone="Africa/Maputo" />
+  <City geoname_id="1049261" name="Chimoio" latitude="-19.11639" longitude="33.48333" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1040947" timezone="Africa/Maputo" />
+  <City geoname_id="1049629" name="Vila Eduardo Mondlane" latitude="-22.07917" longitude="31.67861" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1049861" name="Chibuto" latitude="-24.68667" longitude="33.53056" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="1050871" name="Catandica" latitude="-18.0575" longitude="33.17361" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040947" timezone="Africa/Maputo" />
+  <City geoname_id="1052191" name="Boane" latitude="-26.04236" longitude="32.33027" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1052365" name="Bela Vista" latitude="-26.34065" longitude="32.66746" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="1052373" name="Beira" latitude="-19.84361" longitude="34.83889" country.iso2="MZ" feature_code="PPLA" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="1052702" name="Metangula" latitude="-12.695" longitude="34.81583" country.iso2="MZ" feature_code="PPL" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="1052944" name="Angoche" latitude="-16.2325" longitude="39.90861" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1053143" name="Alto Molocue" latitude="-15.63556" longitude="37.68833" country.iso2="MZ" feature_code="PPL" state.geoname_id="1024312" timezone="Africa/Maputo" />
+  <City geoname_id="1088155" name="Mutuáli" latitude="-14.87056" longitude="37.00444" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1088746" name="Meconta" latitude="-14.9925" longitude="39.84667" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1091197" name="Iapala" latitude="-15.025" longitude="38.0425" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="1095961" name="Machipanda" latitude="-18.98604" longitude="32.73553" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040947" timezone="Africa/Maputo" />
+  <City geoname_id="1106292" name="Bairro 25 de Junho A" latitude="-25.90028" longitude="32.55556" country.iso2="MZ" feature_code="PPLA3" state.geoname_id="1105845" timezone="Africa/Maputo" />
+  <City geoname_id="1106294" name="Bairro 25 de Junho B" latitude="-25.90111" longitude="32.5775" country.iso2="MZ" feature_code="PPLA3" state.geoname_id="1105845" timezone="Africa/Maputo" />
+  <City geoname_id="6942241" name="Ponta d'Ouro" latitude="-26.84781" longitude="32.88783" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+  <City geoname_id="11205324" name="Namapa-erati" latitude="-13.71302" longitude="39.83151" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="12718693" name="Búzi" latitude="-19.86439" longitude="34.46735" country.iso2="MZ" feature_code="PPL" state.geoname_id="1026804" timezone="Africa/Maputo" />
+  <City geoname_id="12718694" name="Caniçado" latitude="-24.41703" longitude="32.94287" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="12718695" name="Insaca" latitude="-15.19783" longitude="35.87091" country.iso2="MZ" feature_code="PPL" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="12718696" name="Malema" latitude="-14.94747" longitude="37.41591" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="12718697" name="Messica" latitude="-18.99161" longitude="33.08226" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040947" timezone="Africa/Maputo" />
+  <City geoname_id="12718698" name="Ribáuè" latitude="-14.94473" longitude="38.32362" country.iso2="MZ" feature_code="PPL" state.geoname_id="1033354" timezone="Africa/Maputo" />
+  <City geoname_id="12718699" name="Sanga" latitude="-12.90597" longitude="35.05008" country.iso2="MZ" feature_code="PPL" state.geoname_id="1030006" timezone="Africa/Maputo" />
+  <City geoname_id="12718700" name="Xilembene" latitude="-24.68941" longitude="33.25844" country.iso2="MZ" feature_code="PPL" state.geoname_id="1046058" timezone="Africa/Maputo" />
+  <City geoname_id="12718701" name="Xinavane" latitude="-25.16047" longitude="32.80038" country.iso2="MZ" feature_code="PPL" state.geoname_id="1040649" timezone="Africa/Maputo" />
+</SeedData>

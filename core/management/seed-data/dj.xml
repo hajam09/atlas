@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="DJF" name="Djibouti Franc" />
+  <Country geoname_id="223816" name="Djibouti" iso2="DJ" iso3="DJI" numeric_code="262" currency.code="DJF" capital="Djibouti" continent="AF" dialling_code="253" languages="fr-DJ,ar,so-DJ,aa" timezones="Africa/Djibouti" neighbours.iso2="ER,ET,SO" latitude="11.83333" longitude="42.5" />
+  <State geoname_id="220781" name="Tadjourah" country.iso2="DJ" code="DJ.05" type="ADM1" latitude="12" longitude="42.5" />
+  <State geoname_id="221525" name="Obock" country.iso2="DJ" code="DJ.04" type="ADM1" latitude="12.25007" longitude="43.08369" />
+  <State geoname_id="223818" name="Djibouti" country.iso2="DJ" code="DJ.07" type="ADM1" latitude="11.56" longitude="43.06" />
+  <State geoname_id="223889" name="Dikhil" country.iso2="DJ" code="DJ.06" type="ADM1" latitude="11.41667" longitude="42.16667" />
+  <State geoname_id="225282" name="Ali Sabieh" country.iso2="DJ" code="DJ.01" type="ADM1" latitude="11.2" longitude="42.94" />
+  <State geoname_id="449265" name="Arta" country.iso2="DJ" code="DJ.08" type="ADM1" latitude="11.5" longitude="42.75" />
+  <City geoname_id="220552" name="Yoboki" latitude="11.51139" longitude="42.10639" country.iso2="DJ" feature_code="PPL" state.geoname_id="223889" timezone="Africa/Djibouti" />
+  <City geoname_id="220604" name="Ouê‘a" latitude="11.50306" longitude="42.85528" country.iso2="DJ" feature_code="PPL" state.geoname_id="223818" timezone="Africa/Djibouti" />
+  <City geoname_id="220782" name="Tadjoura" latitude="11.78778" longitude="42.88222" country.iso2="DJ" feature_code="PPLA" state.geoname_id="220781" timezone="Africa/Djibouti" />
+  <City geoname_id="221103" name="Randa" latitude="11.84694" longitude="42.66056" country.iso2="DJ" feature_code="PPL" state.geoname_id="220781" timezone="Africa/Djibouti" />
+  <City geoname_id="221527" name="Obock" latitude="11.96693" longitude="43.28835" country.iso2="DJ" feature_code="PPLA" state.geoname_id="221525" timezone="Africa/Djibouti" />
+  <City geoname_id="221708" name="Médého" latitude="11.97306" longitude="43.02611" country.iso2="DJ" feature_code="PPL" state.geoname_id="221525" timezone="Africa/Djibouti" />
+  <City geoname_id="221915" name="Loyada" latitude="11.46111" longitude="43.25278" country.iso2="DJ" feature_code="PPL" state.geoname_id="223818" timezone="Africa/Djibouti" />
+  <City geoname_id="222171" name="Khôr Angar" latitude="12.38725" longitude="43.3347" country.iso2="DJ" feature_code="PPL" state.geoname_id="221525" timezone="Africa/Djibouti" />
+  <City geoname_id="222596" name="Holhol" latitude="11.31028" longitude="42.92944" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="223773" name="Dorra" latitude="12.15028" longitude="42.47624" country.iso2="DJ" feature_code="PPL" state.geoname_id="220781" timezone="Africa/Djibouti" />
+  <City geoname_id="223817" name="Djibouti" latitude="11.58901" longitude="43.14503" country.iso2="DJ" feature_code="PPLC" state.geoname_id="223818" timezone="Africa/Djibouti" />
+  <City geoname_id="223890" name="Dikhil" latitude="11.10454" longitude="42.36971" country.iso2="DJ" feature_code="PPLA" state.geoname_id="223889" timezone="Africa/Djibouti" />
+  <City geoname_id="224906" name="‘As ‘Êla" latitude="11.00361" longitude="42.1025" country.iso2="DJ" feature_code="PPL" state.geoname_id="223889" timezone="Africa/Djibouti" />
+  <City geoname_id="225037" name="Arta" latitude="11.52639" longitude="42.85194" country.iso2="DJ" feature_code="PPLA" state.geoname_id="449265" timezone="Africa/Djibouti" />
+  <City geoname_id="225284" name="Ali Sabih" latitude="11.15583" longitude="42.7125" country.iso2="DJ" feature_code="PPLA" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="225310" name="‘Ali ‘Addé" latitude="11.13333" longitude="42.88583" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="225398" name="Airolaf" latitude="11.77028" longitude="42.65194" country.iso2="DJ" feature_code="PPL" state.geoname_id="220781" timezone="Africa/Djibouti" />
+  <City geoname_id="400462" name="Alaïli Ḏaḏḏa‘" latitude="12.42167" longitude="42.89556" country.iso2="DJ" feature_code="PPL" state.geoname_id="221525" timezone="Africa/Djibouti" />
+  <City geoname_id="404197" name="Damêrdjôg" latitude="11.48556" longitude="43.18722" country.iso2="DJ" feature_code="PPL" state.geoname_id="223818" timezone="Africa/Djibouti" />
+  <City geoname_id="404235" name="Goubétto" latitude="11.42389" longitude="43.00028" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="408698" name="Gâlâfi" latitude="11.71583" longitude="41.83611" country.iso2="DJ" feature_code="PPL" state.geoname_id="223889" timezone="Africa/Djibouti" />
+  <City geoname_id="448210" name="Koûta Boûyya" latitude="11.01611" longitude="41.96194" country.iso2="DJ" feature_code="PPL" state.geoname_id="223889" timezone="Africa/Djibouti" />
+  <City geoname_id="7648070" name="Balbala" latitude="11.56194" longitude="43.10666" country.iso2="DJ" feature_code="PPL" state.geoname_id="223818" timezone="Africa/Djibouti" />
+  <City geoname_id="7828770" name="Waddi" latitude="12.35444" longitude="42.92639" country.iso2="DJ" feature_code="PPL" state.geoname_id="221525" timezone="Africa/Djibouti" />
+  <City geoname_id="7828775" name="Gorabous" latitude="11.30434" longitude="42.21703" country.iso2="DJ" feature_code="PPL" state.geoname_id="223889" timezone="Africa/Djibouti" />
+  <City geoname_id="12036312" name="Chabelley" latitude="11.4895" longitude="43.07528" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="12041421" name="Adailou" latitude="11.95186" longitude="42.90535" country.iso2="DJ" feature_code="PPL" state.geoname_id="220781" timezone="Africa/Djibouti" />
+  <City geoname_id="12041422" name="Ali Oune" latitude="11.39153" longitude="43.1415" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="12041426" name="Assa Hougoud" latitude="11.38526" longitude="42.82796" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+  <City geoname_id="12041432" name="Guelile" latitude="11.09456" longitude="42.64849" country.iso2="DJ" feature_code="PPL" timezone="Africa/Djibouti" />
+  <City geoname_id="12041434" name="Egahlou" latitude="12.12484" longitude="42.93739" country.iso2="DJ" feature_code="PPL" state.geoname_id="221525" timezone="Africa/Djibouti" />
+  <City geoname_id="12041437" name="Dasbiyo" latitude="11.25271" longitude="42.79879" country.iso2="DJ" feature_code="PPL" state.geoname_id="225282" timezone="Africa/Djibouti" />
+</SeedData>

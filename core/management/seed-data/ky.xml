@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="KYD" name="Cayman Islands Dollar" />
+  <Country geoname_id="3580718" name="Cayman Islands" iso2="KY" iso3="CYM" numeric_code="136" currency.code="KYD" capital="George Town" continent="NA" dialling_code="+1-345" languages="en-KY" timezones="America/Cayman" />
+  <State geoname_id="10346796" name="George Town" country.iso2="KY" code="KY.10346796" type="ADM1" latitude="19.28908" longitude="-81.36981" />
+  <State geoname_id="10375968" name="West Bay" country.iso2="KY" code="KY.10375968" type="ADM1" latitude="19.38039" longitude="-81.38869" />
+  <State geoname_id="10375969" name="Bodden Town" country.iso2="KY" code="KY.10375969" type="ADM1" latitude="19.27249" longitude="-81.28289" />
+  <State geoname_id="10375970" name="North Side" country.iso2="KY" code="KY.10375970" type="ADM1" latitude="19.34824" longitude="-81.20849" />
+  <State geoname_id="10375971" name="East End" country.iso2="KY" code="KY.10375971" type="ADM1" latitude="19.29976" longitude="-81.11052" />
+  <State geoname_id="10375972" name="Sister Island" country.iso2="KY" code="KY.10375972" type="ADM1" latitude="19.72195" longitude="-79.78958" />
+  <City geoname_id="3580471" name="Whitehall Estates" latitude="19.31313" longitude="-81.38208" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580477" name="West Bay" latitude="19.38197" longitude="-81.39281" country.iso2="KY" feature_code="PPLA" state.geoname_id="10375968" timezone="America/Cayman" />
+  <City geoname_id="3580483" name="Watering Place" latitude="19.73692" longitude="-79.77805" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580484" name="Water Ground" latitude="19.37581" longitude="-81.40026" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580488" name="Vicksville" latitude="19.37754" longitude="-81.41637" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580489" name="Upper Land" latitude="19.36258" longitude="-81.38703" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580490" name="Tropical Gardens" latitude="19.29124" longitude="-81.34894" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580491" name="Town Hall Crescent" latitude="19.37462" longitude="-81.40655" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580494" name="Tibbetts Turn" latitude="19.73345" longitude="-79.78374" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580495" name="The Mountain" latitude="19.3309" longitude="-81.19905" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580497" name="The Moorings" latitude="19.73333" longitude="-79.78333" country.iso2="KY" feature_code="PPL" state.geoname_id="10375972" timezone="America/Cayman" />
+  <City geoname_id="3580498" name="The Common" latitude="19.3793" longitude="-81.40102" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580506" name="Spotts" latitude="19.2742" longitude="-81.31256" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580510" name="Spot Bay" latitude="19.75433" longitude="-79.74592" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580528" name="Savannah Acres" latitude="19.28023" longitude="-81.29996" country.iso2="KY" feature_code="PPLL" timezone="America/Cayman" />
+  <City geoname_id="3580529" name="Savannah" latitude="19.2806" longitude="-81.29866" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580533" name="Sand Bluff" latitude="19.31788" longitude="-81.08802" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580540" name="Saint James" latitude="19.26713" longitude="-81.28887" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580545" name="Rock Hole" latitude="19.29979" longitude="-81.37814" country.iso2="KY" feature_code="PPLX" timezone="America/Cayman" />
+  <City geoname_id="3580547" name="Red Bay Estate" latitude="19.28724" longitude="-81.34125" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580551" name="Prospect Park" latitude="19.28072" longitude="-81.3302" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580553" name="Prospect" latitude="19.27971" longitude="-81.33277" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580556" name="Pedro" latitude="19.27581" longitude="-81.27487" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580557" name="Pease Bay" latitude="19.28781" longitude="-81.24166" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580562" name="Omega Gardens" latitude="19.29239" longitude="-81.32675" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580563" name="Old Stores" latitude="19.39273" longitude="-81.39358" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580566" name="Old Man Bay" latitude="19.34419" longitude="-81.17652" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580571" name="North Ward" latitude="19.28439" longitude="-81.27053" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580572" name="North Sound Estates" latitude="19.29303" longitude="-81.30242" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580575" name="North Side" latitude="19.35143" longitude="-81.20851" country.iso2="KY" feature_code="PPLA" state.geoname_id="10375970" timezone="America/Cayman" />
+  <City geoname_id="3580580" name="Newlands" latitude="19.28542" longitude="-81.302" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580583" name="Mount Pleasant" latitude="19.38329" longitude="-81.39137" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580587" name="Molusca Heights" latitude="19.73232" longitude="-79.78745" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580590" name="Midland Acres" latitude="19.29862" longitude="-81.22061" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580601" name="Lower Valley" latitude="19.2804" longitude="-81.28431" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580633" name="Hutland" latitude="19.34922" longitude="-81.21346" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580636" name="High Rock Estates" latitude="19.29875" longitude="-81.14654" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580637" name="High Rock" latitude="19.29467" longitude="-81.13195" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580639" name="Hell" latitude="19.3801" longitude="-81.40694" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580645" name="Half Way Pond" latitude="19.28687" longitude="-81.37212" country.iso2="KY" feature_code="PPLL" timezone="America/Cayman" />
+  <City geoname_id="3580646" name="Half Way Ground" latitude="19.72119" longitude="-79.82195" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580647" name="Half Moon Bay" latitude="19.29689" longitude="-81.15102" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580650" name="Gun Bay" latitude="19.31077" longitude="-81.09202" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580661" name="George Town" latitude="19.2866" longitude="-81.37436" country.iso2="KY" feature_code="PPLC" state.geoname_id="10346796" timezone="America/Cayman" />
+  <City geoname_id="3580662" name="Further Ground" latitude="19.34149" longitude="-81.19896" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580663" name="Frenchman’s Fort" latitude="19.69395" longitude="-79.87906" country.iso2="KY" feature_code="PPL" state.geoname_id="10375972" timezone="America/Cayman" />
+  <City geoname_id="3580666" name="Frank Sound" latitude="19.30239" longitude="-81.18194" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580667" name="Foster Land" latitude="19.74403" longitude="-79.73595" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580678" name="East End" latitude="19.3" longitude="-81.11667" country.iso2="KY" feature_code="PPLA" state.geoname_id="10375971" timezone="America/Cayman" />
+  <City geoname_id="3580679" name="Dusty Place" latitude="19.3787" longitude="-81.39507" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580682" name="Driftwood Village" latitude="19.35339" longitude="-81.24647" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580686" name="Dog City" latitude="19.30795" longitude="-81.38223" country.iso2="KY" feature_code="PPLX" timezone="America/Cayman" />
+  <City geoname_id="3580692" name="Creek" latitude="19.74435" longitude="-79.76574" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580701" name="Coral Gables" latitude="19.37329" longitude="-81.4142" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580709" name="Colliers" latitude="19.34097" longitude="-81.09179" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580713" name="Channel Land" latitude="19.34365" longitude="-81.21762" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580717" name="Cayman Palms" latitude="19.27759" longitude="-81.2699" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580723" name="Brinkleys" latitude="19.34909" longitude="-81.2409" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580724" name="Breezy Castle" latitude="19.29613" longitude="-81.36068" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580725" name="Breakers" latitude="19.2961" longitude="-81.19844" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580729" name="Botabano" latitude="19.37709" longitude="-81.38469" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580733" name="Bodden Town" latitude="19.27647" longitude="-81.2542" country.iso2="KY" feature_code="PPLA" state.geoname_id="10375969" timezone="America/Cayman" />
+  <City geoname_id="3580742" name="Blakes" latitude="19.30338" longitude="-81.09753" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580743" name="Birch Tree Hill" latitude="19.38478" longitude="-81.39991" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580751" name="Belford Estates" latitude="19.28472" longitude="-81.2464" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580754" name="Battle Ground" latitude="19.37658" longitude="-81.3949" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580755" name="Battle Ground" latitude="19.7385" longitude="-79.76086" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="3580758" name="Banksville" latitude="19.70113" longitude="-79.84826" country.iso2="KY" feature_code="PPL" state.geoname_id="10375972" timezone="America/Cayman" />
+  <City geoname_id="3580762" name="Ally Land" latitude="19.34101" longitude="-81.1194" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="9241039" name="Rum Point" latitude="19.36415" longitude="-81.26145" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+  <City geoname_id="9294258" name="Little Cayman" latitude="19.66114" longitude="-80.10984" country.iso2="KY" feature_code="PPLA" state.geoname_id="10375972" timezone="America/Cayman" />
+  <City geoname_id="11205015" name="Seven Miles" latitude="19.33366" longitude="-81.38062" country.iso2="KY" feature_code="PPL" timezone="America/Cayman" />
+</SeedData>

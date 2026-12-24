@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCD" name="East Caribbean Dollar" />
+  <Country geoname_id="3573511" name="Anguilla" iso2="AI" iso3="AIA" numeric_code="660" currency.code="XCD" capital="The Valley" continent="NA" dialling_code="+1-264" languages="en-AI" timezones="America/Anguilla" />
+  <State geoname_id="11205389" name="Blowing Point" country.iso2="AI" code="AI.11205389" type="ADM1" latitude="18.177" longitude="-63.09161" />
+  <State geoname_id="11205392" name="Sandy Ground" country.iso2="AI" code="AI.11205392" type="ADM1" latitude="18.20399" longitude="-63.08993" />
+  <State geoname_id="11205393" name="Sandy Hill" country.iso2="AI" code="AI.11205393" type="ADM1" latitude="18.22066" longitude="-63.01178" />
+  <State geoname_id="11205396" name="The Valley" country.iso2="AI" code="AI.11205396" type="ADM1" latitude="18.21475" longitude="-63.05706" />
+  <State geoname_id="11205433" name="East End" country.iso2="AI" code="AI.11205433" type="ADM1" latitude="18.234" longitude="-62.99728" />
+  <State geoname_id="11205436" name="North Hill" country.iso2="AI" code="AI.11205436" type="ADM1" latitude="18.20603" longitude="-63.07607" />
+  <State geoname_id="11205437" name="West End" country.iso2="AI" code="AI.11205437" type="ADM1" latitude="18.17138" longitude="-63.15113" />
+  <State geoname_id="11205438" name="South Hill" country.iso2="AI" code="AI.11205438" type="ADM1" latitude="18.19177" longitude="-63.0898" />
+  <State geoname_id="11205439" name="The Quarter" country.iso2="AI" code="AI.11205439" type="ADM1" latitude="18.21158" longitude="-63.04504" />
+  <State geoname_id="11205440" name="North Side" country.iso2="AI" code="AI.11205440" type="ADM1" latitude="18.22931" longitude="-63.0468" />
+  <State geoname_id="11205441" name="Island Harbour" country.iso2="AI" code="AI.11205441" type="ADM1" latitude="18.25617" longitude="-63.00724" />
+  <State geoname_id="11205442" name="George Hill" country.iso2="AI" code="AI.11205442" type="ADM1" latitude="18.19943" longitude="-63.06517" />
+  <State geoname_id="11205443" name="Stoney Ground" country.iso2="AI" code="AI.11205443" type="ADM1" latitude="18.22112" longitude="-63.04466" />
+  <State geoname_id="11205444" name="The Farrington" country.iso2="AI" code="AI.11205444" type="ADM1" latitude="18.21533" longitude="-63.02123" />
+  <City geoname_id="3573364" name="West End Village" latitude="18.17191" longitude="-63.14941" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205437" timezone="America/Anguilla" />
+  <City geoname_id="3573374" name="The Valley" latitude="18.21704" longitude="-63.05783" country.iso2="AI" feature_code="PPLC" state.geoname_id="11205396" timezone="America/Anguilla" />
+  <City geoname_id="3573375" name="The Quarter" latitude="18.20799" longitude="-63.04178" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205439" timezone="America/Anguilla" />
+  <City geoname_id="3573378" name="Farrington" latitude="18.215" longitude="-63.02238" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205444" timezone="America/Anguilla" />
+  <City geoname_id="3573380" name="Stoney Ground" latitude="18.22026" longitude="-63.04607" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205443" timezone="America/Anguilla" />
+  <City geoname_id="3573385" name="South Hill Village" latitude="18.19201" longitude="-63.08779" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205438" timezone="America/Anguilla" />
+  <City geoname_id="3573407" name="Sandy Ground Village" latitude="18.20118" longitude="-63.08998" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205392" timezone="America/Anguilla" />
+  <City geoname_id="3573418" name="North Side" latitude="18.22919" longitude="-63.04401" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205440" timezone="America/Anguilla" />
+  <City geoname_id="3573420" name="North Hill Village" latitude="18.20542" longitude="-63.07847" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205436" timezone="America/Anguilla" />
+  <City geoname_id="3573456" name="Island Harbour" latitude="18.25601" longitude="-63.0102" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205441" timezone="America/Anguilla" />
+  <City geoname_id="3573466" name="George Hill" latitude="18.19939" longitude="-63.0665" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205442" timezone="America/Anguilla" />
+  <City geoname_id="3573473" name="East End Village" latitude="18.23333" longitude="-63" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205433" timezone="America/Anguilla" />
+  <City geoname_id="3573496" name="Blowing Point Village" latitude="18.17648" longitude="-63.09375" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205389" timezone="America/Anguilla" />
+  <City geoname_id="11205445" name="Sandy Hill" latitude="18.22104" longitude="-63.01329" country.iso2="AI" feature_code="PPLA" state.geoname_id="11205393" timezone="America/Anguilla" />
+</SeedData>

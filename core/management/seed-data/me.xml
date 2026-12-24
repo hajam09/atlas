@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3194884" name="Montenegro" iso2="ME" iso3="MNE" numeric_code="499" currency.code="EUR" capital="Podgorica" continent="EU" dialling_code="382" languages="sr,hu,bs,sq,hr,rom" timezones="Europe/Podgorica" neighbours.iso2="AL,HR,BA,RS,XK" latitude="42.75" longitude="19.25" />
+  <State geoname_id="786233" name="Rožaje Municipality" country.iso2="ME" code="ME.17" type="ADM1" latitude="42.84278" longitude="20.15028" />
+  <State geoname_id="3186995" name="Opština Žabljak" country.iso2="ME" code="ME.21" type="ADM1" latitude="43.15722" longitude="19.12333" />
+  <State geoname_id="3188514" name="Ulcinj" country.iso2="ME" code="ME.20" type="ADM1" latitude="41.95528" longitude="19.26833" />
+  <State geoname_id="3189071" name="Tivat" country.iso2="ME" code="ME.19" type="ADM1" latitude="42.40556" longitude="18.65306" />
+  <State geoname_id="3189077" name="Podgorica" country.iso2="ME" code="ME.16" type="ADM1" latitude="42.5" longitude="19.33333" />
+  <State geoname_id="3191221" name="Opština Šavnik" country.iso2="ME" code="ME.18" type="ADM1" latitude="42.95639" longitude="19.09389" />
+  <State geoname_id="3193129" name="Opština Plužine" country.iso2="ME" code="ME.15" type="ADM1" latitude="43.17417" longitude="18.81694" />
+  <State geoname_id="3193160" name="Pljevlja" country.iso2="ME" code="ME.14" type="ADM1" latitude="43.33333" longitude="19.33333" />
+  <State geoname_id="3193227" name="Opština Plav" country.iso2="ME" code="ME.13" type="ADM1" latitude="42.58611" longitude="19.92833" />
+  <State geoname_id="3194493" name="Opština Nikšić" country.iso2="ME" code="ME.12" type="ADM1" latitude="42.79944" longitude="18.92028" />
+  <State geoname_id="3194925" name="Mojkovac" country.iso2="ME" code="ME.11" type="ADM1" latitude="42.95917" longitude="19.58833" />
+  <State geoname_id="3197537" name="Kotor" country.iso2="ME" code="ME.10" type="ADM1" latitude="42.43333" longitude="18.76667" />
+  <State geoname_id="3197895" name="Opština Kolašin" country.iso2="ME" code="ME.09" type="ADM1" latitude="42.83722" longitude="19.51556" />
+  <State geoname_id="3199070" name="Berane" country.iso2="ME" code="ME.03" type="ADM1" latitude="42.83907" longitude="19.87066" />
+  <State geoname_id="3199393" name="Herceg Novi" country.iso2="ME" code="ME.08" type="ADM1" latitude="42.50667" longitude="18.5375" />
+  <State geoname_id="3202193" name="Danilovgrad" country.iso2="ME" code="ME.07" type="ADM1" latitude="42.55861" longitude="19.09111" />
+  <State geoname_id="3202640" name="Cetinje" country.iso2="ME" code="ME.06" type="ADM1" latitude="42.4" longitude="18.91972" />
+  <State geoname_id="3203104" name="Budva" country.iso2="ME" code="ME.05" type="ADM1" latitude="42.3" longitude="18.84139" />
+  <State geoname_id="3204173" name="Bijelo Polje" country.iso2="ME" code="ME.04" type="ADM1" latitude="43.04472" longitude="19.74333" />
+  <State geoname_id="3204508" name="Bar" country.iso2="ME" code="ME.02" type="ADM1" latitude="42.16667" longitude="19.16667" />
+  <State geoname_id="3343959" name="Andrijevica" country.iso2="ME" code="ME.01" type="ADM1" latitude="42.71833" longitude="19.75861" />
+  <State geoname_id="11497642" name="Gusinje Municipality" country.iso2="ME" code="ME.22" type="ADM1" latitude="42.55714" longitude="19.83368" />
+  <State geoname_id="11497643" name="Petnjica Municipality" country.iso2="ME" code="ME.23" type="ADM1" latitude="42.947" longitude="20.01397" />
+  <State geoname_id="12104729" name="Tuzi Municipality" country.iso2="ME" code="ME.24" type="ADM1" latitude="42.36355" longitude="19.32931" />
+  <State geoname_id="12640530" name="Zeta" country.iso2="ME" code="ME.25" type="ADM1" latitude="42.3299" longitude="19.24558" />
+  <City geoname_id="786234" name="Rožaje" latitude="42.83299" longitude="20.16652" country.iso2="ME" feature_code="PPLA" state.geoname_id="786233" timezone="Europe/Podgorica" />
+  <City geoname_id="790037" name="Ibarac" latitude="42.83611" longitude="20.16194" country.iso2="ME" feature_code="PPL" state.geoname_id="786233" timezone="Europe/Podgorica" />
+  <City geoname_id="3186901" name="Zagrad" latitude="42.75" longitude="19.09111" country.iso2="ME" feature_code="PPLL" state.geoname_id="3194493" timezone="Europe/Podgorica" />
+  <City geoname_id="3186999" name="Žabljak" latitude="43.15423" longitude="19.12325" country.iso2="ME" feature_code="PPLA" state.geoname_id="3186995" timezone="Europe/Podgorica" />
+  <City geoname_id="3187368" name="Vranj" latitude="42.32583" longitude="19.29778" country.iso2="ME" feature_code="PPL" state.geoname_id="12104729" timezone="Europe/Podgorica" />
+  <City geoname_id="3188516" name="Ulcinj" latitude="41.92936" longitude="19.22436" country.iso2="ME" feature_code="PPLA" state.geoname_id="3188514" timezone="Europe/Podgorica" />
+  <City geoname_id="3188584" name="Tuzi" latitude="42.36578" longitude="19.3297" country.iso2="ME" feature_code="PPLA" state.geoname_id="12104729" timezone="Europe/Podgorica" />
+  <City geoname_id="3189073" name="Tivat" latitude="42.43623" longitude="18.69361" country.iso2="ME" feature_code="PPLA" state.geoname_id="3189071" timezone="Europe/Podgorica" />
+  <City geoname_id="3189429" name="Sutomore" latitude="42.14278" longitude="19.04667" country.iso2="ME" feature_code="PPL" state.geoname_id="3204508" timezone="Europe/Podgorica" />
+  <City geoname_id="3189528" name="Šula" latitude="43.38472" longitude="19.07306" country.iso2="ME" feature_code="PPLL" state.geoname_id="3193160" timezone="Europe/Podgorica" />
+  <City geoname_id="3189885" name="Stijena" latitude="42.51944" longitude="19.25806" country.iso2="ME" feature_code="PPLL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3189979" name="Stari Bar" latitude="42.097" longitude="19.136" country.iso2="ME" feature_code="PPL" state.geoname_id="3204508" timezone="Europe/Podgorica" />
+  <City geoname_id="3190178" name="Spuž" latitude="42.515" longitude="19.195" country.iso2="ME" feature_code="PPL" state.geoname_id="3202193" timezone="Europe/Podgorica" />
+  <City geoname_id="3191222" name="Šavnik" latitude="42.95692" longitude="19.09605" country.iso2="ME" feature_code="PPLA" state.geoname_id="3191221" timezone="Europe/Podgorica" />
+  <City geoname_id="3191631" name="Risan" latitude="42.515" longitude="18.69556" country.iso2="ME" feature_code="PPL" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3192330" name="Prnjavor" latitude="42.59806" longitude="19.95056" country.iso2="ME" feature_code="PPL" state.geoname_id="3193227" timezone="Europe/Podgorica" />
+  <City geoname_id="3192576" name="Prčanj" latitude="42.4575" longitude="18.74222" country.iso2="ME" feature_code="PPL" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3193044" name="Podgorica" latitude="42.44124" longitude="19.26309" country.iso2="ME" feature_code="PPLC" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3193131" name="Plužine" latitude="43.15211" longitude="18.83902" country.iso2="ME" feature_code="PPLA" state.geoname_id="3193129" timezone="Europe/Podgorica" />
+  <City geoname_id="3193161" name="Pljevlja" latitude="43.3567" longitude="19.35843" country.iso2="ME" feature_code="PPLA" state.geoname_id="3193160" timezone="Europe/Podgorica" />
+  <City geoname_id="3193228" name="Plav" latitude="42.5969" longitude="19.94415" country.iso2="ME" feature_code="PPLA" state.geoname_id="3193227" timezone="Europe/Podgorica" />
+  <City geoname_id="3193413" name="Petrovac na Moru" latitude="42.20556" longitude="18.9425" country.iso2="ME" feature_code="PPL" state.geoname_id="3203104" timezone="Europe/Podgorica" />
+  <City geoname_id="3193471" name="Pešca" latitude="42.82889" longitude="19.86472" country.iso2="ME" feature_code="PPL" state.geoname_id="3199070" timezone="Europe/Podgorica" />
+  <City geoname_id="3193504" name="Perast" latitude="42.48694" longitude="18.69917" country.iso2="ME" feature_code="PPL" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3194478" name="Njeguši" latitude="42.43388" longitude="18.81018" country.iso2="ME" feature_code="PPL" state.geoname_id="3202640" timezone="Europe/Podgorica" />
+  <City geoname_id="3194494" name="Nikšić" latitude="42.7731" longitude="18.94446" country.iso2="ME" feature_code="PPLA" state.geoname_id="3194493" timezone="Europe/Podgorica" />
+  <City geoname_id="3194654" name="Muo" latitude="42.43167" longitude="18.7575" country.iso2="ME" feature_code="PPL" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3194750" name="Mrčevac" latitude="42.42" longitude="18.71806" country.iso2="ME" feature_code="PPL" state.geoname_id="3189071" timezone="Europe/Podgorica" />
+  <City geoname_id="3194926" name="Mojkovac" latitude="42.96044" longitude="19.5833" country.iso2="ME" feature_code="PPLA" state.geoname_id="3194925" timezone="Europe/Podgorica" />
+  <City geoname_id="3194928" name="Mojanovići" latitude="42.34167" longitude="19.22139" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3195093" name="Miločani" latitude="42.82917" longitude="18.90444" country.iso2="ME" feature_code="PPLL" state.geoname_id="3194493" timezone="Europe/Podgorica" />
+  <City geoname_id="3195390" name="Mataguži" latitude="42.32361" longitude="19.27278" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3196540" name="Lipci" latitude="42.49722" longitude="18.65806" country.iso2="ME" feature_code="PPL" timezone="Europe/Podgorica" />
+  <City geoname_id="3196877" name="Kuta" latitude="42.74111" longitude="19.11917" country.iso2="ME" feature_code="PPLL" state.geoname_id="3194493" timezone="Europe/Podgorica" />
+  <City geoname_id="3197538" name="Kotor" latitude="42.42067" longitude="18.76825" country.iso2="ME" feature_code="PPLA" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3197896" name="Kolašin" latitude="42.82229" longitude="19.51653" country.iso2="ME" feature_code="PPLA" state.geoname_id="3197895" timezone="Europe/Podgorica" />
+  <City geoname_id="3199071" name="Berane" latitude="42.84333" longitude="19.87281" country.iso2="ME" feature_code="PPLA" state.geoname_id="3199070" timezone="Europe/Podgorica" />
+  <City geoname_id="3199161" name="Igalo" latitude="42.46007" longitude="18.50647" country.iso2="ME" feature_code="PPL" state.geoname_id="3199393" timezone="Europe/Podgorica" />
+  <City geoname_id="3199394" name="Herceg Novi" latitude="42.45306" longitude="18.5375" country.iso2="ME" feature_code="PPLA" state.geoname_id="3199393" timezone="Europe/Podgorica" />
+  <City geoname_id="3199463" name="Gusinje" latitude="42.56194" longitude="19.83389" country.iso2="ME" feature_code="PPLA" state.geoname_id="11497642" timezone="Europe/Podgorica" />
+  <City geoname_id="3199632" name="Grbe" latitude="42.5" longitude="19.19583" country.iso2="ME" feature_code="PPLL" state.geoname_id="3202193" timezone="Europe/Podgorica" />
+  <City geoname_id="3200326" name="Goričani" latitude="42.33222" longitude="19.21194" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3200422" name="Golubovci" latitude="42.3352" longitude="19.23104" country.iso2="ME" feature_code="PPLA" state.geoname_id="12640530" timezone="Europe/Podgorica" />
+  <City geoname_id="3201044" name="Dučice" latitude="42.71528" longitude="19.12333" country.iso2="ME" feature_code="PPLL" state.geoname_id="3194493" timezone="Europe/Podgorica" />
+  <City geoname_id="3201461" name="Donji Kokoti" latitude="42.40111" longitude="19.19722" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3201675" name="Donja Lastva" latitude="42.44306" longitude="18.68861" country.iso2="ME" feature_code="PPL" state.geoname_id="3189071" timezone="Europe/Podgorica" />
+  <City geoname_id="3201903" name="Dobrota" latitude="42.45417" longitude="18.76833" country.iso2="ME" feature_code="PPLL" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3201957" name="Dobra Voda" latitude="42.04889" longitude="19.14389" country.iso2="ME" feature_code="PPLL" state.geoname_id="3204508" timezone="Europe/Podgorica" />
+  <City geoname_id="3202023" name="Dinoša" latitude="42.41861" longitude="19.33889" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3202096" name="Ðenovići" latitude="42.43694" longitude="18.60222" country.iso2="ME" feature_code="PPLL" state.geoname_id="3199393" timezone="Europe/Podgorica" />
+  <City geoname_id="3202194" name="Danilovgrad" latitude="42.55384" longitude="19.14608" country.iso2="ME" feature_code="PPLA" state.geoname_id="3202193" timezone="Europe/Podgorica" />
+  <City geoname_id="3202270" name="Ćurilac" latitude="42.53472" longitude="19.1175" country.iso2="ME" feature_code="PPLL" state.geoname_id="3202193" timezone="Europe/Podgorica" />
+  <City geoname_id="3202641" name="Cetinje" latitude="42.39063" longitude="18.91417" country.iso2="ME" feature_code="PPLA" state.geoname_id="3202640" timezone="Europe/Podgorica" />
+  <City geoname_id="3203106" name="Budva" latitude="42.28721" longitude="18.83922" country.iso2="ME" feature_code="PPLA" state.geoname_id="3203104" timezone="Europe/Podgorica" />
+  <City geoname_id="3203616" name="Botun" latitude="42.385" longitude="19.2" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3204176" name="Bijelo Polje" latitude="43.03834" longitude="19.74758" country.iso2="ME" feature_code="PPLA" state.geoname_id="3204173" timezone="Europe/Podgorica" />
+  <City geoname_id="3204177" name="Bijelo Polje" latitude="42.30306" longitude="19.19806" country.iso2="ME" feature_code="PPL" state.geoname_id="3189077" timezone="Europe/Podgorica" />
+  <City geoname_id="3204214" name="Bijela" latitude="42.45333" longitude="18.65556" country.iso2="ME" feature_code="PPL" state.geoname_id="3199393" timezone="Europe/Podgorica" />
+  <City geoname_id="3204388" name="Bečići" latitude="42.28389" longitude="18.86917" country.iso2="ME" feature_code="PPL" timezone="Europe/Podgorica" />
+  <City geoname_id="3204472" name="Barice" latitude="43.0875" longitude="19.485" country.iso2="ME" feature_code="PPLL" state.geoname_id="3204173" timezone="Europe/Podgorica" />
+  <City geoname_id="3204509" name="Bar" latitude="42.0937" longitude="19.09841" country.iso2="ME" feature_code="PPLA" state.geoname_id="3204508" timezone="Europe/Podgorica" />
+  <City geoname_id="3204511" name="Baošići" latitude="42.4425" longitude="18.63" country.iso2="ME" feature_code="PPL" state.geoname_id="3199393" timezone="Europe/Podgorica" />
+  <City geoname_id="3204816" name="Andrijevica" latitude="42.73389" longitude="19.79194" country.iso2="ME" feature_code="PPLA" state.geoname_id="3343959" timezone="Europe/Podgorica" />
+  <City geoname_id="3220594" name="Petnjica" latitude="42.90966" longitude="19.96364" country.iso2="ME" feature_code="PPLA" state.geoname_id="11497643" timezone="Europe/Podgorica" />
+  <City geoname_id="3318253" name="Škaljari" latitude="42.41861" longitude="18.76639" country.iso2="ME" feature_code="PPL" state.geoname_id="3197537" timezone="Europe/Podgorica" />
+  <City geoname_id="3318488" name="Šušanj" latitude="42.11556" longitude="19.08833" country.iso2="ME" feature_code="PPL" state.geoname_id="3204508" timezone="Europe/Podgorica" />
+</SeedData>

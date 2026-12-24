@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3424932" name="Saint Pierre and Miquelon" iso2="PM" iso3="SPM" numeric_code="666" currency.code="EUR" capital="Saint-Pierre" continent="NA" dialling_code="508" languages="fr-PM" timezones="America/Miquelon" />
+  <State geoname_id="3424935" name="Saint-Pierre" country.iso2="PM" code="PM.97502" type="ADM1" latitude="46.78333" longitude="-56.2" />
+  <State geoname_id="3424938" name="Miquelon-Langlade" country.iso2="PM" code="PM.97501" type="ADM1" latitude="46.95612" longitude="-56.32656" />
+  <City geoname_id="3424934" name="Saint-Pierre" latitude="46.77914" longitude="-56.1773" country.iso2="PM" feature_code="PPLC" state.geoname_id="3424935" timezone="America/Miquelon" />
+  <City geoname_id="3424941" name="Miquelon" latitude="47.0975" longitude="-56.38139" country.iso2="PM" feature_code="PPLA" state.geoname_id="3424938" timezone="America/Miquelon" />
+</SeedData>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MVR" name="Rufiyaa" />
+  <Country geoname_id="1282028" name="Maldives" iso2="MV" iso3="MDV" numeric_code="462" currency.code="MVR" capital="Male" continent="AS" dialling_code="960" languages="dv,en" timezones="Indian/Maldives" latitude="3.2" longitude="73" />
+  <State geoname_id="1281843" name="Vaavu Atholhu" country.iso2="MV" code="MV.47" type="ADM1" latitude="3.37014" longitude="73.58535" />
+  <State geoname_id="1281881" name="Thaa Atholhu" country.iso2="MV" code="MV.46" type="ADM1" latitude="2.1943" longitude="73.11791" />
+  <State geoname_id="1281892" name="Shaviyani Atholhu" country.iso2="MV" code="MV.45" type="ADM1" latitude="6.32125" longitude="73.19763" />
+  <State geoname_id="1281893" name="Seenu" country.iso2="MV" code="MV.01" type="ADM1" latitude="-0.68694" longitude="73.16841" />
+  <State geoname_id="1281918" name="Raa Atoll" country.iso2="MV" code="MV.44" type="ADM1" latitude="5.76347" longitude="72.98495" />
+  <State geoname_id="1281937" name="Noonu Atoll" country.iso2="MV" code="MV.43" type="ADM1" latitude="5.96486" longitude="73.38873" />
+  <State geoname_id="1281945" name="Gnyaviyani Atoll" country.iso2="MV" code="MV.42" type="ADM1" latitude="-0.29693" longitude="73.42491" />
+  <State geoname_id="1281985" name="Meemu Atholhu" country.iso2="MV" code="MV.41" type="ADM1" latitude="2.86668" longitude="73.43354" />
+  <State geoname_id="1282096" name="Faadhippolhu Atoll" country.iso2="MV" code="MV.39" type="ADM1" latitude="5.28055" longitude="73.58416" />
+  <State geoname_id="1282101" name="Laamu" country.iso2="MV" code="MV.05" type="ADM1" latitude="2.10347" longitude="73.57291" />
+  <State geoname_id="1282208" name="Kaafu Atoll" country.iso2="MV" code="MV.38" type="ADM1" latitude="4.16958" longitude="73.49918" />
+  <State geoname_id="1282293" name="Haa Dhaalu Atholhu" country.iso2="MV" code="MV.37" type="ADM1" latitude="6.61099" longitude="72.95337" />
+  <State geoname_id="1282294" name="Haa Alifu Atholhu" country.iso2="MV" code="MV.36" type="ADM1" latitude="7.0218" longitude="72.97981" />
+  <State geoname_id="1282328" name="Gaafu Dhaalu Atoll" country.iso2="MV" code="MV.35" type="ADM1" latitude="0.22028" longitude="73.10162" />
+  <State geoname_id="1282329" name="Gaafu Alif Atoll" country.iso2="MV" code="MV.34" type="ADM1" latitude="0.38569" longitude="73.50921" />
+  <State geoname_id="1282393" name="Faafu Atholhu" country.iso2="MV" code="MV.33" type="ADM1" latitude="3.10609" longitude="72.97933" />
+  <State geoname_id="1282447" name="Dhaalu Atholhu" country.iso2="MV" code="MV.32" type="ADM1" latitude="2.94875" longitude="73.012" />
+  <State geoname_id="1282478" name="Baa Atholhu" country.iso2="MV" code="MV.31" type="ADM1" latitude="4.89104" longitude="72.97312" />
+  <State geoname_id="1282497" name="Northern Ari Atoll" country.iso2="MV" code="MV.30" type="ADM1" latitude="4.265" longitude="72.96933" />
+  <State geoname_id="1337624" name="Male" country.iso2="MV" code="MV.40" type="ADM1" latitude="4.175" longitude="73.50833" />
+  <State geoname_id="10346475" name="Southern Ari Atoll" country.iso2="MV" code="MV.10346475" type="ADM1" latitude="3.65" longitude="72.83" />
+  <City geoname_id="1281980" name="Meedhoo" latitude="-0.58333" longitude="73.23333" country.iso2="MV" feature_code="PPL" state.geoname_id="1281893" timezone="Indian/Maldives" />
+  <City geoname_id="1282027" name="Male" latitude="4.17521" longitude="73.50916" country.iso2="MV" feature_code="PPLC" state.geoname_id="1282208" timezone="Indian/Maldives" />
+  <City geoname_id="1282256" name="Hithadhoo" latitude="-0.6" longitude="73.08333" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281893" timezone="Indian/Maldives" />
+  <City geoname_id="1337605" name="Mahibadhoo" latitude="3.75713" longitude="72.96893" country.iso2="MV" feature_code="PPLA" state.geoname_id="10346475" timezone="Indian/Maldives" />
+  <City geoname_id="1337606" name="Eydhafushi" latitude="5.10327" longitude="73.07078" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282478" timezone="Indian/Maldives" />
+  <City geoname_id="1337607" name="Kudahuvadhoo" latitude="2.67075" longitude="72.89437" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282447" timezone="Indian/Maldives" />
+  <City geoname_id="1337609" name="Viligili" latitude="0.75906" longitude="73.43296" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282329" timezone="Indian/Maldives" />
+  <City geoname_id="1337610" name="Thinadhoo" latitude="0.5306" longitude="72.99969" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282328" timezone="Indian/Maldives" />
+  <City geoname_id="1337611" name="Fuvahmulah" latitude="-0.29878" longitude="73.42403" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281945" timezone="Indian/Maldives" />
+  <City geoname_id="1337612" name="Dhihdhoo" latitude="6.88744" longitude="73.11402" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282294" timezone="Indian/Maldives" />
+  <City geoname_id="1337613" name="Kulhudhuffushi" latitude="6.62207" longitude="73.06998" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282293" timezone="Indian/Maldives" />
+  <City geoname_id="1337615" name="Hithadhoo" latitude="1.79666" longitude="73.38824" country.iso2="MV" feature_code="PPL" state.geoname_id="1282101" timezone="Indian/Maldives" />
+  <City geoname_id="1337616" name="Naifaru" latitude="5.44438" longitude="73.36571" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282096" timezone="Indian/Maldives" />
+  <City geoname_id="1337617" name="Muli" latitude="2.92167" longitude="73.58111" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281985" timezone="Indian/Maldives" />
+  <City geoname_id="1337618" name="Manadhoo" latitude="5.76687" longitude="73.4136" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281937" timezone="Indian/Maldives" />
+  <City geoname_id="1337619" name="Un’goofaaru" latitude="5.66812" longitude="73.03017" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281918" timezone="Indian/Maldives" />
+  <City geoname_id="1337620" name="Funadhoo" latitude="6.15091" longitude="73.29013" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281892" timezone="Indian/Maldives" />
+  <City geoname_id="1337622" name="Veymandoo" latitude="2.18772" longitude="73.09556" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281881" timezone="Indian/Maldives" />
+  <City geoname_id="1337623" name="Felidhoo" latitude="3.47182" longitude="73.54699" country.iso2="MV" feature_code="PPLA" state.geoname_id="1281843" timezone="Indian/Maldives" />
+  <City geoname_id="6930996" name="Hulhumale" latitude="4.21169" longitude="73.54008" country.iso2="MV" feature_code="PPL" state.geoname_id="1282208" timezone="Indian/Maldives" />
+  <City geoname_id="7874641" name="Fonadhoo" latitude="1.83243" longitude="73.50257" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282101" timezone="Indian/Maldives" />
+  <City geoname_id="7910627" name="Buruni" latitude="2.55905" longitude="73.10749" country.iso2="MV" feature_code="PPL" state.geoname_id="1282447" timezone="Indian/Maldives" />
+  <City geoname_id="7910632" name="Vilufushi" latitude="2.50306" longitude="73.30859" country.iso2="MV" feature_code="PPL" state.geoname_id="1281881" timezone="Indian/Maldives" />
+  <City geoname_id="7911024" name="Madifushi" latitude="2.35582" longitude="73.35473" country.iso2="MV" feature_code="PPL" state.geoname_id="1281881" timezone="Indian/Maldives" />
+  <City geoname_id="7931877" name="Diyamigili" latitude="2.34047" longitude="73.3388" country.iso2="MV" feature_code="PPL" state.geoname_id="1281881" timezone="Indian/Maldives" />
+  <City geoname_id="7931878" name="Guraidhoo" latitude="2.32473" longitude="73.31846" country.iso2="MV" feature_code="PPL" state.geoname_id="1281881" timezone="Indian/Maldives" />
+  <City geoname_id="8410622" name="Open Stage" latitude="5.1053" longitude="73.07115" country.iso2="MV" feature_code="PPLL" state.geoname_id="1282478" timezone="Indian/Maldives" />
+  <City geoname_id="11103468" name="Guraidhoo" latitude="3.90045" longitude="73.46623" country.iso2="MV" feature_code="PPL" state.geoname_id="1282208" timezone="Indian/Maldives" />
+  <City geoname_id="11428107" name="Thulusdhoo" latitude="4.37421" longitude="73.65269" country.iso2="MV" feature_code="PPL" state.geoname_id="1282208" timezone="Indian/Maldives" />
+  <City geoname_id="11777962" name="Maafushi" latitude="3.94231" longitude="73.4907" country.iso2="MV" feature_code="PPL" state.geoname_id="1282208" timezone="Indian/Maldives" />
+  <City geoname_id="12088818" name="Maafaru" latitude="5.83078" longitude="73.47944" country.iso2="MV" feature_code="PPL" state.geoname_id="1281937" timezone="Indian/Maldives" />
+  <City geoname_id="12128611" name="Gadhdhoo" latitude="0.29015" longitude="73.45655" country.iso2="MV" feature_code="PPLA2" state.geoname_id="1282328" timezone="Indian/Maldives" />
+  <City geoname_id="12196228" name="Vaadhoo" latitude="0.22668" longitude="73.27262" country.iso2="MV" feature_code="PPL" state.geoname_id="1282328" timezone="Indian/Maldives" />
+  <City geoname_id="12494177" name="Nilandhoo" latitude="3.05667" longitude="72.89" country.iso2="MV" feature_code="PPLA" state.geoname_id="1282393" timezone="Indian/Maldives" />
+</SeedData>

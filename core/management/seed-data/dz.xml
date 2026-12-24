@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="DZD" name="Algerian Dinar" />
+  <Country geoname_id="2589581" name="Algeria" iso2="DZ" iso3="DZA" numeric_code="012" currency.code="DZD" capital="Algiers" continent="AF" dialling_code="213" languages="ar-DZ" timezones="Africa/Algiers" neighbours.iso2="NE,EH,LY,MR,TN,MA,ML" latitude="28" longitude="3" />
+  <State geoname_id="2475683" name="Tlemcen" country.iso2="DZ" code="DZ.15" type="ADM1" latitude="34.66667" longitude="-1.41667" />
+  <State geoname_id="2475741" name="Tizi Ouzou" country.iso2="DZ" code="DZ.14" type="ADM1" latitude="36.75" longitude="4.25" />
+  <State geoname_id="2475858" name="Tissemsilt" country.iso2="DZ" code="DZ.56" type="ADM1" latitude="35.75" longitude="1.75" />
+  <State geoname_id="2476027" name="Tipaza" country.iso2="DZ" code="DZ.55" type="ADM1" latitude="36.58333" longitude="2.41667" />
+  <State geoname_id="2476302" name="Tindouf" country.iso2="DZ" code="DZ.54" type="ADM1" latitude="27.41667" longitude="-5.83333" />
+  <State geoname_id="2476893" name="Tiaret" country.iso2="DZ" code="DZ.13" type="ADM1" latitude="34.91667" longitude="1.58333" />
+  <State geoname_id="2477457" name="Tébessa" country.iso2="DZ" code="DZ.33" type="ADM1" latitude="35" longitude="7.83333" />
+  <State geoname_id="2478217" name="Tamanrasset" country.iso2="DZ" code="DZ.53" type="ADM1" latitude="23.55" longitude="5.18333" />
+  <State geoname_id="2479213" name="Souk Ahras" country.iso2="DZ" code="DZ.52" type="ADM1" latitude="36.16667" longitude="7.91667" />
+  <State geoname_id="2479532" name="Skikda" country.iso2="DZ" code="DZ.31" type="ADM1" latitude="36.75" longitude="6.83333" />
+  <State geoname_id="2481001" name="Sidi Bel Abbès" country.iso2="DZ" code="DZ.30" type="ADM1" latitude="34.83333" longitude="-0.5" />
+  <State geoname_id="2481696" name="Sétif" country.iso2="DZ" code="DZ.12" type="ADM1" latitude="36.16667" longitude="5.5" />
+  <State geoname_id="2482557" name="Saida" country.iso2="DZ" code="DZ.10" type="ADM1" latitude="34.66667" longitude="0.33333" />
+  <State geoname_id="2483666" name="Relizane" country.iso2="DZ" code="DZ.51" type="ADM1" latitude="35.75" longitude="0.91667" />
+  <State geoname_id="2484618" name="Oum el Bouaghi" country.iso2="DZ" code="DZ.29" type="ADM1" latitude="35.83333" longitude="7.08333" />
+  <State geoname_id="2485794" name="Ouargla" country.iso2="DZ" code="DZ.50" type="ADM1" latitude="30.68333" longitude="5.26667" />
+  <State geoname_id="2485920" name="Oran" country.iso2="DZ" code="DZ.09" type="ADM1" latitude="35.66667" longitude="-0.5" />
+  <State geoname_id="2486512" name="Naama" country.iso2="DZ" code="DZ.49" type="ADM1" latitude="33.5" longitude="-0.83333" />
+  <State geoname_id="2486682" name="M'Sila" country.iso2="DZ" code="DZ.27" type="ADM1" latitude="35.28333" longitude="4.25" />
+  <State geoname_id="2487130" name="Mostaganem" country.iso2="DZ" code="DZ.07" type="ADM1" latitude="36" longitude="0.33333" />
+  <State geoname_id="2487449" name="Mila" country.iso2="DZ" code="DZ.48" type="ADM1" latitude="36.41667" longitude="6.16667" />
+  <State geoname_id="2488831" name="Medea" country.iso2="DZ" code="DZ.06" type="ADM1" latitude="36.08333" longitude="3" />
+  <State geoname_id="2490095" name="Mascara" country.iso2="DZ" code="DZ.26" type="ADM1" latitude="35.41667" longitude="0.16667" />
+  <State geoname_id="2491188" name="Laghouat" country.iso2="DZ" code="DZ.25" type="ADM1" latitude="33.58333" longitude="2.66667" />
+  <State geoname_id="2491887" name="Khenchela" country.iso2="DZ" code="DZ.47" type="ADM1" latitude="35" longitude="7" />
+  <State geoname_id="2492910" name="Jijel" country.iso2="DZ" code="DZ.24" type="ADM1" latitude="36.75" longitude="6" />
+  <State geoname_id="2493455" name="Illizi" country.iso2="DZ" code="DZ.46" type="ADM1" latitude="27.9" longitude="7.95" />
+  <State geoname_id="2495659" name="Guelma" country.iso2="DZ" code="DZ.23" type="ADM1" latitude="36.41667" longitude="7.41667" />
+  <State geoname_id="2496045" name="Ghardaia" country.iso2="DZ" code="DZ.45" type="ADM1" latitude="32.45586" longitude="3.51835" />
+  <State geoname_id="2497322" name="El Tarf" country.iso2="DZ" code="DZ.44" type="ADM1" latitude="36.75" longitude="8.16667" />
+  <State geoname_id="2497406" name="El Oued" country.iso2="DZ" code="DZ.43" type="ADM1" latitude="33.18333" longitude="7.23333" />
+  <State geoname_id="2498541" name="El Bayadh" country.iso2="DZ" code="DZ.42" type="ADM1" latitude="32.5" longitude="1.16667" />
+  <State geoname_id="2500013" name="Djelfa" country.iso2="DZ" code="DZ.22" type="ADM1" latitude="34.33333" longitude="3.66667" />
+  <State geoname_id="2501147" name="Constantine" country.iso2="DZ" code="DZ.04" type="ADM1" latitude="36.33333" longitude="6.66667" />
+  <State geoname_id="2501296" name="Chlef" country.iso2="DZ" code="DZ.41" type="ADM1" latitude="36.25" longitude="1.25" />
+  <State geoname_id="2502638" name="Boumerdes" country.iso2="DZ" code="DZ.40" type="ADM1" latitude="36.75" longitude="3.66667" />
+  <State geoname_id="2502951" name="Bouira" country.iso2="DZ" code="DZ.21" type="ADM1" latitude="36.25" longitude="3.91667" />
+  <State geoname_id="2503699" name="Bordj Bou Arréridj" country.iso2="DZ" code="DZ.39" type="ADM1" latitude="36.08333" longitude="4.75" />
+  <State geoname_id="2503765" name="Blida" country.iso2="DZ" code="DZ.20" type="ADM1" latitude="36.58333" longitude="3" />
+  <State geoname_id="2503822" name="Biskra" country.iso2="DZ" code="DZ.19" type="ADM1" latitude="34.73333" longitude="5.91667" />
+  <State geoname_id="2505325" name="Béjaïa" country.iso2="DZ" code="DZ.18" type="ADM1" latitude="36.66667" longitude="4.91667" />
+  <State geoname_id="2505525" name="Béchar" country.iso2="DZ" code="DZ.38" type="ADM1" latitude="31.65632" longitude="-2.36701" />
+  <State geoname_id="2505569" name="Batna" country.iso2="DZ" code="DZ.03" type="ADM1" latitude="35.5" longitude="5.91667" />
+  <State geoname_id="2506994" name="Annaba" country.iso2="DZ" code="DZ.37" type="ADM1" latitude="36.83333" longitude="7.58333" />
+  <State geoname_id="2507475" name="Algiers" country.iso2="DZ" code="DZ.01" type="ADM1" latitude="36.74053" longitude="3.00957" />
+  <State geoname_id="2507899" name="Aïn Témouchent" country.iso2="DZ" code="DZ.36" type="ADM1" latitude="35.33333" longitude="-1.08333" />
+  <State geoname_id="2508226" name="Aïn Defla" country.iso2="DZ" code="DZ.35" type="ADM1" latitude="36.16667" longitude="2.16667" />
+  <State geoname_id="2508807" name="Adrar" country.iso2="DZ" code="DZ.34" type="ADM1" latitude="26.73333" longitude="-0.91667" />
+  <State geoname_id="12226383" name="Bordj Badji Mokhtar" country.iso2="DZ" code="DZ.BB" type="ADM1" latitude="23.25092" longitude="-0.61869" />
+  <State geoname_id="12226384" name="Timimoun" country.iso2="DZ" code="DZ.TM" type="ADM1" latitude="29.72288" longitude="0.86559" />
+  <State geoname_id="12226385" name="Beni Abbes" country.iso2="DZ" code="DZ.BA" type="ADM1" latitude="29.47559" longitude="-2.72001" />
+  <State geoname_id="12226386" name="In Guezzam" country.iso2="DZ" code="DZ.IG" type="ADM1" latitude="20.43821" longitude="4.50798" />
+  <State geoname_id="12226387" name="In Salah" country.iso2="DZ" code="DZ.IS" type="ADM1" latitude="27.3357" longitude="3.42239" />
+  <State geoname_id="12226388" name="Djanet" country.iso2="DZ" code="DZ.DJ" type="ADM1" latitude="24.16724" longitude="9.32725" />
+  <State geoname_id="12226389" name="El Menia" country.iso2="DZ" code="DZ.EM" type="ADM1" latitude="30.71909" longitude="3.00376" />
+  <State geoname_id="12226390" name="Touggourt" country.iso2="DZ" code="DZ.TG" type="ADM1" latitude="32.93315" longitude="6.34115" />
+  <State geoname_id="12226391" name="El Mghair" country.iso2="DZ" code="DZ.MG" type="ADM1" latitude="33.91588" longitude="5.65989" />
+  <State geoname_id="12226392" name="Ouled Djellal" country.iso2="DZ" code="DZ.OD" type="ADM1" latitude="34.21429" longitude="4.81345" />
+  <City geoname_id="2474141" name="Boumerdas" latitude="36.76639" longitude="3.47717" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2474399" name="Zighout Youcef" latitude="36.53307" longitude="6.71237" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2474423" name="Ziama Mansouria" latitude="36.67324" longitude="5.48119" country.iso2="DZ" feature_code="PPL" state.geoname_id="2492910" timezone="Africa/Algiers" />
+  <City geoname_id="2474506" name="Zeribet el Oued" latitude="34.68284" longitude="6.51109" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503822" timezone="Africa/Algiers" />
+  <City geoname_id="2474583" name="Zeralda" latitude="36.71169" longitude="2.84244" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2474638" name="Zemoura" latitude="35.72251" longitude="0.75509" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="2474862" name="Zaouiet ed Debarh" latitude="29.69905" longitude="0.71274" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2475145" name="Tsabit" latitude="28.35049" longitude="-0.22401" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2475475" name="Touggourt" latitude="33.11083" longitude="6.07" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226390" timezone="Africa/Algiers" />
+  <City geoname_id="2475612" name="Tolga" latitude="34.72224" longitude="5.37845" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503822" timezone="Africa/Algiers" />
+  <City geoname_id="2475687" name="Tlemcen" latitude="34.87833" longitude="-1.315" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2475740" name="Tizi Rached" latitude="36.67176" longitude="4.19176" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2475744" name="Tizi Ouzou" latitude="36.71182" longitude="4.04591" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2475752" name="Tizi-n-Tleta" latitude="36.54569" longitude="4.05712" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2475764" name="Tizi Gheniff" latitude="36.58839" longitude="3.77445" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2475837" name="Tit" latitude="26.93602" longitude="1.49214" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2475860" name="Tissemsilt" latitude="35.60722" longitude="1.81081" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2475858" timezone="Africa/Algiers" />
+  <City geoname_id="2475921" name="Tirmitine" latitude="36.65393" longitude="3.98143" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2476028" name="Tipasa" latitude="36.58972" longitude="2.44889" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2476027" timezone="Africa/Algiers" />
+  <City geoname_id="2476059" name="Tilouline" latitude="27.0391" longitude="-0.09396" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2476301" name="Tindouf" latitude="27.67111" longitude="-8.14743" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2476302" timezone="Africa/Algiers" />
+  <City geoname_id="2476383" name="Timokten" latitude="27.02216" longitude="1.01458" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2476396" name="Timizart" latitude="36.8" longitude="4.26667" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2476403" name="Timimoun" latitude="29.26417" longitude="0.23583" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2476409" name="Timgad" latitude="35.49281" longitude="6.46999" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2476412" name="el hed" latitude="36.65" longitude="4.77361" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2476700" name="Tighenif" latitude="35.41722" longitude="0.32982" country.iso2="DZ" feature_code="PPL" state.geoname_id="2490095" timezone="Africa/Algiers" />
+  <City geoname_id="2476783" name="Tidmaine" latitude="27.08272" longitude="-0.10861" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2476897" name="Tiaret" latitude="35.37103" longitude="1.31699" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="2476915" name="Theniet el Had" latitude="35.87111" longitude="2.02806" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475858" timezone="Africa/Algiers" />
+  <City geoname_id="2476917" name="Thenia" latitude="36.72544" longitude="3.55665" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2477148" name="Ténès" latitude="36.51076" longitude="1.30809" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2477255" name="Telerghma" latitude="36.11653" longitude="6.35434" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2477461" name="Tébessa" latitude="35.40417" longitude="8.12417" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2477457" timezone="Africa/Algiers" />
+  <City geoname_id="2477462" name="Tebesbest" latitude="33.11667" longitude="6.08333" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226390" timezone="Africa/Algiers" />
+  <City geoname_id="2477528" name="Tazoult-Lambese" latitude="35.48171" longitude="6.26074" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2477740" name="Tarhit Ouled Hellal" latitude="35.08111" longitude="6.33375" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2478102" name="Tamest" latitude="27.42593" longitude="-0.24335" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2478139" name="Tamentit" latitude="27.7605" longitude="-0.25997" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2478216" name="Tamanghasset" latitude="22.785" longitude="5.52278" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2478217" timezone="Africa/Algiers" />
+  <City geoname_id="2478226" name="Tamalous" latitude="36.83763" longitude="6.64018" country.iso2="DZ" feature_code="PPL" state.geoname_id="2479532" timezone="Africa/Algiers" />
+  <City geoname_id="2478509" name="Taïbet" latitude="33.08515" longitude="6.3891" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226390" timezone="Africa/Algiers" />
+  <City geoname_id="2478831" name="Tadmaït" latitude="36.74413" longitude="3.90045" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2478876" name="Tadjenanet" latitude="36.12129" longitude="5.9867" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2479161" name="Sour el Ghozlane" latitude="36.14766" longitude="3.69123" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502951" timezone="Africa/Algiers" />
+  <City geoname_id="2479183" name="Souma" latitude="36.51833" longitude="2.90528" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2479203" name="Lardjem" latitude="35.74922" longitude="1.54778" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475858" timezone="Africa/Algiers" />
+  <City geoname_id="2479215" name="Souk Ahras" latitude="36.28639" longitude="7.95111" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2479213" timezone="Africa/Algiers" />
+  <City geoname_id="2479247" name="Sougueur" latitude="35.18568" longitude="1.49612" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="2479536" name="Skikda" latitude="36.87617" longitude="6.90921" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2479532" timezone="Africa/Algiers" />
+  <City geoname_id="2479609" name="Sig" latitude="35.52832" longitude="-0.19369" country.iso2="DZ" feature_code="PPL" state.geoname_id="2490095" timezone="Africa/Algiers" />
+  <City geoname_id="2479916" name="Sidi Okba" latitude="34.74512" longitude="5.89833" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503822" timezone="Africa/Algiers" />
+  <City geoname_id="2479966" name="Sidi Moussa" latitude="36.60637" longitude="3.08783" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2480198" name="Sidi Mérouane" latitude="36.52056" longitude="6.26111" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2480368" name="Sidi Khaled" latitude="34.387" longitude="4.98785" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226392" timezone="Africa/Algiers" />
+  <City geoname_id="2480618" name="Sidi ech Chahmi" latitude="35.65903" longitude="-0.52168" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2480960" name="Sidi Ben Adda" latitude="35.30586" longitude="-1.18136" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2481007" name="Sidi Bel Abbes" latitude="35.18994" longitude="-0.63085" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2481001" timezone="Africa/Algiers" />
+  <City geoname_id="2481058" name="Sidi Amrane" latitude="33.49885" longitude="6.00803" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226391" timezone="Africa/Algiers" />
+  <City geoname_id="2481207" name="Sidi Akkacha" latitude="36.46472" longitude="1.30258" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2481246" name="Sidi Aïssa" latitude="35.88548" longitude="3.77236" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486682" timezone="Africa/Algiers" />
+  <City geoname_id="2481389" name="Sidi Abdelli" latitude="35.06937" longitude="-1.13706" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2481639" name="Sfizef" latitude="35.23464" longitude="-0.24435" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481001" timezone="Africa/Algiers" />
+  <City geoname_id="2481700" name="Sétif" latitude="36.19112" longitude="5.41373" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2482090" name="Sedrata" latitude="36.12868" longitude="7.53376" country.iso2="DZ" feature_code="PPL" state.geoname_id="2479213" timezone="Africa/Algiers" />
+  <City geoname_id="2482159" name="Seddouk" latitude="36.54722" longitude="4.68611" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2482183" name="Aziz" latitude="35.82331" longitude="2.45154" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2482211" name="Sebdou" latitude="34.63703" longitude="-1.33143" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2482390" name="Saoula" latitude="36.70456" longitude="3.02462" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2482428" name="Sali" latitude="26.96548" longitude="-0.04042" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2482447" name="Salah Bey" latitude="35.85451" longitude="5.29053" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2482572" name="Saïda" latitude="34.83033" longitude="0.15171" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2482557" timezone="Africa/Algiers" />
+  <City geoname_id="2482886" name="Rouissat" latitude="31.92427" longitude="5.35018" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485794" timezone="Africa/Algiers" />
+  <City geoname_id="2482908" name="Rouiba" latitude="36.73829" longitude="3.28079" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2482939" name="Rouached" latitude="36.45774" longitude="6.04267" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2483000" name="Robbah" latitude="33.27967" longitude="6.90984" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497406" timezone="Africa/Algiers" />
+  <City geoname_id="2483649" name="Remchi" latitude="35.06196" longitude="-1.43362" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2483668" name="Relizane" latitude="35.73734" longitude="0.55599" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="2483746" name="Reguiba" latitude="33.56391" longitude="6.70326" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497406" timezone="Africa/Algiers" />
+  <City geoname_id="2483757" name="Reghaïa" latitude="36.73587" longitude="3.34018" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2483761" name="Reggane" latitude="26.71576" longitude="0.1714" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2483936" name="Râs el Oued" latitude="35.9441" longitude="5.03107" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503699" timezone="Africa/Algiers" />
+  <City geoname_id="2483968" name="Râs el Aïoun" latitude="35.67384" longitude="5.6453" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2484187" name="Rais Hamidou" latitude="36.81688" longitude="3.0127" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2484242" name="Ouzera" latitude="36.25417" longitude="2.84722" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2484620" name="Oum el Bouaghi" latitude="35.87541" longitude="7.11353" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2484618" timezone="Africa/Algiers" />
+  <City geoname_id="2484738" name="Oumache" latitude="34.69292" longitude="5.68092" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503822" timezone="Africa/Algiers" />
+  <City geoname_id="2484777" name="Ouled Slama Fouaga" latitude="36.54828" longitude="3.11006" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2484835" name="Ouled Moussa" latitude="36.68394" longitude="3.36661" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2484846" name="Ouled Mimoun" latitude="34.90472" longitude="-1.03394" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2484891" name="Ouled Haddaj" latitude="36.71461" longitude="3.3422" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2484933" name="Ouled Djellal" latitude="34.43" longitude="5.06139" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226392" timezone="Africa/Algiers" />
+  <City geoname_id="2485162" name="Oulad Saïd" latitude="29.42054" longitude="0.23876" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2485409" name="Oulad Aïssa" latitude="29.41836" longitude="-0.08756" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2485540" name="Ouenza" latitude="35.95333" longitude="8.12917" country.iso2="DZ" feature_code="PPL" state.geoname_id="2477457" timezone="Africa/Algiers" />
+  <City geoname_id="2485551" name="Oued Zenati" latitude="36.31611" longitude="7.16364" country.iso2="DZ" feature_code="PPL" state.geoname_id="2495659" timezone="Africa/Algiers" />
+  <City geoname_id="2485572" name="Oued Sly" latitude="36.10124" longitude="1.19949" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2485582" name="Oued Rhiou" latitude="35.96124" longitude="0.91896" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="2485618" name="Oued Fodda" latitude="36.18503" longitude="1.53299" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2485633" name="Oued el Alleug" latitude="36.55528" longitude="2.79028" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2485634" name="Oued el Alennda" latitude="33.22878" longitude="6.75724" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497406" timezone="Africa/Algiers" />
+  <City geoname_id="2485636" name="Oued el Abtal" latitude="35.45595" longitude="0.68778" country.iso2="DZ" feature_code="PPL" state.geoname_id="2490095" timezone="Africa/Algiers" />
+  <City geoname_id="2485801" name="Ouargla" latitude="31.94932" longitude="5.32502" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2485794" timezone="Africa/Algiers" />
+  <City geoname_id="2485926" name="Oran" latitude="35.69906" longitude="-0.63588" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2486177" name="N’Gaous" latitude="35.555" longitude="5.61056" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2486284" name="Nedroma" latitude="35.01361" longitude="-1.74799" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2486505" name="Naciria" latitude="36.74625" longitude="3.83163" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2486523" name="Naama" latitude="33.26667" longitude="-0.31667" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2486512" timezone="Africa/Algiers" />
+  <City geoname_id="2486690" name="M'Sila" latitude="35.70889" longitude="4.53722" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2486682" timezone="Africa/Algiers" />
+  <City geoname_id="2486825" name="Mouzaïa" latitude="36.46695" longitude="2.68991" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2487134" name="Mostaganem" latitude="35.93115" longitude="0.08918" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2487130" timezone="Africa/Algiers" />
+  <City geoname_id="2487293" name="Mohammadia" latitude="35.58861" longitude="0.06861" country.iso2="DZ" feature_code="PPL" state.geoname_id="2490095" timezone="Africa/Algiers" />
+  <City geoname_id="2487444" name="Miliana" latitude="36.30554" longitude="2.2248" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2487452" name="Mila" latitude="36.45028" longitude="6.26444" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2487620" name="Metlili Chaamba" latitude="32.26667" longitude="3.63333" country.iso2="DZ" feature_code="PPL" state.geoname_id="2496045" timezone="Africa/Algiers" />
+  <City geoname_id="2487648" name="Metarfa" latitude="28.58437" longitude="-0.15039" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2487772" name="Messaad" latitude="34.15429" longitude="3.50309" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2487805" name="Meskiana" latitude="35.63058" longitude="7.66606" country.iso2="DZ" feature_code="PPL" state.geoname_id="2484618" timezone="Africa/Algiers" />
+  <City geoname_id="2487852" name="Mers el Kebir" latitude="35.7279" longitude="-0.7081" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2487882" name="Merouana" latitude="35.63106" longitude="5.91186" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2488202" name="Melouza" latitude="35.97999" longitude="4.18665" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486682" timezone="Africa/Algiers" />
+  <City geoname_id="2488500" name="Mekla" latitude="36.68178" longitude="4.26378" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2488616" name="Mehdia daira de meghila" latitude="35.43058" longitude="1.75714" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="2488716" name="Megarine" latitude="33.19195" longitude="6.08695" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226390" timezone="Africa/Algiers" />
+  <City geoname_id="2488722" name="Meftah" latitude="36.6204" longitude="3.22248" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2488835" name="Médéa" latitude="36.26417" longitude="2.75393" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2489279" name="Draa Klalouche" latitude="35.79234" longitude="5.97706" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2489865" name="Mecheria" latitude="33.54453" longitude="-0.28117" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486512" timezone="Africa/Algiers" />
+  <City geoname_id="2489922" name="M’Daourouch" latitude="36.07821" longitude="7.8196" country.iso2="DZ" feature_code="PPL" state.geoname_id="2479213" timezone="Africa/Algiers" />
+  <City geoname_id="2489987" name="Mazouna" latitude="36.12232" longitude="0.89865" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="2490098" name="Mascara" latitude="35.39664" longitude="0.14027" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2490095" timezone="Africa/Algiers" />
+  <City geoname_id="2490180" name="Mansourah" latitude="36.08725" longitude="4.45192" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503699" timezone="Africa/Algiers" />
+  <City geoname_id="2490183" name="Mansoûra" latitude="34.86158" longitude="-1.33935" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2490297" name="Makouda" latitude="36.78567" longitude="4.06273" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2490584" name="Maghnia" latitude="34.84969" longitude="-1.72753" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2491042" name="L’Arbaa Naït Irathen" latitude="36.63112" longitude="4.19864" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2491050" name="Larbaâ" latitude="36.56471" longitude="3.15434" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2491134" name="Lakhdaria" latitude="36.56463" longitude="3.5933" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502951" timezone="Africa/Algiers" />
+  <City geoname_id="2491191" name="Laghouat" latitude="33.8" longitude="2.86514" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2491188" timezone="Africa/Algiers" />
+  <City geoname_id="2491323" name="Ksar el Boukhari" latitude="35.88889" longitude="2.74905" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2491335" name="Ksar Chellala" latitude="35.21222" longitude="2.31889" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="2491578" name="Kolea" latitude="36.63888" longitude="2.76845" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476027" timezone="Africa/Algiers" />
+  <City geoname_id="2491889" name="Khenchela" latitude="35.43583" longitude="7.14333" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2491887" timezone="Africa/Algiers" />
+  <City geoname_id="2491911" name="Khemis Miliana" latitude="36.26104" longitude="2.22015" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2491913" name="Khemis el Khechna" latitude="36.64997" longitude="3.3308" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2492345" name="Kerkera" latitude="36.92917" longitude="6.58556" country.iso2="DZ" feature_code="PPL" state.geoname_id="2479532" timezone="Africa/Algiers" />
+  <City geoname_id="2492809" name="Kaïs" latitude="35.49474" longitude="6.92492" country.iso2="DZ" feature_code="PPL" state.geoname_id="2491887" timezone="Africa/Algiers" />
+  <City geoname_id="2492913" name="Jijel" latitude="36.821" longitude="5.76352" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2492910" timezone="Africa/Algiers" />
+  <City geoname_id="2492920" name="Djidiouia" latitude="35.92989" longitude="0.82871" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="2493273" name="In Guezzam" latitude="19.57361" longitude="5.76806" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226386" timezone="Africa/Algiers" />
+  <City geoname_id="2493456" name="Illizi" latitude="26.48333" longitude="8.46667" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2493455" timezone="Africa/Algiers" />
+  <City geoname_id="2493605" name="Ighram" latitude="36.46295" longitude="4.50532" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2493918" name="Hennaya" latitude="34.95139" longitude="-1.36806" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2493956" name="Héliopolis" latitude="36.50361" longitude="7.44278" country.iso2="DZ" feature_code="PPL" state.geoname_id="2495659" timezone="Africa/Algiers" />
+  <City geoname_id="2494029" name="Hassi Messaoud" latitude="31.68041" longitude="6.07286" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485794" timezone="Africa/Algiers" />
+  <City geoname_id="2494065" name="Assi Bou Nif" latitude="35.69222" longitude="-0.49944" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2494073" name="Hassi Bahbah" latitude="35.07109" longitude="3.0299" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2494535" name="Hammam Righa" latitude="36.37972" longitude="2.39889" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2494548" name="Hammamet" latitude="35.44862" longitude="7.95184" country.iso2="DZ" feature_code="PPL" state.geoname_id="2477457" timezone="Africa/Algiers" />
+  <City geoname_id="2494554" name="Hammam Bou Hadjar" latitude="35.37889" longitude="-0.96778" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2494610" name="Hamma Bouziane" latitude="36.41205" longitude="6.59603" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2494962" name="Hadjout" latitude="36.51257" longitude="2.41382" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476027" timezone="Africa/Algiers" />
+  <City geoname_id="2495524" name="Guerara" latitude="32.79211" longitude="4.49949" country.iso2="DZ" feature_code="PPL" state.geoname_id="2496045" timezone="Africa/Algiers" />
+  <City geoname_id="2495601" name="Guemar" latitude="33.48529" longitude="6.79693" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497406" timezone="Africa/Algiers" />
+  <City geoname_id="2495662" name="Guelma" latitude="36.46214" longitude="7.42608" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2495659" timezone="Africa/Algiers" />
+  <City geoname_id="2495846" name="Grarem" latitude="36.51611" longitude="6.32722" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2496042" name="Ghazaouet" latitude="35.09579" longitude="-1.85772" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2496049" name="Ghardaïa" latitude="32.49094" longitude="3.67347" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2496045" timezone="Africa/Algiers" />
+  <City geoname_id="2496059" name="Gdyel" latitude="35.78111" longitude="-0.42581" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2496232" name="Frenda" latitude="35.06544" longitude="1.04945" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="2496241" name="Freha" latitude="36.75234" longitude="4.3155" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2496573" name="Feraoun" latitude="36.56041" longitude="4.85454" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2496643" name="Feidh el Botma" latitude="34.5" longitude="3.76667" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2496681" name="Fedj M’Zala" latitude="36.40937" longitude="5.94463" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2496757" name="Fatis" latitude="29.73354" longitude="0.65851" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2497060" name="Es Senia" latitude="35.64779" longitude="-0.62397" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2497269" name="En Nedjma" latitude="35.64785" longitude="-0.5695" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2497323" name="El Tarf" latitude="36.7672" longitude="8.31377" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2497322" timezone="Africa/Algiers" />
+  <City geoname_id="2497411" name="El Oued" latitude="33.35608" longitude="6.86319" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2497406" timezone="Africa/Algiers" />
+  <City geoname_id="2497509" name="El Milia" latitude="36.75472" longitude="6.2725" country.iso2="DZ" feature_code="PPL" state.geoname_id="2492910" timezone="Africa/Algiers" />
+  <City geoname_id="2497655" name="El Meghaïer" latitude="33.95139" longitude="5.92222" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226391" timezone="Africa/Algiers" />
+  <City geoname_id="2497714" name="El Malah" latitude="35.39137" longitude="-1.09238" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2497796" name="El Kseur" latitude="36.67942" longitude="4.8555" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2497849" name="El Khroub" latitude="36.26333" longitude="6.69361" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2497988" name="El Kala" latitude="36.89556" longitude="8.44333" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497322" timezone="Africa/Algiers" />
+  <City geoname_id="2498000" name="El Idrissia" latitude="34.44542" longitude="2.52749" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2498172" name="El Hadjira" latitude="32.61336" longitude="5.51259" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485794" timezone="Africa/Algiers" />
+  <City geoname_id="2498183" name="El Hadjar" latitude="36.80377" longitude="7.73684" country.iso2="DZ" feature_code="PPL" state.geoname_id="2506994" timezone="Africa/Algiers" />
+  <City geoname_id="2498305" name="El Menia" latitude="30.57556" longitude="2.88417" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226389" timezone="Africa/Algiers" />
+  <City geoname_id="2498392" name="El Eulma" latitude="36.15281" longitude="5.69016" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2498543" name="El Bayadh" latitude="33.68318" longitude="1.01927" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2498541" timezone="Africa/Algiers" />
+  <City geoname_id="2498590" name="El Attaf" latitude="36.22393" longitude="1.67187" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2498611" name="Chlef" latitude="36.16525" longitude="1.33452" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2498614" name="El Arrouch" latitude="36.65306" longitude="6.83639" country.iso2="DZ" feature_code="PPL" state.geoname_id="2479532" timezone="Africa/Algiers" />
+  <City geoname_id="2498667" name="El Aouinet" latitude="35.86691" longitude="7.88673" country.iso2="DZ" feature_code="PPL" state.geoname_id="2477457" timezone="Africa/Algiers" />
+  <City geoname_id="2498704" name="El Amria" latitude="35.52439" longitude="-1.01577" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2498752" name="El Affroun" latitude="36.4701" longitude="2.62528" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2498766" name="El Achir" latitude="36.06386" longitude="4.62744" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503699" timezone="Africa/Algiers" />
+  <City geoname_id="2498775" name="El Abiodh Sidi Cheikh" latitude="32.893" longitude="0.54839" country.iso2="DZ" feature_code="PPL" state.geoname_id="2498541" timezone="Africa/Algiers" />
+  <City geoname_id="2498782" name="El Abadia" latitude="36.26951" longitude="1.68609" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2498954" name="Ech Chettia" latitude="36.19591" longitude="1.25537" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2499055" name="Drean" latitude="36.68482" longitude="7.75111" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497322" timezone="Africa/Algiers" />
+  <City geoname_id="2499095" name="Draâ Esmar" latitude="36.27354" longitude="2.71695" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2499104" name="Draa el Mizan" latitude="36.53628" longitude="3.8334" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2499116" name="Draa Ben Khedda" latitude="36.73436" longitude="3.96223" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2499193" name="Douéra" latitude="36.67" longitude="2.94444" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2500017" name="Djelfa" latitude="34.67279" longitude="3.263" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2500275" name="Djanet" latitude="24.55528" longitude="9.485" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226388" timezone="Africa/Algiers" />
+  <City geoname_id="2500282" name="Djamaa" latitude="33.53388" longitude="5.99306" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226391" timezone="Africa/Algiers" />
+  <City geoname_id="2500401" name="Didouche Mourad" latitude="36.4525" longitude="6.63639" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2500583" name="Dellys" latitude="36.91716" longitude="3.91311" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2500737" name="Debila" latitude="33.51667" longitude="6.95" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497406" timezone="Africa/Algiers" />
+  <City geoname_id="2500889" name="Dar el Beïda" latitude="36.71333" longitude="3.2125" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2500904" name="Dar Chioukh" latitude="34.89638" longitude="3.48543" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2501152" name="Constantine" latitude="36.365" longitude="6.61472" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2501289" name="Chorfa" latitude="36.36505" longitude="4.32636" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502951" timezone="Africa/Algiers" />
+  <City geoname_id="2501323" name="Chiffa" latitude="36.46293" longitude="2.73873" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2501362" name="Chetouane" latitude="34.92129" longitude="-1.29512" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2501404" name="Cheria" latitude="35.27306" longitude="7.75194" country.iso2="DZ" feature_code="PPL" state.geoname_id="2477457" timezone="Africa/Algiers" />
+  <City geoname_id="2501440" name="Cherchell" latitude="36.605" longitude="2.19083" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476027" timezone="Africa/Algiers" />
+  <City geoname_id="2501465" name="Cheraga" latitude="36.76775" longitude="2.95924" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2501508" name="Chemini" latitude="36.6" longitude="4.61667" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2501525" name="Chellalat el Adhaouara" latitude="35.93968" longitude="3.41588" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2501541" name="Chelghoum el Aïd" latitude="36.16286" longitude="6.16651" country.iso2="DZ" feature_code="PPL" state.geoname_id="2487449" timezone="Africa/Algiers" />
+  <City geoname_id="2501680" name="Chebli" latitude="36.57722" longitude="3.00917" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2501752" name="Charouine" latitude="29.01497" longitude="-0.2644" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2501767" name="Charef" latitude="34.62098" longitude="2.79503" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2501873" name="Chabet el Ameur" latitude="36.63709" longitude="3.69474" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2502034" name="Brezina" latitude="33.09892" longitude="1.26082" country.iso2="DZ" feature_code="PPL" state.geoname_id="2498541" timezone="Africa/Algiers" />
+  <City geoname_id="2502239" name="Bou Tlelis" latitude="35.57272" longitude="-0.8996" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2502385" name="Bou Saâda" latitude="35.20855" longitude="4.17402" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486682" timezone="Africa/Algiers" />
+  <City geoname_id="2502625" name="Boumagueur" latitude="35.5052" longitude="5.5525" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2502686" name="Boumahra Ahmed" latitude="36.45833" longitude="7.51389" country.iso2="DZ" feature_code="PPL" state.geoname_id="2495659" timezone="Africa/Algiers" />
+  <City geoname_id="2502924" name="Boukadir" latitude="36.06629" longitude="1.12602" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2502939" name="Bou Ismaïl" latitude="36.64262" longitude="2.69007" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476027" timezone="Africa/Algiers" />
+  <City geoname_id="2502958" name="Bouïra" latitude="36.37489" longitude="3.902" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2502951" timezone="Africa/Algiers" />
+  <City geoname_id="2502962" name="Bouinan" latitude="36.53167" longitude="2.99194" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2503033" name="Bou Hanifia el Hamamat" latitude="35.31473" longitude="-0.05037" country.iso2="DZ" feature_code="PPL" state.geoname_id="2490095" timezone="Africa/Algiers" />
+  <City geoname_id="2503075" name="Bou Hadjar" latitude="36.50373" longitude="8.1074" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497322" timezone="Africa/Algiers" />
+  <City geoname_id="2503086" name="Bougzoul" latitude="35.70558" longitude="2.84599" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2503147" name="Bougara" latitude="36.54178" longitude="3.081" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2503156" name="Bougaa" latitude="36.33293" longitude="5.08843" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2503181" name="Boufarik" latitude="36.57413" longitude="2.91214" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2503229" name="Boudouaou" latitude="36.72735" longitude="3.40995" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2503237" name="Boudjima" latitude="36.80218" longitude="4.15187" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2503468" name="Boû Arfa" latitude="36.46298" longitude="2.81464" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2503620" name="Bordj Zemoura" latitude="36.27462" longitude="4.85668" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503699" timezone="Africa/Algiers" />
+  <City geoname_id="2503641" name="Bordj Menaïel" latitude="36.74328" longitude="3.7173" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2503654" name="Bordj Ghdir" latitude="35.90111" longitude="4.89806" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503699" timezone="Africa/Algiers" />
+  <City geoname_id="2503661" name="Bordj el Kiffan" latitude="36.74871" longitude="3.19249" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2503669" name="Bordj el Bahri" latitude="36.79068" longitude="3.24952" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2503701" name="Bordj Bou Arreridj" latitude="36.07389" longitude="4.76139" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2503699" timezone="Africa/Algiers" />
+  <City geoname_id="2503755" name="Boghni" latitude="36.54222" longitude="3.95306" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2503769" name="Blida" latitude="36.47004" longitude="2.8277" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2503826" name="Biskra" latitude="34.85038" longitude="5.72805" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2503822" timezone="Africa/Algiers" />
+  <City geoname_id="2503847" name="Birkhadem" latitude="36.71499" longitude="3.05002" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2503852" name="Birine" latitude="35.635" longitude="3.225" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2503874" name="Bir el Djir" latitude="35.72" longitude="-0.545" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2503878" name="Bir el Ater" latitude="34.74488" longitude="8.06024" country.iso2="DZ" feature_code="PPL" state.geoname_id="2477457" timezone="Africa/Algiers" />
+  <City geoname_id="2504072" name="Besbes" latitude="36.70222" longitude="7.84722" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497322" timezone="Africa/Algiers" />
+  <City geoname_id="2504099" name="Berrouaghia" latitude="36.13516" longitude="2.91085" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2504110" name="Berriane" latitude="32.82648" longitude="3.76689" country.iso2="DZ" feature_code="PPL" state.geoname_id="2496045" timezone="Africa/Algiers" />
+  <City geoname_id="2504136" name="Berrahal" latitude="36.83528" longitude="7.45333" country.iso2="DZ" feature_code="PPL" state.geoname_id="2506994" timezone="Africa/Algiers" />
+  <City geoname_id="2504385" name="Bensekrane" latitude="35.07465" longitude="-1.22431" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2504486" name="Ben Mehidi" latitude="36.76967" longitude="7.90641" country.iso2="DZ" feature_code="PPL" state.geoname_id="2497322" timezone="Africa/Algiers" />
+  <City geoname_id="2504553" name="Beni Tamou" latitude="36.53833" longitude="2.82174" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2504581" name="Beni Saf" latitude="35.30099" longitude="-1.38226" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2504589" name="Barbouche" latitude="36.10589" longitude="2.48185" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2504616" name="Beni Mester" latitude="34.87045" longitude="-1.42319" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="2504622" name="Beni Mered" latitude="36.52389" longitude="2.86131" country.iso2="DZ" feature_code="PPL" state.geoname_id="2503765" timezone="Africa/Algiers" />
+  <City geoname_id="2504703" name="Beni Douala" latitude="36.61954" longitude="4.08282" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2504739" name="Beni Amrane" latitude="36.66774" longitude="3.59115" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2504755" name="Béni Abbès" latitude="30.13306" longitude="-2.16611" country.iso2="DZ" feature_code="PPLA" state.geoname_id="12226385" timezone="Africa/Algiers" />
+  <City geoname_id="2504860" name="Bouda" latitude="28.00329" longitude="-0.42381" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2505329" name="Béjaïa" latitude="36.75587" longitude="5.08433" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2505530" name="Béchar" latitude="31.61667" longitude="-2.21667" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2505525" timezone="Africa/Algiers" />
+  <City geoname_id="2505572" name="Batna" latitude="35.55597" longitude="6.17414" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2505629" name="Barika" latitude="35.38901" longitude="5.36584" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2505651" name="Barbacha" latitude="36.56667" longitude="4.96667" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2505653" name="Baraki" latitude="36.66655" longitude="3.09606" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2505854" name="Bab Ezzouar" latitude="36.72615" longitude="3.18291" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2505915" name="Azzaba" latitude="36.73944" longitude="7.10528" country.iso2="DZ" feature_code="PPL" state.geoname_id="2479532" timezone="Africa/Algiers" />
+  <City geoname_id="2506043" name="Azazga" latitude="36.74472" longitude="4.37222" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2506385" name="Arzew" latitude="35.85048" longitude="-0.318" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2506404" name="Arris" latitude="35.25881" longitude="6.34706" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2506519" name="Arhribs" latitude="36.79361" longitude="4.31158" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2506623" name="Arbatache" latitude="36.63773" longitude="3.37127" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502638" timezone="Africa/Algiers" />
+  <City geoname_id="2506795" name="Aoulef" latitude="26.96667" longitude="1.08333" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2506851" name="Aougrout" latitude="28.70289" longitude="0.33519" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="2506999" name="Annaba" latitude="36.9" longitude="7.76667" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2506994" timezone="Africa/Algiers" />
+  <City geoname_id="2507155" name="Ammi Moussa" latitude="35.86781" longitude="1.11143" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="2507169" name="Amizour" latitude="36.64022" longitude="4.90131" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2507480" name="Algiers" latitude="36.73225" longitude="3.08746" country.iso2="DZ" feature_code="PPLC" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2507646" name="Akbou" latitude="36.4575" longitude="4.53494" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505325" timezone="Africa/Algiers" />
+  <City geoname_id="2507678" name="Akabli" latitude="26.70828" longitude="1.37528" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2507877" name="Aïn Touta" latitude="35.37675" longitude="5.90001" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505569" timezone="Africa/Algiers" />
+  <City geoname_id="2507901" name="Aïn Temouchent" latitude="35.29749" longitude="-1.14037" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2507912" name="Aïn Taya" latitude="36.79333" longitude="3.28694" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2507926" name="Aïn Smara" latitude="36.2674" longitude="6.50135" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2507943" name="Aïn Sefra" latitude="32.75" longitude="-0.58333" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486512" timezone="Africa/Algiers" />
+  <City geoname_id="2507972" name="Aïn Oussera" latitude="35.45139" longitude="2.90583" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2507979" name="Aïn Oulmene" latitude="35.92296" longitude="5.29604" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2508002" name="Aïn M’Lila" latitude="36.03687" longitude="6.57219" country.iso2="DZ" feature_code="PPL" state.geoname_id="2484618" timezone="Africa/Algiers" />
+  <City geoname_id="2508010" name="’Aïn Merane" latitude="36.16277" longitude="0.97037" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2508030" name="Aïn Lechiakh" latitude="36.15848" longitude="2.40514" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2508059" name="Aïn Kercha" latitude="35.92472" longitude="6.69528" country.iso2="DZ" feature_code="PPL" state.geoname_id="2484618" timezone="Africa/Algiers" />
+  <City geoname_id="2508102" name="Aïn Fakroun" latitude="35.97108" longitude="6.87374" country.iso2="DZ" feature_code="PPL" state.geoname_id="2484618" timezone="Africa/Algiers" />
+  <City geoname_id="2508119" name="’Aïn el Turk" latitude="35.74381" longitude="-0.7693" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2508130" name="’Aïn el Melh" latitude="34.84146" longitude="4.16383" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486682" timezone="Africa/Algiers" />
+  <City geoname_id="2508152" name="’Aïn el Hammam" latitude="36.56471" longitude="4.30619" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="2508157" name="Ain el Hadjel" latitude="35.67003" longitude="3.88153" country.iso2="DZ" feature_code="PPL" state.geoname_id="2486682" timezone="Africa/Algiers" />
+  <City geoname_id="2508162" name="’Aïn el Hadjar" latitude="34.75846" longitude="0.14528" country.iso2="DZ" feature_code="PPL" state.geoname_id="2482557" timezone="Africa/Algiers" />
+  <City geoname_id="2508174" name="Aïn el Bya" latitude="35.80389" longitude="-0.30178" country.iso2="DZ" feature_code="PPL" state.geoname_id="2485920" timezone="Africa/Algiers" />
+  <City geoname_id="2508180" name="’Aïn el Berd" latitude="35.36395" longitude="-0.51279" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481001" timezone="Africa/Algiers" />
+  <City geoname_id="2508184" name="’Aïn el Bell" latitude="34.34381" longitude="3.22475" country.iso2="DZ" feature_code="PPL" state.geoname_id="2500013" timezone="Africa/Algiers" />
+  <City geoname_id="2508225" name="’Aïn Deheb" latitude="34.84218" longitude="1.54697" country.iso2="DZ" feature_code="PPL" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="2508228" name="Aïn Defla" latitude="36.26405" longitude="1.9679" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2508226" timezone="Africa/Algiers" />
+  <City geoname_id="2508262" name="’Aïn Boucif" latitude="35.89123" longitude="3.1585" country.iso2="DZ" feature_code="PPL" state.geoname_id="2488831" timezone="Africa/Algiers" />
+  <City geoname_id="2508268" name="Aïn Bessem" latitude="36.29333" longitude="3.67319" country.iso2="DZ" feature_code="PPL" state.geoname_id="2502951" timezone="Africa/Algiers" />
+  <City geoname_id="2508275" name="’Aïn Benian" latitude="36.80277" longitude="2.92185" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507475" timezone="Africa/Algiers" />
+  <City geoname_id="2508287" name="Aïn Beïda" latitude="35.79639" longitude="7.39278" country.iso2="DZ" feature_code="PPL" state.geoname_id="2484618" timezone="Africa/Algiers" />
+  <City geoname_id="2508295" name="’Aïn Azel" latitude="35.81846" longitude="5.51115" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2508297" name="Aïn Arnat" latitude="36.18683" longitude="5.31347" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="2508309" name="’Aïn Abid" latitude="36.23194" longitude="6.94333" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="2508455" name="Ahmed Bel Hadj" latitude="36.80146" longitude="7.60811" country.iso2="DZ" feature_code="PPL" state.geoname_id="2506994" timezone="Africa/Algiers" />
+  <City geoname_id="2508670" name="Aghlal" latitude="35.20111" longitude="-1.06958" country.iso2="DZ" feature_code="PPL" state.geoname_id="2507899" timezone="Africa/Algiers" />
+  <City geoname_id="2508737" name="Aflou" latitude="34.11279" longitude="2.10228" country.iso2="DZ" feature_code="PPL" state.geoname_id="2491188" timezone="Africa/Algiers" />
+  <City geoname_id="2508813" name="Adrar" latitude="27.87429" longitude="-0.29388" country.iso2="DZ" feature_code="PPLA" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="2509031" name="Abou el Hassan" latitude="36.41657" longitude="1.19616" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="2509271" name="Abadla" latitude="31.019" longitude="-2.72387" country.iso2="DZ" feature_code="PPL" state.geoname_id="2505525" timezone="Africa/Algiers" />
+  <City geoname_id="2596770" name="Timiaouine" latitude="20.4408" longitude="1.80551" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226383" timezone="Africa/Algiers" />
+  <City geoname_id="6698360" name="Babor" latitude="36.48994" longitude="5.5393" country.iso2="DZ" feature_code="PPL" state.geoname_id="2481696" timezone="Africa/Algiers" />
+  <City geoname_id="6930641" name="In Salah" latitude="27.19678" longitude="2.47913" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226387" timezone="Africa/Algiers" />
+  <City geoname_id="7115827" name="Rouachdia" latitude="35.7085" longitude="0.73055" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="7115828" name="Smala" latitude="35.71652" longitude="0.75437" country.iso2="DZ" feature_code="PPL" state.geoname_id="2483666" timezone="Africa/Algiers" />
+  <City geoname_id="7838650" name="Djebilet Rosfa" latitude="34.86375" longitude="0.83496" country.iso2="DZ" feature_code="PPLL" state.geoname_id="2476893" timezone="Africa/Algiers" />
+  <City geoname_id="9295806" name="Commune des Béni Bou Attab" latitude="35.99503" longitude="1.61751" country.iso2="DZ" feature_code="PPLA4" state.geoname_id="2501296" timezone="Africa/Algiers" />
+  <City geoname_id="9858858" name="Ait Yahia" latitude="36.58907" longitude="4.33505" country.iso2="DZ" feature_code="PPLA2" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="11204500" name="Ali Mendjeli" latitude="36.2459" longitude="6.5671" country.iso2="DZ" feature_code="PPL" state.geoname_id="2501147" timezone="Africa/Algiers" />
+  <City geoname_id="11703548" name="Sidi Senoussi سيدي سنوسي" latitude="34.99691" longitude="-1.09449" country.iso2="DZ" feature_code="PPLL" state.geoname_id="2475683" timezone="Africa/Algiers" />
+  <City geoname_id="12149332" name="Berrahab" latitude="36.20798" longitude="7.10265" country.iso2="DZ" feature_code="PPLF" state.geoname_id="2495659" timezone="Africa/Algiers" />
+  <City geoname_id="12326384" name="District of Taher" latitude="36.772" longitude="5.8982" country.iso2="DZ" feature_code="PPLA2" state.geoname_id="2492910" timezone="Africa/Algiers" />
+  <City geoname_id="12640237" name="Collo" latitude="37.00563" longitude="6.56049" country.iso2="DZ" feature_code="PPLA2" state.geoname_id="2479532" timezone="Africa/Algiers" />
+  <City geoname_id="12640238" name="Maâtkas" latitude="36.60466" longitude="3.98437" country.iso2="DZ" feature_code="PPL" state.geoname_id="2475741" timezone="Africa/Algiers" />
+  <City geoname_id="12640239" name="Sidi Amar" latitude="36.82019" longitude="7.71641" country.iso2="DZ" feature_code="PPL" state.geoname_id="2506994" timezone="Africa/Algiers" />
+  <City geoname_id="13157218" name="Ouled Ahmed Timmi" latitude="27.84157" longitude="-0.28895" country.iso2="DZ" feature_code="PPLX" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="13157221" name="Zaouia" latitude="26.70201" longitude="1.38889" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="13157229" name="Kasbate El Djena" latitude="27.02" longitude="1.04536" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+  <City geoname_id="13157241" name="Deldoul" latitude="28.76802" longitude="0.0534" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="13157276" name="Tinerkouk" latitude="29.71583" longitude="0.71131" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="13157283" name="Ksar Kaddour" latitude="29.58875" longitude="0.37382" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="13157365" name="Talmine" latitude="29.3291" longitude="-0.49746" country.iso2="DZ" feature_code="PPL" state.geoname_id="12226384" timezone="Africa/Algiers" />
+  <City geoname_id="13192438" name="In Zghmir" latitude="27.09684" longitude="-0.11477" country.iso2="DZ" feature_code="PPL" state.geoname_id="2508807" timezone="Africa/Algiers" />
+</SeedData>

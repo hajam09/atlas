@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GNF" name="Guinean Franc" />
+  <Country geoname_id="2420477" name="Guinea" iso2="GN" iso3="GIN" numeric_code="324" currency.code="GNF" capital="Conakry" continent="AF" dialling_code="224" languages="fr-GN" timezones="Africa/Conakry" neighbours.iso2="LR,SN,SL,CI,GW,ML" latitude="10.83333" longitude="-10.66667" />
+  <State geoname_id="2422464" name="Conakry" country.iso2="GN" code="GN.04" type="ADM1" latitude="9.60703" longitude="-13.597" />
+  <State geoname_id="8335085" name="Boké Region" country.iso2="GN" code="GN.B" type="ADM1" latitude="11.2625" longitude="-14.32992" />
+  <State geoname_id="8335086" name="Faranah" country.iso2="GN" code="GN.F" type="ADM1" latitude="10.3375" longitude="-10.69583" />
+  <State geoname_id="8335087" name="Kankan Region" country.iso2="GN" code="GN.K" type="ADM1" latitude="10.4" longitude="-9.25" />
+  <State geoname_id="8335088" name="Kindia" country.iso2="GN" code="GN.D" type="ADM1" latitude="10.08667" longitude="-13.21333" />
+  <State geoname_id="8335089" name="Labé Region" country.iso2="GN" code="GN.L" type="ADM1" latitude="11.61" longitude="-12.08667" />
+  <State geoname_id="8335090" name="Mamou Region" country.iso2="GN" code="GN.M" type="ADM1" latitude="10.69444" longitude="-12.29444" />
+  <State geoname_id="8335091" name="Nzérékoré Region" country.iso2="GN" code="GN.N" type="ADM1" latitude="8.20833" longitude="-9.06944" />
+  <City geoname_id="2414055" name="Youkounkoun" latitude="12.5311" longitude="-13.1224" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2414079" name="Yomou" latitude="7.56748" longitude="-9.26283" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2414170" name="Yende Millimou" latitude="8.88722" longitude="-10.17222" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2414341" name="Wendou Borou" latitude="11.43333" longitude="-13.88333" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2414545" name="Tougué" latitude="11.44503" longitude="-11.66422" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335089" timezone="Africa/Conakry" />
+  <City geoname_id="2414562" name="Touba" latitude="11.6" longitude="-13.03333" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2414616" name="Tondon" latitude="10.36667" longitude="-13.35" country.iso2="GN" feature_code="PPL" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2414635" name="Tomba kanssa" latitude="11.72321" longitude="-10.18899" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2414659" name="Tokonou" latitude="9.65" longitude="-9.78333" country.iso2="GN" feature_code="PPL" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2414758" name="Timbo" latitude="10.63333" longitude="-11.83333" country.iso2="GN" feature_code="PPL" state.geoname_id="8335090" timezone="Africa/Conakry" />
+  <City geoname_id="2414926" name="Télimélé" latitude="10.9" longitude="-13.03333" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2415697" name="Siguirini" latitude="11.8288" longitude="-10.04548" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2415703" name="Siguiri" latitude="11.42282" longitude="-9.16852" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2415825" name="Selouma" latitude="11.11667" longitude="-10.98333" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2416017" name="Sansando" latitude="11.08333" longitude="-9.2" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2416061" name="Sanguéya" latitude="10.7" longitude="-14.36667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2416085" name="Sangarédi" latitude="11.1" longitude="-13.76667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2416168" name="Samoé" latitude="7.80528" longitude="-8.8675" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2416402" name="Kamsar" latitude="10.65" longitude="-14.61667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2416443" name="Pita" latitude="11.05915" longitude="-12.39498" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335090" timezone="Africa/Conakry" />
+  <City geoname_id="2416969" name="Nzérékoré" latitude="7.75624" longitude="-8.8179" country.iso2="GN" feature_code="PPLA" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2417005" name="Norassouba" latitude="10.91667" longitude="-9.48333" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417021" name="Nongoa" latitude="9.98333" longitude="-10.15" country.iso2="GN" feature_code="PPL" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417171" name="Niandan Koro" latitude="11.08333" longitude="-9.25" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417225" name="Nyagassola" latitude="12.31667" longitude="-9.11667" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417360" name="Bate Nafadji" latitude="10.66667" longitude="-9.26667" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417369" name="Nabou" latitude="11.98333" longitude="-9.53333" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417394" name="Moussadou" latitude="8.76667" longitude="-8.61667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2417786" name="Manéah" latitude="9.73333" longitude="-13.41667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2417795" name="Mandiana" latitude="10.62577" longitude="-8.69413" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2417833" name="Mamou" latitude="10.37546" longitude="-12.09148" country.iso2="GN" feature_code="PPLA" state.geoname_id="8335090" timezone="Africa/Conakry" />
+  <City geoname_id="2417886" name="Mali" latitude="12.079" longitude="-12.2982" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335089" timezone="Africa/Conakry" />
+  <City geoname_id="2417988" name="Macenta" latitude="8.54351" longitude="-9.47099" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2418092" name="Lola" latitude="7.8" longitude="-8.53333" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2418289" name="Lansanaya" latitude="11.38333" longitude="-10.88333" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2418362" name="Labé" latitude="11.31823" longitude="-12.28332" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335089" timezone="Africa/Conakry" />
+  <City geoname_id="2418437" name="Kouroussa" latitude="10.65" longitude="-9.88333" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2418596" name="Koundara" latitude="12.48333" longitude="-13.3" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2418623" name="Koumbia" latitude="11.8" longitude="-13.5" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2418764" name="Koubia" latitude="11.58632" longitude="-11.89485" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335089" timezone="Africa/Conakry" />
+  <City geoname_id="2419472" name="Kissidougou" latitude="9.1848" longitude="-10.09987" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2419498" name="Kintinian" latitude="11.6" longitude="-9.38333" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2419533" name="Kindia" latitude="10.05692" longitude="-12.86576" country.iso2="GN" feature_code="PPLA" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2419538" name="Kimbo" latitude="10.4" longitude="-13.55" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2419622" name="Kérouané" latitude="9.26667" longitude="-9.01667" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2419860" name="Karfamoria" latitude="10.41667" longitude="-9.26667" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2419992" name="Kankan" latitude="10.38542" longitude="-9.30568" country.iso2="GN" feature_code="PPLA" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2420139" name="Kamabi" latitude="12.4" longitude="-13.41667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2420161" name="Kalinko" latitude="11.11667" longitude="-11.18333" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2420562" name="Gueckedou" latitude="8.56744" longitude="-10.1336" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2420826" name="Gaoual" latitude="11.75" longitude="-13.2" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2420884" name="Fria" latitude="10.36676" longitude="-13.58253" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2420926" name="Foula Mori" latitude="12.16667" longitude="-13.85" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2420985" name="Forécariah" latitude="9.43056" longitude="-13.08806" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2421273" name="Faranah" latitude="10.04036" longitude="-10.74343" country.iso2="GN" feature_code="PPLA" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2421535" name="Dubréka" latitude="9.79111" longitude="-13.52333" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2421690" name="Douako" latitude="9.73333" longitude="-10.18333" country.iso2="GN" feature_code="PPL" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2421761" name="Doko" latitude="11.78333" longitude="-8.96667" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2421820" name="Dixinn" latitude="9.55111" longitude="-13.67306" country.iso2="GN" feature_code="PPL" state.geoname_id="2422464" timezone="Africa/Conakry" />
+  <City geoname_id="2421903" name="Dinguiraye" latitude="11.29062" longitude="-10.7121" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2422090" name="Dialakoro" latitude="11.4405" longitude="-8.8884" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="2422383" name="Dalaba" latitude="10.69249" longitude="-12.24967" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335090" timezone="Africa/Conakry" />
+  <City geoname_id="2422442" name="Dabola" latitude="10.7433" longitude="-11.10778" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2422457" name="Coyah" latitude="9.70643" longitude="-13.38465" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="2422465" name="Conakry" latitude="9.53795" longitude="-13.67729" country.iso2="GN" feature_code="PPLC" state.geoname_id="2422464" timezone="Africa/Conakry" />
+  <City geoname_id="2422488" name="Camayenne" latitude="9.535" longitude="-13.68778" country.iso2="GN" feature_code="PPL" state.geoname_id="2422464" timezone="Africa/Conakry" />
+  <City geoname_id="2422924" name="Boké" latitude="10.93217" longitude="-14.29055" country.iso2="GN" feature_code="PPLA" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2422968" name="Boffa" latitude="10.16667" longitude="-14.03333" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="2423018" name="Bissikrima" latitude="10.85" longitude="-10.93333" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2423126" name="Beyla" latitude="8.69011" longitude="-8.64869" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335091" timezone="Africa/Conakry" />
+  <City geoname_id="2423439" name="Banora" latitude="11.6" longitude="-10.3" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2423459" name="Banko" latitude="10.71667" longitude="-10.71667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2423919" name="Arfa Moussaïa" latitude="10.76667" longitude="-11.36667" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2423969" name="Albadéria" latitude="9.55" longitude="-10.1" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+  <City geoname_id="2578880" name="Lélouma" latitude="11.42383" longitude="-12.68183" country.iso2="GN" feature_code="PPLA2" state.geoname_id="8335089" timezone="Africa/Conakry" />
+  <City geoname_id="7669271" name="Donghol-Sigon" latitude="11.8" longitude="-12.2167" country.iso2="GN" feature_code="PPL" state.geoname_id="8335089" timezone="Africa/Conakry" />
+  <City geoname_id="12524524" name="Koumandjanbougou" latitude="11.44658" longitude="-8.97546" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="12524526" name="Diomabana" latitude="11.26236" longitude="-9.13164" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="12524527" name="Fidako" latitude="12.10397" longitude="-9.175" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="12524530" name="Mignada" latitude="11.63353" longitude="-9.63254" country.iso2="GN" feature_code="PPLA3" state.geoname_id="8335087" timezone="Africa/Conakry" />
+  <City geoname_id="13562331" name="Kolenté" latitude="10.28578" longitude="-12.43699" country.iso2="GN" feature_code="PPL" state.geoname_id="8335088" timezone="Africa/Conakry" />
+  <City geoname_id="13562381" name="Kolaboui" latitude="10.79569" longitude="-14.39966" country.iso2="GN" feature_code="PPL" state.geoname_id="8335085" timezone="Africa/Conakry" />
+  <City geoname_id="13562531" name="Dogomet" latitude="10.58906" longitude="-11.17752" country.iso2="GN" feature_code="PPL" state.geoname_id="8335086" timezone="Africa/Conakry" />
+</SeedData>

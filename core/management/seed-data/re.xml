@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="935317" name="Reunion" iso2="RE" iso3="REU" numeric_code="638" currency.code="EUR" capital="Saint-Denis" continent="AF" dialling_code="262" languages="fr-RE" timezones="Indian/Reunion" />
+  <State geoname_id="6690283" name="Reunion" country.iso2="RE" code="RE.RE" type="ADM1" latitude="-21.10044" longitude="55.60206" />
+  <City geoname_id="935126" name="Vincendo" latitude="-21.37104" longitude="55.67013" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935146" name="Les Trois-Bassins" latitude="-21.1" longitude="55.3" country.iso2="RE" feature_code="PPLA4" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935210" name="Salazie" latitude="-21.0271" longitude="55.5395" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935214" name="Saint-Pierre" latitude="-21.3393" longitude="55.47811" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935215" name="Saint-Philippe" latitude="-21.36086" longitude="55.7679" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935221" name="Saint-Paul" latitude="-21.00961" longitude="55.27134" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935223" name="Saint-Louis" latitude="-21.28585" longitude="55.41124" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935225" name="Saint-Leu" latitude="-21.17059" longitude="55.28824" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935227" name="Saint-Joseph" latitude="-21.3777" longitude="55.61691" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935248" name="Sainte-Suzanne" latitude="-20.90616" longitude="55.60788" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935251" name="Sainte-Rose" latitude="-21.12858" longitude="55.79616" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935255" name="Sainte-Marie" latitude="-20.89686" longitude="55.55056" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935264" name="Saint-Denis" latitude="-20.88231" longitude="55.4504" country.iso2="RE" feature_code="PPLC" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935267" name="Saint-Benoît" latitude="-21.03795" longitude="55.71546" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935268" name="Saint-André" latitude="-20.96333" longitude="55.65031" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935416" name="Petite-Île" latitude="-21.35327" longitude="55.56427" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935582" name="Le Tampon" latitude="-21.2766" longitude="55.51766" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935608" name="Les Avirons" latitude="-21.24063" longitude="55.33685" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935616" name="Le Port" latitude="-20.93752" longitude="55.29415" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935691" name="La Possession" latitude="-20.92909" longitude="55.3348" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935694" name="La Plaine-des-Palmistes" latitude="-21.13425" longitude="55.62819" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935708" name="La Montagne" latitude="-20.88877" longitude="55.42267" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935713" name="La Mare" latitude="-20.8978" longitude="55.53264" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935902" name="L'Étang-Salé" latitude="-21.25" longitude="55.38333" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935915" name="Entre-Deux" latitude="-21.23333" longitude="55.46667" country.iso2="RE" feature_code="PPLA4" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="935975" name="Cilaos" latitude="-21.13641" longitude="55.47187" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="936048" name="Bras-Panon" latitude="-20.99667" longitude="55.67823" country.iso2="RE" feature_code="PPL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+  <City geoname_id="7932385" name="Piton Saint-Leu" latitude="-21.21962" longitude="55.31513" country.iso2="RE" feature_code="PPLL" state.geoname_id="6690283" timezone="Indian/Reunion" />
+</SeedData>

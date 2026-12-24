@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3579143" name="Guadeloupe" iso2="GP" iso3="GLP" numeric_code="312" currency.code="EUR" capital="Basse-Terre" continent="NA" dialling_code="590" languages="fr-GP" timezones="America/Guadeloupe" />
+  <State geoname_id="6690363" name="Guadeloupe" country.iso2="GP" code="GP.GP" type="ADM1" latitude="16.25011" longitude="-61.58369" />
+  <City geoname_id="3578278" name="Vieux-Habitants" latitude="16.05866" longitude="-61.76667" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578324" name="Trois-Rivières" latitude="15.97595" longitude="-61.64492" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578351" name="Petites Anses" latitude="15.84993" longitude="-61.64457" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578441" name="Saint-François" latitude="16.25236" longitude="-61.27332" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578447" name="Sainte-Rose" latitude="16.33264" longitude="-61.6969" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578466" name="Sainte-Anne" latitude="16.22564" longitude="-61.38098" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578467" name="Saint-Claude" latitude="16.02515" longitude="-61.69975" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578575" name="Port-Louis" latitude="16.41749" longitude="-61.53045" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578594" name="Pointe-Noire" latitude="16.23218" longitude="-61.78917" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578599" name="Pointe-à-Pitre" latitude="16.23638" longitude="-61.53459" country.iso2="GP" feature_code="PPLA3" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578681" name="Petit-Canal" latitude="16.37913" longitude="-61.48716" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578682" name="Petit-Bourg" latitude="16.19163" longitude="-61.5914" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578959" name="Les Abymes" latitude="16.273" longitude="-61.50507" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578967" name="Le Moule" latitude="16.33164" longitude="-61.34656" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3578978" name="Le Gosier" latitude="16.20618" longitude="-61.49306" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579023" name="Lamentin" latitude="16.27047" longitude="-61.63166" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579232" name="Beauséjour" latitude="16.30413" longitude="-61.07375" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579250" name="Grand-Bourg" latitude="15.88402" longitude="-61.3148" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579267" name="Gourbeyre" latitude="15.99454" longitude="-61.69203" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579429" name="Deshaies" latitude="16.30672" longitude="-61.79435" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579585" name="Capesterre-Belle-Eau" latitude="16.04495" longitude="-61.56425" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579732" name="Basse-Terre" latitude="15.99714" longitude="-61.73214" country.iso2="GP" feature_code="PPLC" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579761" name="Baillif" latitude="16.02037" longitude="-61.74611" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579767" name="Baie-Mahault" latitude="16.26738" longitude="-61.58543" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+  <City geoname_id="3579789" name="Anse-Bertrand" latitude="16.47239" longitude="-61.50739" country.iso2="GP" feature_code="PPL" state.geoname_id="6690363" timezone="America/Guadeloupe" />
+</SeedData>

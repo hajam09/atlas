@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="DOP" name="Dominican Peso" />
+  <Country geoname_id="3508796" name="Dominican Republic" iso2="DO" iso3="DOM" numeric_code="214" currency.code="DOP" capital="Santo Domingo" continent="NA" dialling_code="+1-809 and 1-829" languages="es-DO" timezones="America/Santo_Domingo" neighbours.iso2="HT" latitude="19" longitude="-70.66667" />
+  <State geoname_id="3492112" name="Valverde Province" country.iso2="DO" code="DO.27" type="ADM1" latitude="19.58333" longitude="-71.05" />
+  <State geoname_id="3492912" name="Santiago Rodríguez" country.iso2="DO" code="DO.26" type="ADM1" latitude="19.41667" longitude="-71.33333" />
+  <State geoname_id="3492918" name="Santiago Province" country.iso2="DO" code="DO.25" type="ADM1" latitude="19.31667" longitude="-70.88333" />
+  <State geoname_id="3493031" name="San Pedro de Macorís" country.iso2="DO" code="DO.24" type="ADM1" latitude="18.5" longitude="-69.33333" />
+  <State geoname_id="3493091" name="San Juan Province" country.iso2="DO" code="DO.23" type="ADM1" latitude="18.83333" longitude="-71.25" />
+  <State geoname_id="3493186" name="San Cristóbal" country.iso2="DO" code="DO.33" type="ADM1" latitude="18.55" longitude="-70.2" />
+  <State geoname_id="3493192" name="Sánchez Ramírez" country.iso2="DO" code="DO.21" type="ADM1" latitude="19" longitude="-70.16667" />
+  <State geoname_id="3493232" name="Samaná" country.iso2="DO" code="DO.20" type="ADM1" latitude="19.25" longitude="-69.45" />
+  <State geoname_id="3493282" name="Hermanas Mirabal" country.iso2="DO" code="DO.19" type="ADM1" latitude="19.41667" longitude="-70.33333" />
+  <State geoname_id="3494267" name="Puerto Plata" country.iso2="DO" code="DO.18" type="ADM1" latitude="19.75" longitude="-70.75" />
+  <State geoname_id="3495015" name="Peravia" country.iso2="DO" code="DO.35" type="ADM1" latitude="18.33333" longitude="-70.36667" />
+  <State geoname_id="3495136" name="Pedernales Province" country.iso2="DO" code="DO.16" type="ADM1" latitude="18" longitude="-71.56667" />
+  <State geoname_id="3496024" name="Nacional" country.iso2="DO" code="DO.34" type="ADM1" latitude="18.48333" longitude="-69.93333" />
+  <State geoname_id="3496132" name="Monte Plata Province" country.iso2="DO" code="DO.32" type="ADM1" latitude="18.83333" longitude="-69.83333" />
+  <State geoname_id="3496200" name="Monte Cristi Province" country.iso2="DO" code="DO.15" type="ADM1" latitude="19.71667" longitude="-71.46667" />
+  <State geoname_id="3496274" name="Monseñor Nouel" country.iso2="DO" code="DO.31" type="ADM1" latitude="18.91667" longitude="-70.41667" />
+  <State geoname_id="3496772" name="María Trinidad Sánchez" country.iso2="DO" code="DO.14" type="ADM1" latitude="19.41667" longitude="-70" />
+  <State geoname_id="3499977" name="La Vega" country.iso2="DO" code="DO.30" type="ADM1" latitude="19.05" longitude="-70.65" />
+  <State geoname_id="3500955" name="La Romana" country.iso2="DO" code="DO.12" type="ADM1" latitude="18.5" longitude="-68.96667" />
+  <State geoname_id="3503706" name="La Altagracia Province" country.iso2="DO" code="DO.10" type="ADM1" latitude="18.58333" longitude="-68.63333" />
+  <State geoname_id="3504326" name="Independencia" country.iso2="DO" code="DO.09" type="ADM1" latitude="18.4" longitude="-71.63333" />
+  <State geoname_id="3504766" name="Hato Mayor Province" country.iso2="DO" code="DO.29" type="ADM1" latitude="18.83333" longitude="-69.33333" />
+  <State geoname_id="3505867" name="Espaillat Province" country.iso2="DO" code="DO.08" type="ADM1" latitude="19.58333" longitude="-70.41667" />
+  <State geoname_id="3506189" name="El Seíbo" country.iso2="DO" code="DO.28" type="ADM1" latitude="18.8" longitude="-69.05" />
+  <State geoname_id="3507269" name="Elías Piña" country.iso2="DO" code="DO.11" type="ADM1" latitude="19" longitude="-71.63333" />
+  <State geoname_id="3508718" name="Duarte Province" country.iso2="DO" code="DO.06" type="ADM1" latitude="19.25" longitude="-70.08333" />
+  <State geoname_id="3508951" name="Dajabón" country.iso2="DO" code="DO.04" type="ADM1" latitude="19.43333" longitude="-71.58333" />
+  <State geoname_id="3512042" name="Barahona Province" country.iso2="DO" code="DO.03" type="ADM1" latitude="18.16667" longitude="-71.25" />
+  <State geoname_id="3512050" name="Baoruco Province" country.iso2="DO" code="DO.02" type="ADM1" latitude="18.5" longitude="-71.35" />
+  <State geoname_id="3512209" name="Azua Province" country.iso2="DO" code="DO.01" type="ADM1" latitude="18.58333" longitude="-70.8" />
+  <State geoname_id="6201372" name="San José de Ocoa" country.iso2="DO" code="DO.36" type="ADM1" latitude="18.54882" longitude="-70.50877" />
+  <State geoname_id="6201373" name="Santo Domingo Province" country.iso2="DO" code="DO.37" type="ADM1" latitude="18.56678" longitude="-69.84874" />
+  <City geoname_id="3491736" name="Yayas de Viajama" latitude="18.6071" longitude="-70.92753" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491796" name="Yamasá" latitude="18.77315" longitude="-70.02583" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491807" name="Yaguate" latitude="18.3353" longitude="-70.18113" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491905" name="Villa Vásquez" latitude="19.7411" longitude="-71.4464" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491908" name="Villa Tapia" latitude="19.30084" longitude="-70.42199" country.iso2="DO" feature_code="PPL" state.geoname_id="3493282" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491914" name="Villarpando" latitude="18.6586" longitude="-71.03916" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491916" name="Villa Riva" latitude="19.18069" longitude="-69.91319" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491927" name="Villa Jaragua" latitude="18.49077" longitude="-71.48377" country.iso2="DO" feature_code="PPL" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491929" name="Villa Isabela" latitude="19.81564" longitude="-71.06056" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491937" name="Villa González" latitude="19.54057" longitude="-70.78853" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491941" name="Villa Francisca" latitude="18.48278" longitude="-69.88914" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491943" name="Villa Elisa" latitude="19.6856" longitude="-71.27007" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491946" name="Villa Consuelo" latitude="18.48333" longitude="-69.9" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491948" name="Villa Bisonó" latitude="19.56378" longitude="-70.87582" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3491952" name="Villa Altagracia" latitude="18.67297" longitude="-70.17095" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492030" name="Vicente Noble" latitude="18.38443" longitude="-71.18009" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492073" name="Veragua Arriba" latitude="19.58333" longitude="-70.33333" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492123" name="Vallejuelo" latitude="18.65354" longitude="-71.33431" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492367" name="Tireo Arriba" latitude="18.93537" longitude="-70.6885" country.iso2="DO" feature_code="PPL" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492477" name="Tenares" latitude="19.37439" longitude="-70.35087" country.iso2="DO" feature_code="PPL" state.geoname_id="3493282" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492517" name="Tamboril" latitude="19.48538" longitude="-70.61104" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492520" name="Tamayo" latitude="18.3947" longitude="-71.2029" country.iso2="DO" feature_code="PPL" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492557" name="Tábara Arriba" latitude="18.56999" longitude="-70.87978" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492628" name="Sosúa" latitude="19.7522" longitude="-70.51995" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492897" name="San Víctor Arriba" latitude="19.47741" longitude="-70.53585" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492908" name="Santo Domingo" latitude="18.47186" longitude="-69.89232" country.iso2="DO" feature_code="PPLC" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492914" name="Santiago de los Caballeros" latitude="19.45036" longitude="-70.69085" country.iso2="DO" feature_code="PPLA" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492984" name="Santa Cruz de El Seibo" latitude="18.76484" longitude="-69.03991" country.iso2="DO" feature_code="PPLA" state.geoname_id="3506189" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492985" name="Santa Cruz de Barahona" latitude="18.20861" longitude="-71.10068" country.iso2="DO" feature_code="PPLA" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3492997" name="Samaná" latitude="19.20404" longitude="-69.33407" country.iso2="DO" feature_code="PPLA" state.geoname_id="3493232" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493022" name="San Rafael del Yuma" latitude="18.42993" longitude="-68.6739" country.iso2="DO" feature_code="PPL" state.geoname_id="3503706" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493032" name="San Pedro de Macorís" latitude="18.4539" longitude="-69.30864" country.iso2="DO" feature_code="PPLA" state.geoname_id="3493031" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493081" name="San Juan de la Maguana" latitude="18.8064" longitude="-71.22626" country.iso2="DO" feature_code="PPLA" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493100" name="San José de Ocoa" latitude="18.54685" longitude="-70.50692" country.iso2="DO" feature_code="PPLA" state.geoname_id="6201372" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493103" name="San José de Las Matas" latitude="19.33915" longitude="-70.93819" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493143" name="San Gregorio de Nigua" latitude="18.38336" longitude="-70.05241" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493146" name="San Francisco de Macorís" latitude="19.29377" longitude="-70.25285" country.iso2="DO" feature_code="PPLA" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493174" name="San Fernando de Monte Cristi" latitude="19.84799" longitude="-71.64604" country.iso2="DO" feature_code="PPLA" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493175" name="Puerto Plata" latitude="19.79344" longitude="-70.6884" country.iso2="DO" feature_code="PPLA" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493198" name="Sánchez" latitude="19.2281" longitude="-69.6137" country.iso2="DO" feature_code="PPL" state.geoname_id="3493232" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493202" name="San Carlos" latitude="18.47674" longitude="-69.89409" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493240" name="Salvaleón de Higüey" latitude="18.61501" longitude="-68.70798" country.iso2="DO" feature_code="PPLA" state.geoname_id="3503706" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493271" name="Salsipuedes" latitude="19.40552" longitude="-70.37985" country.iso2="DO" feature_code="PPL" state.geoname_id="3493282" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493283" name="Salcedo" latitude="19.37766" longitude="-70.41719" country.iso2="DO" feature_code="PPLA" state.geoname_id="3493282" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493383" name="San Ignacio de Sabaneta" latitude="19.47837" longitude="-71.33932" country.iso2="DO" feature_code="PPLA" state.geoname_id="3492912" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493410" name="Sabana Yegua" latitude="18.71667" longitude="-71.01667" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493478" name="Sabana Iglesia" latitude="19.32114" longitude="-70.75992" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493480" name="Sabana Grande de Palenque" latitude="18.26256" longitude="-70.14821" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493482" name="Sabana Grande de Boyá" latitude="18.94498" longitude="-69.79331" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493537" name="Sabana del Puerto" latitude="19.06667" longitude="-70.41667" country.iso2="DO" feature_code="PPL" state.geoname_id="3496274" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493568" name="Sabana de la Mar" latitude="19.05934" longitude="-69.38843" country.iso2="DO" feature_code="PPL" state.geoname_id="3504766" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493601" name="Sabana Buey" latitude="18.27351" longitude="-70.52352" country.iso2="DO" feature_code="PPL" state.geoname_id="3495015" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493732" name="Río Verde Arriba" latitude="19.31583" longitude="-70.56643" country.iso2="DO" feature_code="PPL" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493743" name="Río San Juan" latitude="19.64385" longitude="-70.07635" country.iso2="DO" feature_code="PPL" state.geoname_id="3496772" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493756" name="Río Limpio" latitude="19.24513" longitude="-71.53077" country.iso2="DO" feature_code="PPL" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493769" name="Río Grande" latitude="19.66667" longitude="-70.76667" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493873" name="Rincón" latitude="19.11938" longitude="-70.40632" country.iso2="DO" feature_code="PPL" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3493887" name="Restauración" latitude="19.31532" longitude="-71.69239" country.iso2="DO" feature_code="PPL" state.geoname_id="3508951" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494064" name="Ramón Santana" latitude="18.54224" longitude="-69.17979" country.iso2="DO" feature_code="PPL" state.geoname_id="3493031" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494121" name="Quisqueya" latitude="18.55542" longitude="-69.40814" country.iso2="DO" feature_code="PPL" state.geoname_id="3493031" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494242" name="Punta Cana" latitude="18.58182" longitude="-68.40431" country.iso2="DO" feature_code="PPL" state.geoname_id="3503706" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494329" name="Pueblo Viejo" latitude="18.4" longitude="-70.76765" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494509" name="Postrer Río" latitude="18.54374" longitude="-71.63561" country.iso2="DO" feature_code="PPL" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494584" name="Polo" latitude="18.07873" longitude="-71.28723" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494655" name="Pizarrete" latitude="18.29935" longitude="-70.22648" country.iso2="DO" feature_code="PPL" state.geoname_id="3495015" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494768" name="Pimentel" latitude="19.18416" longitude="-70.10884" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494863" name="Piedra Blanca" latitude="18.84431" longitude="-70.31688" country.iso2="DO" feature_code="PPL" state.geoname_id="3496274" timezone="America/Santo_Domingo" />
+  <City geoname_id="3494979" name="Pescadería" latitude="18.26766" longitude="-71.16612" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495020" name="Peralta" latitude="18.58164" longitude="-70.77029" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495024" name="Pepillo Salcedo" latitude="19.69841" longitude="-71.74513" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495098" name="Pedro Santana" latitude="19.10515" longitude="-71.69498" country.iso2="DO" feature_code="PPL" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495102" name="Pedro Sánchez" latitude="18.86375" longitude="-69.10868" country.iso2="DO" feature_code="PPL" state.geoname_id="3506189" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495111" name="Pedro García" latitude="19.59202" longitude="-70.65256" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495115" name="Pedro Corto" latitude="18.84856" longitude="-71.41041" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495137" name="Pedernales" latitude="18.03562" longitude="-71.7467" country.iso2="DO" feature_code="PPLA" state.geoname_id="3495136" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495159" name="Paya" latitude="18.26196" longitude="-70.2956" country.iso2="DO" feature_code="PPL" state.geoname_id="3495015" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495256" name="Partido" latitude="19.48403" longitude="-71.5473" country.iso2="DO" feature_code="PPL" state.geoname_id="3508951" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495272" name="Paraíso" latitude="17.99172" longitude="-71.16526" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495546" name="Palmar de Ocoa" latitude="18.29656" longitude="-70.58635" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495555" name="Palmar Arriba" latitude="19.53957" longitude="-70.73826" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495664" name="Padre Las Casas" latitude="18.73172" longitude="-70.93917" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495684" name="Oviedo" latitude="17.80136" longitude="-71.401" country.iso2="DO" feature_code="PPL" state.geoname_id="3495136" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495694" name="Otra Banda" latitude="18.65017" longitude="-68.66281" country.iso2="DO" feature_code="PPL" state.geoname_id="3503706" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495811" name="Nizao" latitude="18.24697" longitude="-70.21053" country.iso2="DO" feature_code="PPL" state.geoname_id="3495015" timezone="America/Santo_Domingo" />
+  <City geoname_id="3495857" name="Neiba" latitude="18.4898" longitude="-71.41894" country.iso2="DO" feature_code="PPLA" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496021" name="Nagua" latitude="19.3832" longitude="-69.8474" country.iso2="DO" feature_code="PPLA" state.geoname_id="3496772" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496134" name="Monte Plata" latitude="18.80748" longitude="-69.78431" country.iso2="DO" feature_code="PPLA" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496150" name="Monte Llano" latitude="19.7346" longitude="-70.59915" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496284" name="Monción" latitude="19.41083" longitude="-71.15257" country.iso2="DO" feature_code="PPL" state.geoname_id="3492912" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496331" name="Moca" latitude="19.39289" longitude="-70.52347" country.iso2="DO" feature_code="PPLA" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496396" name="Miches" latitude="18.98364" longitude="-69.0476" country.iso2="DO" feature_code="PPL" state.geoname_id="3506189" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496446" name="Mella" latitude="18.35871" longitude="-71.41716" country.iso2="DO" feature_code="PPL" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496574" name="Matayaya" latitude="18.89036" longitude="-71.59459" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496601" name="Matanzas" latitude="18.24297" longitude="-70.41768" country.iso2="DO" feature_code="PPL" state.geoname_id="3495015" timezone="America/Santo_Domingo" />
+  <City geoname_id="3496831" name="Mao" latitude="19.54908" longitude="-71.07808" country.iso2="DO" feature_code="PPLA" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3497176" name="Majagual" latitude="19.04134" longitude="-69.83616" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3497204" name="Maizal" latitude="19.63655" longitude="-71.02734" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3497350" name="Luperón" latitude="19.89131" longitude="-70.96204" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3497564" name="Los Ríos" latitude="18.52131" longitude="-71.59106" country.iso2="DO" feature_code="PPL" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3498191" name="Los Llanos" latitude="18.62035" longitude="-69.49581" country.iso2="DO" feature_code="PPL" state.geoname_id="3493031" timezone="America/Santo_Domingo" />
+  <City geoname_id="3498418" name="Los Hidalgos" latitude="19.73333" longitude="-71.03333" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3499230" name="Los Botados" latitude="18.73226" longitude="-69.99536" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3499602" name="Loma de Cabrera" latitude="19.43333" longitude="-71.6" country.iso2="DO" feature_code="PPL" state.geoname_id="3508951" timezone="America/Santo_Domingo" />
+  <City geoname_id="3499748" name="Licey al Medio" latitude="19.43333" longitude="-70.6" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500013" name="La Uvilla" latitude="18.36186" longitude="-71.21046" country.iso2="DO" feature_code="PPL" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500243" name="Las Terrenas" latitude="19.31102" longitude="-69.5428" country.iso2="DO" feature_code="PPL" state.geoname_id="3493232" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500261" name="Las Salinas" latitude="18.27485" longitude="-71.31596" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500367" name="Las Matas de Santa Cruz" latitude="19.67119" longitude="-71.50471" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500370" name="Las Matas de Farfán" latitude="18.87309" longitude="-71.51656" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500518" name="Las Guáranas" latitude="19.1931" longitude="-70.20835" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500641" name="Las Charcas" latitude="18.45026" longitude="-70.61724" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3500957" name="La Romana" latitude="18.42332" longitude="-68.96635" country.iso2="DO" feature_code="PPLA" state.geoname_id="3500955" timezone="America/Santo_Domingo" />
+  <City geoname_id="3501329" name="La Peña" latitude="19.27676" longitude="-70.17173" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3502052" name="La Julia" latitude="18.46667" longitude="-69.93333" country.iso2="DO" feature_code="PPL" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3502373" name="Laguna Salada" latitude="19.65043" longitude="-71.08429" country.iso2="DO" feature_code="PPLA2" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3502745" name="La Entrada" latitude="19.55367" longitude="-69.90762" country.iso2="DO" feature_code="PPL" state.geoname_id="3496772" timezone="America/Santo_Domingo" />
+  <City geoname_id="3502786" name="La Descubierta" latitude="18.57053" longitude="-71.72967" country.iso2="DO" feature_code="PPL" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503100" name="La Ciénaga" latitude="18.06858" longitude="-71.10651" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503256" name="La Caya" latitude="19.69981" longitude="-71.12084" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503338" name="La Canela" latitude="19.47341" longitude="-70.81629" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503735" name="La Agustina" latitude="18.5" longitude="-69.93333" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503782" name="Juncalito Abajo" latitude="19.2199" longitude="-70.81905" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503811" name="Juan Santiago" latitude="18.70342" longitude="-71.58971" country.iso2="DO" feature_code="PPL" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503845" name="Juan López Abajo" latitude="19.43333" longitude="-70.5" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503900" name="Juan de Herrera" latitude="18.87402" longitude="-71.2383" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503910" name="Juancho" latitude="17.85782" longitude="-71.29311" country.iso2="DO" feature_code="PPL" state.geoname_id="3495136" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503950" name="Juan Adrián" latitude="18.76365" longitude="-70.33732" country.iso2="DO" feature_code="PPL" state.geoname_id="3496274" timezone="America/Santo_Domingo" />
+  <City geoname_id="3503981" name="José Contreras" latitude="19.46954" longitude="-70.45253" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504033" name="Joba Arriba" latitude="19.56667" longitude="-70.26667" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504077" name="Jimaní" latitude="18.48775" longitude="-71.85148" country.iso2="DO" feature_code="PPLA" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504080" name="Jima Abajo" latitude="19.13292" longitude="-70.37607" country.iso2="DO" feature_code="PPL" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504097" name="Jicomé" latitude="19.64955" longitude="-70.94927" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504158" name="Jarabacoa" latitude="19.11683" longitude="-70.63595" country.iso2="DO" feature_code="PPL" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504160" name="Jaquimeyes" latitude="18.31173" longitude="-71.16145" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504175" name="Jamao al Norte" latitude="19.63552" longitude="-70.44664" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504193" name="Jaibón" latitude="19.61169" longitude="-71.14847" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504332" name="Imbert" latitude="19.75371" longitude="-70.82906" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504438" name="Hostos" latitude="19.18043" longitude="-70.02046" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504466" name="Hondo Valle" latitude="18.71599" longitude="-71.69511" country.iso2="DO" feature_code="PPL" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504765" name="Hato Mayor del Rey" latitude="18.76575" longitude="-69.25579" country.iso2="DO" feature_code="PPLA" state.geoname_id="3504766" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504793" name="Hatillo Palma" latitude="19.66256" longitude="-71.19406" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504894" name="Guerra" latitude="18.55892" longitude="-69.70103" country.iso2="DO" feature_code="PPLA2" state.geoname_id="6201373" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504951" name="Guaymate" latitude="18.58793" longitude="-68.97867" country.iso2="DO" feature_code="PPL" state.geoname_id="3500955" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504963" name="Guayacanes" latitude="18.42495" longitude="-69.4576" country.iso2="DO" feature_code="PPL" state.geoname_id="3493031" timezone="America/Santo_Domingo" />
+  <City geoname_id="3504983" name="Guayabo Dulce" latitude="18.65" longitude="-69.28333" country.iso2="DO" feature_code="PPL" state.geoname_id="3504766" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505029" name="Guayabal" latitude="18.5981" longitude="-71.64184" country.iso2="DO" feature_code="PPL" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505034" name="Guatapanal" latitude="19.50705" longitude="-70.91713" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505128" name="Guananico" latitude="19.72693" longitude="-70.92294" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505432" name="Gonzalo" latitude="18.95147" longitude="-69.75114" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505488" name="Gaspar Hernández" latitude="19.62748" longitude="-70.27772" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505517" name="Galván" latitude="18.50228" longitude="-71.34271" country.iso2="DO" feature_code="PPL" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505612" name="Fundación" latitude="18.28668" longitude="-71.18147" country.iso2="DO" feature_code="PPLA2" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505778" name="Fantino" latitude="19.12148" longitude="-70.29972" country.iso2="DO" feature_code="PPL" state.geoname_id="3493192" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505819" name="Estero Hondo" latitude="19.82712" longitude="-71.17411" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505825" name="Estebanía" latitude="18.4577" longitude="-70.6435" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505855" name="Esperanza" latitude="19.58469" longitude="-70.98489" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505861" name="Esperalvillo" latitude="18.81509" longitude="-70.03557" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505935" name="Ensanche Luperón" latitude="18.5" longitude="-69.9" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3505947" name="Enriquillo" latitude="17.9" longitude="-71.23333" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3506034" name="El Valle" latitude="18.97567" longitude="-69.37827" country.iso2="DO" feature_code="PPL" state.geoname_id="3504766" timezone="America/Santo_Domingo" />
+  <City geoname_id="3506241" name="El Rubio" latitude="19.36966" longitude="-71.06964" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3506415" name="El Puerto" latitude="18.78333" longitude="-69.46667" country.iso2="DO" feature_code="PPL" state.geoname_id="3493031" timezone="America/Santo_Domingo" />
+  <City geoname_id="3506541" name="El Pino" latitude="19.43537" longitude="-71.4754" country.iso2="DO" feature_code="PPL" state.geoname_id="3508951" timezone="America/Santo_Domingo" />
+  <City geoname_id="3506630" name="El Peñón" latitude="18.29643" longitude="-71.1841" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3506719" name="El Palmar" latitude="18.41139" longitude="-71.24558" country.iso2="DO" feature_code="PPL" state.geoname_id="3512050" timezone="America/Santo_Domingo" />
+  <City geoname_id="3507117" name="El Llano" latitude="18.81667" longitude="-71.63333" country.iso2="DO" feature_code="PPL" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3507461" name="El Guayabal" latitude="18.7496" longitude="-70.8369" country.iso2="DO" feature_code="PPL" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3507628" name="El Factor" latitude="19.31834" longitude="-69.88827" country.iso2="DO" feature_code="PPL" state.geoname_id="3496772" timezone="America/Santo_Domingo" />
+  <City geoname_id="3508083" name="El Carril" latitude="18.44905" longitude="-70.02785" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3508286" name="El Cacao" latitude="18.52719" longitude="-70.29585" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3508694" name="Duvergé" latitude="18.37839" longitude="-71.52469" country.iso2="DO" feature_code="PPL" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3508761" name="Don Juan" latitude="18.82774" longitude="-69.94629" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3508952" name="Dajabón" latitude="19.54811" longitude="-71.70821" country.iso2="DO" feature_code="PPLA" state.geoname_id="3508951" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509183" name="Cristo Rey" latitude="18.5" longitude="-69.93333" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509191" name="Cristóbal" latitude="18.29405" longitude="-71.29298" country.iso2="DO" feature_code="PPL" state.geoname_id="3504326" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509207" name="Cotuí" latitude="19.05385" longitude="-70.15116" country.iso2="DO" feature_code="PPLA" state.geoname_id="3493192" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509363" name="Constanza" latitude="18.90919" longitude="-70.74499" country.iso2="DO" feature_code="PPL" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509382" name="La Vega" latitude="19.22031" longitude="-70.53101" country.iso2="DO" feature_code="PPLA" state.geoname_id="3499977" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509386" name="Comendador" latitude="18.87755" longitude="-71.70321" country.iso2="DO" feature_code="PPLA" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509578" name="Ciudad Nueva" latitude="18.46707" longitude="-69.89339" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509823" name="Cevicos" latitude="19.00449" longitude="-69.97896" country.iso2="DO" feature_code="PPL" state.geoname_id="3493192" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509882" name="Cercado Abajo" latitude="18.72681" longitude="-71.51742" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509921" name="Cenoví" latitude="19.2545" longitude="-70.368" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3509989" name="Cayetano Germosén" latitude="19.34413" longitude="-70.48342" country.iso2="DO" feature_code="PPL" state.geoname_id="3505867" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510065" name="Castillo" latitude="19.20824" longitude="-70.02726" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510083" name="Castañuelas" latitude="19.71387" longitude="-71.49876" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510363" name="Canoa" latitude="18.35499" longitude="-71.15851" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510553" name="Cana Chapetón" latitude="19.60703" longitude="-71.25734" country.iso2="DO" feature_code="PPL" state.geoname_id="3496200" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510637" name="Cambita Garabitos" latitude="18.45458" longitude="-70.19907" country.iso2="DO" feature_code="PPLA2" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510822" name="Cachón" latitude="18.24833" longitude="-71.18912" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510874" name="Cabrera" latitude="19.6426" longitude="-69.90489" country.iso2="DO" feature_code="PPL" state.geoname_id="3496772" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510885" name="Cabral" latitude="18.25" longitude="-71.21667" country.iso2="DO" feature_code="PPL" state.geoname_id="3512042" timezone="America/Santo_Domingo" />
+  <City geoname_id="3510969" name="Cabarete" latitude="19.74982" longitude="-70.40829" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511233" name="Bonao" latitude="18.94154" longitude="-70.41111" country.iso2="DO" feature_code="PPLA" state.geoname_id="3496274" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511262" name="Bohechío" latitude="18.77515" longitude="-70.98889" country.iso2="DO" feature_code="PPL" state.geoname_id="3493091" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511277" name="Boca de Yuma" latitude="18.37825" longitude="-68.609" country.iso2="DO" feature_code="PPL" state.geoname_id="3503706" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511336" name="Boca Chica" latitude="18.45" longitude="-69.6" country.iso2="DO" feature_code="PPLA3" state.geoname_id="6201373" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511540" name="San Cristóbal" latitude="18.41713" longitude="-70.10682" country.iso2="DO" feature_code="PPLA" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511550" name="Bella Vista" latitude="18.45539" longitude="-69.9454" country.iso2="DO" feature_code="PPLX" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="3511626" name="Bayaguana" latitude="18.75031" longitude="-69.63525" country.iso2="DO" feature_code="PPL" state.geoname_id="3496132" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512064" name="Bánica" latitude="19.08239" longitude="-71.7054" country.iso2="DO" feature_code="PPL" state.geoname_id="3507269" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512067" name="Baní" latitude="18.27971" longitude="-70.33181" country.iso2="DO" feature_code="PPLA" state.geoname_id="3495015" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512128" name="Bajos de Haina" latitude="18.41538" longitude="-70.03317" country.iso2="DO" feature_code="PPL" state.geoname_id="3493186" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512166" name="Baitoa" latitude="19.32512" longitude="-70.70357" country.iso2="DO" feature_code="PPL" state.geoname_id="3492918" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512208" name="Azua" latitude="18.45319" longitude="-70.7349" country.iso2="DO" feature_code="PPLA" state.geoname_id="3512209" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512332" name="Arroyo Salado" latitude="19.5" longitude="-69.9" country.iso2="DO" feature_code="PPL" state.geoname_id="3496772" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512573" name="Arenoso" latitude="19.18732" longitude="-69.85917" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512720" name="Amina" latitude="19.54813" longitude="-70.99599" country.iso2="DO" feature_code="PPL" state.geoname_id="3492112" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512795" name="Altamira" latitude="19.6773" longitude="-70.84428" country.iso2="DO" feature_code="PPL" state.geoname_id="3494267" timezone="America/Santo_Domingo" />
+  <City geoname_id="3512902" name="Agua Santa del Yuna" latitude="19.15072" longitude="-69.80069" country.iso2="DO" feature_code="PPL" state.geoname_id="3508718" timezone="America/Santo_Domingo" />
+  <City geoname_id="7290233" name="Zona Colonial" latitude="18.47" longitude="-69.88644" country.iso2="DO" feature_code="PPL" state.geoname_id="3496024" timezone="America/Santo_Domingo" />
+  <City geoname_id="7874116" name="Santo Domingo Oeste" latitude="18.5" longitude="-70" country.iso2="DO" feature_code="PPL" state.geoname_id="6201373" timezone="America/Santo_Domingo" />
+  <City geoname_id="8601412" name="Santo Domingo Este" latitude="18.48511" longitude="-69.84757" country.iso2="DO" feature_code="PPLA" state.geoname_id="6201373" timezone="America/Santo_Domingo" />
+  <City geoname_id="9294278" name="Villa La Mata" latitude="19.01667" longitude="-70.26661" country.iso2="DO" feature_code="PPLA2" state.geoname_id="3493192" timezone="America/Santo_Domingo" />
+</SeedData>

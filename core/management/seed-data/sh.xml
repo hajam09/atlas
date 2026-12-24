@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SHP" name="Saint Helena Pound" />
+  <Country geoname_id="3370751" name="Saint Helena" iso2="SH" iso3="SHN" numeric_code="654" currency.code="SHP" capital="Jamestown" continent="AF" dialling_code="290" languages="en-SH" timezones="Atlantic/St_Helena" />
+  <State geoname_id="2411430" name="Ascension" country.iso2="SH" code="SH.01" type="ADM1" latitude="-7.94167" longitude="-14.3625" />
+  <State geoname_id="3370684" name="Tristan da Cunha" country.iso2="SH" code="SH.03" type="ADM1" latitude="-37.11284" longitude="-12.28343" />
+  <State geoname_id="6930057" name="Saint Helena" country.iso2="SH" code="SH.02" type="ADM1" latitude="-15.93183" longitude="-5.71817" />
+  <City geoname_id="2411397" name="Georgetown" latitude="-7.92861" longitude="-14.41194" country.iso2="SH" feature_code="PPLA" state.geoname_id="2411430" timezone="Atlantic/St_Helena" />
+  <City geoname_id="3370726" name="Edinburgh of the Seven Seas" latitude="-37.06757" longitude="-12.31155" country.iso2="SH" feature_code="PPLA" state.geoname_id="3370684" timezone="Atlantic/St_Helena" />
+  <City geoname_id="3370867" name="Longwood" latitude="-15.94916" longitude="-5.68571" country.iso2="SH" feature_code="PPL" state.geoname_id="6930057" timezone="Atlantic/St_Helena" />
+  <City geoname_id="3370903" name="Jamestown" latitude="-15.92488" longitude="-5.71816" country.iso2="SH" feature_code="PPLC" state.geoname_id="6930057" timezone="Atlantic/St_Helena" />
+  <City geoname_id="3370936" name="Half Tree Hollow" latitude="-15.93723" longitude="-5.71996" country.iso2="SH" feature_code="PPL" state.geoname_id="6930057" timezone="Atlantic/St_Helena" />
+  <City geoname_id="12718715" name="St. Paul's" latitude="-15.94453" longitude="-5.72467" country.iso2="SH" feature_code="PPL" state.geoname_id="6930057" timezone="Atlantic/St_Helena" />
+</SeedData>

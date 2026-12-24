@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="LYD" name="Libyan Dinar" />
+  <Country geoname_id="2215636" name="Libya" iso2="LY" iso3="LBY" numeric_code="434" currency.code="LYD" capital="Tripoli" continent="AF" dialling_code="218" languages="ar-LY,it,en" timezones="Africa/Tripoli" neighbours.iso2="TD,NE,DZ,SD,TN,EG" latitude="28" longitude="17" />
+  <State geoname_id="87204" name="Darnah" country.iso2="LY" code="LY.70" type="ADM1" latitude="31.83333" longitude="22.66667" />
+  <State geoname_id="88318" name="Banghazi" country.iso2="LY" code="LY.69" type="ADM1" latitude="32.08723" longitude="20.18738" />
+  <State geoname_id="88904" name="Al Marj" country.iso2="LY" code="LY.66" type="ADM1" latitude="31.78333" longitude="21.2" />
+  <State geoname_id="88932" name="Al Kufrah" country.iso2="LY" code="LY.65" type="ADM1" latitude="23.76667" longitude="22.21667" />
+  <State geoname_id="443289" name="Al Jabal al Akhdar" country.iso2="LY" code="LY.63" type="ADM1" latitude="32.15" longitude="21.81667" />
+  <State geoname_id="2210245" name="Tripoli" country.iso2="LY" code="LY.77" type="ADM1" latitude="32.56667" longitude="13.4" />
+  <State geoname_id="2210553" name="Surt" country.iso2="LY" code="LY.76" type="ADM1" latitude="30.03333" longitude="16.85" />
+  <State geoname_id="2212774" name="Sabha District" country.iso2="LY" code="LY.75" type="ADM1" latitude="26.9" longitude="14.96667" />
+  <State geoname_id="2214432" name="Nalut" country.iso2="LY" code="LY.74" type="ADM1" latitude="30.18333" longitude="10.83333" />
+  <State geoname_id="2214602" name="Murzuq District" country.iso2="LY" code="LY.73" type="ADM1" latitude="24.6" longitude="15.6" />
+  <State geoname_id="2214845" name="Misratah" country.iso2="LY" code="LY.72" type="ADM1" latitude="32.31035" longitude="15.07324" />
+  <State geoname_id="2217350" name="Ghat" country.iso2="LY" code="LY.71" type="ADM1" latitude="25.91667" longitude="10.58333" />
+  <State geoname_id="2218972" name="Az Zawiyah" country.iso2="LY" code="LY.68" type="ADM1" latitude="32.46667" longitude="12.51667" />
+  <State geoname_id="2219413" name="Wadi ash Shati'" country.iso2="LY" code="LY.78" type="ADM1" latitude="27.8" longitude="12.73333" />
+  <State geoname_id="2219944" name="Al Jufrah" country.iso2="LY" code="LY.64" type="ADM1" latitude="27.73333" longitude="17.05" />
+  <State geoname_id="2593778" name="An Nuqat al Khams" country.iso2="LY" code="LY.67" type="ADM1" latitude="32.63333" longitude="11.9" />
+  <State geoname_id="7602688" name="Al Butnan" country.iso2="LY" code="LY.79" type="ADM1" latitude="29.93333" longitude="24.03333" />
+  <State geoname_id="7602689" name="Jabal al Gharbi" country.iso2="LY" code="LY.80" type="ADM1" latitude="30.46666" longitude="13" />
+  <State geoname_id="7602690" name="Al Jafarah" country.iso2="LY" code="LY.81" type="ADM1" latitude="32.5" longitude="12.91667" />
+  <State geoname_id="7602691" name="Al Marqab" country.iso2="LY" code="LY.82" type="ADM1" latitude="32.16667" longitude="14.16667" />
+  <State geoname_id="7602692" name="Al Wahat" country.iso2="LY" code="LY.83" type="ADM1" latitude="28.66667" longitude="21.38333" />
+  <State geoname_id="7602693" name="Wadi al Hayat" country.iso2="LY" code="LY.84" type="ADM1" latitude="26.31667" longitude="12.7" />
+  <City geoname_id="80509" name="Al Bardīyah" latitude="31.75601" longitude="25.0853" country.iso2="LY" feature_code="PPL" state.geoname_id="7602688" timezone="Africa/Tripoli" />
+  <City geoname_id="80635" name="Mukhaylá" latitude="32.16005" longitude="22.27845" country.iso2="LY" feature_code="PPL" state.geoname_id="87204" timezone="Africa/Tripoli" />
+  <City geoname_id="81071" name="Umm ar Rizam" latitude="32.53332" longitude="23.00904" country.iso2="LY" feature_code="PPL" state.geoname_id="87204" timezone="Africa/Tripoli" />
+  <City geoname_id="81302" name="Tobruk" latitude="32.08963" longitude="23.95385" country.iso2="LY" feature_code="PPLA" state.geoname_id="7602688" timezone="Africa/Tripoli" />
+  <City geoname_id="81584" name="Sūsah" latitude="32.89702" longitude="21.96583" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="81604" name="Qaryat Sulūq" latitude="31.66818" longitude="20.25205" country.iso2="LY" feature_code="PPL" state.geoname_id="88318" timezone="Africa/Tripoli" />
+  <City geoname_id="81615" name="Sulţān" latitude="31.09396" longitude="20.22329" country.iso2="LY" feature_code="PPL" state.geoname_id="88318" timezone="Africa/Tripoli" />
+  <City geoname_id="83726" name="Qirnādah" latitude="32.73174" longitude="21.9035" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="83861" name="Qaşr Lībiyā" latitude="32.63333" longitude="21.41667" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="84130" name="Qaryat ‘Umar al Mukhtār" latitude="32.62978" longitude="21.67651" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="84244" name="Qandūlah" latitude="32.53798" longitude="21.57525" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="84257" name="Qamīnis" latitude="31.6576" longitude="20.01697" country.iso2="LY" feature_code="PPL" state.geoname_id="88318" timezone="Africa/Tripoli" />
+  <City geoname_id="85026" name="Massah" latitude="32.75249" longitude="21.62807" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="85074" name="Martūbah" latitude="32.57421" longitude="22.76353" country.iso2="LY" feature_code="PPL" state.geoname_id="87204" timezone="Africa/Tripoli" />
+  <City geoname_id="85819" name="Kambūt" latitude="31.90434" longitude="24.4784" country.iso2="LY" feature_code="PPL" state.geoname_id="7602688" timezone="Africa/Tripoli" />
+  <City geoname_id="86002" name="Jardas al ‘Abīd" latitude="32.30337" longitude="20.98615" country.iso2="LY" feature_code="PPL" state.geoname_id="88904" timezone="Africa/Tripoli" />
+  <City geoname_id="86049" name="Jālū" latitude="29.03333" longitude="21.55" country.iso2="LY" feature_code="PPL" state.geoname_id="7602692" timezone="Africa/Tripoli" />
+  <City geoname_id="87192" name="Daryānah" latitude="32.34751" longitude="20.30933" country.iso2="LY" feature_code="PPL" state.geoname_id="88318" timezone="Africa/Tripoli" />
+  <City geoname_id="87205" name="Darnah" latitude="32.76704" longitude="22.63669" country.iso2="LY" feature_code="PPLA" state.geoname_id="87204" timezone="Africa/Tripoli" />
+  <City geoname_id="88319" name="Benghazi" latitude="32.11486" longitude="20.06859" country.iso2="LY" feature_code="PPLA" state.geoname_id="88318" timezone="Africa/Tripoli" />
+  <City geoname_id="88380" name="Az Zuwaytīnah" latitude="30.9522" longitude="20.12022" country.iso2="LY" feature_code="PPL" state.geoname_id="7602692" timezone="Africa/Tripoli" />
+  <City geoname_id="88533" name="Awjilah" latitude="29.10806" longitude="21.28694" country.iso2="LY" feature_code="PPL" state.geoname_id="7602692" timezone="Africa/Tripoli" />
+  <City geoname_id="88562" name="At Tāj" latitude="24.20487" longitude="23.2857" country.iso2="LY" feature_code="PPL" state.geoname_id="88932" timezone="Africa/Tripoli" />
+  <City geoname_id="88834" name="Tūkrah" latitude="32.53414" longitude="20.57911" country.iso2="LY" feature_code="PPL" state.geoname_id="88904" timezone="Africa/Tripoli" />
+  <City geoname_id="88835" name="Al Qubbah" latitude="32.75684" longitude="22.24106" country.iso2="LY" feature_code="PPL" state.geoname_id="87204" timezone="Africa/Tripoli" />
+  <City geoname_id="88903" name="Al Marj" latitude="32.49257" longitude="20.82909" country.iso2="LY" feature_code="PPLA" state.geoname_id="88904" timezone="Africa/Tripoli" />
+  <City geoname_id="88962" name="Al Jawf" latitude="24.1989" longitude="23.29093" country.iso2="LY" feature_code="PPL" state.geoname_id="88932" timezone="Africa/Tripoli" />
+  <City geoname_id="88967" name="Al Jaghbūb" latitude="29.74262" longitude="24.51676" country.iso2="LY" feature_code="PPL" state.geoname_id="7602688" timezone="Africa/Tripoli" />
+  <City geoname_id="89053" name="Qaryat al Bayyāḑah" latitude="32.56501" longitude="21.25415" country.iso2="LY" feature_code="PPL" state.geoname_id="88904" timezone="Africa/Tripoli" />
+  <City geoname_id="89055" name="Al Bayḑā’" latitude="32.76272" longitude="21.75506" country.iso2="LY" feature_code="PPLA" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="89087" name="Al Abyār" latitude="32.19" longitude="20.59653" country.iso2="LY" feature_code="PPL" state.geoname_id="88904" timezone="Africa/Tripoli" />
+  <City geoname_id="89090" name="Al Abraq" latitude="32.78991" longitude="22.0005" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="89113" name="Ajdabiya" latitude="30.75545" longitude="20.22625" country.iso2="LY" feature_code="PPLA" state.geoname_id="7602692" timezone="Africa/Tripoli" />
+  <City geoname_id="2208425" name="Zuwarah" latitude="32.9312" longitude="12.08199" country.iso2="LY" feature_code="PPLA" state.geoname_id="2593778" timezone="Africa/Tripoli" />
+  <City geoname_id="2208485" name="Zliten" latitude="32.46739" longitude="14.56874" country.iso2="LY" feature_code="PPL" state.geoname_id="2214845" timezone="Africa/Tripoli" />
+  <City geoname_id="2208518" name="Zillah" latitude="28.55099" longitude="17.54358" country.iso2="LY" feature_code="PPL" state.geoname_id="2219944" timezone="Africa/Tripoli" />
+  <City geoname_id="2208566" name="Zawīlah" latitude="26.16188" longitude="15.12522" country.iso2="LY" feature_code="PPL" state.geoname_id="2214602" timezone="Africa/Tripoli" />
+  <City geoname_id="2208655" name="Zalţan" latitude="32.94699" longitude="11.86668" country.iso2="LY" feature_code="PPL" state.geoname_id="2593778" timezone="Africa/Tripoli" />
+  <City geoname_id="2208791" name="Yafran" latitude="32.06329" longitude="12.52859" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2208848" name="Wāzin" latitude="31.942" longitude="10.66532" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2209055" name="Waddān" latitude="29.1614" longitude="16.13904" country.iso2="LY" feature_code="PPL" state.geoname_id="2219944" timezone="Africa/Tripoli" />
+  <City geoname_id="2209662" name="Umm al Arānib" latitude="26.13386" longitude="14.7372" country.iso2="LY" feature_code="PPL" state.geoname_id="2214602" timezone="Africa/Tripoli" />
+  <City geoname_id="2209970" name="Tījī" latitude="32.01493" longitude="11.35461" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2210221" name="Tarhuna" latitude="32.43501" longitude="13.6332" country.iso2="LY" feature_code="PPL" state.geoname_id="7602691" timezone="Africa/Tripoli" />
+  <City geoname_id="2210242" name="Tarāghin" latitude="25.92333" longitude="14.42056" country.iso2="LY" feature_code="PPL" state.geoname_id="2214602" timezone="Africa/Tripoli" />
+  <City geoname_id="2210247" name="Tripoli" latitude="32.88743" longitude="13.18733" country.iso2="LY" feature_code="PPLC" state.geoname_id="2210245" timezone="Africa/Tripoli" />
+  <City geoname_id="2210300" name="Tamzāwah" latitude="27.57154" longitude="14.20234" country.iso2="LY" feature_code="PPL" state.geoname_id="2219413" timezone="Africa/Tripoli" />
+  <City geoname_id="2210394" name="Tājūrā’" latitude="32.88167" longitude="13.35056" country.iso2="LY" feature_code="PPL" state.geoname_id="2210245" timezone="Africa/Tripoli" />
+  <City geoname_id="2210554" name="Sirte" latitude="31.20892" longitude="16.58866" country.iso2="LY" feature_code="PPLA" state.geoname_id="2210553" timezone="Africa/Tripoli" />
+  <City geoname_id="2210560" name="Şurmān" latitude="32.75668" longitude="12.57159" country.iso2="LY" feature_code="PPL" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="2210627" name="Sūknah" latitude="29.06941" longitude="15.78266" country.iso2="LY" feature_code="PPL" state.geoname_id="2219944" timezone="Africa/Tripoli" />
+  <City geoname_id="2210688" name="Sīnāwin" latitude="31.02604" longitude="10.60238" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2211464" name="Sīdī aş Şayd" latitude="32.33462" longitude="13.47942" country.iso2="LY" feature_code="PPL" state.geoname_id="2210245" timezone="Africa/Tripoli" />
+  <City geoname_id="2212610" name="Samnū" latitude="27.27459" longitude="14.8819" country.iso2="LY" feature_code="PPL" state.geoname_id="2212774" timezone="Africa/Tripoli" />
+  <City geoname_id="2212771" name="Şabrātah" latitude="32.79335" longitude="12.48845" country.iso2="LY" feature_code="PPL" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="2212775" name="Sabha" latitude="27.03766" longitude="14.42832" country.iso2="LY" feature_code="PPLA" state.geoname_id="2212774" timezone="Africa/Tripoli" />
+  <City geoname_id="2212882" name="Sīdī Bin Zīnah" latitude="32.88718" longitude="11.98729" country.iso2="LY" feature_code="PPL" state.geoname_id="2593778" timezone="Africa/Tripoli" />
+  <City geoname_id="2213371" name="Qīrah" latitude="27.58595" longitude="14.35375" country.iso2="LY" feature_code="PPL" state.geoname_id="2219413" timezone="Africa/Tripoli" />
+  <City geoname_id="2213570" name="Qaşr Khiyār" latitude="32.69677" longitude="13.84634" country.iso2="LY" feature_code="PPL" state.geoname_id="2210245" timezone="Africa/Tripoli" />
+  <City geoname_id="2213618" name="Qaşr Bin Ghashīr" latitude="32.68333" longitude="13.18333" country.iso2="LY" feature_code="PPL" state.geoname_id="2210245" timezone="Africa/Tripoli" />
+  <City geoname_id="2213695" name="Qaşr al Qarabūllī" latitude="32.74506" longitude="13.71467" country.iso2="LY" feature_code="PPL" state.geoname_id="2210245" timezone="Africa/Tripoli" />
+  <City geoname_id="2214433" name="Nālūt" latitude="31.86848" longitude="10.9812" country.iso2="LY" feature_code="PPLA" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2214603" name="Murzuk" latitude="25.91552" longitude="13.91839" country.iso2="LY" feature_code="PPLA" state.geoname_id="2214602" timezone="Africa/Tripoli" />
+  <City geoname_id="2214827" name="Mizdah" latitude="31.44934" longitude="12.9853" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2214846" name="Misratah" latitude="32.37535" longitude="15.09254" country.iso2="LY" feature_code="PPLA" state.geoname_id="2214845" timezone="Africa/Tripoli" />
+  <City geoname_id="2215210" name="Al Burayqah" latitude="30.40624" longitude="19.57386" country.iso2="LY" feature_code="PPL" state.geoname_id="7602692" timezone="Africa/Tripoli" />
+  <City geoname_id="2215282" name="Marādah" latitude="29.22054" longitude="19.20454" country.iso2="LY" feature_code="PPL" state.geoname_id="7602692" timezone="Africa/Tripoli" />
+  <City geoname_id="2215758" name="Kiklah" latitude="32.08333" longitude="12.7" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2216155" name="Kābāw" latitude="31.84724" longitude="11.33055" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2216349" name="Janzūr" latitude="32.81868" longitude="13.01727" country.iso2="LY" feature_code="PPL" state.geoname_id="7602690" timezone="Africa/Tripoli" />
+  <City geoname_id="2216432" name="Jādū" latitude="31.95506" longitude="12.02901" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2216645" name="Hūn" latitude="29.12684" longitude="15.94772" country.iso2="LY" feature_code="PPLA" state.geoname_id="2219944" timezone="Africa/Tripoli" />
+  <City geoname_id="2216885" name="Zawiya" latitude="32.75222" longitude="12.72778" country.iso2="LY" feature_code="PPL" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="2217351" name="Ghat" latitude="24.96334" longitude="10.18003" country.iso2="LY" feature_code="PPLA" state.geoname_id="2217350" timezone="Africa/Tripoli" />
+  <City geoname_id="2217362" name="Gharyan" latitude="32.17222" longitude="13.02028" country.iso2="LY" feature_code="PPLA" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2217440" name="Ghadames" latitude="30.13366" longitude="9.50072" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2217774" name="Daraj" latitude="30.16502" longitude="10.45804" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2218475" name="Bi’r al Ghanam" latitude="32.30912" longitude="12.56935" country.iso2="LY" feature_code="PPL" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="2218478" name="Brak" latitude="27.54956" longitude="14.27139" country.iso2="LY" feature_code="PPL" state.geoname_id="2219413" timezone="Africa/Tripoli" />
+  <City geoname_id="2218562" name="Bin Jawwād" latitude="30.80418" longitude="18.0772" country.iso2="LY" feature_code="PPL" state.geoname_id="2210553" timezone="Africa/Tripoli" />
+  <City geoname_id="2218761" name="Barqin" latitude="27.54801" longitude="13.62914" country.iso2="LY" feature_code="PPL" state.geoname_id="2219413" timezone="Africa/Tripoli" />
+  <City geoname_id="2218840" name="Bani Walid" latitude="31.74554" longitude="13.98354" country.iso2="LY" feature_code="PPL" state.geoname_id="2214845" timezone="Africa/Tripoli" />
+  <City geoname_id="2218924" name="Qaryat al Qī‘ān" latitude="32.05572" longitude="11.54302" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2218963" name="Zintan" latitude="31.93155" longitude="12.25291" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2218970" name="Az Zāwīyah" latitude="32.7571" longitude="12.72764" country.iso2="LY" feature_code="PPLA" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="2218983" name="Az Zahrā’" latitude="32.67889" longitude="12.87327" country.iso2="LY" feature_code="PPL" state.geoname_id="7602690" timezone="Africa/Tripoli" />
+  <City geoname_id="2219235" name="Ubari" latitude="26.59034" longitude="12.77511" country.iso2="LY" feature_code="PPLA" state.geoname_id="7602693" timezone="Africa/Tripoli" />
+  <City geoname_id="2219356" name="As Sawānī" latitude="32.71667" longitude="13.06667" country.iso2="LY" feature_code="PPL" state.geoname_id="7602690" timezone="Africa/Tripoli" />
+  <City geoname_id="2219463" name="Ar Rujbān" latitude="31.95" longitude="12.16667" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2219471" name="Ar Rayāyinah" latitude="32.02684" longitude="12.35643" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2219563" name="Āqār" latitude="27.53914" longitude="14.16251" country.iso2="LY" feature_code="PPL" state.geoname_id="2219413" timezone="Africa/Tripoli" />
+  <City geoname_id="2219591" name="An Nāşirīyah" latitude="32.63278" longitude="12.87361" country.iso2="LY" feature_code="PPL" state.geoname_id="7602690" timezone="Africa/Tripoli" />
+  <City geoname_id="2219689" name="Al ‘Awinat" latitude="25.78123" longitude="10.56133" country.iso2="LY" feature_code="PPL" state.geoname_id="2217350" timezone="Africa/Tripoli" />
+  <City geoname_id="2219701" name="Al Ajaylat" latitude="32.75718" longitude="12.37633" country.iso2="LY" feature_code="PPL" state.geoname_id="2593778" timezone="Africa/Tripoli" />
+  <City geoname_id="2219736" name="Al Qawāsim" latitude="32.18418" longitude="13.06045" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2219739" name="Al Qaţrūn" latitude="24.95139" longitude="14.64861" country.iso2="LY" feature_code="PPL" state.geoname_id="2214602" timezone="Africa/Tripoli" />
+  <City geoname_id="2219812" name="Al Māyah" latitude="32.80194" longitude="12.87917" country.iso2="LY" feature_code="PPL" state.geoname_id="7602690" timezone="Africa/Tripoli" />
+  <City geoname_id="2219905" name="Al Khums" latitude="32.64861" longitude="14.26191" country.iso2="LY" feature_code="PPLA" state.geoname_id="7602691" timezone="Africa/Tripoli" />
+  <City geoname_id="2219918" name="Al Khaḑrā’" latitude="32.44403" longitude="13.76735" country.iso2="LY" feature_code="PPL" state.geoname_id="7602691" timezone="Africa/Tripoli" />
+  <City geoname_id="2219936" name="Al Jumayl" latitude="32.85286" longitude="12.0612" country.iso2="LY" feature_code="PPL" state.geoname_id="2593778" timezone="Africa/Tripoli" />
+  <City geoname_id="2219960" name="Al Jadīd" latitude="27.05" longitude="14.4" country.iso2="LY" feature_code="PPL" state.geoname_id="2212774" timezone="Africa/Tripoli" />
+  <City geoname_id="2219994" name="Al Ḩurshah" latitude="32.76472" longitude="12.67389" country.iso2="LY" feature_code="PPL" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="2220013" name="Al Ḩawāmid" latitude="31.97528" longitude="11.16222" country.iso2="LY" feature_code="PPL" state.geoname_id="2214432" timezone="Africa/Tripoli" />
+  <City geoname_id="2220061" name="Al Ghurayfah" latitude="26.52161" longitude="13.01072" country.iso2="LY" feature_code="PPL" state.geoname_id="7602693" timezone="Africa/Tripoli" />
+  <City geoname_id="2220109" name="Al Barakāt" latitude="24.894" longitude="10.18336" country.iso2="LY" feature_code="PPL" state.geoname_id="2217350" timezone="Africa/Tripoli" />
+  <City geoname_id="2220139" name="Al ‘Azīzīyah" latitude="32.53194" longitude="13.0175" country.iso2="LY" feature_code="PPLA" state.geoname_id="7602690" timezone="Africa/Tripoli" />
+  <City geoname_id="2220153" name="Al Aşābi‘ah" latitude="32.03333" longitude="12.86667" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="2220309" name="Idrī" latitude="27.44707" longitude="13.05173" country.iso2="LY" feature_code="PPLA" state.geoname_id="2219413" timezone="Africa/Tripoli" />
+  <City geoname_id="2220368" name="Abū Zayyān" latitude="32.09972" longitude="12.97861" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="7602388" name="Shahhat" latitude="32.8043" longitude="21.86605" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="8354477" name="Qasr Abu Hadi" latitude="31.05926" longitude="16.65905" country.iso2="LY" feature_code="PPL" state.geoname_id="2210553" timezone="Africa/Tripoli" />
+  <City geoname_id="12687304" name="Al-'Alūaṣ" latitude="32.71007" longitude="13.96713" country.iso2="LY" feature_code="PPL" state.geoname_id="7602691" timezone="Africa/Tripoli" />
+  <City geoname_id="12687305" name="Qarqūzah" latitude="32.74572" longitude="12.84234" country.iso2="LY" feature_code="PPL" state.geoname_id="2218972" timezone="Africa/Tripoli" />
+  <City geoname_id="12687306" name="Tāzirbū" latitude="25.67289" longitude="21.07286" country.iso2="LY" feature_code="PPL" state.geoname_id="88932" timezone="Africa/Tripoli" />
+  <City geoname_id="12687307" name="Umm Sā'ad" latitude="31.60968" longitude="25.04999" country.iso2="LY" feature_code="PPL" state.geoname_id="7602688" timezone="Africa/Tripoli" />
+  <City geoname_id="12687308" name="Wādī 'Utbah" latitude="26.09502" longitude="13.55744" country.iso2="LY" feature_code="PPL" state.geoname_id="2214602" timezone="Africa/Tripoli" />
+  <City geoname_id="12687309" name="Wardāmah" latitude="32.79661" longitude="21.79099" country.iso2="LY" feature_code="PPL" state.geoname_id="443289" timezone="Africa/Tripoli" />
+  <City geoname_id="12687312" name="Ar-Raḥaībāt" latitude="31.84637" longitude="11.8436" country.iso2="LY" feature_code="PPL" state.geoname_id="7602689" timezone="Africa/Tripoli" />
+  <City geoname_id="12687313" name="Msalātah" latitude="32.58345" longitude="14.03627" country.iso2="LY" feature_code="PPL" state.geoname_id="7602691" timezone="Africa/Tripoli" />
+</SeedData>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GHS" name="Ghana Cedi" />
+  <Country geoname_id="2300660" name="Ghana" iso2="GH" iso3="GHA" numeric_code="288" currency.code="GHS" capital="Accra" continent="AF" dialling_code="233" languages="en-GH,ak,ee,tw" timezones="Africa/Accra" neighbours.iso2="CI,TG,BF" latitude="8.1" longitude="-1.2" />
+  <State geoname_id="2294076" name="Western" country.iso2="GH" code="GH.09" type="ADM1" latitude="5.45" longitude="-2.25" />
+  <State geoname_id="2294234" name="Volta" country.iso2="GH" code="GH.08" type="ADM1" latitude="6.4" longitude="0.5" />
+  <State geoname_id="2294286" name="Upper West" country.iso2="GH" code="GH.11" type="ADM1" latitude="10.33333" longitude="-2.25" />
+  <State geoname_id="2294291" name="Upper East" country.iso2="GH" code="GH.10" type="ADM1" latitude="10.75" longitude="-0.75" />
+  <State geoname_id="2297169" name="Northern" country.iso2="GH" code="GH.06" type="ADM1" latitude="9.45" longitude="-0.1" />
+  <State geoname_id="2300569" name="Greater Accra" country.iso2="GH" code="GH.01" type="ADM1" latitude="5.75" longitude="0" />
+  <State geoname_id="2301360" name="Eastern" country.iso2="GH" code="GH.05" type="ADM1" latitude="6.5" longitude="-0.5" />
+  <State geoname_id="2302353" name="Central" country.iso2="GH" code="GH.04" type="ADM1" latitude="5.5" longitude="-1" />
+  <State geoname_id="2304116" name="Ashanti" country.iso2="GH" code="GH.02" type="ADM1" latitude="6.75" longitude="-1.5" />
+  <State geoname_id="12105069" name="Bono" country.iso2="GH" code="GH.13" type="ADM1" latitude="7.65" longitude="-2.5" />
+  <State geoname_id="12105070" name="Oti" country.iso2="GH" code="GH.16" type="ADM1" latitude="7.9" longitude="0.3" />
+  <State geoname_id="12105071" name="North East" country.iso2="GH" code="GH.15" type="ADM1" latitude="10.4" longitude="-0.6" />
+  <State geoname_id="12105072" name="Ahafo" country.iso2="GH" code="GH.12" type="ADM1" latitude="7" longitude="-2.45" />
+  <State geoname_id="12105073" name="Bono East" country.iso2="GH" code="GH.14" type="ADM1" latitude="7.75" longitude="-1.05" />
+  <State geoname_id="12105074" name="Savannah" country.iso2="GH" code="GH.17" type="ADM1" latitude="9.15" longitude="-1.6" />
+  <State geoname_id="12105075" name="Western North" country.iso2="GH" code="GH.18" type="ADM1" latitude="6.3" longitude="-2.8" />
+  <City geoname_id="2293801" name="Yendi" latitude="9.44272" longitude="-0.00991" country.iso2="GH" feature_code="PPL" state.geoname_id="2297169" timezone="Africa/Accra" />
+  <City geoname_id="2293805" name="Yegyi" latitude="8.22542" longitude="-0.64889" country.iso2="GH" feature_code="PPL" state.geoname_id="12105073" timezone="Africa/Accra" />
+  <City geoname_id="2294034" name="Winneba" latitude="5.35113" longitude="-0.62313" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2294056" name="Sefwi Wiawso" latitude="6.20583" longitude="-2.48944" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105075" timezone="Africa/Accra" />
+  <City geoname_id="2294086" name="Wankyi" latitude="7.73855" longitude="-2.1036" country.iso2="GH" feature_code="PPL" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2294206" name="Wa" latitude="10.06069" longitude="-2.50192" country.iso2="GH" feature_code="PPLA" state.geoname_id="2294286" timezone="Africa/Accra" />
+  <City geoname_id="2294308" name="Twifu Praso" latitude="5.61411" longitude="-1.5502" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2294665" name="Teshi Old Town" latitude="5.58365" longitude="-0.10722" country.iso2="GH" feature_code="PPLX" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2294676" name="Tepa" latitude="7.00595" longitude="-2.16586" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2294700" name="Tema" latitude="5.6698" longitude="-0.01657" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2294727" name="Techiman" latitude="7.59054" longitude="-1.93947" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105073" timezone="Africa/Accra" />
+  <City geoname_id="2294768" name="Tarkwa" latitude="5.30383" longitude="-1.98956" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2294877" name="Tamale" latitude="9.40079" longitude="-0.8393" country.iso2="GH" feature_code="PPLA" state.geoname_id="2297169" timezone="Africa/Accra" />
+  <City geoname_id="2294915" name="Takoradi" latitude="4.89816" longitude="-1.76029" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2294938" name="Tafo" latitude="6.73156" longitude="-1.6137" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2294962" name="Swedru" latitude="5.53711" longitude="-0.69984" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2295021" name="Sunyani" latitude="7.33991" longitude="-2.32676" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2295065" name="Suhum" latitude="6.04089" longitude="-0.45004" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2295385" name="Shama Junction" latitude="5.01806" longitude="-1.66437" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2295458" name="Sekondi-Takoradi" latitude="4.92678" longitude="-1.75773" country.iso2="GH" feature_code="PPLA" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2295468" name="Sefwi" latitude="6.52306" longitude="-1.63596" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2295506" name="Sawla" latitude="9.27289" longitude="-2.41428" country.iso2="GH" feature_code="PPL" state.geoname_id="12105074" timezone="Africa/Accra" />
+  <City geoname_id="2295517" name="Savelugu" latitude="9.62376" longitude="-0.82705" country.iso2="GH" feature_code="PPL" state.geoname_id="2297169" timezone="Africa/Accra" />
+  <City geoname_id="2295663" name="Saman" latitude="6.32388" longitude="-0.50063" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2295672" name="Saltpond" latitude="5.20913" longitude="-1.06058" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2295684" name="Salaga" latitude="8.55083" longitude="-0.51875" country.iso2="GH" feature_code="PPL" state.geoname_id="12105074" timezone="Africa/Accra" />
+  <City geoname_id="2295692" name="Sakumona" latitude="5.62135" longitude="-0.05193" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2295840" name="Prestea" latitude="5.43385" longitude="-2.14295" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2296458" name="Kasoa" latitude="5.53449" longitude="-0.41679" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2296564" name="Akim Oda" latitude="5.92665" longitude="-0.98577" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2296606" name="Obuase" latitude="6.20228" longitude="-1.66796" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2296969" name="Nungua" latitude="5.60105" longitude="-0.07713" country.iso2="GH" feature_code="PPLX" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2297126" name="Nsoatre" latitude="7.40353" longitude="-2.46635" country.iso2="GH" feature_code="PPL" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2297141" name="Nsawam" latitude="5.80893" longitude="-0.35026" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2297289" name="Nkoranza" latitude="7.57127" longitude="-1.7087" country.iso2="GH" feature_code="PPL" state.geoname_id="12105073" timezone="Africa/Accra" />
+  <City geoname_id="2297432" name="New Tafo" latitude="6.71897" longitude="-1.61188" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2297505" name="Navrongo" latitude="10.89469" longitude="-1.09083" country.iso2="GH" feature_code="PPL" state.geoname_id="2294291" timezone="Africa/Accra" />
+  <City geoname_id="2297661" name="Nalerigu" latitude="10.52726" longitude="-0.36982" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105071" timezone="Africa/Accra" />
+  <City geoname_id="2297810" name="Mumford" latitude="5.26176" longitude="-0.75897" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2297834" name="Mpraeso" latitude="6.59321" longitude="-0.73462" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2298005" name="Mim" latitude="6.90412" longitude="-2.56114" country.iso2="GH" feature_code="PPL" state.geoname_id="12105072" timezone="Africa/Accra" />
+  <City geoname_id="2298205" name="Mankesim" latitude="5.2717" longitude="-1.0152" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2298264" name="Mampong" latitude="7.06273" longitude="-1.4001" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2298330" name="Medina Estates" latitude="5.6658" longitude="-0.16307" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2298453" name="Larabanga" latitude="9.21886" longitude="-1.85961" country.iso2="GH" feature_code="PPL" state.geoname_id="12105074" timezone="Africa/Accra" />
+  <City geoname_id="2298890" name="Kumasi" latitude="6.68848" longitude="-1.62443" country.iso2="GH" feature_code="PPLA" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2299233" name="Kpandu" latitude="6.99536" longitude="0.29306" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2299236" name="Kpandae" latitude="8.46885" longitude="-0.01127" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2297169" timezone="Africa/Accra" />
+  <City geoname_id="2299349" name="Konongo" latitude="6.61667" longitude="-1.21667" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2299522" name="Koforidua" latitude="6.09408" longitude="-0.25913" country.iso2="GH" feature_code="PPLA" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2299625" name="Kintampo" latitude="8.05627" longitude="-1.73058" country.iso2="GH" feature_code="PPL" state.geoname_id="12105073" timezone="Africa/Accra" />
+  <City geoname_id="2299636" name="Kibi" latitude="6.16494" longitude="-0.55376" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2299642" name="Kete Krachi" latitude="7.79391" longitude="-0.0498" country.iso2="GH" feature_code="PPLA2" state.geoname_id="12105070" timezone="Africa/Accra" />
+  <City geoname_id="2299645" name="Keta" latitude="5.91793" longitude="0.98789" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2299945" name="Kade" latitude="6.09392" longitude="-0.83599" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2300068" name="Jirapa" latitude="10.53689" longitude="-2.70155" country.iso2="GH" feature_code="PPL" state.geoname_id="2294286" timezone="Africa/Accra" />
+  <City geoname_id="2300182" name="Japekrom" latitude="7.5758" longitude="-2.78516" country.iso2="GH" feature_code="PPLA2" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2300341" name="Hikpo / Xikpo" latitude="6.04935" longitude="0.7297" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2300372" name="Hohoe" latitude="7.15181" longitude="0.47362" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2300379" name="Ho" latitude="6.60084" longitude="0.4713" country.iso2="GH" feature_code="PPLA" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2300721" name="Gbawe" latitude="5.57692" longitude="-0.31038" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2300749" name="Goaso" latitude="6.80355" longitude="-2.5172" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105072" timezone="Africa/Accra" />
+  <City geoname_id="2300883" name="Foso" latitude="5.70119" longitude="-1.28657" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2301184" name="Elubo" latitude="5.28515" longitude="-2.76658" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2301190" name="Elmina" latitude="5.0847" longitude="-1.35093" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2301217" name="Ejura" latitude="7.38558" longitude="-1.35617" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2301245" name="Ahwiaa" latitude="6.76051" longitude="-1.59402" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2301367" name="Dzodze" latitude="6.23669" longitude="0.99578" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2301400" name="Dunkwa" latitude="5.95996" longitude="-1.77792" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2301424" name="Dambai" latitude="8.06616" longitude="0.17947" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105070" timezone="Africa/Accra" />
+  <City geoname_id="2301464" name="Duayaw-Nkwanta" latitude="7.17487" longitude="-2.09961" country.iso2="GH" feature_code="PPL" state.geoname_id="12105072" timezone="Africa/Accra" />
+  <City geoname_id="2301529" name="Domaa-Ahenkro" latitude="7.27386" longitude="-2.87348" country.iso2="GH" feature_code="PPL" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2301639" name="Dome" latitude="5.65003" longitude="-0.2361" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2301715" name="Dixcove" latitude="4.79505" longitude="-1.94691" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2302002" name="Damongo" latitude="9.08296" longitude="-1.81884" country.iso2="GH" feature_code="PPLA" state.geoname_id="12105074" timezone="Africa/Accra" />
+  <City geoname_id="2302357" name="Cape Coast" latitude="5.10535" longitude="-1.2466" country.iso2="GH" feature_code="PPLA" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2302541" name="Buduburam" latitude="5.52314" longitude="-0.47718" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2302821" name="Bolgatanga" latitude="10.78556" longitude="-0.85139" country.iso2="GH" feature_code="PPLA" state.geoname_id="2294291" timezone="Africa/Accra" />
+  <City geoname_id="2303026" name="Bimbila" latitude="8.85488" longitude="0.05922" country.iso2="GH" feature_code="PPL" state.geoname_id="2297169" timezone="Africa/Accra" />
+  <City geoname_id="2303060" name="Bibiani" latitude="6.45196" longitude="-2.31635" country.iso2="GH" feature_code="PPL" state.geoname_id="12105075" timezone="Africa/Accra" />
+  <City geoname_id="2303125" name="Berekum" latitude="7.4534" longitude="-2.58404" country.iso2="GH" feature_code="PPL" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2303224" name="Bekwai" latitude="6.45195" longitude="-1.57866" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2303236" name="Begoro" latitude="6.38706" longitude="-0.37738" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2303258" name="Bechem" latitude="7.09034" longitude="-2.02498" country.iso2="GH" feature_code="PPLA2" state.geoname_id="12105072" timezone="Africa/Accra" />
+  <City geoname_id="2303287" name="Bawku" latitude="11.05926" longitude="-0.24249" country.iso2="GH" feature_code="PPL" state.geoname_id="2294291" timezone="Africa/Accra" />
+  <City geoname_id="2303611" name="Esim" latitude="4.86641" longitude="-2.24181" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="2303789" name="Atronie" latitude="7.15341" longitude="-2.40496" country.iso2="GH" feature_code="PPL" state.geoname_id="12105069" timezone="Africa/Accra" />
+  <City geoname_id="2303878" name="Atebubu" latitude="7.75537" longitude="-0.98085" country.iso2="GH" feature_code="PPL" state.geoname_id="12105073" timezone="Africa/Accra" />
+  <City geoname_id="2304121" name="Ashaiman" latitude="5.69951" longitude="-0.03484" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2304220" name="Asamankese" latitude="5.86006" longitude="-0.6635" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2304389" name="Apam" latitude="5.285" longitude="-0.746" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="2304421" name="Anyinam" latitude="6.38158" longitude="-0.54932" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2304548" name="Anloga" latitude="5.79473" longitude="0.89728" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2304848" name="Amanfrom" latitude="5.53532" longitude="-0.39827" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2304931" name="Akwatia" latitude="6.04024" longitude="-0.80876" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2305027" name="Akropong" latitude="5.97462" longitude="-0.08542" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2305164" name="Akim Swedru" latitude="5.8938" longitude="-1.01636" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2305191" name="Akatsi" latitude="6.1316" longitude="0.79853" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2305537" name="Agogo" latitude="6.80004" longitude="-1.08193" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="2305677" name="Aflao" latitude="6.11982" longitude="1.19012" country.iso2="GH" feature_code="PPL" state.geoname_id="2294234" timezone="Africa/Accra" />
+  <City geoname_id="2306079" name="Atsiaman" latitude="5.69775" longitude="-0.32824" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2306104" name="Accra" latitude="5.55602" longitude="-0.1969" country.iso2="GH" feature_code="PPLC" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="2306119" name="Aburi" latitude="5.84802" longitude="-0.17449" country.iso2="GH" feature_code="PPL" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="2306224" name="Aboso" latitude="5.36073" longitude="-1.94856" country.iso2="GH" feature_code="PPL" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="7281088" name="Effiduase" latitude="6.84684" longitude="-1.39612" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="7648641" name="Adenta" latitude="5.71417" longitude="-0.15418" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="8456972" name="Osu" latitude="5.55728" longitude="-0.1864" country.iso2="GH" feature_code="PPLX" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="8457205" name="Awoshi" latitude="5.58385" longitude="-0.27787" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="8532058" name="Mamponteng" latitude="6.73333" longitude="-1.55" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2304116" timezone="Africa/Accra" />
+  <City geoname_id="8541923" name="New Achimota" latitude="5.62657" longitude="-0.25807" country.iso2="GH" feature_code="PPLX" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="9159672" name="Wassa-Akropong" latitude="5.78722" longitude="-2.08361" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="11205476" name="Tema New Town" latitude="5.65396" longitude="0.0264" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="11205758" name="Odumase Krobo" latitude="6.53333" longitude="-0.81667" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="11428216" name="Lashibi" latitude="5.68476" longitude="-0.04011" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="11467879" name="Assin Foso" latitude="5.7" longitude="-1.65" country.iso2="GH" feature_code="PPL" state.geoname_id="2302353" timezone="Africa/Accra" />
+  <City geoname_id="11751265" name="Nyimbale" latitude="10.16102" longitude="-2.60546" country.iso2="GH" feature_code="PPLL" state.geoname_id="2294286" timezone="Africa/Accra" />
+  <City geoname_id="11808941" name="Sekondi" latitude="4.93422" longitude="-1.71454" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2294076" timezone="Africa/Accra" />
+  <City geoname_id="12105801" name="Kokoago" latitude="7.71963" longitude="-2.05634" country.iso2="GH" feature_code="PPL" state.geoname_id="12105073" timezone="Africa/Accra" />
+  <City geoname_id="12123477" name="Zonno" latitude="10.78442" longitude="-0.78449" country.iso2="GH" feature_code="PPL" state.geoname_id="2294291" timezone="Africa/Accra" />
+  <City geoname_id="12640505" name="Mandela" latitude="5.55221" longitude="-0.33912" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="12640506" name="Nkawkaw" latitude="6.54584" longitude="-0.76264" country.iso2="GH" feature_code="PPLA2" state.geoname_id="2301360" timezone="Africa/Accra" />
+  <City geoname_id="12640508" name="Taifa" latitude="5.65825" longitude="-0.25223" country.iso2="GH" feature_code="PPL" state.geoname_id="2300569" timezone="Africa/Accra" />
+  <City geoname_id="13275281" name="Ahwiaa" latitude="6.90306" longitude="-1.65199" country.iso2="GH" feature_code="PPL" state.geoname_id="2304116" timezone="Africa/Accra" />
+</SeedData>

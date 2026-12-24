@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="5854968" name="United States Minor Outlying Islands" iso2="UM" iso3="UMI" numeric_code="581" currency.code="USD" continent="OC" dialling_code="1" languages="en-UM" timezones="Pacific/Midway,Pacific/Wake" />
+  <State geoname_id="4041685" name="Wake Island" country.iso2="UM" code="UM.450" type="ADM1" latitude="19.28012" longitude="166.64828" />
+  <State geoname_id="4743755" name="Navassa Island" country.iso2="UM" code="UM.350" type="ADM1" latitude="18.403" longitude="-75.012" />
+  <State geoname_id="5854907" name="Baker Island" country.iso2="UM" code="UM.050" type="ADM1" latitude="0.19472" longitude="-176.47944" />
+  <State geoname_id="5854922" name="Howland Island" country.iso2="UM" code="UM.100" type="ADM1" latitude="0.81021" longitude="-176.61733" />
+  <State geoname_id="5854926" name="Jarvis Island" country.iso2="UM" code="UM.150" type="ADM1" latitude="-0.37215" longitude="-159.99702" />
+  <State geoname_id="5854929" name="Johnston Atoll" country.iso2="UM" code="UM.200" type="ADM1" latitude="16.73385" longitude="-169.52754" />
+  <State geoname_id="5854936" name="Kingman Reef" country.iso2="UM" code="UM.250" type="ADM1" latitude="6.38354" longitude="-162.37537" />
+  <State geoname_id="5854943" name="Midway Islands" country.iso2="UM" code="UM.300" type="ADM1" latitude="28.20935" longitude="-177.37813" />
+  <State geoname_id="5854952" name="Palmyra Atoll" country.iso2="UM" code="UM.400" type="ADM1" latitude="5.87727" longitude="-162.07425" />
+</SeedData>

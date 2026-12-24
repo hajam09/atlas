@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XAF" name="CFA Franc BEAC" />
+  <Country geoname_id="2434508" name="Chad" iso2="TD" iso3="TCD" numeric_code="148" currency.code="XAF" capital="N'Djamena" continent="AF" dialling_code="235" languages="fr-TD,ar-TD,sre" timezones="Africa/Ndjamena" neighbours.iso2="NE,LY,CF,SD,CM,NG" latitude="15" longitude="19" />
+  <State geoname_id="242048" name="Salamat" country.iso2="TD" code="TD.13" type="ADM1" latitude="11" longitude="20.5" />
+  <State geoname_id="242246" name="Ouadaï" country.iso2="TD" code="TD.12" type="ADM1" latitude="13.5" longitude="21.25" />
+  <State geoname_id="244877" name="Wadi Fira" country.iso2="TD" code="TD.02" type="ADM1" latitude="15" longitude="21.5" />
+  <State geoname_id="2425287" name="Tandjilé" country.iso2="TD" code="TD.14" type="ADM1" latitude="9.5" longitude="16.5" />
+  <State geoname_id="2427315" name="Moyen-Chari" country.iso2="TD" code="TD.17" type="ADM1" latitude="9.3333" longitude="18.5" />
+  <State geoname_id="2428132" name="Mayo-Kebbi Est" country.iso2="TD" code="TD.16" type="ADM1" latitude="10" longitude="15.83" />
+  <State geoname_id="2429058" name="Logone Oriental" country.iso2="TD" code="TD.09" type="ADM1" latitude="8.25" longitude="16.42" />
+  <State geoname_id="2429060" name="Logone Occidental" country.iso2="TD" code="TD.08" type="ADM1" latitude="8.7529" longitude="15.87236" />
+  <State geoname_id="2429323" name="Lac" country.iso2="TD" code="TD.07" type="ADM1" latitude="13.5" longitude="14.5" />
+  <State geoname_id="2430873" name="Kanem" country.iso2="TD" code="TD.06" type="ADM1" latitude="15" longitude="15" />
+  <State geoname_id="2431555" name="Guéra" country.iso2="TD" code="TD.05" type="ADM1" latitude="11.5" longitude="18.5" />
+  <State geoname_id="2434478" name="Chari-Baguirmi" country.iso2="TD" code="TD.15" type="ADM1" latitude="11.34" longitude="16.25" />
+  <State geoname_id="2435899" name="Batha" country.iso2="TD" code="TD.01" type="ADM1" latitude="14" longitude="19" />
+  <State geoname_id="7602866" name="Borkou" country.iso2="TD" code="TD.23" type="ADM1" latitude="18.25" longitude="18.5" />
+  <State geoname_id="7603251" name="Hadjer-Lamis" country.iso2="TD" code="TD.18" type="ADM1" latitude="12.66667" longitude="16.16667" />
+  <State geoname_id="7603252" name="Mandoul" country.iso2="TD" code="TD.19" type="ADM1" latitude="8.32941" longitude="17.91567" />
+  <State geoname_id="7603253" name="Mayo-Kebbi Ouest" country.iso2="TD" code="TD.20" type="ADM1" latitude="9.33" longitude="14.75" />
+  <State geoname_id="7603254" name="N’Djaména" country.iso2="TD" code="TD.21" type="ADM1" latitude="12.11666" longitude="15.06666" />
+  <State geoname_id="7603255" name="Barh el Gazel" country.iso2="TD" code="TD.22" type="ADM1" latitude="14.66667" longitude="16.91667" />
+  <State geoname_id="7603257" name="Sila" country.iso2="TD" code="TD.25" type="ADM1" latitude="12.25" longitude="21.5" />
+  <State geoname_id="7603258" name="Tibesti" country.iso2="TD" code="TD.26" type="ADM1" latitude="20.33333" longitude="16.66667" />
+  <State geoname_id="8604857" name="Ennedi-Ouest" country.iso2="TD" code="TD.28" type="ADM1" latitude="18.4" longitude="21.4" />
+  <State geoname_id="8604858" name="Ennedi-Est" country.iso2="TD" code="TD.27" type="ADM1" latitude="17.75" longitude="23.16667" />
+  <City geoname_id="242179" name="Ounianga Kébir" latitude="19.05263" longitude="20.48887" country.iso2="TD" feature_code="PPL" state.geoname_id="8604857" timezone="Africa/Ndjamena" />
+  <City geoname_id="243590" name="Iriba" latitude="15.11667" longitude="22.25" country.iso2="TD" feature_code="PPL" state.geoname_id="244877" timezone="Africa/Ndjamena" />
+  <City geoname_id="243760" name="Guéréda" latitude="14.51667" longitude="22.08333" country.iso2="TD" feature_code="PPL" state.geoname_id="244877" timezone="Africa/Ndjamena" />
+  <City geoname_id="243783" name="Goz Béïda" latitude="13.94563" longitude="20.5468" country.iso2="TD" feature_code="PPL" state.geoname_id="242246" timezone="Africa/Ndjamena" />
+  <City geoname_id="243787" name="Goz Beida" latitude="12.22643" longitude="21.40983" country.iso2="TD" feature_code="PPLA" state.geoname_id="7603257" timezone="Africa/Ndjamena" />
+  <City geoname_id="244128" name="Fada" latitude="17.19186" longitude="21.58081" country.iso2="TD" feature_code="PPLA" state.geoname_id="8604857" timezone="Africa/Ndjamena" />
+  <City geoname_id="244878" name="Biltine" latitude="14.52727" longitude="20.92603" country.iso2="TD" feature_code="PPLA" state.geoname_id="244877" timezone="Africa/Ndjamena" />
+  <City geoname_id="245338" name="Am Timan" latitude="11.0433" longitude="20.28342" country.iso2="TD" feature_code="PPLA" state.geoname_id="242048" timezone="Africa/Ndjamena" />
+  <City geoname_id="245501" name="Am Dam" latitude="12.76667" longitude="20.48333" country.iso2="TD" feature_code="PPL" state.geoname_id="7603257" timezone="Africa/Ndjamena" />
+  <City geoname_id="245669" name="Adré" latitude="13.46648" longitude="22.19875" country.iso2="TD" feature_code="PPL" state.geoname_id="242246" timezone="Africa/Ndjamena" />
+  <City geoname_id="245785" name="Abéché" latitude="13.82916" longitude="20.8324" country.iso2="TD" feature_code="PPLA" state.geoname_id="242246" timezone="Africa/Ndjamena" />
+  <City geoname_id="245791" name="Abdi" latitude="12.8" longitude="21.3" country.iso2="TD" feature_code="PPL" state.geoname_id="242246" timezone="Africa/Ndjamena" />
+  <City geoname_id="2424015" name="Zouar" latitude="20.45833" longitude="16.52778" country.iso2="TD" feature_code="PPL" state.geoname_id="7603258" timezone="Africa/Ndjamena" />
+  <City geoname_id="2424324" name="Yao" latitude="12.8488" longitude="17.55656" country.iso2="TD" feature_code="PPL" state.geoname_id="2435899" timezone="Africa/Ndjamena" />
+  <City geoname_id="2425791" name="Sarh" latitude="9.14555" longitude="18.38331" country.iso2="TD" feature_code="PPLA" state.geoname_id="2427315" timezone="Africa/Ndjamena" />
+  <City geoname_id="2425906" name="Salal" latitude="14.8439" longitude="17.2254" country.iso2="TD" feature_code="PPL" state.geoname_id="7603255" timezone="Africa/Ndjamena" />
+  <City geoname_id="2426037" name="Rig-Rig" latitude="14.26471" longitude="14.35216" country.iso2="TD" feature_code="PPL" state.geoname_id="2430873" timezone="Africa/Ndjamena" />
+  <City geoname_id="2426240" name="Pala" latitude="9.3646" longitude="14.90725" country.iso2="TD" feature_code="PPLA" state.geoname_id="7603253" timezone="Africa/Ndjamena" />
+  <City geoname_id="2426370" name="Umm Hājar" latitude="13.2954" longitude="19.6966" country.iso2="TD" feature_code="PPL" state.geoname_id="2435899" timezone="Africa/Ndjamena" />
+  <City geoname_id="2426784" name="Nokou" latitude="14.57901" longitude="14.7793" country.iso2="TD" feature_code="PPL" state.geoname_id="2430873" timezone="Africa/Ndjamena" />
+  <City geoname_id="2426904" name="Ngouri" latitude="8.5135" longitude="16.00682" country.iso2="TD" feature_code="PPL" state.geoname_id="2429060" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427034" name="Ngama" latitude="11.78729" longitude="17.15925" country.iso2="TD" feature_code="PPL" state.geoname_id="7603251" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427036" name="Ngama" latitude="11.78333" longitude="17.16667" country.iso2="TD" feature_code="PPL" state.geoname_id="2434478" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427123" name="N'Djamena" latitude="12.10672" longitude="15.0444" country.iso2="TD" feature_code="PPLC" state.geoname_id="7603254" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427336" name="Moussoro" latitude="13.64436" longitude="16.48954" country.iso2="TD" feature_code="PPLA" state.geoname_id="7603255" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427455" name="Moundou" latitude="8.57437" longitude="16.07722" country.iso2="TD" feature_code="PPLA" state.geoname_id="2429060" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427637" name="Mongo" latitude="12.18514" longitude="18.6884" country.iso2="TD" feature_code="PPLA" state.geoname_id="2431555" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427640" name="Mondo" latitude="13.78224" longitude="15.5352" country.iso2="TD" feature_code="PPL" state.geoname_id="2430873" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427697" name="Moïssala" latitude="8.3404" longitude="17.7663" country.iso2="TD" feature_code="PPL" state.geoname_id="7603252" timezone="Africa/Ndjamena" />
+  <City geoname_id="2427949" name="Melfi" latitude="11.0598" longitude="17.9355" country.iso2="TD" feature_code="PPL" state.geoname_id="2431555" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428042" name="Mboursou Léré" latitude="9.7639" longitude="14.1539" country.iso2="TD" feature_code="PPL" state.geoname_id="7603253" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428216" name="Massenya" latitude="11.40345" longitude="16.17037" country.iso2="TD" feature_code="PPLA" state.geoname_id="2434478" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428228" name="Massakory" latitude="12.99809" longitude="15.73195" country.iso2="TD" feature_code="PPLA" state.geoname_id="7603251" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428231" name="Massaguet" latitude="12.47554" longitude="15.43647" country.iso2="TD" feature_code="PPL" state.geoname_id="7603251" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428281" name="Maro" latitude="9.22349" longitude="17.71018" country.iso2="TD" feature_code="PPL" state.geoname_id="7603252" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428394" name="Mao" latitude="14.12286" longitude="15.31189" country.iso2="TD" feature_code="PPLA" state.geoname_id="2430873" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428450" name="Mangalmé" latitude="12.3546" longitude="19.6139" country.iso2="TD" feature_code="PPL" state.geoname_id="2431555" timezone="Africa/Ndjamena" />
+  <City geoname_id="2428480" name="Mandelia" latitude="11.73017" longitude="15.24468" country.iso2="TD" feature_code="PPL" state.geoname_id="2434478" timezone="Africa/Ndjamena" />
+  <City geoname_id="2429158" name="Léré" latitude="9.6447" longitude="14.2151" country.iso2="TD" feature_code="PPL" state.geoname_id="7603253" timezone="Africa/Ndjamena" />
+  <City geoname_id="2429296" name="Laï" latitude="9.3972" longitude="16.30066" country.iso2="TD" feature_code="PPLA" state.geoname_id="2425287" timezone="Africa/Ndjamena" />
+  <City geoname_id="2429344" name="Kyabé" latitude="9.45149" longitude="18.94493" country.iso2="TD" feature_code="PPL" state.geoname_id="2427315" timezone="Africa/Ndjamena" />
+  <City geoname_id="2429359" name="Krim Krim" latitude="8.97225" longitude="15.80359" country.iso2="TD" feature_code="PPL" state.geoname_id="2429060" timezone="Africa/Ndjamena" />
+  <City geoname_id="2429605" name="Koumra" latitude="8.91587" longitude="17.55046" country.iso2="TD" feature_code="PPLA" state.geoname_id="7603252" timezone="Africa/Ndjamena" />
+  <City geoname_id="2430506" name="Kelo" latitude="9.30859" longitude="15.80658" country.iso2="TD" feature_code="PPL" state.geoname_id="2425287" timezone="Africa/Ndjamena" />
+  <City geoname_id="2431573" name="Guelendeng" latitude="10.91762" longitude="15.55011" country.iso2="TD" feature_code="PPL" state.geoname_id="2428132" timezone="Africa/Ndjamena" />
+  <City geoname_id="2431724" name="Gounou Gaya" latitude="9.6294" longitude="15.5132" country.iso2="TD" feature_code="PPL" state.geoname_id="2428132" timezone="Africa/Ndjamena" />
+  <City geoname_id="2431736" name="Goundi" latitude="9.36267" longitude="17.36597" country.iso2="TD" feature_code="PPL" state.geoname_id="7603252" timezone="Africa/Ndjamena" />
+  <City geoname_id="2431907" name="Goré" latitude="8.65" longitude="16.51667" country.iso2="TD" feature_code="PPL" state.geoname_id="2429058" timezone="Africa/Ndjamena" />
+  <City geoname_id="2432639" name="Fianga" latitude="9.9146" longitude="15.1399" country.iso2="TD" feature_code="PPL" state.geoname_id="2428132" timezone="Africa/Ndjamena" />
+  <City geoname_id="2432678" name="Faya-Largeau" latitude="17.9257" longitude="19.10428" country.iso2="TD" feature_code="PPLA" state.geoname_id="7602866" timezone="Africa/Ndjamena" />
+  <City geoname_id="2433055" name="Dourbali" latitude="11.80617" longitude="15.8669" country.iso2="TD" feature_code="PPL" state.geoname_id="2434478" timezone="Africa/Ndjamena" />
+  <City geoname_id="2433437" name="Doba" latitude="8.66389" longitude="16.85324" country.iso2="TD" feature_code="PPLA" state.geoname_id="2429058" timezone="Africa/Ndjamena" />
+  <City geoname_id="2434011" name="Déressia" latitude="9.7602" longitude="16.2698" country.iso2="TD" feature_code="PPL" state.geoname_id="2425287" timezone="Africa/Ndjamena" />
+  <City geoname_id="2434584" name="Bousso" latitude="10.48473" longitude="16.71076" country.iso2="TD" feature_code="PPL" state.geoname_id="2434478" timezone="Africa/Ndjamena" />
+  <City geoname_id="2434910" name="Bongor" latitude="10.28088" longitude="15.37425" country.iso2="TD" feature_code="PPLA" state.geoname_id="2428132" timezone="Africa/Ndjamena" />
+  <City geoname_id="2434979" name="Bol" latitude="13.46729" longitude="14.71352" country.iso2="TD" feature_code="PPLA" state.geoname_id="2429323" timezone="Africa/Ndjamena" />
+  <City geoname_id="2434985" name="Bokoro" latitude="12.37813" longitude="17.05876" country.iso2="TD" feature_code="PPL" state.geoname_id="7603251" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435060" name="Bodo" latitude="11.78701" longitude="15.71496" country.iso2="TD" feature_code="PPL" state.geoname_id="2434478" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435124" name="Bitkine" latitude="11.9801" longitude="18.2138" country.iso2="TD" feature_code="PPL" state.geoname_id="2431555" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435474" name="Béré" latitude="9.3202" longitude="16.1552" country.iso2="TD" feature_code="PPL" state.geoname_id="2425287" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435508" name="Benoy" latitude="8.98327" longitude="16.31991" country.iso2="TD" feature_code="PPL" state.geoname_id="2429060" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435708" name="Beïnamar" latitude="8.6698" longitude="15.3813" country.iso2="TD" feature_code="PPL" state.geoname_id="2429060" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435779" name="Bédiondo" latitude="8.62891" longitude="17.18643" country.iso2="TD" feature_code="PPL" state.geoname_id="7603252" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435837" name="Béboto" latitude="8.26681" longitude="16.93898" country.iso2="TD" feature_code="PPL" state.geoname_id="2429058" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435854" name="Bébédja" latitude="8.6761" longitude="16.566" country.iso2="TD" feature_code="PPL" state.geoname_id="2429058" timezone="Africa/Ndjamena" />
+  <City geoname_id="2435976" name="Bardaï" latitude="21.35468" longitude="17.00158" country.iso2="TD" feature_code="PPLA" state.geoname_id="7603258" timezone="Africa/Ndjamena" />
+  <City geoname_id="2436212" name="Baïbokoum" latitude="7.74231" longitude="15.68999" country.iso2="TD" feature_code="PPL" state.geoname_id="2429058" timezone="Africa/Ndjamena" />
+  <City geoname_id="2436400" name="Ati" latitude="13.2138" longitude="18.3393" country.iso2="TD" feature_code="PPLA" state.geoname_id="2435899" timezone="Africa/Ndjamena" />
+  <City geoname_id="2436628" name="Aozou" latitude="21.8375" longitude="17.4275" country.iso2="TD" feature_code="PPL" state.geoname_id="7603258" timezone="Africa/Ndjamena" />
+  <City geoname_id="2437601" name="Abou Déïa" latitude="11.448" longitude="19.2789" country.iso2="TD" feature_code="PPL" state.geoname_id="242048" timezone="Africa/Ndjamena" />
+  <City geoname_id="8299879" name="Haraze" latitude="9.93969" longitude="20.90524" country.iso2="TD" feature_code="PPL" state.geoname_id="242048" timezone="Africa/Ndjamena" />
+  <City geoname_id="9534257" name="Amdjarass" latitude="16.06666" longitude="22.83536" country.iso2="TD" feature_code="PPLA" state.geoname_id="8604858" timezone="Africa/Ndjamena" />
+  <City geoname_id="11242327" name="Vadanakallu" latitude="14.17869" longitude="14.17869" country.iso2="TD" feature_code="PPL" state.geoname_id="2429323" timezone="Africa/Ndjamena" />
+  <City geoname_id="12640347" name="Kirdimi" latitude="18.15223" longitude="18.5385" country.iso2="TD" feature_code="PPL" state.geoname_id="7602866" timezone="Africa/Ndjamena" />
+</SeedData>

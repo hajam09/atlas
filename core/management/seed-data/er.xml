@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ERN" name="Nakfa" />
+  <Country geoname_id="338010" name="Eritrea" iso2="ER" iso3="ERI" numeric_code="232" currency.code="ERN" capital="Asmara" continent="AF" dialling_code="291" languages="aa-ER,ar,tig,kun,ti-ER" timezones="Africa/Asmara" neighbours.iso2="ET,SD,DJ" latitude="15" longitude="39" />
+  <State geoname_id="448497" name="Anseba" country.iso2="ER" code="ER.01" type="ADM1" latitude="16.5" longitude="37.5" />
+  <State geoname_id="448498" name="Debub" country.iso2="ER" code="ER.02" type="ADM1" latitude="14.83333" longitude="38.83333" />
+  <State geoname_id="448499" name="Southern Red Sea" country.iso2="ER" code="ER.03" type="ADM1" latitude="13.75" longitude="41.5" />
+  <State geoname_id="448500" name="Gash-Barka" country.iso2="ER" code="ER.04" type="ADM1" latitude="15.25" longitude="37.5" />
+  <State geoname_id="448501" name="Maekel" country.iso2="ER" code="ER.05" type="ADM1" latitude="15.33333" longitude="38.91667" />
+  <State geoname_id="448502" name="Northern Red Sea" country.iso2="ER" code="ER.06" type="ADM1" latitude="16" longitude="39" />
+  <City geoname_id="327651" name="Teseney" latitude="15.11" longitude="36.6575" country.iso2="ER" feature_code="PPLX" state.geoname_id="448500" timezone="Africa/Asmara" />
+  <City geoname_id="330546" name="Massawa" latitude="15.60811" longitude="39.47455" country.iso2="ER" feature_code="PPLA" state.geoname_id="448502" timezone="Africa/Asmara" />
+  <City geoname_id="333287" name="Keren" latitude="15.77792" longitude="38.45107" country.iso2="ER" feature_code="PPLA" state.geoname_id="448497" timezone="Africa/Asmara" />
+  <City geoname_id="334717" name="Himora" latitude="14.30427" longitude="36.60601" country.iso2="ER" feature_code="PPL" state.geoname_id="448500" timezone="Africa/Asmara" />
+  <City geoname_id="338345" name="Edd" latitude="13.93088" longitude="41.6938" country.iso2="ER" feature_code="PPL" state.geoname_id="448499" timezone="Africa/Asmara" />
+  <City geoname_id="339165" name="Dbarwa" latitude="15.09683" longitude="38.83331" country.iso2="ER" feature_code="PPL" state.geoname_id="448498" timezone="Africa/Asmara" />
+  <City geoname_id="339537" name="Dek’emhāre" latitude="15.07" longitude="39.0475" country.iso2="ER" feature_code="PPL" state.geoname_id="448498" timezone="Africa/Asmara" />
+  <City geoname_id="339563" name="Dehalak’ Kebīr" latitude="15.68333" longitude="40.01667" country.iso2="ER" feature_code="PPL" state.geoname_id="448502" timezone="Africa/Asmara" />
+  <City geoname_id="342711" name="Barentu" latitude="15.10582" longitude="37.59067" country.iso2="ER" feature_code="PPLA" state.geoname_id="448500" timezone="Africa/Asmara" />
+  <City geoname_id="343300" name="Asmara" latitude="15.33805" longitude="38.93184" country.iso2="ER" feature_code="PPLC" state.geoname_id="448501" timezone="Africa/Asmara" />
+  <City geoname_id="343386" name="Assab" latitude="13.00917" longitude="42.73944" country.iso2="ER" feature_code="PPLA" state.geoname_id="448499" timezone="Africa/Asmara" />
+  <City geoname_id="343554" name="Āreza" latitude="14.92694" longitude="38.56583" country.iso2="ER" feature_code="PPL" state.geoname_id="448498" timezone="Africa/Asmara" />
+  <City geoname_id="344426" name="Ak’ordat" latitude="15.54798" longitude="37.88291" country.iso2="ER" feature_code="PPL" state.geoname_id="448500" timezone="Africa/Asmara" />
+  <City geoname_id="344783" name="Af’abet" latitude="16.18834" longitude="38.68729" country.iso2="ER" feature_code="PPL" state.geoname_id="448498" timezone="Africa/Asmara" />
+  <City geoname_id="344901" name="Mendefera" latitude="14.88722" longitude="38.81528" country.iso2="ER" feature_code="PPLA" state.geoname_id="448498" timezone="Africa/Asmara" />
+  <City geoname_id="345046" name="Adi Keyh" latitude="14.84444" longitude="39.37722" country.iso2="ER" feature_code="PPL" state.geoname_id="448498" timezone="Africa/Asmara" />
+  <City geoname_id="449176" name="Badme" latitude="14.7275" longitude="37.80306" country.iso2="ER" feature_code="PPL" state.geoname_id="448500" timezone="Africa/Asmara" />
+  <City geoname_id="7115028" name="Quandeba" latitude="15.50914" longitude="38.87825" country.iso2="ER" feature_code="PPLF" state.geoname_id="448501" timezone="Africa/Asmara" />
+  <City geoname_id="10114298" name="Mai-Mne" latitude="14.55438" longitude="38.50292" country.iso2="ER" feature_code="PPLA2" state.geoname_id="448498" timezone="Africa/Asmara" />
+</SeedData>

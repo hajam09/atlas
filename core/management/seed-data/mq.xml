@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3570311" name="Martinique" iso2="MQ" iso3="MTQ" numeric_code="474" currency.code="EUR" capital="Fort-de-France" continent="NA" dialling_code="596" languages="fr-MQ" timezones="America/Martinique" />
+  <State geoname_id="6690603" name="Martinique" country.iso2="MQ" code="MQ.MQ" type="ADM1" latitude="14.66655" longitude="-60.99961" />
+  <City geoname_id="3569886" name="Schoelcher" latitude="14.61774" longitude="-61.099" country.iso2="MQ" feature_code="PPLA4" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3569907" name="Saint-Pierre" latitude="14.74309" longitude="-61.17541" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3569915" name="Saint-Joseph" latitude="14.67099" longitude="-61.03905" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3569926" name="Sainte-Marie" latitude="14.78352" longitude="-60.99227" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3569928" name="Sainte-Luce" latitude="14.46848" longitude="-60.92138" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3569931" name="Sainte-Anne" latitude="14.43452" longitude="-60.88078" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3569970" name="Rivière-Pilote" latitude="14.48738" longitude="-60.90257" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570392" name="Le Vauclin" latitude="14.5454" longitude="-60.83831" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570396" name="Les Trois-Îlets" latitude="14.53912" longitude="-61.03354" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570410" name="Saint-Esprit" latitude="14.55" longitude="-60.93333" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570412" name="Le Robert" latitude="14.67751" longitude="-60.94228" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570423" name="Le Morne-Rouge" latitude="14.7761" longitude="-61.13564" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570426" name="Le Marin" latitude="14.47158" longitude="-60.86989" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570427" name="Le Lorrain" latitude="14.83257" longitude="-61.05553" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570428" name="Le Lamentin" latitude="14.61341" longitude="-60.99964" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570429" name="Le François" latitude="14.61513" longitude="-60.90311" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570446" name="La Trinité" latitude="14.73807" longitude="-60.96319" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570501" name="L'Ajoupa-Bouillon" latitude="14.82094" longitude="-61.11749" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570584" name="Le Gros-Morne" latitude="14.7" longitude="-61" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570591" name="Grand'Rivière" latitude="14.87383" longitude="-61.17954" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570675" name="Fort-de-France" latitude="14.60365" longitude="-61.07418" country.iso2="MQ" feature_code="PPLC" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3570785" name="Ducos" latitude="14.57529" longitude="-60.97453" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+  <City geoname_id="3571097" name="Basse-Pointe" latitude="14.86935" longitude="-61.11521" country.iso2="MQ" feature_code="PPL" state.geoname_id="6690603" timezone="America/Martinique" />
+</SeedData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="1282588" name="British Indian Ocean Territory" iso2="IO" iso3="IOT" numeric_code="086" currency.code="USD" capital="Diego Garcia" continent="AS" dialling_code="246" languages="en-IO" timezones="Indian/Chagos" />
+  <City geoname_id="7503195" name="Downtown" latitude="-7.26229" longitude="72.37676" country.iso2="IO" feature_code="PPLL" timezone="Indian/Chagos" />
+  <City geoname_id="13631478" name="Seabreeze village" latitude="-7.28749" longitude="72.38089" country.iso2="IO" feature_code="PPLL" timezone="Indian/Chagos" />
+</SeedData>

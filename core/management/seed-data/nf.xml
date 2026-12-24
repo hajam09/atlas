@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="2155115" name="Norfolk Island" iso2="NF" iso3="NFK" numeric_code="574" currency.code="AUD" capital="Kingston" continent="OC" dialling_code="672" languages="en-NF" timezones="Pacific/Norfolk" />
+  <City geoname_id="2161314" name="Kingston" latitude="-29.05459" longitude="167.96628" country.iso2="NF" feature_code="PPLC" timezone="Pacific/Norfolk" />
+</SeedData>

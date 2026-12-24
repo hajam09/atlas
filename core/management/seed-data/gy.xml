@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GYD" name="Guyana Dollar" />
+  <Country geoname_id="3378535" name="Guyana" iso2="GY" iso3="GUY" numeric_code="328" currency.code="GYD" capital="Georgetown" continent="SA" dialling_code="592" languages="en-GY" timezones="America/Guyana" neighbours.iso2="SR,BR,VE" latitude="5" longitude="-59" />
+  <State geoname_id="3375463" name="Upper Takutu-Upper Essequibo" country.iso2="GY" code="GY.19" type="ADM1" latitude="2.91667" longitude="-59" />
+  <State geoname_id="3375469" name="Upper Demerara-Berbice" country.iso2="GY" code="GY.18" type="ADM1" latitude="5.5" longitude="-58.33333" />
+  <State geoname_id="3376386" name="Potaro-Siparuni" country.iso2="GY" code="GY.17" type="ADM1" latitude="4.9" longitude="-59.3" />
+  <State geoname_id="3376407" name="Pomeroon-Supenaam" country.iso2="GY" code="GY.16" type="ADM1" latitude="7.08333" longitude="-58.83333" />
+  <State geoname_id="3377274" name="Mahaica-Berbice" country.iso2="GY" code="GY.15" type="ADM1" latitude="6.25" longitude="-57.83333" />
+  <State geoname_id="3378741" name="Essequibo Islands-West Demerara" country.iso2="GY" code="GY.14" type="ADM1" latitude="6.66667" longitude="-58.5" />
+  <State geoname_id="3378840" name="East Berbice-Corentyne" country.iso2="GY" code="GY.13" type="ADM1" latitude="4" longitude="-58.16667" />
+  <State geoname_id="3378950" name="Demerara-Mahaica" country.iso2="GY" code="GY.12" type="ADM1" latitude="6.5" longitude="-58.08333" />
+  <State geoname_id="3379023" name="Cuyuni-Mazaruni" country.iso2="GY" code="GY.11" type="ADM1" latitude="6" longitude="-60" />
+  <State geoname_id="3379515" name="Barima-Waini" country.iso2="GY" code="GY.10" type="ADM1" latitude="7.66667" longitude="-59.75" />
+  <City geoname_id="3375103" name="Windsor Forest" latitude="6.84568" longitude="-58.23521" country.iso2="GY" feature_code="PPL" state.geoname_id="3378741" timezone="America/Guyana" />
+  <City geoname_id="3375409" name="Vreed-en-Hoop" latitude="6.8109" longitude="-58.19375" country.iso2="GY" feature_code="PPLA" state.geoname_id="3378741" timezone="America/Guyana" />
+  <City geoname_id="3375522" name="Tuschen" latitude="6.8766" longitude="-58.34259" country.iso2="GY" feature_code="PPL" state.geoname_id="3378741" timezone="America/Guyana" />
+  <City geoname_id="3375941" name="Skeldon" latitude="5.87035" longitude="-57.14681" country.iso2="GY" feature_code="PPL" state.geoname_id="3378840" timezone="America/Guyana" />
+  <City geoname_id="3376223" name="Rosignol" latitude="6.27095" longitude="-57.53697" country.iso2="GY" feature_code="PPL" state.geoname_id="3377274" timezone="America/Guyana" />
+  <City geoname_id="3376227" name="Rose Hall" latitude="6.25577" longitude="-57.35502" country.iso2="GY" feature_code="PPL" state.geoname_id="3378840" timezone="America/Guyana" />
+  <City geoname_id="3376228" name="Rose Hall" latitude="6.23774" longitude="-57.35879" country.iso2="GY" feature_code="PPL" state.geoname_id="3378840" timezone="America/Guyana" />
+  <City geoname_id="3376520" name="Parika" latitude="6.83712" longitude="-58.42941" country.iso2="GY" feature_code="PPL" state.geoname_id="3378741" timezone="America/Guyana" />
+  <City geoname_id="3376538" name="Paradise" latitude="6.76292" longitude="-57.99959" country.iso2="GY" feature_code="PPLX" state.geoname_id="3378950" timezone="America/Guyana" />
+  <City geoname_id="3376762" name="New Amsterdam" latitude="6.24924" longitude="-57.51578" country.iso2="GY" feature_code="PPLA" state.geoname_id="3378840" timezone="America/Guyana" />
+  <City geoname_id="3377263" name="Mahdia" latitude="5.28473" longitude="-59.14982" country.iso2="GY" feature_code="PPLA" state.geoname_id="3376386" timezone="America/Guyana" />
+  <City geoname_id="3377265" name="Mahaicony Village" latitude="6.57212" longitude="-57.80624" country.iso2="GY" feature_code="PPL" state.geoname_id="3377274" timezone="America/Guyana" />
+  <City geoname_id="3377267" name="Mahaica Village" latitude="6.6817" longitude="-57.92181" country.iso2="GY" feature_code="PPL" state.geoname_id="3378950" timezone="America/Guyana" />
+  <City geoname_id="3377301" name="Mabaruma" latitude="8.20377" longitude="-59.78117" country.iso2="GY" feature_code="PPLA" state.geoname_id="3379515" timezone="America/Guyana" />
+  <City geoname_id="3377408" name="Linden" latitude="6.00815" longitude="-58.30724" country.iso2="GY" feature_code="PPLA" state.geoname_id="3375469" timezone="America/Guyana" />
+  <City geoname_id="3377425" name="Lethem" latitude="3.3726" longitude="-59.79967" country.iso2="GY" feature_code="PPLA" state.geoname_id="3375463" timezone="America/Guyana" />
+  <City geoname_id="3378198" name="Ituni" latitude="5.53671" longitude="-58.25632" country.iso2="GY" feature_code="PPL" state.geoname_id="3375469" timezone="America/Guyana" />
+  <City geoname_id="3378444" name="Helena Number One" latitude="6.67305" longitude="-57.92454" country.iso2="GY" feature_code="PPL" state.geoname_id="3378950" timezone="America/Guyana" />
+  <City geoname_id="3378644" name="Georgetown" latitude="6.80448" longitude="-58.15527" country.iso2="GY" feature_code="PPLC" state.geoname_id="3378950" timezone="America/Guyana" />
+  <City geoname_id="3379507" name="Bartica" latitude="6.40539" longitude="-58.62334" country.iso2="GY" feature_code="PPLA" state.geoname_id="3379023" timezone="America/Guyana" />
+  <City geoname_id="7303406" name="Anna Regina" latitude="7.26555" longitude="-58.48265" country.iso2="GY" feature_code="PPLA" state.geoname_id="3376407" timezone="America/Guyana" />
+  <City geoname_id="8314122" name="Fort Wellington" latitude="6.39185" longitude="-57.59628" country.iso2="GY" feature_code="PPLA" state.geoname_id="3377274" timezone="America/Guyana" />
+  <City geoname_id="13589438" name="Corriverton" latitude="5.933" longitude="-57.14939" country.iso2="GY" feature_code="PPL" state.geoname_id="3378840" timezone="America/Guyana" />
+</SeedData>

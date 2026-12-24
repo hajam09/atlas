@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AFN" name="Afghani" />
+  <Country geoname_id="1149361" name="Afghanistan" iso2="AF" iso3="AFG" numeric_code="004" currency.code="AFN" capital="Kabul" continent="AS" dialling_code="93" languages="fa-AF,ps,uz-AF,tk" timezones="Asia/Kabul" neighbours.iso2="TM,CN,IR,TJ,PK,UZ" latitude="33" longitude="66" />
+  <State geoname_id="1121143" name="Zabul" country.iso2="AF" code="AF.28" type="ADM1" latitude="32.25" longitude="67.25" />
+  <State geoname_id="1121863" name="Maidan Wardak Province" country.iso2="AF" code="AF.27" type="ADM1" latitude="34.25" longitude="68" />
+  <State geoname_id="1123230" name="Takhar" country.iso2="AF" code="AF.26" type="ADM1" latitude="36.66667" longitude="69.75" />
+  <State geoname_id="1127106" name="Sar-e Pol Province" country.iso2="AF" code="AF.33" type="ADM1" latitude="35.83333" longitude="66.16667" />
+  <State geoname_id="1127766" name="Samangan" country.iso2="AF" code="AF.32" type="ADM1" latitude="36" longitude="67.66667" />
+  <State geoname_id="1131054" name="Parwan" country.iso2="AF" code="AF.40" type="ADM1" latitude="35" longitude="68.91667" />
+  <State geoname_id="1131256" name="Paktika" country.iso2="AF" code="AF.29" type="ADM1" latitude="32.41667" longitude="68.75" />
+  <State geoname_id="1131257" name="Paktia" country.iso2="AF" code="AF.36" type="ADM1" latitude="33.66667" longitude="69.33333" />
+  <State geoname_id="1131461" name="Oruzgan" country.iso2="AF" code="AF.39" type="ADM1" latitude="32.83333" longitude="66" />
+  <State geoname_id="1131821" name="Nimroz" country.iso2="AF" code="AF.19" type="ADM1" latitude="31" longitude="62.5" />
+  <State geoname_id="1132366" name="Nangarhar" country.iso2="AF" code="AF.18" type="ADM1" latitude="34.33333" longitude="70.41667" />
+  <State geoname_id="1134561" name="Logar" country.iso2="AF" code="AF.17" type="ADM1" latitude="34" longitude="69.25" />
+  <State geoname_id="1135022" name="Laghman" country.iso2="AF" code="AF.35" type="ADM1" latitude="34.78333" longitude="70.18333" />
+  <State geoname_id="1135690" name="Kunduz" country.iso2="AF" code="AF.24" type="ADM1" latitude="36.75" longitude="68.75" />
+  <State geoname_id="1135702" name="Kunar" country.iso2="AF" code="AF.34" type="ADM1" latitude="34.95" longitude="71.13333" />
+  <State geoname_id="1138255" name="Kapisa" country.iso2="AF" code="AF.14" type="ADM1" latitude="35" longitude="69.58333" />
+  <State geoname_id="1138335" name="Kandahar" country.iso2="AF" code="AF.23" type="ADM1" latitude="31" longitude="65.75" />
+  <State geoname_id="1138957" name="Kabul" country.iso2="AF" code="AF.13" type="ADM1" latitude="34.5" longitude="69.41667" />
+  <State geoname_id="1139049" name="Jowzjan" country.iso2="AF" code="AF.31" type="ADM1" latitude="36.83333" longitude="65.83333" />
+  <State geoname_id="1140025" name="Herat" country.iso2="AF" code="AF.11" type="ADM1" latitude="34.5" longitude="62" />
+  <State geoname_id="1140043" name="Helmand" country.iso2="AF" code="AF.10" type="ADM1" latitude="31" longitude="64" />
+  <State geoname_id="1141103" name="Ghowr" country.iso2="AF" code="AF.09" type="ADM1" latitude="34" longitude="65" />
+  <State geoname_id="1141268" name="Ghazni" country.iso2="AF" code="AF.08" type="ADM1" latitude="33.33333" longitude="67.75" />
+  <State geoname_id="1142226" name="Faryab" country.iso2="AF" code="AF.07" type="ADM1" latitude="36.25" longitude="64.83333" />
+  <State geoname_id="1142263" name="Farah" country.iso2="AF" code="AF.06" type="ADM1" latitude="32.5" longitude="62.5" />
+  <State geoname_id="1147239" name="Bamyan" country.iso2="AF" code="AF.05" type="ADM1" latitude="34.75" longitude="67.25" />
+  <State geoname_id="1147288" name="Balkh" country.iso2="AF" code="AF.30" type="ADM1" latitude="36.75" longitude="67" />
+  <State geoname_id="1147537" name="Baghlan" country.iso2="AF" code="AF.03" type="ADM1" latitude="35.75" longitude="69" />
+  <State geoname_id="1147707" name="Badghis" country.iso2="AF" code="AF.02" type="ADM1" latitude="35" longitude="63.75" />
+  <State geoname_id="1147745" name="Badakhshan" country.iso2="AF" code="AF.01" type="ADM1" latitude="36.75" longitude="72" />
+  <State geoname_id="1444362" name="Khowst" country.iso2="AF" code="AF.37" type="ADM1" latitude="33.38333" longitude="69.88333" />
+  <State geoname_id="1444363" name="Nuristan" country.iso2="AF" code="AF.38" type="ADM1" latitude="35.3" longitude="70.83333" />
+  <State geoname_id="6957553" name="Daykundi" country.iso2="AF" code="AF.41" type="ADM1" latitude="33.75" longitude="66.25" />
+  <State geoname_id="6957555" name="Panjshir" country.iso2="AF" code="AF.42" type="ADM1" latitude="35.40248" longitude="69.98291" />
+  <City geoname_id="1120471" name="Zōr Kōṯ" latitude="33.54149" longitude="69.73446" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1120473" name="Wulêswālī Bihsūd" latitude="34.3436" longitude="67.90567" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121863" timezone="Asia/Kabul" />
+  <City geoname_id="1120483" name="Kuhsān" latitude="34.65389" longitude="61.19778" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1120484" name="Lāsh" latitude="35.3782" longitude="64.77457" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1120487" name="Tukzār" latitude="35.94831" longitude="66.42132" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1120497" name="Bati" latitude="34.24348" longitude="70.72855" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1120500" name="Mīray" latitude="33.32462" longitude="68.44068" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1120501" name="Āq Kupruk" latitude="36.08352" longitude="66.84029" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1120543" name="Zurmat" latitude="33.43778" longitude="69.02774" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1120616" name="Zaybāk" latitude="36.52947" longitude="71.3441" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1120627" name="Zīārat-e Shāh Maqşūd" latitude="31.9848" longitude="65.4736" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1120711" name="Zindah Jān" latitude="34.34264" longitude="61.74675" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1120863" name="Zarghūn Shahr" latitude="32.84734" longitude="68.44573" country.iso2="AF" feature_code="PPL" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1120879" name="Zaṟah Sharan" latitude="33.14641" longitude="68.79213" country.iso2="AF" feature_code="PPL" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1120985" name="Zaranj" latitude="30.95962" longitude="61.86037" country.iso2="AF" feature_code="PPLA" state.geoname_id="1131821" timezone="Asia/Kabul" />
+  <City geoname_id="1121045" name="Zamtō Kêlay" latitude="32.3726" longitude="66.17708" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1121271" name="Yangī Qal‘ah" latitude="37.46572" longitude="69.61131" country.iso2="AF" feature_code="PPL" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1121381" name="Bāzār-e Yakāwlang" latitude="34.73525" longitude="66.97379" country.iso2="AF" feature_code="PPLW" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1121418" name="Yaḩyá Khēl" latitude="32.93742" longitude="68.64622" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1121855" name="Wāshēr" latitude="32.25122" longitude="63.85553" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1122068" name="Tōrmay" latitude="33.68847" longitude="68.40205" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1122189" name="Tūlak" latitude="33.97509" longitude="63.72868" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1122402" name="Tītān" latitude="33.69032" longitude="63.86361" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1122408" name="Tīr Pul" latitude="34.59431" longitude="61.26895" country.iso2="AF" feature_code="PPL" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1122464" name="Taywarah" latitude="33.52118" longitude="64.42116" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1122705" name="Bāzār-e Tashkān" latitude="36.88168" longitude="70.27674" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1122747" name="Tarinkot" latitude="32.62998" longitude="65.87806" country.iso2="AF" feature_code="PPLA" state.geoname_id="1131461" timezone="Asia/Kabul" />
+  <City geoname_id="1123004" name="Taloqan" latitude="36.73605" longitude="69.53451" country.iso2="AF" feature_code="PPLA" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1123343" name="Tagāw-Bāy" latitude="35.69941" longitude="66.06164" country.iso2="AF" feature_code="PPL" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1123424" name="Tagāb" latitude="34.85501" longitude="69.64917" country.iso2="AF" feature_code="PPL" state.geoname_id="1138255" timezone="Asia/Kabul" />
+  <City geoname_id="1123666" name="Markaz-e Ḩukūmat-e Sulţān-e Bakwāh" latitude="32.24139" longitude="62.94936" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1123906" name="Spīn Bōldak" latitude="31.00575" longitude="66.40001" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1123935" name="Spērah" latitude="33.20204" longitude="69.5152" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1123963" name="Sōzmah Qal‘ah" latitude="36.09916" longitude="66.20823" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1124621" name="Siyāhgird" latitude="35.00553" longitude="68.85578" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1124973" name="S̲h̲ēwah" latitude="34.57169" longitude="70.58859" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1125155" name="Shīnḏanḏ" latitude="33.30294" longitude="62.1474" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1125267" name="Shaykh Amīr Kêlay" latitude="33.28744" longitude="69.91283" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1125362" name="Qāshqāl" latitude="35.03975" longitude="69.00685" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1125444" name="Shibirghān" latitude="36.66757" longitude="65.7529" country.iso2="AF" feature_code="PPLA" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1125497" name="Shwāk" latitude="33.42386" longitude="69.37684" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1125866" name="Shahr-e Şafā" latitude="31.80347" longitude="66.32376" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1125890" name="Shahrān" latitude="36.97984" longitude="70.73928" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1125896" name="Shahrak" latitude="34.10737" longitude="64.3052" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1125962" name="‘Alāqahdārī Shāh Jōy" latitude="32.52154" longitude="67.41315" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1126216" name="Wulêswālī Sayyid Karam" latitude="33.69056" longitude="69.36881" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1126263" name="Markaz-e Sayyidābād" latitude="34.00037" longitude="68.71346" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121863" timezone="Asia/Kabul" />
+  <City geoname_id="1126266" name="Şayād" latitude="36.13529" longitude="65.8297" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1126606" name="Sidqābād" latitude="35.02298" longitude="69.35112" country.iso2="AF" feature_code="PPLA" state.geoname_id="1138255" timezone="Asia/Kabul" />
+  <City geoname_id="1126710" name="Sāyagaz" latitude="32.56521" longitude="67.03324" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1126796" name="Sar-e Tayghān" latitude="33.50998" longitude="65.67632" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957553" timezone="Asia/Kabul" />
+  <City geoname_id="1126884" name="Sarōbī" latitude="34.58962" longitude="69.76005" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1126935" name="Sar Kāṉī" latitude="34.79023" longitude="71.10962" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1127001" name="Sarfirāz Kalā" latitude="32.98333" longitude="67.96517" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1127110" name="Sar-e Pul" latitude="36.21544" longitude="65.93249" country.iso2="AF" feature_code="PPLA" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1127451" name="Sar Chakān" latitude="35.70177" longitude="65.23055" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1127547" name="Sangīn" latitude="32.07275" longitude="64.8359" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1127604" name="Sang-e Māshah" latitude="33.1396" longitude="67.44046" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1127628" name="Sang-e Chārak" latitude="35.84972" longitude="66.43694" country.iso2="AF" feature_code="PPL" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1127664" name="Sang Atesh" latitude="35.248" longitude="63.0044" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1127667" name="Sangar Sarāy" latitude="34.40744" longitude="70.63937" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1127768" name="Aībak" latitude="36.26468" longitude="68.01551" country.iso2="AF" feature_code="PPLA" state.geoname_id="1127766" timezone="Asia/Kabul" />
+  <City geoname_id="1128186" name="Rū-ye Sang" latitude="35.31999" longitude="67.63387" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1128239" name="Rūdbār" latitude="30.15" longitude="62.6" country.iso2="AF" feature_code="PPL" state.geoname_id="1131821" timezone="Asia/Kabul" />
+  <City geoname_id="1128265" name="Rustāq" latitude="37.12604" longitude="69.83045" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1128310" name="Rabāţ-e Sangī-ye Pā’īn" latitude="34.79951" longitude="62.13917" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1128565" name="Rāmak" latitude="33.52234" longitude="68.6264" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1128954" name="Qurghān" latitude="36.91939" longitude="65.0649" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1129013" name="Quchanghī" latitude="34.06183" longitude="66.27801" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957553" timezone="Asia/Kabul" />
+  <City geoname_id="1129077" name="Qaīşār" latitude="35.68747" longitude="64.29318" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1129516" name="Qarqīn" latitude="37.41853" longitude="66.04358" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1129555" name="Qarghah’ī" latitude="34.55402" longitude="70.24292" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135022" timezone="Asia/Kabul" />
+  <City geoname_id="1129636" name="Qarchī Gak" latitude="37.03999" longitude="66.78891" country.iso2="AF" feature_code="PPL" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1129648" name="Qarāwul" latitude="37.21959" longitude="68.7802" country.iso2="AF" feature_code="PPL" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1129678" name="Qarah Bāgh" latitude="34.94023" longitude="61.77589" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1129680" name="Qarah Bāgh" latitude="33.19801" longitude="68.10798" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1129867" name="Qala i Naw" latitude="34.98735" longitude="63.12891" country.iso2="AF" feature_code="PPLA" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1129928" name="Qal‘ah-ye Kūf" latitude="38.04119" longitude="70.47298" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1129932" name="Qal‘ah-ye Kuhnah" latitude="32.61591" longitude="63.66681" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1130065" name="Qal‘ah-ye Shahr" latitude="35.54729" longitude="65.5676" country.iso2="AF" feature_code="PPL" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1130131" name="Qalāt" latitude="32.10575" longitude="66.90833" country.iso2="AF" feature_code="PPLA" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1130132" name="Qal‘ah-ye Shāhī" latitude="34.64921" longitude="70.5914" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1130233" name="Qādis" latitude="34.8085" longitude="63.43003" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1130469" name="Pārūn" latitude="35.42064" longitude="70.92261" country.iso2="AF" feature_code="PPLA" state.geoname_id="1444363" timezone="Asia/Kabul" />
+  <City geoname_id="1130490" name="Pul-e Khumrī" latitude="35.94458" longitude="68.71512" country.iso2="AF" feature_code="PPLA" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1130497" name="Pul-e ‘Alam" latitude="33.99529" longitude="69.02274" country.iso2="AF" feature_code="PPLA" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1130981" name="Pasnay" latitude="35.76664" longitude="65.76486" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1130997" name="Pāshmūl" latitude="31.5572" longitude="65.4343" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1131045" name="Pasāband" latitude="33.68956" longitude="64.8531" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1131162" name="Panjāb" latitude="34.38795" longitude="67.02327" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1131316" name="Paghmān" latitude="34.58787" longitude="68.95091" country.iso2="AF" feature_code="PPL" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1131389" name="Ōmnah" latitude="32.90029" longitude="68.79627" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1131406" name="Ōbêh" latitude="34.36972" longitude="63.17639" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1131462" name="Uruzgān" latitude="32.92775" longitude="66.63253" country.iso2="AF" feature_code="PPL" state.geoname_id="1131461" timezone="Asia/Kabul" />
+  <City geoname_id="1131479" name="Urgun" latitude="32.9515" longitude="69.1828" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1131591" name="Nūsay" latitude="38.4435" longitude="70.80413" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1131625" name="Nūrgal" latitude="34.61341" longitude="70.76498" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1131649" name="Now Zād" latitude="32.40315" longitude="64.46959" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1131833" name="Nīlī" latitude="33.72178" longitude="66.13023" country.iso2="AF" feature_code="PPLA" state.geoname_id="6957553" timezone="Asia/Kabul" />
+  <City geoname_id="1132034" name="Nayak" latitude="34.73414" longitude="66.95292" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1132046" name="Nāyak" latitude="32.5723" longitude="66.77403" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1132127" name="Now Dahānak" latitude="35.62398" longitude="70.00511" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957555" timezone="Asia/Kabul" />
+  <City geoname_id="1132172" name="Ōkak" latitude="33.89793" longitude="67.95652" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1132336" name="Nāṟay" latitude="35.21995" longitude="71.52284" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1132344" name="Narang" latitude="34.76009" longitude="71.04738" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1132465" name="Nīkêh" latitude="33.18934" longitude="69.27179" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1132495" name="Nahrīn" latitude="36.0649" longitude="69.13343" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1132550" name="Ḩukūmat-e Nād ‘Alī" latitude="31.64286" longitude="64.23982" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1132604" name="Mūsá Qal‘ah" latitude="32.44565" longitude="64.74486" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1132770" name="Bala Murghab" latitude="35.58408" longitude="63.32886" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1132807" name="Muqêr" latitude="32.82009" longitude="67.76934" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1133105" name="Muḩammad Āghah Wuluswālī" latitude="34.21422" longitude="69.10026" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1133154" name="Mīzān ‘Alāqahdārī" latitude="32.17635" longitude="66.51271" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1133270" name="Mīr Bachah Kōṯ" latitude="34.74999" longitude="69.11899" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1133279" name="Mīrān" latitude="34.22037" longitude="68.31259" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121863" timezone="Asia/Kabul" />
+  <City geoname_id="1133310" name="Mīrābād" latitude="30.43624" longitude="61.8383" country.iso2="AF" feature_code="PPL" state.geoname_id="1131821" timezone="Asia/Kabul" />
+  <City geoname_id="1133453" name="Maymana" latitude="35.92139" longitude="64.78361" country.iso2="AF" feature_code="PPLA" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1133456" name="Maīdān Khūlah" latitude="33.64916" longitude="69.7812" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1133544" name="Mingajik" latitude="37.0279" longitude="66.12817" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1133574" name="Mehtar Lām" latitude="34.67139" longitude="70.20944" country.iso2="AF" feature_code="PPLA" state.geoname_id="1135022" timezone="Asia/Kabul" />
+  <City geoname_id="1133616" name="Mazār-e Sharīf" latitude="36.70904" longitude="67.11087" country.iso2="AF" feature_code="PPLA" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1133657" name="Māymay" latitude="38.40856" longitude="71.03839" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1133689" name="Mutā Khān" latitude="33.24001" longitude="68.8663" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1133749" name="Mashhad" latitude="36.81665" longitude="70.10211" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1133856" name="Mardīān" latitude="36.99252" longitude="66.29654" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1133987" name="Mandōl" latitude="35.28403" longitude="70.17017" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444363" timezone="Asia/Kabul" />
+  <City geoname_id="1134074" name="Māmā Khēl" latitude="34.24494" longitude="69.9968" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1134720" name="Lashkar Gāh" latitude="31.59382" longitude="64.37161" country.iso2="AF" feature_code="PPLA" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1134724" name="Lāsh-e Juwayn" latitude="31.71382" longitude="61.62272" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1134762" name="Larkird" latitude="35.48936" longitude="66.66409" country.iso2="AF" feature_code="PPL" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1134887" name="La‘l" latitude="34.50141" longitude="66.27997" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1135158" name="Kushk" latitude="33.29565" longitude="61.95221" country.iso2="AF" feature_code="PPL" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1135427" name="Rāẕay Balochi" latitude="31.46404" longitude="62.69955" country.iso2="AF" feature_code="PPL" state.geoname_id="1131821" timezone="Asia/Kabul" />
+  <City geoname_id="1135514" name="Kōṯowāl" latitude="34.10319" longitude="70.46073" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1135625" name="Kushk-e Kuhnah" latitude="34.8711" longitude="62.54762" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1135656" name="Kuran wa Munjan" latitude="36.02866" longitude="70.77258" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1135689" name="Kunduz" latitude="36.72895" longitude="68.857" country.iso2="AF" feature_code="PPLA" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1135960" name="Khōshī" latitude="33.99916" longitude="69.21582" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1135980" name="Khōshāmand" latitude="32.68567" longitude="68.23801" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1136235" name="Khwājah Ghār" latitude="37.06588" longitude="69.42126" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1136250" name="Khwājah Dū Kōh" latitude="36.82881" longitude="65.62432" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1136354" name="Deh Khwāhān" latitude="37.88965" longitude="70.21875" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1136414" name="Khulbisāt" latitude="33.4948" longitude="70.00605" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1136442" name="Khūgyāṉī" latitude="31.56267" longitude="66.5814" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1136469" name="Khōst" latitude="33.33951" longitude="69.92041" country.iso2="AF" feature_code="PPLA" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1136575" name="Khulm" latitude="36.69736" longitude="67.69826" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1136604" name="Khudāydād Khēl" latitude="35.17835" longitude="67.68758" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1136723" name="Khinjān" latitude="35.58908" longitude="68.90093" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1136737" name="Khinj" latitude="35.42898" longitude="69.73482" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957555" timezone="Asia/Kabul" />
+  <City geoname_id="1136863" name="Khāsh" latitude="31.52919" longitude="62.79055" country.iso2="AF" feature_code="PPL" state.geoname_id="1131821" timezone="Asia/Kabul" />
+  <City geoname_id="1137079" name="Khān Neshīn" latitude="30.5488" longitude="63.7888" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1137121" name="Khānaqāh" latitude="36.62587" longitude="69.53695" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1137147" name="Chahār Bāgh" latitude="37.00108" longitude="65.22392" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1137148" name="Khandūd" latitude="36.95127" longitude="72.318" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1137160" name="Khānaqāh" latitude="36.86279" longitude="66.16656" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1137168" name="Khanabad" latitude="36.68304" longitude="69.11279" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1137247" name="Khamyāb" latitude="37.5275" longitude="65.75833" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1137359" name="Khākirān" latitude="32.8385" longitude="67.07377" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1137548" name="Kaz̲h̲ah" latitude="34.24088" longitude="70.18274" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1137745" name="Kishk-e Nakhūd" latitude="31.62519" longitude="65.05511" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1137807" name="Karukh" latitude="34.48108" longitude="62.5863" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1138321" name="Kanḏay" latitude="34.9536" longitude="70.77897" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1138336" name="Kandahār" latitude="31.61332" longitude="65.71013" country.iso2="AF" feature_code="PPLA" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1138590" name="Kalān Deh" latitude="33.83676" longitude="68.40233" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121863" timezone="Asia/Kabul" />
+  <City geoname_id="1138636" name="Kalakān" latitude="34.78371" longitude="69.15001" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1138657" name="Kalafgān" latitude="36.77226" longitude="69.94489" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1138714" name="Kajrān" latitude="33.20357" longitude="65.47311" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957553" timezone="Asia/Kabul" />
+  <City geoname_id="1138801" name="Kā’ī" latitude="34.12819" longitude="70.71828" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1138958" name="Kabul" latitude="34.52813" longitude="69.17233" country.iso2="AF" feature_code="PPLC" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1139085" name="Jurm" latitude="36.86477" longitude="70.83421" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1139335" name="Jawand" latitude="35.06361" longitude="64.14917" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1139500" name="Jānī Khēl" latitude="32.76315" longitude="68.39722" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1139683" name="Jalrēz" latitude="34.4708" longitude="68.65438" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121863" timezone="Asia/Kabul" />
+  <City geoname_id="1139715" name="Jalālābād" latitude="34.42647" longitude="70.45153" country.iso2="AF" feature_code="PPLA" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1139807" name="Jabal os Saraj" latitude="35.11833" longitude="69.23778" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1139967" name="Ḩukūmat-e Shīnkaī" latitude="31.98303" longitude="67.33558" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1140026" name="Herāt" latitude="34.34817" longitude="62.19967" country.iso2="AF" feature_code="PPLA" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1140341" name="Ḩājī Khēl" latitude="35.10922" longitude="69.43341" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138255" timezone="Asia/Kabul" />
+  <City geoname_id="1140433" name="Ḩāfiz̧ Moghul" latitude="37.05643" longitude="70.40061" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1140435" name="Ḩāfiz̧ān" latitude="34.28665" longitude="70.37247" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1140605" name="Guz̄arah" latitude="34.21223" longitude="62.21235" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1140614" name="Gōshtah" latitude="34.35822" longitude="70.76264" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1140623" name="Gōmal Kêlay" latitude="32.50989" longitude="68.85598" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1140919" name="‘Alāqahdārī Gēlān" latitude="32.72692" longitude="67.63696" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1140970" name="Ghōriyān" latitude="34.3448" longitude="61.49321" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1141089" name="Ghormach" latitude="35.73062" longitude="63.78264" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1141098" name="Ghurayd Gharamē" latitude="36.5222" longitude="70.79063" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1141269" name="Ghazni" latitude="33.55391" longitude="68.42096" country.iso2="AF" feature_code="PPLA" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1141540" name="Gereshk" latitude="31.82089" longitude="64.57005" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1141857" name="Gardez" latitude="33.59744" longitude="69.22592" country.iso2="AF" feature_code="PPLA" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1142170" name="Fayzabad" latitude="37.11664" longitude="70.58002" country.iso2="AF" feature_code="PPLA" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1142171" name="Faīẕābād" latitude="36.82091" longitude="66.45921" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1142172" name="Fayẕābād" latitude="36.29111" longitude="64.86222" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1142234" name="Qal‘ah-ye Fārsī" latitude="33.78529" longitude="63.24735" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1142239" name="Farkhār" latitude="36.57288" longitude="69.85783" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1142264" name="Farah" latitude="32.37451" longitude="62.11638" country.iso2="AF" feature_code="PPLA" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1142330" name="Istālif" latitude="34.83268" longitude="69.07756" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1142404" name="Eslam Qaleh" latitude="34.66667" longitude="61.06667" country.iso2="AF" feature_code="PPL" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1142409" name="Islām Chumgar" latitude="37.3011" longitude="66.46181" country.iso2="AF" feature_code="PPL" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1142517" name="Injīl" latitude="34.30157" longitude="62.2465" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1142545" name="Imām Şāḩib" latitude="37.18897" longitude="68.93644" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1142738" name="Dōshī" latitude="35.60918" longitude="68.68473" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1142758" name="Dowlatyār" latitude="34.55132" longitude="65.79302" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1142761" name="Dowlat Shāh" latitude="34.9504" longitude="70.07102" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135022" timezone="Asia/Kabul" />
+  <City geoname_id="1142776" name="Dowlatābād" latitude="36.98821" longitude="66.82069" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1142777" name="Dowlatābād" latitude="36.43259" longitude="64.92071" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1142852" name="Dū Qal‘ah" latitude="32.14237" longitude="61.4469" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1142964" name="Dūāb" latitude="35.56277" longitude="67.82191" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127766" timezone="Asia/Kabul" />
+  <City geoname_id="1143255" name="Dê Nārkhēl Kêlay" latitude="32.43205" longitude="65.63484" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1143477" name="Dehī" latitude="35.95806" longitude="67.27998" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127766" timezone="Asia/Kabul" />
+  <City geoname_id="1143529" name="Deh-e Şalāḩ" latitude="35.69031" longitude="69.31511" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1143548" name="Deh-e Now" latitude="34.74767" longitude="69.04784" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1143630" name="Dehdādī" latitude="36.66319" longitude="66.99339" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1143782" name="Dwah Manḏay" latitude="33.28159" longitude="69.58531" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1143814" name="Dasht-e Qal‘ah" latitude="37.1539" longitude="69.4435" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1143816" name="Dasht-e Qal‘ah" latitude="33.02978" longitude="63.8395" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1143838" name="Dasht-e Archī" latitude="37.13333" longitude="69.16667" country.iso2="AF" feature_code="PPL" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1143874" name="Darzāb" latitude="35.97744" longitude="65.37828" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1143901" name="Markaz-e Ḩukūmat-e Darwēshān" latitude="31.13231" longitude="64.1934" country.iso2="AF" feature_code="PPL" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1144040" name="Darqad" latitude="37.38414" longitude="69.45294" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1144121" name="Darāyim" latitude="36.86667" longitude="70.38333" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1144166" name="Dāngām" latitude="34.99249" longitude="71.41935" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1144185" name="Ḏanḏar" latitude="34.79095" longitude="69.47504" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1144559" name="Ḩukūmatī Dahanah-ye Ghōrī" latitude="35.90617" longitude="68.48869" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1144905" name="Tsowkêy" latitude="34.69246" longitude="70.92688" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1144942" name="Chīras" latitude="35.41674" longitude="65.98234" country.iso2="AF" feature_code="PPL" state.geoname_id="1127106" timezone="Asia/Kabul" />
+  <City geoname_id="1145001" name="Chīchkah" latitude="37.07045" longitude="69.29842" country.iso2="AF" feature_code="PPL" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1145007" name="Chisht-e Sharīf" latitude="34.34731" longitude="63.73966" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1145124" name="Chinār" latitude="32.01583" longitude="65.10721" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1145128" name="Chimtāl" latitude="36.67818" longitude="66.80325" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1145348" name="Charkh" latitude="33.79712" longitude="68.93749" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1145352" name="Charikar" latitude="35.01361" longitude="69.17139" country.iso2="AF" feature_code="PPLA" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1145364" name="Dowr-e Rabāţ" latitude="36.69132" longitude="68.79093" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1145417" name="Tsapêraī" latitude="33.83003" longitude="69.9192" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1145511" name="Tsamkanī" latitude="33.80298" longitude="69.81671" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1145605" name="Chakaray" latitude="34.34099" longitude="69.4377" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1145607" name="Chākarān" latitude="36.91112" longitude="71.0688" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1145799" name="Chahār Qal‘ah" latitude="33.55267" longitude="68.29828" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141268" timezone="Asia/Kabul" />
+  <City geoname_id="1145866" name="Chahār Burj" latitude="34.24475" longitude="62.19165" country.iso2="AF" feature_code="PPL" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1145897" name="Chāh Āb" latitude="37.39773" longitude="69.81464" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1145904" name="Fayrōz Kōh" latitude="34.51952" longitude="65.25093" country.iso2="AF" feature_code="PPLA" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1146336" name="Bulōlah" latitude="34.87706" longitude="68.0879" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1146576" name="Bal Chirāgh" latitude="35.84026" longitude="65.2309" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1146694" name="Bāzār-e Tālah" latitude="35.39205" longitude="68.22317" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1146822" name="Muhmand Dara" latitude="34.24749" longitude="70.87218" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1146911" name="Būrkah" latitude="36.22242" longitude="69.15037" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1146979" name="Barg-e Matāl" latitude="35.67283" longitude="71.34339" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444363" timezone="Asia/Kabul" />
+  <City geoname_id="1147065" name="Barakī" latitude="33.93949" longitude="68.92201" country.iso2="AF" feature_code="PPL" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1147066" name="Baraki Barak" latitude="33.96744" longitude="68.9492" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1147118" name="Banū" latitude="35.63348" longitude="69.26019" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1147242" name="Bāmyān" latitude="34.82156" longitude="67.82734" country.iso2="AF" feature_code="PPLA" state.geoname_id="1147239" timezone="Asia/Kabul" />
+  <City geoname_id="1147290" name="Balkh" latitude="36.75635" longitude="66.8972" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1147489" name="Bahārak" latitude="37.00254" longitude="70.90664" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1147511" name="Bagrāmī" latitude="34.49376" longitude="69.27427" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1147513" name="Bagrām" latitude="34.96694" longitude="69.265" country.iso2="AF" feature_code="PPL" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1147540" name="Baghlān" latitude="36.13068" longitude="68.70829" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1147851" name="Ḩukūmatī Azrah" latitude="34.17355" longitude="69.64573" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1134561" timezone="Asia/Kabul" />
+  <City geoname_id="1148106" name="Ārt Khwājah" latitude="37.08571" longitude="69.47958" country.iso2="AF" feature_code="PPL" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1148114" name="‘Alāqahdārī Aṯghar" latitude="31.73506" longitude="67.3574" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1121143" timezone="Asia/Kabul" />
+  <City geoname_id="1148205" name="Āsmār" latitude="35.03333" longitude="71.35809" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1148268" name="Ashkāsham" latitude="36.68333" longitude="71.53333" country.iso2="AF" feature_code="PPL" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1148311" name="Asadābād" latitude="34.87311" longitude="71.14697" country.iso2="AF" feature_code="PPLA" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1148390" name="Arghestān" latitude="31.55981" longitude="66.48926" country.iso2="AF" feature_code="PPL" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1148560" name="Aqcha" latitude="36.905" longitude="66.18341" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1139049" timezone="Asia/Kabul" />
+  <City geoname_id="1148658" name="Andkhoy" latitude="36.95293" longitude="65.12376" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1148695" name="’Unābah" latitude="35.23251" longitude="69.37719" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957555" timezone="Asia/Kabul" />
+  <City geoname_id="1148709" name="Anār Darah" latitude="32.7587" longitude="61.65397" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1148792" name="Amānzī" latitude="30.21144" longitude="66.04765" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1148863" name="‘Alāqahdārī-ye Almār" latitude="35.84616" longitude="64.53074" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1148893" name="‘Alī Shēr ‘Alāqahdārī" latitude="33.4362" longitude="70.06711" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1444362" timezone="Asia/Kabul" />
+  <City geoname_id="1148911" name="Wuluswālī ‘Alīngār" latitude="34.83529" longitude="70.3593" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135022" timezone="Asia/Kabul" />
+  <City geoname_id="1148939" name="‘Alī Khēl" latitude="33.94253" longitude="69.71908" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="1149049" name="‘Alāqahdārī Yōsuf Khēl" latitude="33.05195" longitude="68.65" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1149052" name="‘Alāqahdārī Dīshū" latitude="30.43206" longitude="63.29802" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140043" timezone="Asia/Kabul" />
+  <City geoname_id="1149107" name="Alah Sāy" latitude="34.8965" longitude="69.72049" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138255" timezone="Asia/Kabul" />
+  <City geoname_id="1149348" name="Pachīr wa Āgām" latitude="34.20011" longitude="70.27806" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1149371" name="Āfāqī" latitude="36.66172" longitude="69.35095" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1149379" name="Adraskan" latitude="33.64573" longitude="62.26959" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1140025" timezone="Asia/Kabul" />
+  <City geoname_id="1149550" name="Āb-e Kamarī" latitude="35.08796" longitude="63.0678" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147707" timezone="Asia/Kabul" />
+  <City geoname_id="1348242" name="Khadīr" latitude="33.92232" longitude="65.93398" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957553" timezone="Asia/Kabul" />
+  <City geoname_id="1349513" name="Ghulām ‘Alī" latitude="34.95076" longitude="69.2287" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1349709" name="Qarah Bāgh Bāzār" latitude="34.8529" longitude="69.17062" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1349845" name="Zargarān" latitude="34.78764" longitude="69.05878" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1349934" name="Surkh Bilandī" latitude="34.68474" longitude="69.02863" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1349969" name="Pul-e Sangī" latitude="34.59972" longitude="69.25993" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1422873" name="Langar" latitude="35.99474" longitude="68.05081" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1127766" timezone="Asia/Kabul" />
+  <City geoname_id="1423264" name="Bāgh-e Maīdān" latitude="35.22156" longitude="69.21397" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1423451" name="Ibrāhīm Khān" latitude="35.05352" longitude="69.25654" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1427089" name="Qaranghū Tōghaī" latitude="37.21528" longitude="67.63972" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1429434" name="Bāzārak" latitude="35.31292" longitude="69.51519" country.iso2="AF" feature_code="PPLA" state.geoname_id="6957555" timezone="Asia/Kabul" />
+  <City geoname_id="1429499" name="Shērwānī-ye Bālā" latitude="35.01468" longitude="69.59934" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138255" timezone="Asia/Kabul" />
+  <City geoname_id="1429521" name="Kirāmān" latitude="35.2973" longitude="69.68125" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957555" timezone="Asia/Kabul" />
+  <City geoname_id="1434016" name="‘Alāqahdārī Saṟōbī" latitude="32.79331" longitude="69.0866" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1435007" name="Zīṟūk ‘Alāqahdārī" latitude="33.15806" longitude="69.31278" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1437312" name="Kushkak" latitude="32.28991" longitude="61.52194" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142263" timezone="Asia/Kabul" />
+  <City geoname_id="1437517" name="Khayr Kōṯ" latitude="32.85355" longitude="68.44971" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="1448087" name="Chowṉêy" latitude="33.38278" longitude="66.27233" country.iso2="AF" feature_code="PPLA2" state.geoname_id="6957553" timezone="Asia/Kabul" />
+  <City geoname_id="1451863" name="Wuṯahpūr" latitude="34.91914" longitude="71.09863" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1452109" name="Karbōṟī" latitude="34.96597" longitude="71.2746" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1453103" name="Sulţānpūr-e ‘Ulyā" latitude="34.41204" longitude="70.29634" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1453777" name="Bābā Şāḩib" latitude="31.66144" longitude="65.66098" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138335" timezone="Asia/Kabul" />
+  <City geoname_id="1454590" name="Chandal Bā’ī" latitude="34.58469" longitude="68.95524" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1455430" name="Dahan-e Jarf" latitude="34.92891" longitude="68.46273" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131054" timezone="Asia/Kabul" />
+  <City geoname_id="1456960" name="Maydanshakhr" latitude="34.39561" longitude="68.86618" country.iso2="AF" feature_code="PPLA" state.geoname_id="1121863" timezone="Asia/Kabul" />
+  <City geoname_id="1459933" name="Dū Laīnah" latitude="34.15599" longitude="64.78566" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1141103" timezone="Asia/Kabul" />
+  <City geoname_id="1464552" name="Qaram Qōl" latitude="36.83006" longitude="65.04299" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1142226" timezone="Asia/Kabul" />
+  <City geoname_id="1464922" name="Pul-e Ḩişār" latitude="35.61794" longitude="69.47134" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147537" timezone="Asia/Kabul" />
+  <City geoname_id="1465349" name="Lab-Sar" latitude="36.02634" longitude="66.83799" country.iso2="AF" feature_code="PPL" state.geoname_id="1147288" timezone="Asia/Kabul" />
+  <City geoname_id="1467349" name="Ţāqchah Khānah" latitude="36.61922" longitude="69.62805" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1123230" timezone="Asia/Kabul" />
+  <City geoname_id="1467433" name="March" latitude="37.52845" longitude="70.4482" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1467505" name="Zīrakī" latitude="37.59233" longitude="70.55814" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1467976" name="‘Alīābād" latitude="36.52115" longitude="68.89985" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135690" timezone="Asia/Kabul" />
+  <City geoname_id="1468514" name="Pas Pul" latitude="37.47355" longitude="70.61617" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1147745" timezone="Asia/Kabul" />
+  <City geoname_id="1469237" name="Qal‘ah-ye Na‘īm" latitude="34.39951" longitude="69.16705" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1138957" timezone="Asia/Kabul" />
+  <City geoname_id="1469706" name="Markaz-e Woluswalī-ye Āchīn" latitude="34.12583" longitude="70.70778" country.iso2="AF" feature_code="PPL" state.geoname_id="1132366" timezone="Asia/Kabul" />
+  <City geoname_id="1474140" name="Māṉōgay" latitude="34.99015" longitude="70.91302" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1135702" timezone="Asia/Kabul" />
+  <City geoname_id="1476203" name="Stêr Giyān" latitude="32.97704" longitude="69.37308" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="8534261" name="Sharan" latitude="33.17568" longitude="68.73045" country.iso2="AF" feature_code="PPLA" state.geoname_id="1131256" timezone="Asia/Kabul" />
+  <City geoname_id="8534687" name="Salām Khēl" latitude="33.67067" longitude="69.32983" country.iso2="AF" feature_code="PPLA2" state.geoname_id="1131257" timezone="Asia/Kabul" />
+  <City geoname_id="12572007" name="Mazad" latitude="31.54576" longitude="62.73484" country.iso2="AF" feature_code="PPL" state.geoname_id="1131821" timezone="Asia/Kabul" />
+</SeedData>

@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AZN" name="Azerbaijan Manat" />
+  <Country geoname_id="587116" name="Azerbaijan" iso2="AZ" iso3="AZE" numeric_code="031" currency.code="AZN" capital="Baku" continent="AS" dialling_code="994" languages="az,ru,hy" timezones="Asia/Baku" neighbours.iso2="GE,IR,AM,TR,RU" latitude="40.5" longitude="47.5" />
+  <State geoname_id="146879" name="Beyləqan" country.iso2="AZ" code="AZ.12" type="ADM1" latitude="39.75" longitude="47.66667" />
+  <State geoname_id="146900" name="Zangilan District" country.iso2="AZ" code="AZ.69" type="ADM1" latitude="39.08333" longitude="46.66667" />
+  <State geoname_id="146962" name="Yardimli District" country.iso2="AZ" code="AZ.66" type="ADM1" latitude="38.91667" longitude="48.25" />
+  <State geoname_id="147163" name="Shusha" country.iso2="AZ" code="AZ.55" type="ADM1" latitude="39.67773" longitude="46.66398" />
+  <State geoname_id="147269" name="Salyan District" country.iso2="AZ" code="AZ.49" type="ADM1" latitude="39.66667" longitude="49" />
+  <State geoname_id="147284" name="Sabirabad District" country.iso2="AZ" code="AZ.46" type="ADM1" latitude="39.91667" longitude="48.66667" />
+  <State geoname_id="147287" name="Saatlı" country.iso2="AZ" code="AZ.45" type="ADM1" latitude="39.83333" longitude="48.41667" />
+  <State geoname_id="147310" name="Bilasuvar District" country.iso2="AZ" code="AZ.13" type="ADM1" latitude="39.5" longitude="48.41667" />
+  <State geoname_id="147422" name="Neftçala" country.iso2="AZ" code="AZ.36" type="ADM1" latitude="39.33333" longitude="49" />
+  <State geoname_id="147435" name="Nakhchivan" country.iso2="AZ" code="AZ.35" type="ADM1" latitude="39.20991" longitude="45.41817" />
+  <State geoname_id="147551" name="Masally" country.iso2="AZ" code="AZ.32" type="ADM1" latitude="39" longitude="48.66667" />
+  <State geoname_id="147610" name="Lerik District" country.iso2="AZ" code="AZ.31" type="ADM1" latitude="38.75" longitude="48.41667" />
+  <State geoname_id="147613" name="Lənkəran" country.iso2="AZ" code="AZ.29" type="ADM1" latitude="38.70071" longitude="48.75551" />
+  <State geoname_id="147626" name="Lachin Rayon" country.iso2="AZ" code="AZ.28" type="ADM1" latitude="39.65073" longitude="46.39913" />
+  <State geoname_id="147694" name="Qubadlı" country.iso2="AZ" code="AZ.43" type="ADM1" latitude="39.33333" longitude="46.58333" />
+  <State geoname_id="147983" name="İmişli" country.iso2="AZ" code="AZ.24" type="ADM1" latitude="39.83333" longitude="48.08333" />
+  <State geoname_id="148107" name="Fuzuli District" country.iso2="AZ" code="AZ.18" type="ADM1" latitude="39.58333" longitude="47.33333" />
+  <State geoname_id="148140" name="Jabrayil" country.iso2="AZ" code="AZ.14" type="ADM1" latitude="39.33333" longitude="47" />
+  <State geoname_id="148155" name="Jalilabad" country.iso2="AZ" code="AZ.15" type="ADM1" latitude="39.25" longitude="48.5" />
+  <State geoname_id="148442" name="Astara" country.iso2="AZ" code="AZ.08" type="ADM1" latitude="38.5" longitude="48.66667" />
+  <State geoname_id="148449" name="Khojaly" country.iso2="AZ" code="AZ.64" type="ADM1" latitude="39.83333" longitude="46.75" />
+  <State geoname_id="148615" name="Ağcabǝdi" country.iso2="AZ" code="AZ.02" type="ADM1" latitude="40" longitude="47.41667" />
+  <State geoname_id="148617" name="Ağdam" country.iso2="AZ" code="AZ.03" type="ADM1" latitude="40" longitude="47" />
+  <State geoname_id="409417" name="Shirvan" country.iso2="AZ" code="AZ.07" type="ADM1" latitude="39.9604" longitude="48.88181" />
+  <State geoname_id="409418" name="Lankaran Sahari" country.iso2="AZ" code="AZ.30" type="ADM1" latitude="38.73333" longitude="48.83333" />
+  <State geoname_id="409419" name="Shusha City" country.iso2="AZ" code="AZ.56" type="ADM1" latitude="39.75" longitude="46.75" />
+  <State geoname_id="409420" name="Tartar District" country.iso2="AZ" code="AZ.57" type="ADM1" latitude="40.33054" longitude="46.94289" />
+  <State geoname_id="409421" name="Xankǝndi" country.iso2="AZ" code="AZ.61" type="ADM1" latitude="39.81744" longitude="46.75318" />
+  <State geoname_id="409423" name="Khojavend" country.iso2="AZ" code="AZ.65" type="ADM1" latitude="39.66667" longitude="47" />
+  <State geoname_id="584583" name="Zardab" country.iso2="AZ" code="AZ.71" type="ADM1" latitude="40.25" longitude="47.75" />
+  <State geoname_id="584604" name="Zaqatala District" country.iso2="AZ" code="AZ.70" type="ADM1" latitude="41.58333" longitude="46.66667" />
+  <State geoname_id="584650" name="Yevlax" country.iso2="AZ" code="AZ.67" type="ADM1" latitude="40.66667" longitude="47" />
+  <State geoname_id="584742" name="Oğuz" country.iso2="AZ" code="AZ.37" type="ADM1" latitude="41.08333" longitude="47.5" />
+  <State geoname_id="584783" name="Ucar" country.iso2="AZ" code="AZ.59" type="ADM1" latitude="40.41667" longitude="47.75" />
+  <State geoname_id="584861" name="Tovuz District" country.iso2="AZ" code="AZ.58" type="ADM1" latitude="41" longitude="45.75" />
+  <State geoname_id="585030" name="Şamaxı" country.iso2="AZ" code="AZ.50" type="ADM1" latitude="40.58333" longitude="48.66667" />
+  <State geoname_id="585031" name="Shaki" country.iso2="AZ" code="AZ.47" type="ADM1" latitude="41.08333" longitude="47.16667" />
+  <State geoname_id="585059" name="Şǝmkir" country.iso2="AZ" code="AZ.51" type="ADM1" latitude="40.83333" longitude="46.08333" />
+  <State geoname_id="585686" name="Kurdamir District" country.iso2="AZ" code="AZ.27" type="ADM1" latitude="40.25" longitude="48.16667" />
+  <State geoname_id="585738" name="Qabala District" country.iso2="AZ" code="AZ.38" type="ADM1" latitude="40.91667" longitude="47.83333" />
+  <State geoname_id="585749" name="Qusar District" country.iso2="AZ" code="AZ.44" type="ADM1" latitude="41.41667" longitude="48.25" />
+  <State geoname_id="585786" name="Quba" country.iso2="AZ" code="AZ.42" type="ADM1" latitude="41.16667" longitude="48.41667" />
+  <State geoname_id="585967" name="Goygol Rayon" country.iso2="AZ" code="AZ.62" type="ADM1" latitude="40.5" longitude="46.33333" />
+  <State geoname_id="586001" name="Xaçmaz" country.iso2="AZ" code="AZ.60" type="ADM1" latitude="41.58333" longitude="48.75" />
+  <State geoname_id="586047" name="Kalbajar" country.iso2="AZ" code="AZ.26" type="ADM1" latitude="40.1027" longitude="46.1747" />
+  <State geoname_id="586087" name="Qazax" country.iso2="AZ" code="AZ.40" type="ADM1" latitude="41.26" longitude="45.09" />
+  <State geoname_id="586112" name="Goranboy District" country.iso2="AZ" code="AZ.21" type="ADM1" latitude="40.58333" longitude="46.66667" />
+  <State geoname_id="586290" name="Qax" country.iso2="AZ" code="AZ.39" type="ADM1" latitude="41.33333" longitude="46.75" />
+  <State geoname_id="586320" name="Ismayilli District" country.iso2="AZ" code="AZ.25" type="ADM1" latitude="40.83333" longitude="48.16667" />
+  <State geoname_id="586482" name="Göyçay" country.iso2="AZ" code="AZ.22" type="ADM1" latitude="40.58333" longitude="47.83333" />
+  <State geoname_id="586725" name="Shabran" country.iso2="AZ" code="AZ.17" type="ADM1" latitude="41.18542" longitude="48.8275" />
+  <State geoname_id="586771" name="Daşkǝsǝn" country.iso2="AZ" code="AZ.16" type="ADM1" latitude="40.41667" longitude="46" />
+  <State geoname_id="587010" name="Balakan District" country.iso2="AZ" code="AZ.10" type="ADM1" latitude="41.75" longitude="46.41667" />
+  <State geoname_id="587056" name="Barda" country.iso2="AZ" code="AZ.11" type="ADM1" latitude="40.33333" longitude="47.16667" />
+  <State geoname_id="587081" name="Baki" country.iso2="AZ" code="AZ.09" type="ADM1" latitude="40.39802" longitude="49.72414" />
+  <State geoname_id="587245" name="Abşeron" country.iso2="AZ" code="AZ.01" type="ADM1" latitude="40.41667" longitude="49.33333" />
+  <State geoname_id="587342" name="Agsu District" country.iso2="AZ" code="AZ.06" type="ADM1" latitude="40.5" longitude="48.33333" />
+  <State geoname_id="587376" name="Ağdaş" country.iso2="AZ" code="AZ.04" type="ADM1" latitude="40.58333" longitude="47.41667" />
+  <State geoname_id="627535" name="Gadabay District" country.iso2="AZ" code="AZ.19" type="ADM1" latitude="40.5" longitude="45.66667" />
+  <State geoname_id="828297" name="Ağstafa" country.iso2="AZ" code="AZ.05" type="ADM1" latitude="41.25" longitude="45.5" />
+  <State geoname_id="828298" name="Gǝncǝ" country.iso2="AZ" code="AZ.20" type="ADM1" latitude="40.6937" longitude="46.34082" />
+  <State geoname_id="828299" name="Mingacevir City" country.iso2="AZ" code="AZ.33" type="ADM1" latitude="40.76667" longitude="47" />
+  <State geoname_id="828300" name="Naftalan" country.iso2="AZ" code="AZ.34" type="ADM1" latitude="40.50525" longitude="46.81163" />
+  <State geoname_id="828301" name="Qobustan" country.iso2="AZ" code="AZ.41" type="ADM1" latitude="40.5" longitude="49" />
+  <State geoname_id="828302" name="Samux" country.iso2="AZ" code="AZ.52" type="ADM1" latitude="40.91667" longitude="46.41667" />
+  <State geoname_id="828303" name="Shaki City" country.iso2="AZ" code="AZ.48" type="ADM1" latitude="41.18333" longitude="47.16667" />
+  <State geoname_id="828304" name="Siyǝzǝn" country.iso2="AZ" code="AZ.53" type="ADM1" latitude="41" longitude="49.08333" />
+  <State geoname_id="828305" name="Sumqayit" country.iso2="AZ" code="AZ.54" type="ADM1" latitude="40.59466" longitude="49.62799" />
+  <State geoname_id="828306" name="Xızı" country.iso2="AZ" code="AZ.63" type="ADM1" latitude="40.75" longitude="49.16667" />
+  <State geoname_id="828307" name="Yevlax City" country.iso2="AZ" code="AZ.68" type="ADM1" latitude="40.58333" longitude="47.16667" />
+  <State geoname_id="828315" name="Hacıqabul" country.iso2="AZ" code="AZ.23" type="ADM1" latitude="40.08333" longitude="48.91667" />
+  <City geoname_id="146858" name="Sharur City" latitude="39.55298" longitude="44.97993" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="146862" name="Geytepe" latitude="39.11998" longitude="48.59383" country.iso2="AZ" feature_code="PPL" state.geoname_id="148155" timezone="Asia/Baku" />
+  <City geoname_id="146901" name="Zangilan" latitude="39.08371" longitude="46.65988" country.iso2="AZ" feature_code="PPLA" state.geoname_id="146900" timezone="Asia/Baku" />
+  <City geoname_id="146958" name="Yaycı" latitude="38.94052" longitude="45.73244" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="146961" name="Yardımlı" latitude="38.90771" longitude="48.24052" country.iso2="AZ" feature_code="PPLA" state.geoname_id="146962" timezone="Asia/Baku" />
+  <City geoname_id="146969" name="Khojavend" latitude="39.79496" longitude="47.1117" country.iso2="AZ" feature_code="PPLA" state.geoname_id="409423" timezone="Asia/Baku" />
+  <City geoname_id="146970" name="Khankendi" latitude="39.8177" longitude="46.7528" country.iso2="AZ" feature_code="PPL" state.geoname_id="409421" timezone="Asia/Baku" />
+  <City geoname_id="147059" name="Əhmədbəyli" latitude="39.88074" longitude="48.39158" country.iso2="AZ" feature_code="PPL" state.geoname_id="147287" timezone="Asia/Baku" />
+  <City geoname_id="147105" name="Shusha" latitude="39.76006" longitude="46.74989" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147163" timezone="Asia/Baku" />
+  <City geoname_id="147271" name="Salyan" latitude="39.59621" longitude="48.98479" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147269" timezone="Asia/Baku" />
+  <City geoname_id="147278" name="Shahbuz" latitude="39.40722" longitude="45.57389" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147282" name="Sedarak" latitude="39.71427" longitude="44.88455" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147283" name="Sumbatan-diza" latitude="38.94804" longitude="45.82572" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147288" name="Saatlı" latitude="39.93214" longitude="48.36892" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147287" timezone="Asia/Baku" />
+  <City geoname_id="147305" name="Qubadlı" latitude="39.34441" longitude="46.58183" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147694" timezone="Asia/Baku" />
+  <City geoname_id="147307" name="Qaraçala" latitude="39.81614" longitude="48.93792" country.iso2="AZ" feature_code="PPL" state.geoname_id="147269" timezone="Asia/Baku" />
+  <City geoname_id="147364" name="Orjonikidze" latitude="39.63571" longitude="47.71199" country.iso2="AZ" feature_code="PPL" state.geoname_id="146879" timezone="Asia/Baku" />
+  <City geoname_id="147368" name="Ordubad" latitude="38.90961" longitude="46.02274" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147420" name="Nehram" latitude="39.11597" longitude="45.46168" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147425" name="Neftçala" latitude="39.3768" longitude="49.247" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147422" timezone="Asia/Baku" />
+  <City geoname_id="147429" name="Naxçıvan" latitude="39.20889" longitude="45.41222" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147504" name="Mincivan" latitude="39.03023" longitude="46.72329" country.iso2="AZ" feature_code="PPL" state.geoname_id="146900" timezone="Asia/Baku" />
+  <City geoname_id="147552" name="Masally" latitude="39.03532" longitude="48.6654" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147551" timezone="Asia/Baku" />
+  <City geoname_id="147611" name="Lerik" latitude="38.77388" longitude="48.41497" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147610" timezone="Asia/Baku" />
+  <City geoname_id="147622" name="Lankaran" latitude="38.75428" longitude="48.85062" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147613" timezone="Asia/Baku" />
+  <City geoname_id="147625" name="Laçın" latitude="39.63742" longitude="46.54977" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147626" timezone="Asia/Baku" />
+  <City geoname_id="147637" name="Givrag" latitude="39.39939" longitude="45.11513" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="147676" name="Kyalakhan" latitude="38.64716" longitude="48.34037" country.iso2="AZ" feature_code="PPL" state.geoname_id="147610" timezone="Asia/Baku" />
+  <City geoname_id="147727" name="Kizhaba" latitude="38.53461" longitude="48.80546" country.iso2="AZ" feature_code="PPL" state.geoname_id="148442" timezone="Asia/Baku" />
+  <City geoname_id="147736" name="Karkijahan" latitude="39.80271" longitude="46.73642" country.iso2="AZ" feature_code="PPL" state.geoname_id="409421" timezone="Asia/Baku" />
+  <City geoname_id="147774" name="Khojaly" latitude="39.91361" longitude="46.79213" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148449" timezone="Asia/Baku" />
+  <City geoname_id="147784" name="Xıllı" latitude="39.43012" longitude="49.10166" country.iso2="AZ" feature_code="PPL" state.geoname_id="147422" timezone="Asia/Baku" />
+  <City geoname_id="147949" name="Qalaqayın" latitude="39.98365" longitude="48.4836" country.iso2="AZ" feature_code="PPL" state.geoname_id="147284" timezone="Asia/Baku" />
+  <City geoname_id="147969" name="İstisu" latitude="39.94628" longitude="45.96062" country.iso2="AZ" feature_code="PPLQ" state.geoname_id="586047" timezone="Asia/Baku" />
+  <City geoname_id="147982" name="Imishli" latitude="39.87095" longitude="48.05995" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147983" timezone="Asia/Baku" />
+  <City geoname_id="148003" name="Horadiz" latitude="39.45015" longitude="47.33496" country.iso2="AZ" feature_code="PPL" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="148088" name="Haftoni" latitude="38.76325" longitude="48.76223" country.iso2="AZ" feature_code="PPL" state.geoname_id="147613" timezone="Asia/Baku" />
+  <City geoname_id="148106" name="Fuzuli" latitude="39.60094" longitude="47.14529" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="148141" name="Jabrayil" latitude="39.39917" longitude="47.02835" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148140" timezone="Asia/Baku" />
+  <City geoname_id="148177" name="Dünyamalılar" latitude="39.77278" longitude="47.75889" country.iso2="AZ" feature_code="PPL" state.geoname_id="146879" timezone="Asia/Baku" />
+  <City geoname_id="148225" name="Deste" latitude="38.88375" longitude="45.90963" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148251" name="Julfa" latitude="38.95397" longitude="45.62961" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148290" name="Jalilabad" latitude="39.20963" longitude="48.49186" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148155" timezone="Asia/Baku" />
+  <City geoname_id="148291" name="Jahri" latitude="39.34837" longitude="45.41557" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148323" name="Boradigah" latitude="38.93013" longitude="48.7092" country.iso2="AZ" feature_code="PPL" state.geoname_id="147551" timezone="Asia/Baku" />
+  <City geoname_id="148330" name="Bahramtepe" latitude="39.74498" longitude="47.95491" country.iso2="AZ" feature_code="PPL" state.geoname_id="147983" timezone="Asia/Baku" />
+  <City geoname_id="148340" name="Pushkino" latitude="39.45833" longitude="48.545" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147310" timezone="Asia/Baku" />
+  <City geoname_id="148354" name="Beylagan" latitude="39.77556" longitude="47.61861" country.iso2="AZ" feature_code="PPLA" state.geoname_id="146879" timezone="Asia/Baku" />
+  <City geoname_id="148375" name="Severo-Vostotchnyi Bank" latitude="39.41117" longitude="49.24792" country.iso2="AZ" feature_code="PPL" state.geoname_id="147422" timezone="Asia/Baku" />
+  <City geoname_id="148409" name="Badamli" latitude="39.45048" longitude="45.53151" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148413" name="Babak" latitude="39.15459" longitude="45.44282" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148445" name="Astara" latitude="38.45598" longitude="48.87498" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148442" timezone="Asia/Baku" />
+  <City geoname_id="148450" name="Askyaran" latitude="39.9391" longitude="46.83161" country.iso2="AZ" feature_code="PPL" state.geoname_id="148449" timezone="Asia/Baku" />
+  <City geoname_id="148484" name="Ashagy Aylis" latitude="38.93079" longitude="45.98959" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148521" name="Arafsa" latitude="39.29383" longitude="45.78811" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="148565" name="Şirvan" latitude="39.93778" longitude="48.929" country.iso2="AZ" feature_code="PPLA" state.geoname_id="409417" timezone="Asia/Baku" />
+  <City geoname_id="148619" name="Aghdam" latitude="39.99096" longitude="46.92736" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148617" timezone="Asia/Baku" />
+  <City geoname_id="148640" name="Abrakunis" latitude="39.13632" longitude="45.63744" country.iso2="AZ" feature_code="PPL" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="393443" name="Sovetabad" latitude="39.33667" longitude="49.21414" country.iso2="AZ" feature_code="PPL" state.geoname_id="147422" timezone="Asia/Baku" />
+  <City geoname_id="393875" name="Turshsu" latitude="39.6875" longitude="46.64306" country.iso2="AZ" feature_code="PPL" state.geoname_id="147163" timezone="Asia/Baku" />
+  <City geoname_id="393927" name="Avşar" latitude="39.97389" longitude="47.42389" country.iso2="AZ" feature_code="PPL" state.geoname_id="148615" timezone="Asia/Baku" />
+  <City geoname_id="393942" name="Birinci Aşıqlı" latitude="39.81917" longitude="47.67944" country.iso2="AZ" feature_code="PPL" state.geoname_id="146879" timezone="Asia/Baku" />
+  <City geoname_id="393954" name="Yuxarı Aran" latitude="39.73361" longitude="47.655" country.iso2="AZ" feature_code="PPL" state.geoname_id="146879" timezone="Asia/Baku" />
+  <City geoname_id="584562" name="Zyrya" latitude="40.36613" longitude="50.29198" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="584586" name="Zardob" latitude="40.2184" longitude="47.71214" country.iso2="AZ" feature_code="PPLA" state.geoname_id="584583" timezone="Asia/Baku" />
+  <City geoname_id="584596" name="Zaqatala" latitude="41.6316" longitude="46.64479" country.iso2="AZ" feature_code="PPLA" state.geoname_id="584604" timezone="Asia/Baku" />
+  <City geoname_id="584614" name="Zabrat" latitude="40.47746" longitude="49.94174" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="584626" name="Yuxarı Salahlı" latitude="41.24347" longitude="45.26685" country.iso2="AZ" feature_code="PPL" state.geoname_id="586087" timezone="Asia/Baku" />
+  <City geoname_id="584649" name="Yevlakh" latitude="40.61832" longitude="47.15014" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828307" timezone="Asia/Baku" />
+  <City geoname_id="584704" name="Yanıqlı" latitude="40.8432" longitude="45.6803" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="584715" name="Xudat" latitude="41.63052" longitude="48.68161" country.iso2="AZ" feature_code="PPL" state.geoname_id="586001" timezone="Asia/Baku" />
+  <City geoname_id="584716" name="Goygol" latitude="40.58584" longitude="46.3189" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585967" timezone="Asia/Baku" />
+  <City geoname_id="584717" name="Xaçmaz" latitude="41.46426" longitude="48.80565" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586001" timezone="Asia/Baku" />
+  <City geoname_id="584724" name="Yukhari Dashkasan" latitude="40.49357" longitude="46.07175" country.iso2="AZ" feature_code="PPL" state.geoname_id="586771" timezone="Asia/Baku" />
+  <City geoname_id="584747" name="Vank" latitude="40.05275" longitude="46.54419" country.iso2="AZ" feature_code="PPL" state.geoname_id="586047" timezone="Asia/Baku" />
+  <City geoname_id="584791" name="Ujar" latitude="40.51902" longitude="47.65423" country.iso2="AZ" feature_code="PPLA" state.geoname_id="584783" timezone="Asia/Baku" />
+  <City geoname_id="584792" name="Türkan" latitude="40.3646" longitude="50.22075" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="584821" name="Tovuz" latitude="40.99249" longitude="45.62838" country.iso2="AZ" feature_code="PPLA" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="584836" name="Tikanlı" latitude="41.02106" longitude="47.75538" country.iso2="AZ" feature_code="PPL" state.geoname_id="585738" timezone="Asia/Baku" />
+  <City geoname_id="584871" name="Tartar" latitude="40.34201" longitude="46.93161" country.iso2="AZ" feature_code="PPLA" state.geoname_id="409420" timezone="Asia/Baku" />
+  <City geoname_id="584923" name="Sumgayit" latitude="40.58972" longitude="49.66861" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828305" timezone="Asia/Baku" />
+  <City geoname_id="584954" name="Siyazan" latitude="41.07811" longitude="49.11564" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828304" timezone="Asia/Baku" />
+  <City geoname_id="584991" name="Shorabad" latitude="40.8199" longitude="49.46774" country.iso2="AZ" feature_code="PPL" state.geoname_id="828306" timezone="Asia/Baku" />
+  <City geoname_id="585012" name="Shongar" latitude="40.32157" longitude="49.59907" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585020" name="Şirvanlı" latitude="41.01907" longitude="47.50191" country.iso2="AZ" feature_code="PPL" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="585103" name="Qaraçuxur" latitude="40.39667" longitude="49.97361" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585145" name="Saray" latitude="40.53299" longitude="49.71681" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="585146" name="Sanqaçal" latitude="40.16991" longitude="49.46394" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585150" name="Samur" latitude="41.63671" longitude="48.43028" country.iso2="AZ" feature_code="PPL" state.geoname_id="585749" timezone="Asia/Baku" />
+  <City geoname_id="585152" name="Shamkhir" latitude="40.82975" longitude="46.0178" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="585156" name="Shamakhi" latitude="40.63141" longitude="48.64137" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585030" timezone="Asia/Baku" />
+  <City geoname_id="585160" name="Saloghlu" latitude="41.27524" longitude="45.35293" country.iso2="AZ" feature_code="PPL" state.geoname_id="828297" timezone="Asia/Baku" />
+  <City geoname_id="585170" name="Sheki" latitude="41.19194" longitude="47.17056" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828303" timezone="Asia/Baku" />
+  <City geoname_id="585177" name="Samukh" latitude="40.76485" longitude="46.40868" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828302" timezone="Asia/Baku" />
+  <City geoname_id="585184" name="Sabunçu" latitude="40.4425" longitude="49.94806" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585187" name="Sabirabad" latitude="40.00869" longitude="48.47701" country.iso2="AZ" feature_code="PPLA" state.geoname_id="147284" timezone="Asia/Baku" />
+  <City geoname_id="585188" name="Sabir" latitude="40.58597" longitude="48.70672" country.iso2="AZ" feature_code="PPL" state.geoname_id="585030" timezone="Asia/Baku" />
+  <City geoname_id="585220" name="Qusar" latitude="41.4275" longitude="48.4302" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585749" timezone="Asia/Baku" />
+  <City geoname_id="585221" name="Quba" latitude="41.36108" longitude="48.51341" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585786" timezone="Asia/Baku" />
+  <City geoname_id="585223" name="Qobustan" latitude="40.08238" longitude="49.41205" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585225" name="Hacıqabul" latitude="40.03874" longitude="48.94286" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828315" timezone="Asia/Baku" />
+  <City geoname_id="585226" name="Gazakh" latitude="41.09246" longitude="45.36561" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586087" timezone="Asia/Baku" />
+  <City geoname_id="585227" name="Qax" latitude="41.41826" longitude="46.92043" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586290" timezone="Asia/Baku" />
+  <City geoname_id="585228" name="Aghlavashli" latitude="40.81243" longitude="46.25938" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="585231" name="Qabala" latitude="40.98139" longitude="47.84583" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585738" timezone="Asia/Baku" />
+  <City geoname_id="585236" name="Puta" latitude="40.29667" longitude="49.66028" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585243" name="Poylu" latitude="41.22819" longitude="45.4427" country.iso2="AZ" feature_code="PPL" state.geoname_id="828297" timezone="Asia/Baku" />
+  <City geoname_id="585333" name="Oğuz" latitude="41.07128" longitude="47.46528" country.iso2="AZ" feature_code="PPLA" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="585346" name="Novosaratovka" latitude="40.59811" longitude="45.60079" country.iso2="AZ" feature_code="PPL" state.geoname_id="627535" timezone="Asia/Baku" />
+  <City geoname_id="585351" name="Novxanı" latitude="40.52914" longitude="49.78188" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="585369" name="Neft Daşları" latitude="40.25213" longitude="50.84003" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585379" name="Haji Zeynalabdin" latitude="40.62333" longitude="49.55861" country.iso2="AZ" feature_code="PPL" state.geoname_id="828305" timezone="Asia/Baku" />
+  <City geoname_id="585388" name="Nardaran" latitude="40.55611" longitude="50.00556" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585400" name="Naftalan" latitude="40.50821" longitude="46.8203" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828300" timezone="Asia/Baku" />
+  <City geoname_id="585407" name="Nadil" latitude="40.73863" longitude="46.29114" country.iso2="AZ" feature_code="PPL" state.geoname_id="585967" timezone="Asia/Baku" />
+  <City geoname_id="585451" name="Muxtariyyat" latitude="40.81866" longitude="46.10508" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="585473" name="Mollalı" latitude="40.96541" longitude="47.63106" country.iso2="AZ" feature_code="PPL" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="585514" name="Mingachevir" latitude="40.76422" longitude="47.06227" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828299" timezone="Asia/Baku" />
+  <City geoname_id="585556" name="Madrasa" latitude="40.61294" longitude="48.5615" country.iso2="AZ" feature_code="PPL" state.geoname_id="587342" timezone="Asia/Baku" />
+  <City geoname_id="585557" name="Maştağa" latitude="40.52983" longitude="50.00616" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585568" name="Mardakan" latitude="40.49182" longitude="50.14292" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585570" name="Gobustan" latitude="40.5336" longitude="48.92819" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828301" timezone="Asia/Baku" />
+  <City geoname_id="585583" name="Mamrux" latitude="41.54243" longitude="46.767" country.iso2="AZ" feature_code="PPL" state.geoname_id="584604" timezone="Asia/Baku" />
+  <City geoname_id="585630" name="Lokbatan" latitude="40.3256" longitude="49.73376" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585642" name="Chinarli" latitude="40.77542" longitude="46.11252" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="585659" name="Lahij" latitude="40.84618" longitude="48.38227" country.iso2="AZ" feature_code="PPL" state.geoname_id="586320" timezone="Asia/Baku" />
+  <City geoname_id="585666" name="Gizilhajili" latitude="40.57723" longitude="46.85776" country.iso2="AZ" feature_code="PPL" state.geoname_id="586112" timezone="Asia/Baku" />
+  <City geoname_id="585688" name="Kyurdakhany" latitude="40.54833" longitude="49.92194" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="585694" name="Kur" latitude="40.90583" longitude="46.1852" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="585736" name="Guzanli" latitude="40.15911" longitude="47.16527" country.iso2="AZ" feature_code="PPL" state.geoname_id="148617" timezone="Asia/Baku" />
+  <City geoname_id="585763" name="Kyurdarmir" latitude="40.34257" longitude="48.15649" country.iso2="AZ" feature_code="PPLA" state.geoname_id="585686" timezone="Asia/Baku" />
+  <City geoname_id="585783" name="Kyudyurlyu" latitude="41.08279" longitude="47.1291" country.iso2="AZ" feature_code="PPL" state.geoname_id="585031" timezone="Asia/Baku" />
+  <City geoname_id="585784" name="Qudula" latitude="41.15131" longitude="47.04232" country.iso2="AZ" feature_code="PPL" state.geoname_id="585031" timezone="Asia/Baku" />
+  <City geoname_id="585802" name="Govlar" latitude="40.94595" longitude="45.73175" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="585838" name="Gobu" latitude="40.40472" longitude="49.71306" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="585892" name="Gilazi" latitude="40.87392" longitude="49.34376" country.iso2="AZ" feature_code="PPL" state.geoname_id="828306" timezone="Asia/Baku" />
+  <City geoname_id="585909" name="Khizi" latitude="40.90847" longitude="49.07481" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828306" timezone="Asia/Baku" />
+  <City geoname_id="585915" name="Khirdalan" latitude="40.44808" longitude="49.75502" country.iso2="AZ" feature_code="PPLA" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="585923" name="Alabashli" latitude="40.78221" longitude="46.26483" country.iso2="AZ" feature_code="PPL" state.geoname_id="828302" timezone="Asia/Baku" />
+  <City geoname_id="585940" name="Khojasan" latitude="40.41293" longitude="49.76904" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586031" name="Korgöz" latitude="40.30446" longitude="49.6236" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586086" name="Gazanbulag" latitude="40.61871" longitude="46.64922" country.iso2="AZ" feature_code="PPL" state.geoname_id="586112" timezone="Asia/Baku" />
+  <City geoname_id="586135" name="Garayeri" latitude="40.78674" longitude="46.31365" country.iso2="AZ" feature_code="PPL" state.geoname_id="828302" timezone="Asia/Baku" />
+  <City geoname_id="586162" name="Qaramanlı" latitude="40.48135" longitude="46.99339" country.iso2="AZ" feature_code="PPL" state.geoname_id="584650" timezone="Asia/Baku" />
+  <City geoname_id="586179" name="Qaraxanlı" latitude="41.04358" longitude="45.65527" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="586222" name="Qaraçı" latitude="41.444" longitude="48.83582" country.iso2="AZ" feature_code="PPL" state.geoname_id="586001" timezone="Asia/Baku" />
+  <City geoname_id="586238" name="Qarabaldır" latitude="40.98012" longitude="47.43968" country.iso2="AZ" feature_code="PPL" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="586255" name="Qandax" latitude="41.47546" longitude="46.54128" country.iso2="AZ" feature_code="PPL" state.geoname_id="584604" timezone="Asia/Baku" />
+  <City geoname_id="586265" name="Vurghun" latitude="41.09524" longitude="45.47111" country.iso2="AZ" feature_code="PPL" state.geoname_id="828297" timezone="Asia/Baku" />
+  <City geoname_id="586268" name="Kalbajar" latitude="40.10984" longitude="46.04446" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586047" timezone="Asia/Baku" />
+  <City geoname_id="586289" name="Qala" latitude="40.44256" longitude="50.16759" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586294" name="Qax İngiloy" latitude="41.42412" longitude="46.93859" country.iso2="AZ" feature_code="PPL" state.geoname_id="586290" timezone="Asia/Baku" />
+  <City geoname_id="586295" name="Qaxbaş" latitude="41.43254" longitude="46.9646" country.iso2="AZ" feature_code="PPL" state.geoname_id="586290" timezone="Asia/Baku" />
+  <City geoname_id="586318" name="Ismayilli" latitude="40.78485" longitude="48.15141" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586320" timezone="Asia/Baku" />
+  <City geoname_id="586340" name="Yeni Suraxanı" latitude="40.43026" longitude="50.03598" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586368" name="Guzdak" latitude="40.37444" longitude="49.68194" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="586375" name="Gyurgyan" latitude="40.39701" longitude="50.33667" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586427" name="Göyçay" latitude="40.65055" longitude="47.74219" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586482" timezone="Asia/Baku" />
+  <City geoname_id="586429" name="Hövsan" latitude="40.37444" longitude="50.08528" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586430" name="Goranboy" latitude="40.61028" longitude="46.78972" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586112" timezone="Asia/Baku" />
+  <City geoname_id="586432" name="Goradil" latitude="40.54861" longitude="49.82972" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="586442" name="Hindarkh" latitude="40.06753" longitude="47.20582" country.iso2="AZ" feature_code="PPL" state.geoname_id="148615" timezone="Asia/Baku" />
+  <City geoname_id="586447" name="Gilgilçay" latitude="41.13932" longitude="49.09038" country.iso2="AZ" feature_code="PPL" state.geoname_id="828304" timezone="Asia/Baku" />
+  <City geoname_id="586481" name="Hokmali" latitude="40.43111" longitude="49.73722" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="586523" name="Ganja" latitude="40.68157" longitude="46.36134" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828298" timezone="Asia/Baku" />
+  <City geoname_id="586526" name="Gamzali" latitude="40.99956" longitude="47.80379" country.iso2="AZ" feature_code="PPL" state.geoname_id="585738" timezone="Asia/Baku" />
+  <City geoname_id="586573" name="Gadabay" latitude="40.57055" longitude="45.81229" country.iso2="AZ" feature_code="PPLA" state.geoname_id="627535" timezone="Asia/Baku" />
+  <City geoname_id="586578" name="Filfili" latitude="41.11693" longitude="47.59512" country.iso2="AZ" feature_code="PPL" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="586581" name="Fatmayı" latitude="40.53015" longitude="49.84486" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="586586" name="Faldarlı" latitude="41.46868" longitude="46.51579" country.iso2="AZ" feature_code="PPL" state.geoname_id="584604" timezone="Asia/Baku" />
+  <City geoname_id="586631" name="Jorat" latitude="40.57176" longitude="49.70509" country.iso2="AZ" feature_code="PPL" state.geoname_id="828305" timezone="Asia/Baku" />
+  <City geoname_id="586652" name="Jeyranbatan" latitude="40.54194" longitude="49.66073" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="586676" name="Calut" latitude="41.0748" longitude="47.42641" country.iso2="AZ" feature_code="PPL" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="586692" name="Zayam" latitude="40.9033" longitude="45.88564" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="586717" name="Dondar Quşçu" latitude="40.9539" longitude="45.61942" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="586736" name="Digah" latitude="40.49257" longitude="49.87477" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="586763" name="Divichibazar" latitude="41.20117" longitude="48.98712" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586725" timezone="Asia/Baku" />
+  <City geoname_id="586765" name="Dashkasan" latitude="40.52393" longitude="46.08186" country.iso2="AZ" feature_code="PPLA" state.geoname_id="586771" timezone="Asia/Baku" />
+  <City geoname_id="586792" name="Dallar" latitude="40.86278" longitude="46.03493" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="586794" name="Dalimammadli" latitude="40.69421" longitude="46.57382" country.iso2="AZ" feature_code="PPL" state.geoname_id="586112" timezone="Asia/Baku" />
+  <City geoname_id="586795" name="Dollyar-Dzhagir" latitude="40.88245" longitude="46.03665" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="586832" name="Çobansığnaq" latitude="40.75244" longitude="45.70645" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="586845" name="Çinarlı" latitude="41.46965" longitude="46.91582" country.iso2="AZ" feature_code="PPL" state.geoname_id="586290" timezone="Asia/Baku" />
+  <City geoname_id="586880" name="Çatax" latitude="40.72622" longitude="45.55919" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="586925" name="Buzovna" latitude="40.51903" longitude="50.11438" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586935" name="Bum" latitude="41.01444" longitude="47.77806" country.iso2="AZ" feature_code="PPL" state.geoname_id="585738" timezone="Asia/Baku" />
+  <City geoname_id="586940" name="Bucaq" latitude="41.07804" longitude="47.36981" country.iso2="AZ" feature_code="PPL" state.geoname_id="584742" timezone="Asia/Baku" />
+  <City geoname_id="586967" name="Binagadi" latitude="40.46602" longitude="49.82783" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586968" name="Biny Selo" latitude="40.45076" longitude="50.08686" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="586971" name="Bilajer" latitude="40.56441" longitude="50.04002" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="587009" name="Banovshalar" latitude="40.12646" longitude="47.0802" country.iso2="AZ" feature_code="PPL" state.geoname_id="148617" timezone="Asia/Baku" />
+  <City geoname_id="587014" name="Begimli" latitude="40.25234" longitude="47.82303" country.iso2="AZ" feature_code="PPL" state.geoname_id="584583" timezone="Asia/Baku" />
+  <City geoname_id="587033" name="Basgal" latitude="40.7552" longitude="48.39104" country.iso2="AZ" feature_code="PPL" state.geoname_id="586320" timezone="Asia/Baku" />
+  <City geoname_id="587045" name="Baş Göynük" latitude="41.32582" longitude="47.11357" country.iso2="AZ" feature_code="PPL" state.geoname_id="585031" timezone="Asia/Baku" />
+  <City geoname_id="587057" name="Barda" latitude="40.37577" longitude="47.12619" country.iso2="AZ" feature_code="PPLA" state.geoname_id="587056" timezone="Asia/Baku" />
+  <City geoname_id="587070" name="Belokany" latitude="41.72626" longitude="46.40478" country.iso2="AZ" feature_code="PPLA" state.geoname_id="587010" timezone="Asia/Baku" />
+  <City geoname_id="587071" name="Balakhani" latitude="40.46344" longitude="49.91893" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="587078" name="Bilajari" latitude="40.4444" longitude="49.80566" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="587084" name="Baku" latitude="40.37767" longitude="49.89201" country.iso2="AZ" feature_code="PPLC" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="587114" name="Hajimalik" latitude="40.63321" longitude="46.41021" country.iso2="AZ" feature_code="PPL" state.geoname_id="585967" timezone="Asia/Baku" />
+  <City geoname_id="587172" name="Aşağı Küngüt" latitude="41.06496" longitude="47.25455" country.iso2="AZ" feature_code="PPL" state.geoname_id="585031" timezone="Asia/Baku" />
+  <City geoname_id="587201" name="Ashaghi Aghjakand" latitude="40.41792" longitude="46.56478" country.iso2="AZ" feature_code="PPL" state.geoname_id="586112" timezone="Asia/Baku" />
+  <City geoname_id="587204" name="Arıqıran" latitude="40.53971" longitude="45.61414" country.iso2="AZ" feature_code="PPL" state.geoname_id="627535" timezone="Asia/Baku" />
+  <City geoname_id="587205" name="Arıqdam" latitude="40.59313" longitude="45.799" country.iso2="AZ" feature_code="PPL" state.geoname_id="627535" timezone="Asia/Baku" />
+  <City geoname_id="587207" name="Pirallahı" latitude="40.47013" longitude="50.32476" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="587261" name="Amirdzhan" latitude="40.42639" longitude="49.98361" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="587270" name="Alvand" latitude="40.10735" longitude="47.87369" country.iso2="AZ" feature_code="PPL" state.geoname_id="584583" timezone="Asia/Baku" />
+  <City geoname_id="587271" name="Alunitdagh" latitude="40.52959" longitude="46.05225" country.iso2="AZ" feature_code="PPL" state.geoname_id="586771" timezone="Asia/Baku" />
+  <City geoname_id="587272" name="Altiaghaj" latitude="40.85785" longitude="48.9354" country.iso2="AZ" feature_code="PPL" state.geoname_id="828306" timezone="Asia/Baku" />
+  <City geoname_id="587319" name="Aliabad" latitude="41.4829" longitude="46.63483" country.iso2="AZ" feature_code="PPL" state.geoname_id="584604" timezone="Asia/Baku" />
+  <City geoname_id="587321" name="Chaikenary" latitude="41.4944" longitude="48.66694" country.iso2="AZ" feature_code="PPL" state.geoname_id="586001" timezone="Asia/Baku" />
+  <City geoname_id="587330" name="Alakol" latitude="40.90684" longitude="45.77025" country.iso2="AZ" feature_code="PPL" state.geoname_id="584861" timezone="Asia/Baku" />
+  <City geoname_id="587361" name="Aghsu" latitude="40.57028" longitude="48.40087" country.iso2="AZ" feature_code="PPLA" state.geoname_id="587342" timezone="Asia/Baku" />
+  <City geoname_id="587362" name="Aghstafa" latitude="41.11889" longitude="45.45389" country.iso2="AZ" feature_code="PPLA" state.geoname_id="828297" timezone="Asia/Baku" />
+  <City geoname_id="587378" name="Ağdaş" latitude="40.64699" longitude="47.4738" country.iso2="AZ" feature_code="PPLA" state.geoname_id="587376" timezone="Asia/Baku" />
+  <City geoname_id="587384" name="Aghjabadi" latitude="40.05015" longitude="47.45937" country.iso2="AZ" feature_code="PPLA" state.geoname_id="148615" timezone="Asia/Baku" />
+  <City geoname_id="615469" name="Böyük Qaramurad" latitude="40.57626" longitude="45.63727" country.iso2="AZ" feature_code="PPL" state.geoname_id="627535" timezone="Asia/Baku" />
+  <City geoname_id="807231" name="Mughan" latitude="40.09902" longitude="48.81886" country.iso2="AZ" feature_code="PPL" state.geoname_id="828315" timezone="Asia/Baku" />
+  <City geoname_id="823981" name="Qabaqçöl" latitude="41.701" longitude="46.262" country.iso2="AZ" feature_code="PPL" state.geoname_id="587010" timezone="Asia/Baku" />
+  <City geoname_id="823985" name="Ashaghi Guzdak" latitude="40.48133" longitude="49.6656" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="824002" name="Daşüz" latitude="41.09712" longitude="47.08369" country.iso2="AZ" feature_code="PPL" state.geoname_id="585031" timezone="Asia/Baku" />
+  <City geoname_id="824003" name="Bakıxanov" latitude="40.41894" longitude="49.96693" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="824023" name="Mahmudlu" latitude="40.85291" longitude="46.16021" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="824026" name="Garaaghajli" latitude="40.93972" longitude="46.37889" country.iso2="AZ" feature_code="PPL" state.geoname_id="828302" timezone="Asia/Baku" />
+  <City geoname_id="824037" name="Hacıhüseynli" latitude="41.45639" longitude="48.64889" country.iso2="AZ" feature_code="PPL" state.geoname_id="585786" timezone="Asia/Baku" />
+  <City geoname_id="824050" name="Aran" latitude="40.62528" longitude="46.97556" country.iso2="AZ" feature_code="PPL" state.geoname_id="584650" timezone="Asia/Baku" />
+  <City geoname_id="824431" name="Soyugbulag" latitude="41.32279" longitude="45.26974" country.iso2="AZ" feature_code="PPL" state.geoname_id="828297" timezone="Asia/Baku" />
+  <City geoname_id="824435" name="Garayazi" latitude="41.30631" longitude="45.24107" country.iso2="AZ" feature_code="PPL" state.geoname_id="828297" timezone="Asia/Baku" />
+  <City geoname_id="824615" name="Samuxlu" latitude="40.50781" longitude="47.16971" country.iso2="AZ" feature_code="PPL" state.geoname_id="587056" timezone="Asia/Baku" />
+  <City geoname_id="828645" name="Shikharkh" latitude="40.33123" longitude="46.88566" country.iso2="AZ" feature_code="PPL" state.geoname_id="409420" timezone="Asia/Baku" />
+  <City geoname_id="863732" name="Ramana" latitude="40.44222" longitude="49.98056" country.iso2="AZ" feature_code="PPLX" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="863761" name="Badamdar" latitude="40.34024" longitude="49.8045" country.iso2="AZ" feature_code="PPL" state.geoname_id="587081" timezone="Asia/Baku" />
+  <City geoname_id="8326746" name="Heydarabad" latitude="39.72286" longitude="44.84846" country.iso2="AZ" feature_code="PPLA2" state.geoname_id="147435" timezone="Asia/Baku" />
+  <City geoname_id="8433121" name="Bahar" latitude="39.73022" longitude="47.7254" country.iso2="AZ" feature_code="PPL" state.geoname_id="146879" timezone="Asia/Baku" />
+  <City geoname_id="8560924" name="Shahriyar" latitude="40.61197" longitude="48.64432" country.iso2="AZ" feature_code="PPL" state.geoname_id="585030" timezone="Asia/Baku" />
+  <City geoname_id="8572256" name="Mehdiabad" latitude="40.49691" longitude="49.8517" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+  <City geoname_id="8630549" name="Samad Vurghun" latitude="40.91895" longitude="46.19056" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="8630550" name="Fuzuli" latitude="40.82076" longitude="46.13223" country.iso2="AZ" feature_code="PPL" state.geoname_id="585059" timezone="Asia/Baku" />
+  <City geoname_id="8630711" name="Institut" latitude="40.71906" longitude="46.41206" country.iso2="AZ" feature_code="PPL" state.geoname_id="828302" timezone="Asia/Baku" />
+  <City geoname_id="11799868" name="Birinci Guzanli" latitude="40.16334" longitude="47.22405" country.iso2="AZ" feature_code="PPL" state.geoname_id="148617" timezone="Asia/Baku" />
+  <City geoname_id="11919070" name="Birinji Zobujug" latitude="39.56271" longitude="47.40833" country.iso2="AZ" feature_code="PPL" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="11919071" name="Dordunju Zobujug" latitude="39.5701" longitude="47.4019" country.iso2="AZ" feature_code="PPL" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="11919072" name="Beshinji Zobujug" latitude="39.57577" longitude="47.39565" country.iso2="AZ" feature_code="PPL" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="11919073" name="Uchunju Zobujug" latitude="39.57066" longitude="47.38902" country.iso2="AZ" feature_code="PPL" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="11919074" name="Ikinji Zobujug" latitude="39.55571" longitude="47.39849" country.iso2="AZ" feature_code="PPL" state.geoname_id="148107" timezone="Asia/Baku" />
+  <City geoname_id="12068173" name="Gizilgaya" latitude="40.63998" longitude="46.34174" country.iso2="AZ" feature_code="PPL" state.geoname_id="585967" timezone="Asia/Baku" />
+  <City geoname_id="12238134" name="28 May" latitude="40.45761" longitude="49.64438" country.iso2="AZ" feature_code="PPL" state.geoname_id="587245" timezone="Asia/Baku" />
+</SeedData>

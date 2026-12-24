@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ISK" name="Iceland Krona" />
+  <Country geoname_id="2629691" name="Iceland" iso2="IS" iso3="ISL" numeric_code="352" currency.code="ISK" capital="Reykjavik" continent="EU" dialling_code="354" languages="is,en,de,da,sv,no" timezones="Atlantic/Reykjavik" latitude="65" longitude="-18" />
+  <State geoname_id="3337403" name="Northwest" country.iso2="IS" code="IS.41" type="ADM1" latitude="65.33333" longitude="-20" />
+  <State geoname_id="3337404" name="Northeast" country.iso2="IS" code="IS.40" type="ADM1" latitude="65.5" longitude="-17" />
+  <State geoname_id="3337405" name="East" country.iso2="IS" code="IS.38" type="ADM1" latitude="65" longitude="-15" />
+  <State geoname_id="3337406" name="South" country.iso2="IS" code="IS.42" type="ADM1" latitude="64" longitude="-19" />
+  <State geoname_id="3426182" name="Capital Region" country.iso2="IS" code="IS.39" type="ADM1" latitude="64.16667" longitude="-21.66667" />
+  <State geoname_id="3426183" name="Southern Peninsula" country.iso2="IS" code="IS.43" type="ADM1" latitude="63.91667" longitude="-22.25" />
+  <State geoname_id="3426184" name="West" country.iso2="IS" code="IS.45" type="ADM1" latitude="64.75" longitude="-21.83333" />
+  <State geoname_id="3426185" name="Westfjords" country.iso2="IS" code="IS.44" type="ADM1" latitude="65.66667" longitude="-22.5" />
+  <City geoname_id="2625189" name="Vopnafjörður" latitude="65.75658" longitude="-14.82777" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2625252" name="Vík í Mýrdal" latitude="63.41944" longitude="-19.00972" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2627130" name="Siglufjörður" latitude="66.15198" longitude="-18.90815" country.iso2="IS" feature_code="PPL" state.geoname_id="3337404" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2627140" name="Seyðisfjörður" latitude="65.26008" longitude="-14.00577" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2627309" name="Sauðárkrókur" latitude="65.74611" longitude="-19.63944" country.iso2="IS" feature_code="PPLA" state.geoname_id="3337403" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2627843" name="Ólafsfjörður" latitude="66.06722" longitude="-18.64399" country.iso2="IS" feature_code="PPL" state.geoname_id="3337404" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2628020" name="Neskaupstaður" latitude="65.14819" longitude="-13.68368" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2629833" name="Norðurþing" latitude="66.04148" longitude="-17.33834" country.iso2="IS" feature_code="PPL" state.geoname_id="3337404" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2630299" name="Höfn" latitude="64.25388" longitude="-15.21212" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2632028" name="Eskifjörður" latitude="65.07306" longitude="-14.01525" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2632132" name="Egilsstaðir" latitude="65.26687" longitude="-14.39485" country.iso2="IS" feature_code="PPLA" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2632287" name="Dalvík" latitude="65.97018" longitude="-18.52861" country.iso2="IS" feature_code="PPL" state.geoname_id="3337404" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2632418" name="Fáskrúðsfjörður" latitude="64.93128" longitude="-14.0189" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2632428" name="Reyðarfjörður" latitude="65.03164" longitude="-14.21832" country.iso2="IS" feature_code="PPL" state.geoname_id="3337405" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="2633274" name="Akureyri" latitude="65.68353" longitude="-18.0878" country.iso2="IS" feature_code="PPLA" state.geoname_id="3337404" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3412011" name="Vogar" latitude="63.9816" longitude="-22.38473" country.iso2="IS" feature_code="PPL" state.geoname_id="3426183" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3412093" name="Vestmannaeyjar" latitude="63.44273" longitude="-20.27339" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3412173" name="Patreksfjörður" latitude="65.59783" longitude="-23.99596" country.iso2="IS" feature_code="PPL" state.geoname_id="3426185" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3412589" name="Þorlákshöfn" latitude="63.85591" longitude="-21.38337" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3412888" name="Stykkishólmur" latitude="65.07537" longitude="-22.72977" country.iso2="IS" feature_code="PPL" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3413604" name="Selfoss" latitude="63.93311" longitude="-20.99712" country.iso2="IS" feature_code="PPLA" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3413727" name="Sandgerði" latitude="64.03762" longitude="-22.70799" country.iso2="IS" feature_code="PPL" state.geoname_id="3426183" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3413829" name="Reykjavík" latitude="64.13548" longitude="-21.89541" country.iso2="IS" feature_code="PPLC" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3414079" name="Ólafsvík" latitude="64.89429" longitude="-23.70918" country.iso2="IS" feature_code="PPL" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3414979" name="Seltjarnarnes" latitude="64.15309" longitude="-21.99499" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415021" name="Mosfellsbær" latitude="64.16667" longitude="-21.7" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415212" name="Kópavogur" latitude="64.11234" longitude="-21.91298" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415496" name="Keflavík" latitude="64.00492" longitude="-22.56242" country.iso2="IS" feature_code="PPLA" state.geoname_id="3426183" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415667" name="Ísafjörður" latitude="66.07475" longitude="-23.13498" country.iso2="IS" feature_code="PPLA" state.geoname_id="3426185" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415720" name="Hvolsvöllur" latitude="63.75069" longitude="-20.22454" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415761" name="Hveragerði" latitude="64.00039" longitude="-21.18602" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3415811" name="Hvammstangi" latitude="65.39711" longitude="-20.94346" country.iso2="IS" feature_code="PPL" state.geoname_id="3337403" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3416439" name="Hellissandur" latitude="64.91757" longitude="-23.88557" country.iso2="IS" feature_code="PPL" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3416453" name="Hella" latitude="63.8348" longitude="-20.40084" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3416706" name="Hafnarfjörður" latitude="64.0671" longitude="-21.93774" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3416839" name="Grundarfjörður" latitude="64.92427" longitude="-23.26313" country.iso2="IS" feature_code="PPL" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3416888" name="Grindavík" latitude="63.83849" longitude="-22.43931" country.iso2="IS" feature_code="PPL" state.geoname_id="3426183" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3417079" name="Garður" latitude="64.07055" longitude="-22.6513" country.iso2="IS" feature_code="PPL" state.geoname_id="3426183" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3417195" name="Garðabær" latitude="64.08865" longitude="-21.92298" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3417528" name="Eyrarbakki" latitude="63.86323" longitude="-21.14915" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3417972" name="Álftanes" latitude="64.1" longitude="-22.01667" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3418076" name="Borgarnes" latitude="64.53834" longitude="-21.92064" country.iso2="IS" feature_code="PPLA" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3418112" name="Bolungarvík" latitude="66.15917" longitude="-23.24941" country.iso2="IS" feature_code="PPL" state.geoname_id="3426185" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3418130" name="Blönduós" latitude="65.65932" longitude="-20.28083" country.iso2="IS" feature_code="PPL" state.geoname_id="3337403" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="3418653" name="Akranes" latitude="64.32179" longitude="-22.0749" country.iso2="IS" feature_code="PPLA2" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="6951090" name="Flúðir" latitude="64.13428" longitude="-20.32265" country.iso2="IS" feature_code="PPL" state.geoname_id="3337406" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="8643894" name="Grundarhverfi" latitude="64.24058" longitude="-21.8367" country.iso2="IS" feature_code="PPL" state.geoname_id="3426182" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="8643948" name="Laugar" latitude="65.72159" longitude="-17.37352" country.iso2="IS" feature_code="PPL" state.geoname_id="3337404" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="8644037" name="Reykjanesbær" latitude="63.99813" longitude="-22.56111" country.iso2="IS" feature_code="PPL" state.geoname_id="3426183" timezone="Atlantic/Reykjavik" />
+  <City geoname_id="11258566" name="Borgarnes" latitude="64.56219" longitude="-21.90082" country.iso2="IS" feature_code="PPL" state.geoname_id="3426184" timezone="Atlantic/Reykjavik" />
+</SeedData>

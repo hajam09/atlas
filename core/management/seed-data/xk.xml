@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="831053" name="Kosovo" iso2="XK" iso3="XKX" numeric_code="000" currency.code="EUR" capital="Pristina" continent="EU" languages="sq,sr" neighbours.iso2="RS,AL,MK,ME" latitude="42.58333" longitude="20.91667" />
+  <State geoname_id="10096138" name="Ferizaj" country.iso2="XK" code="XK.10096138" type="ADM1" latitude="42.36931" longitude="21.14735" />
+  <State geoname_id="10096859" name="Gjakova" country.iso2="XK" code="XK.10096859" type="ADM1" latitude="42.38775" longitude="20.4235" />
+  <State geoname_id="10097357" name="Gjilan" country.iso2="XK" code="XK.10097357" type="ADM1" latitude="42.46078" longitude="21.46716" />
+  <State geoname_id="10097358" name="Mitrovica" country.iso2="XK" code="XK.10097358" type="ADM1" latitude="42.89574" longitude="20.876" />
+  <State geoname_id="10097359" name="Pec" country.iso2="XK" code="XK.10097359" type="ADM1" latitude="42.6632" longitude="20.30072" />
+  <State geoname_id="10097360" name="Pristina" country.iso2="XK" code="XK.10097360" type="ADM1" latitude="42.66308" longitude="21.16486" />
+  <State geoname_id="10097361" name="Prizren" country.iso2="XK" code="XK.10097361" type="ADM1" latitude="42.21566" longitude="20.74232" />
+  <City geoname_id="783770" name="Zvečan" latitude="42.9075" longitude="20.84028" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="783802" name="Zubin Potok" latitude="42.91444" longitude="20.68972" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="784097" name="Vushtrri" latitude="42.82306" longitude="20.9675" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="784372" name="Vitina" latitude="42.32139" longitude="21.35833" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="784759" name="Ferizaj" latitude="42.37056" longitude="21.15528" country.iso2="XK" feature_code="PPLA" state.geoname_id="10096138" timezone="Europe/Belgrade" />
+  <City geoname_id="785238" name="Suva Reka" latitude="42.35861" longitude="20.825" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="785388" name="Štrpce" latitude="42.23944" longitude="21.02722" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096138" timezone="Europe/Belgrade" />
+  <City geoname_id="785485" name="Shtime" latitude="42.43306" longitude="21.03972" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096138" timezone="Europe/Belgrade" />
+  <City geoname_id="785642" name="Srbica" latitude="42.74667" longitude="20.78861" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="785760" name="Slup" latitude="42.50889" longitude="20.28194" country.iso2="XK" feature_code="PPLL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="785879" name="Shipol" latitude="42.86361" longitude="20.84889" country.iso2="XK" feature_code="PPL" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="786096" name="Shaptej" latitude="42.49861" longitude="20.37889" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="786156" name="Irzniq" latitude="42.52" longitude="20.34722" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="786478" name="Ranilug" latitude="42.49222" longitude="21.59889" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="786712" name="Prizren" latitude="42.21389" longitude="20.73972" country.iso2="XK" feature_code="PPLA" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="786714" name="Pristina" latitude="42.67272" longitude="21.16688" country.iso2="XK" feature_code="PPLC" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="786734" name="Prilep" latitude="42.5075" longitude="20.31778" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="786828" name="Pozhar" latitude="42.53722" longitude="20.35111" country.iso2="XK" feature_code="PPLL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="786950" name="Podujeva" latitude="42.91056" longitude="21.19306" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="787155" name="Peqan" latitude="42.38361" longitude="20.82194" country.iso2="XK" feature_code="PPL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="787157" name="Pejë" latitude="42.65913" longitude="20.28828" country.iso2="XK" feature_code="PPLA" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="787182" name="Pasjane" latitude="42.40694" longitude="21.49556" country.iso2="XK" feature_code="PPL" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="787197" name="Partesh" latitude="42.40194" longitude="21.43361" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="787268" name="Pagaruša" latitude="42.42" longitude="20.74222" country.iso2="XK" feature_code="PPLL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="787456" name="Orahovac" latitude="42.39944" longitude="20.65472" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="787534" name="Obiliq" latitude="42.68694" longitude="21.07028" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="787589" name="Novo Brdo" latitude="42.6159" longitude="21.43405" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="787650" name="Nishor" latitude="42.42389" longitude="20.80167" country.iso2="XK" feature_code="PPLL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="788187" name="Mamuša" latitude="42.33083" longitude="20.72694" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="788239" name="Mališevo" latitude="42.48222" longitude="20.74583" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="788470" name="Llazicë" latitude="42.55528" longitude="20.76333" country.iso2="XK" feature_code="PPL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="788533" name="Ljušta" latitude="42.8525" longitude="20.82917" country.iso2="XK" feature_code="PPL" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="788536" name="Lumbardhi" latitude="42.54667" longitude="20.34667" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="788543" name="Lëbushë" latitude="42.56306" longitude="20.29083" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="788571" name="Lybeniq" latitude="42.59778" longitude="20.29139" country.iso2="XK" feature_code="PPL" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="788652" name="Lipljan" latitude="42.52167" longitude="21.12583" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="788726" name="Leshan" latitude="42.32778" longitude="20.78111" country.iso2="XK" feature_code="PPL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="788731" name="Leposaviq" latitude="43.10389" longitude="20.80278" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="788794" name="Laplje Selo" latitude="42.59667" longitude="21.14083" country.iso2="XK" feature_code="PPL" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="789199" name="Kosuriq" latitude="42.57028" longitude="20.46472" country.iso2="XK" feature_code="PPL" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="789225" name="Mitrovicë" latitude="42.88333" longitude="20.86667" country.iso2="XK" feature_code="PPLA" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="789227" name="Kamenica" latitude="42.57806" longitude="21.58028" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="789228" name="Kosovo Polje" latitude="42.66394" longitude="21.09611" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="789427" name="Klokot" latitude="42.37139" longitude="21.37444" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="789455" name="Klina" latitude="42.62167" longitude="20.57778" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="789721" name="Kačanik" latitude="42.23194" longitude="21.25944" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096138" timezone="Europe/Belgrade" />
+  <City geoname_id="789739" name="Junik" latitude="42.47583" longitude="20.27722" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="789996" name="Istok" latitude="42.78083" longitude="20.4875" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="790002" name="Isniq" latitude="42.5575" longitude="20.30278" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="790265" name="Gračanica" latitude="42.60111" longitude="21.19583" country.iso2="XK" feature_code="PPL" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="790354" name="Strellc i Epërm" latitude="42.57843" longitude="20.29398" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="790402" name="Zhabari i Epërm" latitude="42.86389" longitude="20.83167" country.iso2="XK" feature_code="PPL" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="790486" name="Lluka e Eperme" latitude="42.545" longitude="20.30778" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="790674" name="Gjilan" latitude="42.46045" longitude="21.46986" country.iso2="XK" feature_code="PPLA" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="790701" name="Glogovac" latitude="42.62833" longitude="20.89389" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="790704" name="Gllogjan" latitude="42.50722" longitude="20.36278" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="790977" name="Dubova (Driloni)" latitude="42.71194" longitude="20.36972" country.iso2="XK" feature_code="PPLL" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="791043" name="Dranoc" latitude="42.51556" longitude="20.29222" country.iso2="XK" feature_code="PPLL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="791122" name="Dragash" latitude="42.0265" longitude="20.65333" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="791161" name="Strellc i Ulët" latitude="42.58063" longitude="20.31619" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="791207" name="Zhabari i Ultë" latitude="42.87139" longitude="20.84111" country.iso2="XK" feature_code="PPL" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="791309" name="Donja Budriga" latitude="42.40972" longitude="21.455" country.iso2="XK" feature_code="PPL" state.geoname_id="10097357" timezone="Europe/Belgrade" />
+  <City geoname_id="791483" name="Gjinoc" latitude="42.31833" longitude="20.81861" country.iso2="XK" feature_code="PPL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="791539" name="Hani i Elezit" latitude="42.15" longitude="21.29667" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096138" timezone="Europe/Belgrade" />
+  <City geoname_id="791580" name="Deçan" latitude="42.54018" longitude="20.28793" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="791646" name="Gjakovë" latitude="42.38028" longitude="20.43083" country.iso2="XK" feature_code="PPLA" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="791836" name="Cerrcë" latitude="42.77972" longitude="20.45306" country.iso2="XK" feature_code="PPL" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="792079" name="Čabra" latitude="42.90667" longitude="20.7725" country.iso2="XK" feature_code="PPL" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="792185" name="Budakovo" latitude="42.355" longitude="20.925" country.iso2="XK" feature_code="PPLL" state.geoname_id="10097361" timezone="Europe/Belgrade" />
+  <City geoname_id="792202" name="Buqan" latitude="42.55806" longitude="20.45278" country.iso2="XK" feature_code="PPL" state.geoname_id="10097359" timezone="Europe/Belgrade" />
+  <City geoname_id="792375" name="Bradash" latitude="42.94028" longitude="21.13806" country.iso2="XK" feature_code="PPL" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="792381" name="Broboniq" latitude="42.84417" longitude="20.79417" country.iso2="XK" feature_code="PPL" state.geoname_id="10097358" timezone="Europe/Belgrade" />
+  <City geoname_id="793226" name="Papraqan" latitude="42.55278" longitude="20.33111" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="830005" name="Glanica" latitude="42.54933" longitude="21.06336" country.iso2="XK" feature_code="PPLA2" state.geoname_id="10097360" timezone="Europe/Belgrade" />
+  <City geoname_id="830409" name="Lluka e Poshtme" latitude="42.54583" longitude="20.33556" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="830410" name="Lloqan" latitude="42.52444" longitude="20.28083" country.iso2="XK" feature_code="PPL" state.geoname_id="10096859" timezone="Europe/Belgrade" />
+  <City geoname_id="13680108" name="Gropa e Erenikut" latitude="42.5215" longitude="20.1686" country.iso2="XK" feature_code="PPLL" timezone="Europe/Sarajevo" />
+</SeedData>

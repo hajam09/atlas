@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NZD" name="New Zealand Dollar" />
+  <Country geoname_id="1899402" name="Cook Islands" iso2="CK" iso3="COK" numeric_code="184" currency.code="NZD" capital="Avarua" continent="OC" dialling_code="682" languages="en-CK,mi" timezones="Pacific/Rarotonga" />
+  <State geoname_id="11695124" name="Aitutaki" country.iso2="CK" code="CK.11695124" type="ADM1" latitude="-18.85593" longitude="-159.78567" />
+  <State geoname_id="11695126" name="Atiu" country.iso2="CK" code="CK.11695126" type="ADM1" latitude="-19.99569" longitude="-158.10948" />
+  <State geoname_id="11695127" name="Mangaia" country.iso2="CK" code="CK.11695127" type="ADM1" latitude="-21.92601" longitude="-157.91851" />
+  <State geoname_id="11695384" name="Manihiki" country.iso2="CK" code="CK.11695384" type="ADM1" latitude="-10.42603" longitude="-160.97992" />
+  <State geoname_id="11695385" name="Ma'uke" country.iso2="CK" code="CK.11695385" type="ADM1" latitude="-20.16732" longitude="-157.33675" />
+  <State geoname_id="11695386" name="Mitiaro" country.iso2="CK" code="CK.11695386" type="ADM1" latitude="-19.86861" longitude="-157.709" />
+  <State geoname_id="11695387" name="Palmerston" country.iso2="CK" code="CK.11695387" type="ADM1" latitude="-18.05856" longitude="-163.18233" />
+  <State geoname_id="11695388" name="Penrhyn" country.iso2="CK" code="CK.11695388" type="ADM1" latitude="-8.99479" longitude="-157.96555" />
+  <State geoname_id="11695389" name="Pukapuka" country.iso2="CK" code="CK.11695389" type="ADM1" latitude="-10.85371" longitude="-165.84738" />
+  <State geoname_id="11695390" name="Rakahanga" country.iso2="CK" code="CK.11695390" type="ADM1" latitude="-10.03174" longitude="-161.09098" />
+  <State geoname_id="11695425" name="Rarotonga" country.iso2="CK" code="CK.11695425" type="ADM1" latitude="-21.23274" longitude="-159.77245" />
+  <City geoname_id="4035715" name="Avarua" latitude="-21.2075" longitude="-159.77546" country.iso2="CK" feature_code="PPLC" state.geoname_id="11695425" timezone="Pacific/Rarotonga" />
+  <City geoname_id="4036498" name="Matavera" latitude="-21.22444" longitude="-159.73333" country.iso2="CK" feature_code="PPL" state.geoname_id="11695425" timezone="Pacific/Rarotonga" />
+</SeedData>

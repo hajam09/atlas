@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TZS" name="Tanzanian Shilling" />
+  <Country geoname_id="149590" name="Tanzania" iso2="TZ" iso3="TZA" numeric_code="834" currency.code="TZS" capital="Dodoma" continent="AF" dialling_code="255" languages="sw-TZ,en,ar" timezones="Africa/Dar_es_Salaam" neighbours.iso2="MZ,KE,CD,RW,ZM,BI,UG,MW" latitude="-6" longitude="35" />
+  <State geoname_id="148679" name="Kagera" country.iso2="TZ" code="TZ.19" type="ADM1" latitude="-1.91667" longitude="31.25" />
+  <State geoname_id="148724" name="Zanzibar Urban/West" country.iso2="TZ" code="TZ.25" type="ADM1" latitude="-6.16667" longitude="39.25" />
+  <State geoname_id="148725" name="Zanzibar North" country.iso2="TZ" code="TZ.22" type="ADM1" latitude="-5.91667" longitude="39.28333" />
+  <State geoname_id="148728" name="Zanzibar Central/South" country.iso2="TZ" code="TZ.21" type="ADM1" latitude="-6.25" longitude="39.41667" />
+  <State geoname_id="149595" name="Tanga" country.iso2="TZ" code="TZ.18" type="ADM1" latitude="-5.2" longitude="38.28333" />
+  <State geoname_id="149653" name="Tabora" country.iso2="TZ" code="TZ.17" type="ADM1" latitude="-5.25" longitude="32.83333" />
+  <State geoname_id="149876" name="Singida" country.iso2="TZ" code="TZ.16" type="ADM1" latitude="-5.75" longitude="34.66667" />
+  <State geoname_id="150004" name="Shinyanga" country.iso2="TZ" code="TZ.15" type="ADM1" latitude="-3.66667" longitude="32.91667" />
+  <State geoname_id="150442" name="Rukwa" country.iso2="TZ" code="TZ.24" type="ADM1" latitude="-8" longitude="31.41667" />
+  <State geoname_id="150602" name="Pwani" country.iso2="TZ" code="TZ.02" type="ADM1" latitude="-7.25" longitude="38.83333" />
+  <State geoname_id="150732" name="Pemba South" country.iso2="TZ" code="TZ.20" type="ADM1" latitude="-5.33333" longitude="39.75" />
+  <State geoname_id="150733" name="Pemba North" country.iso2="TZ" code="TZ.13" type="ADM1" latitude="-5.05" longitude="39.76667" />
+  <State geoname_id="152219" name="Mwanza" country.iso2="TZ" code="TZ.12" type="ADM1" latitude="-2.75" longitude="33.08333" />
+  <State geoname_id="153214" name="Morogoro" country.iso2="TZ" code="TZ.10" type="ADM1" latitude="-7.91667" longitude="37.25" />
+  <State geoname_id="154375" name="Mbeya" country.iso2="TZ" code="TZ.09" type="ADM1" latitude="-8.2" longitude="33.33333" />
+  <State geoname_id="154775" name="Mara" country.iso2="TZ" code="TZ.08" type="ADM1" latitude="-1.83333" longitude="34.41667" />
+  <State geoname_id="155946" name="Lindi" country.iso2="TZ" code="TZ.07" type="ADM1" latitude="-9.5" longitude="38.5" />
+  <State geoname_id="157449" name="Kilimanjaro" country.iso2="TZ" code="TZ.06" type="ADM1" latitude="-3.75" longitude="37.63333" />
+  <State geoname_id="157732" name="Kigoma" country.iso2="TZ" code="TZ.05" type="ADM1" latitude="-4.75" longitude="30.5" />
+  <State geoname_id="159067" name="Iringa" country.iso2="TZ" code="TZ.04" type="ADM1" latitude="-7.85" longitude="35.55" />
+  <State geoname_id="160192" name="Dodoma" country.iso2="TZ" code="TZ.03" type="ADM1" latitude="-5.91667" longitude="35.91667" />
+  <State geoname_id="160260" name="Dar es Salaam Region" country.iso2="TZ" code="TZ.23" type="ADM1" latitude="-6.83523" longitude="39.19597" />
+  <State geoname_id="161322" name="Arusha" country.iso2="TZ" code="TZ.26" type="ADM1" latitude="-3" longitude="36" />
+  <State geoname_id="435764" name="Manyara" country.iso2="TZ" code="TZ.27" type="ADM1" latitude="-4.5" longitude="36.83333" />
+  <State geoname_id="877416" name="Ruvuma" country.iso2="TZ" code="TZ.14" type="ADM1" latitude="-10.7" longitude="36.23333" />
+  <State geoname_id="877744" name="Mtwara" country.iso2="TZ" code="TZ.11" type="ADM1" latitude="-10.8" longitude="39.13333" />
+  <State geoname_id="8469238" name="Simiyu" country.iso2="TZ" code="TZ.31" type="ADM1" latitude="-3" longitude="34.25" />
+  <State geoname_id="8469239" name="Geita" country.iso2="TZ" code="TZ.28" type="ADM1" latitude="-3.2" longitude="31.9" />
+  <State geoname_id="8469240" name="Katavi" country.iso2="TZ" code="TZ.29" type="ADM1" latitude="-6.4" longitude="31.33333" />
+  <State geoname_id="8469241" name="Njombe" country.iso2="TZ" code="TZ.30" type="ADM1" latitude="-9.41667" longitude="34.75" />
+  <State geoname_id="11124984" name="Songwe" country.iso2="TZ" code="TZ.32" type="ADM1" latitude="-9.01034" longitude="32.80287" />
+  <City geoname_id="148730" name="Zanzibar" latitude="-6.16394" longitude="39.19793" country.iso2="TZ" feature_code="PPLA" state.geoname_id="148724" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="148842" name="Wete" latitude="-5.05589" longitude="39.72938" country.iso2="TZ" feature_code="PPLA" state.geoname_id="150733" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="148942" name="Vwawa" latitude="-9.10806" longitude="32.93472" country.iso2="TZ" feature_code="PPLA" state.geoname_id="11124984" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="148987" name="Vikindu" latitude="-7.00667" longitude="39.29849" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149027" name="Uyovu" latitude="-3.28333" longitude="31.52583" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149039" name="Uwelini" latitude="-5.4" longitude="39.68333" country.iso2="TZ" feature_code="PPL" state.geoname_id="150732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149050" name="Uvinza" latitude="-5.10361" longitude="30.39111" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149070" name="Utete" latitude="-7.98598" longitude="38.75795" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149072" name="Utengule" latitude="-8.9" longitude="33.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149114" name="Usoke" latitude="-5.16667" longitude="32.35" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149129" name="Ushirombo" latitude="-3.49194" longitude="31.96389" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149132" name="Usevia" latitude="-7.1" longitude="31.23333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469240" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149143" name="Usangi" latitude="-3.7" longitude="37.66667" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149151" name="Usagara" latitude="-2.68333" longitude="33" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149155" name="Usa River" latitude="-3.36667" longitude="36.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149158" name="Urunda" latitude="-8.65" longitude="34.3" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149172" name="Urambo" latitude="-5.06667" longitude="32.05" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149239" name="Ulenje" latitude="-8.93333" longitude="33.68333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149402" name="Tunduma" latitude="-9.3" longitude="32.76667" country.iso2="TZ" feature_code="PPL" state.geoname_id="11124984" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149418" name="Tumbi" latitude="-5.06667" longitude="32.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149437" name="Tukuyu" latitude="-9.25" longitude="33.65" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149512" name="Tinde" latitude="-3.88333" longitude="33.2" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149581" name="Tarime" latitude="-1.35" longitude="34.36667" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149606" name="Tanga" latitude="-5.06893" longitude="39.09875" country.iso2="TZ" feature_code="PPLA" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149658" name="Tabora" latitude="-5.01622" longitude="32.82663" country.iso2="TZ" feature_code="PPLA" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149703" name="Sumbawanga" latitude="-7.96667" longitude="31.61667" country.iso2="TZ" feature_code="PPLA" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149768" name="Soni" latitude="-4.85" longitude="38.36667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149775" name="Songwa" latitude="-3.51667" longitude="33.51667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149792" name="Somanda" latitude="-3.36667" longitude="33.95" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149812" name="Sokoni" latitude="-6.43333" longitude="39.55" country.iso2="TZ" feature_code="PPL" state.geoname_id="148728" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149854" name="Sirari" latitude="-1.25367" longitude="34.47596" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149879" name="Singida" latitude="-4.81629" longitude="34.74358" country.iso2="TZ" feature_code="PPLA" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149929" name="Sikonge" latitude="-5.63333" longitude="32.76667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="149996" name="Shirati" latitude="-1.13333" longitude="33.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150006" name="Shinyanga" latitude="-3.66393" longitude="33.42118" country.iso2="TZ" feature_code="PPLA" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150037" name="Shelui" latitude="-4.36667" longitude="34.2" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150044" name="Shanwa" latitude="-3.16667" longitude="33.76667" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150099" name="Sepuka" latitude="-4.75" longitude="34.53333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150103" name="Sengerema" latitude="-2.66667" longitude="32.65" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150276" name="Same" latitude="-4.06667" longitude="37.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150436" name="Rulenge" latitude="-2.7175" longitude="30.6325" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150453" name="Rujewa" latitude="-8.7" longitude="34.38333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150634" name="Puma" latitude="-5" longitude="34.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150689" name="Poli" latitude="-3.36146" longitude="36.81751" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150793" name="Pangani" latitude="-5.42526" longitude="38.97473" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150885" name="Old Shinyanga" latitude="-3.55" longitude="33.4" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="150930" name="Nzega" latitude="-4.21667" longitude="33.18333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151062" name="Nyanguge" latitude="-2.55" longitude="33.2" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151108" name="Nyamuswa" latitude="-1.9" longitude="34.01667" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151211" name="Nyalikungu" latitude="-3.18333" longitude="33.78333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151262" name="Nyakahanga" latitude="-1.60333" longitude="31.14139" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151266" name="Nyakabindi" latitude="-2.63333" longitude="33.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151363" name="Nsunga" latitude="-1.14389" longitude="31.39472" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151373" name="Nshamba" latitude="-1.79833" longitude="31.55111" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151424" name="Nkove" latitude="-7.95" longitude="30.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151445" name="Nkoaranga" latitude="-3.33391" longitude="36.84887" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151479" name="Njombe" latitude="-9.34917" longitude="34.77167" country.iso2="TZ" feature_code="PPLA" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151567" name="Nguruka" latitude="-5.10917" longitude="31.04194" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151599" name="Ngudu" latitude="-2.96667" longitude="33.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151610" name="Ngorongoro" latitude="-3.23973" longitude="35.48747" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151678" name="Ngerengere" latitude="-6.75" longitude="38.11667" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151711" name="Ngara" latitude="-2.51222" longitude="30.65583" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151720" name="Nganane" latitude="-6.4" longitude="39.55" country.iso2="TZ" feature_code="PPL" state.geoname_id="148728" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151775" name="Ndungu" latitude="-4.36667" longitude="38.05" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151872" name="Ndago" latitude="-4.6" longitude="34.35" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151920" name="Nansio" latitude="-2.13333" longitude="33.05" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151929" name="Nangwa" latitude="-4.46667" longitude="35.45" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151986" name="Namanyere" latitude="-7.51667" longitude="31.05" country.iso2="TZ" feature_code="PPL" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="151988" name="Namanga" latitude="-2.55116" longitude="36.78377" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152009" name="Nakatunguru" latitude="-2.11667" longitude="33.06667" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152042" name="Naberera" latitude="-4.2" longitude="36.93333" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152169" name="Mwembe" latitude="-4.15" longitude="37.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152183" name="Mwaya" latitude="-9.55" longitude="33.95" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152224" name="Mwanza" latitude="-2.51667" longitude="32.9" country.iso2="TZ" feature_code="PPLA" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152265" name="Mwanga" latitude="-4.8" longitude="38.2" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152376" name="Mwadui" latitude="-3.55" longitude="33.6" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152403" name="Mvomero" latitude="-6.25" longitude="38.66667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152451" name="Musoma" latitude="-1.5" longitude="33.8" country.iso2="TZ" feature_code="PPLA" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152497" name="Muriti" latitude="-1.98333" longitude="32.91667" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152546" name="Mungaa" latitude="-4.96667" longitude="34.88333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152570" name="Muleba" latitude="-1.83972" longitude="31.65444" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152632" name="Muheza" latitude="-5.16667" longitude="38.78333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152663" name="Mugumu" latitude="-1.85" longitude="34.7" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152689" name="Mugango" latitude="-1.68333" longitude="33.7" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152718" name="Mtwango" latitude="-9.01667" longitude="34.8" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152743" name="Mto wa Mbu" latitude="-3.35" longitude="35.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152781" name="Mtinko" latitude="-4.55" longitude="34.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152793" name="Mtimbira" latitude="-8.78333" longitude="36.35" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152877" name="Mtambile" latitude="-5.38333" longitude="39.7" country.iso2="TZ" feature_code="PPL" state.geoname_id="150732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="152933" name="Msowero" latitude="-6.53333" longitude="37.2" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153046" name="Msanga" latitude="-6.05" longitude="36.03333" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153094" name="Mpwapwa" latitude="-6.35" longitude="36.48333" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153176" name="Mpanda" latitude="-6.34379" longitude="31.06951" country.iso2="TZ" feature_code="PPLA" state.geoname_id="8469240" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153209" name="Moshi" latitude="-3.35" longitude="37.33333" country.iso2="TZ" feature_code="PPLA" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153220" name="Morogoro" latitude="-6.82102" longitude="37.66122" country.iso2="TZ" feature_code="PPLA" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153247" name="Monduli" latitude="-3.3" longitude="36.45" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153352" name="Mlowo" latitude="-9" longitude="32.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="11124984" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153384" name="Mlimba" latitude="-8.8" longitude="35.81667" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153408" name="Mlangali" latitude="-9.78333" longitude="34.51667" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153412" name="Mlandizi" latitude="-6.7" longitude="38.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153423" name="Mlalo" latitude="-4.93333" longitude="38.93333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153482" name="Mkuranga" latitude="-7.11799" longitude="39.20782" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153585" name="Mkokotoni" latitude="-5.87506" longitude="39.25523" country.iso2="TZ" feature_code="PPLA" state.geoname_id="148725" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153600" name="Mkoani" latitude="-5.36667" longitude="39.65" country.iso2="TZ" feature_code="PPL" state.geoname_id="150732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153709" name="Mwandiga" latitude="-4.83" longitude="29.65806" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153759" name="Misungwi" latitude="-2.85" longitude="33.08333" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153772" name="Misasi" latitude="-3" longitude="33.08333" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153871" name="Mikumi" latitude="-7.40409" longitude="36.98309" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="153955" name="Micheweni" latitude="-4.96667" longitude="39.83333" country.iso2="TZ" feature_code="PPL" state.geoname_id="150733" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154002" name="Mhango" latitude="-3.28333" longitude="32.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154097" name="Mgandu" latitude="-5.95" longitude="34.13333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154309" name="Mbumi" latitude="-7.90577" longitude="39.21047" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154313" name="Mbulu" latitude="-3.85" longitude="35.53333" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154321" name="Mbuguni" latitude="-3.56667" longitude="36.95" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154380" name="Mbeya" latitude="-8.9" longitude="33.45" country.iso2="TZ" feature_code="PPLA" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154470" name="Mazinde" latitude="-4.8" longitude="38.21667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154551" name="Matundasi" latitude="-8.45" longitude="33.28333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154566" name="Matui" latitude="-4.8" longitude="38.25" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154576" name="Matonga" latitude="-2.38333" longitude="34.08333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154635" name="Matamba" latitude="-8.98333" longitude="33.96667" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154638" name="Matai" latitude="-8.3" longitude="31.51667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154648" name="Maswa" latitude="-2.68333" longitude="33.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154654" name="Masumbwe" latitude="-3.63333" longitude="32.18333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154666" name="Masoko" latitude="-9.33333" longitude="33.75" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154780" name="Maramba" latitude="-5.05" longitude="38.61667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154805" name="Mapinga" latitude="-6.6" longitude="39.06667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154837" name="Manyoni" latitude="-5.75" longitude="34.83333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154915" name="Maneromango" latitude="-7.1988" longitude="38.78478" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154987" name="Mambali" latitude="-4.55" longitude="32.68333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="154995" name="Malya" latitude="-2.98333" longitude="33.51667" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155016" name="Malinyi" latitude="-8.93333" longitude="36.13333" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155052" name="Malangali" latitude="-8.56667" longitude="34.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155056" name="Malampaka" latitude="-3.13333" longitude="33.53333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155076" name="Makuyuni" latitude="-4.73333" longitude="38.1" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155077" name="Makuyuni" latitude="-3.55" longitude="36.1" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155093" name="Makungu" latitude="-8.73333" longitude="35.28333" country.iso2="TZ" feature_code="PPL" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155101" name="Makumbako" latitude="-8.85" longitude="34.83333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155125" name="Makongolosi" latitude="-8.4" longitude="33.15" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155187" name="Makanya" latitude="-4.36667" longitude="37.83333" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155244" name="Majengo" latitude="-5.15" longitude="38.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155263" name="Mahonda" latitude="-6.45" longitude="39.46667" country.iso2="TZ" feature_code="PPL" state.geoname_id="148728" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155274" name="Mahenge" latitude="-8.68333" longitude="36.71667" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155285" name="Mahanje" latitude="-9.93333" longitude="35.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155307" name="Kihangara" latitude="-2.58333" longitude="33.35" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155310" name="Magugu" latitude="-4.01667" longitude="35.76667" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155321" name="Magomeni" latitude="-6.8" longitude="39.25" country.iso2="TZ" feature_code="PPLX" state.geoname_id="160260" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155322" name="Magomeni" latitude="-5.23333" longitude="38.11667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155334" name="Magole" latitude="-6.37697" longitude="37.37373" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155405" name="Mafinga" latitude="-7.25" longitude="35.06667" country.iso2="TZ" feature_code="PPL" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155514" name="Mabamba" latitude="-3.59833" longitude="30.50194" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155515" name="Mabama" latitude="-5.13333" longitude="32.53333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155569" name="Lushoto" latitude="-4.78333" longitude="38.28333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155584" name="Lupiro" latitude="-8.38333" longitude="36.66667" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155743" name="Lugoba" latitude="-6.45" longitude="38.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155794" name="Lubata" latitude="-6.1" longitude="37.45" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155848" name="Longido" latitude="-2.73319" longitude="36.69773" country.iso2="TZ" feature_code="PPLA2" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="155921" name="Liwale" latitude="-9.76667" longitude="37.93333" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156025" name="Lembeni" latitude="-3.78333" longitude="37.61667" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156080" name="Lalago" latitude="-3.45" longitude="33.95" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156098" name="Laela" latitude="-8.56667" longitude="32.05" country.iso2="TZ" feature_code="PPL" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156111" name="Kyela" latitude="-9.58333" longitude="33.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156124" name="Kyaka" latitude="-1.25222" longitude="31.42028" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156312" name="Kwakoa" latitude="-3.76667" longitude="37.71667" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156479" name="Korogwe" latitude="-5.15" longitude="38.48333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156493" name="Kongwa" latitude="-6.2" longitude="36.41667" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156510" name="Kondoa" latitude="-4.9" longitude="35.78333" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156513" name="Konde" latitude="-4.95" longitude="39.75" country.iso2="TZ" feature_code="PPL" state.geoname_id="150733" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156588" name="Koani Ndogo" latitude="-6.13333" longitude="39.28333" country.iso2="TZ" feature_code="PPL" state.geoname_id="148728" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156589" name="Koani" latitude="-6.13333" longitude="39.28333" country.iso2="TZ" feature_code="PPLA" state.geoname_id="148728" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156627" name="Kiwira" latitude="-9.17307" longitude="33.54152" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156636" name="Kiwengwa" latitude="-5.98957" longitude="39.3768" country.iso2="TZ" feature_code="PPL" state.geoname_id="148725" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156918" name="Kisiwani" latitude="-4.13333" longitude="37.95" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156963" name="Kishapu" latitude="-3.61667" longitude="33.86667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156973" name="Kisesa" latitude="-2.55" longitude="33.03333" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156974" name="Kisesa" latitude="-3.08333" longitude="34.15" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="156996" name="Kisarawe" latitude="-6.9" longitude="39.06667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157014" name="Kisanga" latitude="-7.43622" longitude="37.70337" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157045" name="Kirya" latitude="-3.91667" longitude="37.48333" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157107" name="Kirando" latitude="-7.41667" longitude="30.6" country.iso2="TZ" feature_code="PPL" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157198" name="Kiomboi" latitude="-4.26667" longitude="34.36667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157247" name="Kintinku" latitude="-5.88333" longitude="35.23333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157268" name="Kingori" latitude="-3.28333" longitude="36.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157366" name="Kimamba" latitude="-6.78333" longitude="37.13333" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157377" name="Kilwa Masoko" latitude="-8.9251" longitude="39.5131" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157403" name="Kilosa" latitude="-6.83333" longitude="36.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157429" name="Kilindoni" latitude="-7.91446" longitude="39.66204" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157448" name="Kilimatinde" latitude="-5.85" longitude="34.95" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157632" name="Kijini" latitude="-5.85" longitude="39.31667" country.iso2="TZ" feature_code="PPL" state.geoname_id="148725" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157653" name="Kihurio" latitude="-4.46667" longitude="38.06667" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157738" name="Kigoma" latitude="-4.87694" longitude="29.62667" country.iso2="TZ" feature_code="PPLA" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157826" name="Kidodi" latitude="-7.60361" longitude="37.00438" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157863" name="Kidatu" latitude="-7.69916" longitude="36.95722" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157960" name="Kibondo" latitude="-3.58639" longitude="30.72028" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="157977" name="Kibiti" latitude="-7.72178" longitude="38.93749" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158006" name="Kibaya" latitude="-5.3" longitude="36.56667" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158016" name="Kibara" latitude="-2.15" longitude="33.45" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158024" name="Kibakwe" latitude="-6.71667" longitude="36.36667" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158027" name="Kibaha" latitude="-6.76667" longitude="38.91667" country.iso2="TZ" feature_code="PPLA" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158151" name="Katumba" latitude="-9.23333" longitude="33.61667" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158160" name="Katoro" latitude="-2.99983" longitude="31.93261" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158161" name="Katoro" latitude="-1.39972" longitude="31.50028" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158178" name="Katesh" latitude="-4.52483" longitude="35.3849" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158179" name="Katerero" latitude="-1.4" longitude="31.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158214" name="Kasulu" latitude="-4.57667" longitude="30.1025" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158253" name="Kassambya" latitude="-1.2" longitude="31.45" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158289" name="Kasamwa" latitude="-2.85" longitude="32.43333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158321" name="Karema" latitude="-6.82052" longitude="30.43887" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469240" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158324" name="Kiratu" latitude="-3.33333" longitude="35.66667" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158422" name="Kandete" latitude="-9.15" longitude="33.8" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158492" name="Kamachumu" latitude="-1.61861" longitude="31.62" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158514" name="Kaliua" latitude="-5.06056" longitude="31.79361" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158563" name="Kakonko" latitude="-3.28278" longitude="30.96417" country.iso2="TZ" feature_code="PPL" state.geoname_id="157732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158597" name="Kahama" latitude="-3.83333" longitude="32.6" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158684" name="Kabanga" latitude="-2.63861" longitude="30.46778" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158825" name="Izazi" latitude="-7.2" longitude="35.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158876" name="Itumba" latitude="-9.4" longitude="33.18333" country.iso2="TZ" feature_code="PPL" state.geoname_id="11124984" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158904" name="Itigi" latitude="-5.7" longitude="34.48333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="158974" name="Issenye" latitude="-2" longitude="34.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159045" name="Isaka" latitude="-3.9" longitude="32.93333" country.iso2="TZ" feature_code="PPL" state.geoname_id="150004" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159071" name="Iringa" latitude="-7.76667" longitude="35.7" country.iso2="TZ" feature_code="PPLA" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159107" name="Ipinda" latitude="-9.48333" longitude="33.9" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159134" name="Inyonga" latitude="-6.71667" longitude="32.06667" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469240" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159179" name="Ilula" latitude="-7.6766" longitude="36.03658" country.iso2="TZ" feature_code="PPL" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159186" name="Ilongero" latitude="-4.66667" longitude="34.86667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159218" name="Ilembula" latitude="-8.9" longitude="34.58333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159219" name="Ilembo" latitude="-9.25" longitude="33.38333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159242" name="Ikwiriri" latitude="-7.95618" longitude="38.97164" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159267" name="Ikungi" latitude="-5.13333" longitude="34.76667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159380" name="Igurusi" latitude="-8.85" longitude="33.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159382" name="Igurubi" latitude="-4" longitude="33.7" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159386" name="Igunga" latitude="-4.28333" longitude="33.88333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159398" name="Igugunu" latitude="-4.56667" longitude="34.63333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149876" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159492" name="Ifakara" latitude="-8.13333" longitude="36.68333" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159647" name="Hedaru" latitude="-4.5" longitude="37.9" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159675" name="Handeni" latitude="-5.43333" longitude="38.01667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159908" name="Geita" latitude="-2.8725" longitude="32.2325" country.iso2="TZ" feature_code="PPLA" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159909" name="Geiro" latitude="-6.15" longitude="36.86667" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159936" name="Gamba" latitude="-5.9" longitude="39.3" country.iso2="TZ" feature_code="PPL" state.geoname_id="148725" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="159951" name="Galappo" latitude="-4.26667" longitude="35.85" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160073" name="Endasak" latitude="-4.41667" longitude="35.51667" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160141" name="Dunda" latitude="-8.11667" longitude="34.25" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160172" name="Dongobesh" latitude="-4.06667" longitude="35.38333" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160196" name="Dodoma" latitude="-6.17221" longitude="35.73947" country.iso2="TZ" feature_code="PPLC" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160263" name="Dar es Salaam" latitude="-6.82349" longitude="39.26951" country.iso2="TZ" feature_code="PPLA" state.geoname_id="160260" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160266" name="Dareda" latitude="-4.21667" longitude="35.55" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160464" name="Chimala" latitude="-8.85637" longitude="34.02393" country.iso2="TZ" feature_code="PPL" state.geoname_id="154375" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160552" name="Chato" latitude="-2.63778" longitude="31.76694" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160592" name="Chanika" latitude="-5.41667" longitude="38.01667" country.iso2="TZ" feature_code="PPL" state.geoname_id="149595" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160660" name="Chalinze" latitude="-6.63784" longitude="38.35396" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160670" name="Chala" latitude="-7.58333" longitude="31.26667" country.iso2="TZ" feature_code="PPL" state.geoname_id="150442" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160677" name="Chake Chake" latitude="-5.24586" longitude="39.76659" country.iso2="TZ" feature_code="PPLA" state.geoname_id="150732" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160798" name="Butiama" latitude="-1.76667" longitude="33.96667" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160833" name="Buseresere" latitude="-3.04877" longitude="31.88542" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160877" name="Bungu" latitude="-7.63369" longitude="39.05818" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160892" name="Bunda" latitude="-2.02153" longitude="33.87109" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160950" name="Bukonyo" latitude="-1.95" longitude="32.93333" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160961" name="Bukoba" latitude="-1.33167" longitude="31.81222" country.iso2="TZ" feature_code="PPLA" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="160971" name="Bukene" latitude="-4.23333" longitude="32.88333" country.iso2="TZ" feature_code="PPL" state.geoname_id="149653" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161022" name="Bugene" latitude="-1.59111" longitude="31.14028" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161023" name="Bugarama" latitude="-2.87056" longitude="30.52806" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161044" name="Bububu" latitude="-6.1" longitude="39.21667" country.iso2="TZ" feature_code="PPL" state.geoname_id="148724" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161100" name="Boma la Ngombe" latitude="-3.33333" longitude="37.15" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161154" name="Biharamulo" latitude="-2.63194" longitude="31.30889" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161197" name="Basotu" latitude="-4.36667" longitude="35.08333" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161204" name="Bashanet" latitude="-4.23333" longitude="35.41667" country.iso2="TZ" feature_code="PPL" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161218" name="Bariadi" latitude="-2.8" longitude="33.98333" country.iso2="TZ" feature_code="PPLA3" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161290" name="Bagamoyo" latitude="-6.44222" longitude="38.90422" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161312" name="Babati" latitude="-4.21667" longitude="35.75" country.iso2="TZ" feature_code="PPLA" state.geoname_id="435764" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="161325" name="Arusha" latitude="-3.36667" longitude="36.68333" country.iso2="TZ" feature_code="PPLA" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="389505" name="Kakunyu" latitude="-1.00611" longitude="30.94139" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877378" name="Tunduru" latitude="-11.06667" longitude="37.35" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877384" name="Tingi" latitude="-11.3" longitude="35.03333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877391" name="Tandahimba" latitude="-10.75" longitude="39.63333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877401" name="Songea" latitude="-10.68333" longitude="35.65" country.iso2="TZ" feature_code="PPLA" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877433" name="Ruangwa" latitude="-10.06667" longitude="38.93333" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877471" name="Nyangao" latitude="-10.33333" longitude="39.28333" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877532" name="Newala Kisimani" latitude="-10.95" longitude="39.28333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877534" name="Newala" latitude="-10.93333" longitude="39.3" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877581" name="Nanyamba" latitude="-10.68333" longitude="39.83333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877588" name="Nanhyanga" latitude="-10.8" longitude="39.55" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877597" name="Nangomba" latitude="-10.9" longitude="38.5" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877605" name="Nanganga" latitude="-10.38333" longitude="39.15" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877631" name="Namikupa" latitude="-10.83333" longitude="39.6" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877670" name="Namalenga" latitude="-10.95" longitude="39.1" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877702" name="Nachingwea" latitude="-10.3725" longitude="38.76251" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877747" name="Mtwara" latitude="-10.26667" longitude="40.18333" country.iso2="TZ" feature_code="PPLA" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877784" name="Mtama" latitude="-10.3" longitude="39.36667" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877925" name="Mingoyo" latitude="-10.10526" longitude="39.61859" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="877998" name="Mbinga" latitude="-10.93333" longitude="35.01667" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878006" name="Mbekenyera" latitude="-10" longitude="38.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878023" name="Mbamba Bay" latitude="-11.28333" longitude="34.76667" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878041" name="Matiri" latitude="-10.75" longitude="34.9" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878054" name="Masuguru" latitude="-11.36667" longitude="38.41667" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878058" name="Masasi" latitude="-10.71667" longitude="38.8" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878073" name="Maposeni" latitude="-10.58333" longitude="35.4" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878087" name="Manda" latitude="-10.46667" longitude="34.58333" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469241" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878121" name="Mahuta" latitude="-10.86667" longitude="39.45" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878141" name="Madimba" latitude="-10.4" longitude="40.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878184" name="Lulindi" latitude="-10.81667" longitude="39.13333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878195" name="Lukuledi" latitude="-10.56667" longitude="38.8" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878223" name="Luchingu" latitude="-10.9" longitude="39.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878242" name="Liuli" latitude="-11.08333" longitude="34.63333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878281" name="Lindi" latitude="-9.99709" longitude="39.71649" country.iso2="TZ" feature_code="PPLA" state.geoname_id="155946" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878362" name="Kitangari" latitude="-10.65" longitude="39.33333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878367" name="Kitama" latitude="-10.71667" longitude="39.73333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878400" name="Kigonsera" latitude="-10.8" longitude="35.05" country.iso2="TZ" feature_code="PPL" state.geoname_id="877416" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="878455" name="Chiungutwa" latitude="-10.88333" longitude="38.98333" country.iso2="TZ" feature_code="PPL" state.geoname_id="877744" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="6640202" name="Merelani" latitude="-3.56182" longitude="36.97895" country.iso2="TZ" feature_code="PPL" state.geoname_id="161322" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="7284275" name="Nungwi" latitude="-5.72651" longitude="39.2987" country.iso2="TZ" feature_code="PPL" state.geoname_id="148725" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="8549456" name="Magu" latitude="-2.59075" longitude="33.44619" country.iso2="TZ" feature_code="PPL" state.geoname_id="152219" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="8549608" name="Mhalamba" latitude="-2.5812" longitude="32.00991" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="9063978" name="Kisasa" latitude="-6.17526" longitude="35.79266" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="9256290" name="Mutukula" latitude="-1.00111" longitude="31.415" country.iso2="TZ" feature_code="PPL" state.geoname_id="148679" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="9399202" name="Mvomero" latitude="-6.30122" longitude="37.44398" country.iso2="TZ" feature_code="PPLA2" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="11905975" name="Tarakea" latitude="-3.00083" longitude="37.56416" country.iso2="TZ" feature_code="PPL" state.geoname_id="157449" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132454" name="Diobahika" latitude="-3.33907" longitude="31.52344" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469239" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132455" name="Dumila" latitude="-6.38395" longitude="37.34331" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132456" name="Kibaigwa" latitude="-6.08125" longitude="36.64657" country.iso2="TZ" feature_code="PPL" state.geoname_id="160192" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132457" name="Madizini" latitude="-6.14089" longitude="37.63604" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132458" name="Mafinga" latitude="-8.30019" longitude="35.29366" country.iso2="TZ" feature_code="PPL" state.geoname_id="159067" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132459" name="Matongo" latitude="-1.46771" longitude="34.52279" country.iso2="TZ" feature_code="PPL" state.geoname_id="154775" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132460" name="Mwandege" latitude="-6.97558" longitude="39.2893" country.iso2="TZ" feature_code="PPL" state.geoname_id="150602" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132461" name="Mwanhuzi" latitude="-3.52723" longitude="34.31513" country.iso2="TZ" feature_code="PPL" state.geoname_id="8469238" timezone="Africa/Dar_es_Salaam" />
+  <City geoname_id="13132462" name="Ruaha" latitude="-7.65685" longitude="36.98299" country.iso2="TZ" feature_code="PPL" state.geoname_id="153214" timezone="Africa/Dar_es_Salaam" />
+</SeedData>

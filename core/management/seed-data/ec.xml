@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="3658394" name="Ecuador" iso2="EC" iso3="ECU" numeric_code="218" currency.code="USD" capital="Quito" continent="SA" dialling_code="593" languages="es-EC" timezones="America/Guayaquil,Pacific/Galapagos" neighbours.iso2="PE,CO" latitude="-1.25" longitude="-78.25" />
+  <State geoname_id="3649953" name="Zamora Chinchipe" country.iso2="EC" code="EC.20" type="ADM1" latitude="-4.25" longitude="-78.83333" />
+  <State geoname_id="3650445" name="Tungurahua Province" country.iso2="EC" code="EC.19" type="ADM1" latitude="-1.25" longitude="-78.5" />
+  <State geoname_id="3653224" name="Pichincha" country.iso2="EC" code="EC.18" type="ADM1" latitude="-0.08333" longitude="-78.5" />
+  <State geoname_id="3653392" name="Pastaza Province" country.iso2="EC" code="EC.17" type="ADM1" latitude="-1.66667" longitude="-76.83333" />
+  <State geoname_id="3653890" name="Napo" country.iso2="EC" code="EC.23" type="ADM1" latitude="-0.62915" longitude="-77.83164" />
+  <State geoname_id="3654005" name="Morona-Santiago Province" country.iso2="EC" code="EC.15" type="ADM1" latitude="-2.5" longitude="-77.91667" />
+  <State geoname_id="3654451" name="Manabí" country.iso2="EC" code="EC.14" type="ADM1" latitude="-0.66667" longitude="-80.08333" />
+  <State geoname_id="3654592" name="Los Ríos" country.iso2="EC" code="EC.13" type="ADM1" latitude="-1.41667" longitude="-79.58333" />
+  <State geoname_id="3654665" name="Loja" country.iso2="EC" code="EC.12" type="ADM1" latitude="-4.16667" longitude="-79.5" />
+  <State geoname_id="3655635" name="Imbabura" country.iso2="EC" code="EC.11" type="ADM1" latitude="0.37631" longitude="-78.32371" />
+  <State geoname_id="3657505" name="Guayas" country.iso2="EC" code="EC.10" type="ADM1" latitude="-2" longitude="-79.83333" />
+  <State geoname_id="3657879" name="Galápagos" country.iso2="EC" code="EC.01" type="ADM1" latitude="-0.67015" longitude="-90.87341" />
+  <State geoname_id="3657986" name="Esmeraldas" country.iso2="EC" code="EC.09" type="ADM1" latitude="0.83333" longitude="-79.25" />
+  <State geoname_id="3658195" name="El Oro" country.iso2="EC" code="EC.08" type="ADM1" latitude="-3.5" longitude="-79.83333" />
+  <State geoname_id="3658766" name="Cotopaxi" country.iso2="EC" code="EC.07" type="ADM1" latitude="-0.83333" longitude="-78.83333" />
+  <State geoname_id="3659237" name="Chimborazo Province" country.iso2="EC" code="EC.06" type="ADM1" latitude="-1.91667" longitude="-78.75" />
+  <State geoname_id="3659718" name="Carchi" country.iso2="EC" code="EC.05" type="ADM1" latitude="0.75" longitude="-78.08333" />
+  <State geoname_id="3659849" name="Canar" country.iso2="EC" code="EC.04" type="ADM1" latitude="-2.5" longitude="-79" />
+  <State geoname_id="3660130" name="Bolívar" country.iso2="EC" code="EC.03" type="ADM1" latitude="-1.58333" longitude="-79.08333" />
+  <State geoname_id="3660431" name="Azuay" country.iso2="EC" code="EC.02" type="ADM1" latitude="-3.08333" longitude="-79.33333" />
+  <State geoname_id="3830305" name="Sucumbíos" country.iso2="EC" code="EC.22" type="ADM1" latitude="0.1" longitude="-76.86667" />
+  <State geoname_id="3830306" name="Orellana Province" country.iso2="EC" code="EC.24" type="ADM1" latitude="-0.75" longitude="-76.41667" />
+  <State geoname_id="7062136" name="Santo Domingo de los Tsáchilas" country.iso2="EC" code="EC.26" type="ADM1" latitude="-0.28945" longitude="-79.18577" />
+  <State geoname_id="7062138" name="Santa Elena" country.iso2="EC" code="EC.25" type="ADM1" latitude="-2.08333" longitude="-80.58333" />
+  <City geoname_id="3649877" name="Zuña" latitude="-2.18781" longitude="-78.35907" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3649879" name="Zumbahua" latitude="-0.96098" longitude="-78.89839" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3649914" name="Zaruma" latitude="-3.69227" longitude="-79.61254" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3649929" name="Bolívar" latitude="0.44604" longitude="-80.04376" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3649959" name="Zamora" latitude="-4.06446" longitude="-78.95123" country.iso2="EC" feature_code="PPLA" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3649968" name="Zambi" latitude="-3.91445" longitude="-79.53616" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3650039" name="Yaruquíes" latitude="-1.68908" longitude="-78.67636" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3650040" name="Yaruquí" latitude="-0.16544" longitude="-78.31627" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3650053" name="Yantzaza" latitude="-3.83299" longitude="-78.76122" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3650075" name="Yanayacu" latitude="-1.43361" longitude="-78.66487" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3650121" name="Yaguachi Nuevo" latitude="-2.09757" longitude="-79.69261" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3650186" name="Vinces" latitude="-1.55637" longitude="-79.75249" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3650199" name="Vilcabamba" latitude="-4.26077" longitude="-79.22265" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3650222" name="Viche" latitude="0.65848" longitude="-79.54084" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3650267" name="Ventanas" latitude="-1.44285" longitude="-79.46274" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3650273" name="El Empalme" latitude="-1.04491" longitude="-79.6384" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3650275" name="Veintiocho de Mayo" latitude="-3.63617" longitude="-78.92654" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3650294" name="Valladolid" latitude="-4.55137" longitude="-79.13199" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3650301" name="Valencia" latitude="-0.95312" longitude="-79.35513" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3650312" name="Valdez" latitude="1.24917" longitude="-78.98306" country.iso2="EC" feature_code="PPL" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3650341" name="Urdaneta" latitude="-3.60534" longitude="-79.21076" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3650344" name="Urcuquí" latitude="0.41845" longitude="-78.19477" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3650400" name="Tutupali" latitude="-3.52936" longitude="-78.95075" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3650431" name="Tupigachi" latitude="0.077" longitude="-78.18108" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3650463" name="Tumbaco" latitude="-0.21477" longitude="-78.40067" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3650464" name="Tumbabiro" latitude="0.46125" longitude="-78.19168" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3650472" name="Tulcán" latitude="0.8124" longitude="-77.71709" country.iso2="EC" feature_code="PPLA" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3650554" name="Tosagua" latitude="-0.78585" longitude="-80.2346" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3650576" name="Tonchigüe" latitude="0.82829" longitude="-79.94627" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3650604" name="Tocachi" latitude="0.04404" longitude="-78.28913" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3650612" name="Toacaso" latitude="-0.75734" longitude="-78.68657" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3650616" name="Tixán" latitude="-2.15196" longitude="-78.80322" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3650624" name="Tisaleo" latitude="-1.34891" longitude="-78.66931" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3650626" name="Tiputini" latitude="-0.78774" longitude="-75.5293" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="3650663" name="Timbiré" latitude="0.95905" longitude="-78.86516" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3650712" name="Tenguel" latitude="-2.99542" longitude="-79.79154" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3650715" name="Tendales" latitude="-3.12201" longitude="-79.84602" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3650721" name="Tena" latitude="-0.9961" longitude="-77.81315" country.iso2="EC" feature_code="PPLA" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3650729" name="Telembí" latitude="0.80802" longitude="-78.92845" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3650744" name="Tayuza" latitude="-2.69826" longitude="-78.23879" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3650771" name="Tarapoa" latitude="-0.12425" longitude="-76.3457" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3650775" name="Taquil" latitude="-3.89018" longitude="-79.28906" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3650786" name="Tanicuchí" latitude="-0.78135" longitude="-78.63824" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3650855" name="Taisha" latitude="-2.33965" longitude="-77.46031" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3650901" name="Tababela" latitude="-0.18627" longitude="-78.34409" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3650907" name="Suscal" latitude="-2.43728" longitude="-79.05172" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3650956" name="Sucúa" latitude="-2.45737" longitude="-78.17102" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3650960" name="Sucre" latitude="-1.27987" longitude="-80.41776" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3650961" name="Sucre" latitude="-1.26369" longitude="-78.4947" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3650975" name="La Bocana" latitude="0.86038" longitude="-79.87476" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651026" name="Sinincay" latitude="-2.85107" longitude="-79.01478" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3651038" name="Simón Bolívar" latitude="-2.18471" longitude="-80.35916" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3651039" name="Simón Bolívar" latitude="-2.00248" longitude="-79.48517" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3651040" name="Simiatug" latitude="-1.29177" longitude="-78.96072" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651066" name="Sigsig" latitude="-3.05089" longitude="-78.79563" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3651075" name="Sigchos" latitude="-0.7047" longitude="-78.88868" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3651084" name="Villa La Unión" latitude="-1.70179" longitude="-78.77346" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3651087" name="Sibambe" latitude="-2.22599" longitude="-78.89088" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3651092" name="Shushufindi" latitude="-0.18555" longitude="-76.64491" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3651138" name="Shell" latitude="-1.50538" longitude="-78.06332" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3651164" name="Sevilla Don Bosco" latitude="-2.31577" longitude="-78.10141" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3651182" name="Selva Alegre" latitude="-3.55121" longitude="-79.34549" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651183" name="Selva Alegre" latitude="0.93229" longitude="-78.85987" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651186" name="Cuellaje" latitude="0.39824" longitude="-78.52654" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3651236" name="Sardinas" latitude="-0.38433" longitude="-77.83746" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3651245" name="Saraguro" latitude="-3.62459" longitude="-79.23919" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651251" name="Saquisilí" latitude="-0.8399" longitude="-78.667" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3651258" name="San Vicente de Pusir" latitude="0.49348" longitude="-78.04609" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3651282" name="San Vicente" latitude="-0.58998" longitude="-80.40704" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3651297" name="Santo Domingo de los Colorados" latitude="-0.25368" longitude="-79.17628" country.iso2="EC" feature_code="PPLA" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="3651313" name="Playa de Oro" latitude="0.87582" longitude="-78.79493" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651319" name="Santiago" latitude="-3.7938" longitude="-79.28192" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651320" name="Santiago" latitude="-1.69968" longitude="-78.99985" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651338" name="Santa Rosa de Flandes" latitude="-2.63689" longitude="-79.64748" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3651356" name="Santa Rosa" latitude="-3.45571" longitude="-79.9637" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3651377" name="Santa Rosa" latitude="-1.28199" longitude="-78.66371" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3651411" name="Santa Lucía" latitude="-2.18333" longitude="-80" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3651412" name="Santa Lucía" latitude="-1.7158" longitude="-79.98586" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3651430" name="Santa Fé" latitude="-1.61424" longitude="-79.01211" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651438" name="Santa Elena" latitude="-2.22652" longitude="-80.85807" country.iso2="EC" feature_code="PPLA" state.geoname_id="7062138" timezone="America/Guayaquil" />
+  <City geoname_id="3651457" name="Santa Clara" latitude="-1.26399" longitude="-77.88739" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3651495" name="Santa Ana de Vuelta Larga" latitude="-1.20784" longitude="-80.37059" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3651502" name="San Simón" latitude="-1.64114" longitude="-78.99012" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651504" name="San Sebastián de Yuluc" latitude="-3.37078" longitude="-79.43836" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651505" name="San Sebastián del Coca" latitude="-0.33909" longitude="-77.00571" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="3651515" name="San Roque" latitude="-3.72748" longitude="-79.66866" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3651517" name="San Roque" latitude="0.30201" longitude="-78.23332" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3651544" name="Puerto Libre" latitude="0.19132" longitude="-77.48802" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3651545" name="San Pedro de Los Cofanes" latitude="-0.1379" longitude="-76.85299" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3651546" name="San Pedro de La Bendita" latitude="-3.94256" longitude="-79.43461" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651587" name="San Pablo de Tenta" latitude="-3.5981" longitude="-79.28787" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651612" name="San Miguelito" latitude="-1.20419" longitude="-78.53825" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3651613" name="San Miguel" latitude="-1.04559" longitude="-78.59019" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3651639" name="San Miguel de Bolívar" latitude="-1.70935" longitude="-79.04201" country.iso2="EC" feature_code="PPL" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651650" name="San Mateo" latitude="-0.95958" longitude="-80.81057" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3651671" name="San Luis" latitude="-1.70937" longitude="-78.64533" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3651679" name="San Lucas" latitude="-3.73719" longitude="-79.26313" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3651693" name="San Lorenzo" latitude="-1.67609" longitude="-78.99725" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651694" name="San Lorenzo de Esmeraldas" latitude="1.28626" longitude="-78.83514" country.iso2="EC" feature_code="PPL" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651703" name="San Juan de Pastocalle" latitude="-0.72692" longitude="-78.63548" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3651704" name="San Juan de Ilumán" latitude="0.27297" longitude="-78.23363" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3651705" name="San Juan Bosco" latitude="-3.11905" longitude="-78.53089" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3651726" name="San Juan" latitude="-1.66667" longitude="-79.76667" country.iso2="EC" feature_code="PPL" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3651727" name="San Juan" latitude="-1.62709" longitude="-79.56001" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3651728" name="San Juan" latitude="-1.63384" longitude="-78.78255" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3651743" name="San José de Quichinche" latitude="0.23677" longitude="-78.28883" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3651747" name="San José del Tambo" latitude="-1.95606" longitude="-79.23633" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3651750" name="Chamanga" latitude="0.26879" longitude="-79.95519" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651791" name="San José de Ancón" latitude="-1.75991" longitude="-80.76901" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062138" timezone="America/Guayaquil" />
+  <City geoname_id="3651841" name="San Isidro de Patulú" latitude="-1.58565" longitude="-78.69001" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3651842" name="San Isidro" latitude="0.60215" longitude="-77.98673" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3651843" name="San Isidro" latitude="-0.379" longitude="-80.18561" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3651855" name="San Gregorio" latitude="0.5283" longitude="-79.97049" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651857" name="Sangolquí" latitude="-0.33405" longitude="-78.45217" country.iso2="EC" feature_code="PPL" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3651868" name="San Gabriel" latitude="0.59354" longitude="-77.83066" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3651871" name="San Francisco de Onzole" latitude="0.88721" longitude="-79.07775" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3651960" name="San Carlos" latitude="-1.11595" longitude="-79.43625" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3651968" name="San Blas" latitude="0.4125" longitude="-78.20507" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3651980" name="San Antonio de Bayushig" latitude="-1.54851" longitude="-78.52045" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3651992" name="San Antonio" latitude="-3.98193" longitude="-79.66496" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3652029" name="San Antonio" latitude="0.33266" longitude="-78.17046" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3652035" name="San Andrés" latitude="-1.59157" longitude="-78.70243" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3652065" name="Samborondón" latitude="-1.96071" longitude="-79.72566" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3652089" name="El Salitre" latitude="-1.8302" longitude="-79.8179" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3652100" name="Salinas" latitude="-2.21452" longitude="-80.95151" country.iso2="EC" feature_code="PPL" state.geoname_id="7062138" timezone="America/Guayaquil" />
+  <City geoname_id="3652104" name="Salima" latitude="0.32441" longitude="-79.96445" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3652123" name="Salango" latitude="-1.59239" longitude="-80.84262" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652187" name="Sabanilla" latitude="-3.96593" longitude="-79.05659" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3652189" name="Sabanilla" latitude="-1.84338" longitude="-80.22248" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3652257" name="Rosa Zarate" latitude="0.32779" longitude="-79.47407" country.iso2="EC" feature_code="PPL" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3652314" name="Rocafuerte" latitude="1.06735" longitude="-79.37374" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3652315" name="Rocafuerte" latitude="-0.92447" longitude="-80.45017" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652325" name="Río Verde" latitude="1.07282" longitude="-79.41255" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3652344" name="Ríochico" latitude="-0.99506" longitude="-80.41655" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652350" name="Riobamba" latitude="-1.66506" longitude="-78.65887" country.iso2="EC" feature_code="PPLA" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3652361" name="Ricaurte" latitude="-2.86198" longitude="-78.96435" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3652362" name="Ricaurte" latitude="-1.57147" longitude="-79.46772" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3652364" name="Ricaurte" latitude="-0.58257" longitude="-80.04133" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652457" name="Quisapincha" latitude="-1.2349" longitude="-78.68463" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3652462" name="Quito" latitude="-0.22985" longitude="-78.52495" country.iso2="EC" feature_code="PPLC" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3652478" name="Quiroga" latitude="0.28295" longitude="-78.28492" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3652500" name="Quingue" latitude="0.71788" longitude="-80.0944" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3652519" name="Quimiag" latitude="-1.658" longitude="-78.56737" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3652567" name="Quevedo" latitude="-1.02881" longitude="-79.46264" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3652573" name="Quero" latitude="-1.38068" longitude="-78.6083" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3652584" name="Puyo" latitude="-1.49156" longitude="-78.00337" country.iso2="EC" feature_code="PPLA" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3652639" name="Punín" latitude="-1.76584" longitude="-78.65654" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3652649" name="Pungalá" latitude="-1.81726" longitude="-78.59325" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3652684" name="Pujilí" latitude="-0.95759" longitude="-78.69636" country.iso2="EC" feature_code="PPL" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3652694" name="Puerto Villamil" latitude="-0.95542" longitude="-90.96654" country.iso2="EC" feature_code="PPL" state.geoname_id="3657879" timezone="Pacific/Galapagos" />
+  <City geoname_id="3652720" name="Puerto Pechiche" latitude="-1.42602" longitude="-79.56037" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3652725" name="Puerto Napo" latitude="-1.04231" longitude="-77.7939" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3652731" name="Puerto López" latitude="-1.55873" longitude="-80.80931" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652734" name="Puerto Limón" latitude="-0.3881" longitude="-79.37325" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="3652743" name="Puerto Francisco de Orellana" latitude="-0.44967" longitude="-76.99724" country.iso2="EC" feature_code="PPLA" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="3652749" name="Puerto de Cayo" latitude="-1.34858" longitude="-80.73908" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652757" name="Puerto Bolívar" latitude="-3.26649" longitude="-79.99749" country.iso2="EC" feature_code="PPL" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3652758" name="Puerto Baquerizo Moreno" latitude="-0.90172" longitude="-89.61021" country.iso2="EC" feature_code="PPLA" state.geoname_id="3657879" timezone="Pacific/Galapagos" />
+  <City geoname_id="3652764" name="Puerto Ayora" latitude="-0.74018" longitude="-90.3138" country.iso2="EC" feature_code="PPL" state.geoname_id="3657879" timezone="Pacific/Galapagos" />
+  <City geoname_id="3652780" name="Puela" latitude="-1.51507" longitude="-78.50744" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3652791" name="Pueblo Viejo" latitude="-1.55069" longitude="-79.53362" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3652797" name="Pueblo Nuevo" latitude="-1.20888" longitude="-80.06888" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652918" name="Valle de La Virgen" latitude="-1.7405" longitude="-80.19562" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3652928" name="Posorja" latitude="-2.70924" longitude="-80.24719" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3652941" name="Portoviejo" latitude="-1.05764" longitude="-80.45145" country.iso2="EC" feature_code="PPLA" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3652943" name="Portovelo" latitude="-3.71601" longitude="-79.61893" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3652977" name="Pomasqui" latitude="-0.0542" longitude="-78.45382" country.iso2="EC" feature_code="PPL" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3653015" name="Playas" latitude="-2.63199" longitude="-80.38808" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3653127" name="Piñas Grande" latitude="-3.66782" longitude="-79.69635" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3653130" name="Piñas" latitude="-3.68017" longitude="-79.68169" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3653137" name="Pimocha" latitude="-1.83349" longitude="-79.60813" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3653146" name="Pimampiro" latitude="0.39093" longitude="-77.94094" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3653159" name="Píllaro" latitude="-1.17381" longitude="-78.55092" country.iso2="EC" feature_code="PPL" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3653181" name="San Bartolomé de Pinllo" latitude="-1.29823" longitude="-78.72696" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3653203" name="Piedras" latitude="-3.63663" longitude="-79.91519" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3653220" name="Picoazá" latitude="-1.03603" longitude="-80.49335" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3653253" name="Perucho" latitude="0.11012" longitude="-78.42423" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3653275" name="Penipe" latitude="-1.56592" longitude="-78.53159" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3653287" name="Pelileo" latitude="-1.33057" longitude="-78.54523" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3653292" name="Pedro Vicente Maldonado" latitude="0.08527" longitude="-79.05095" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3653293" name="Pedro Pablo Gómez" latitude="-1.62688" longitude="-80.56084" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3653295" name="Pedro Carbo" latitude="-1.81619" longitude="-80.23431" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3653307" name="Pedernales" latitude="0.07168" longitude="-80.05216" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3653331" name="Paute" latitude="-2.77957" longitude="-78.76155" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3653403" name="Pasaje" latitude="-3.32561" longitude="-79.80697" country.iso2="EC" feature_code="PPL" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3653424" name="El Paraíso de Celén" latitude="-3.60111" longitude="-79.33934" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3653437" name="San Gerardo de Pacaicaguán" latitude="-1.63919" longitude="-78.61637" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3653450" name="Papallacta" latitude="-0.37654" longitude="-78.14241" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3653523" name="Palora" latitude="-1.70087" longitude="-77.96609" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3653540" name="Palmira" latitude="-2.08155" longitude="-78.73106" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3653571" name="Pallatanga" latitude="-1.99856" longitude="-78.96629" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3653581" name="Palestina" latitude="-1.93709" longitude="-79.71396" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3653583" name="Palestina" latitude="-1.62825" longitude="-79.97932" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3653587" name="Palenque" latitude="-1.43757" longitude="-79.7569" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3653595" name="Palanda" latitude="-4.64953" longitude="-79.1323" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3653609" name="Paján" latitude="-1.55266" longitude="-80.42846" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3653641" name="Pacto" latitude="0.14238" longitude="-78.76658" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3653664" name="Paccha" latitude="-3.58811" longitude="-79.66553" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3653665" name="Paccha" latitude="-2.89888" longitude="-78.9348" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3653673" name="Pablo Arenas" latitude="0.50122" longitude="-78.19166" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3653679" name="Oyacachi" latitude="-0.21311" longitude="-78.08836" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3653693" name="Otavalo" latitude="0.23457" longitude="-78.26248" country.iso2="EC" feature_code="PPL" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3653727" name="San Felipe de Oña" latitude="-3.46986" longitude="-79.15436" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3653733" name="Olmedo" latitude="-3.93435" longitude="-79.64646" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3653735" name="Olmedo" latitude="-1.39527" longitude="-80.2108" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3653771" name="Nulti" latitude="-2.91667" longitude="-78.85" country.iso2="EC" feature_code="PPL" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3653773" name="Nuevo Rocafuerte" latitude="-0.92624" longitude="-75.40243" country.iso2="EC" feature_code="PPL" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="3653778" name="Nueva Tarqui" latitude="-3.45864" longitude="-78.66442" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3653801" name="Nono" latitude="-0.06694" longitude="-78.57732" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3653806" name="Noboa" latitude="-1.41115" longitude="-80.39402" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3653816" name="Las Nieves" latitude="-3.34186" longitude="-79.11528" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3653841" name="Nazón" latitude="-2.70241" longitude="-78.91014" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3653845" name="Nayón" latitude="-0.15817" longitude="-78.43923" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3653858" name="San Francisco de Natabuela" latitude="0.3384" longitude="-78.19378" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3653873" name="Naranjito" latitude="-2.17071" longitude="-79.465" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3653882" name="Naranjal" latitude="-2.67638" longitude="-79.61735" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3653917" name="Nambacola" latitude="-4.14105" longitude="-79.43063" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3653932" name="Nabón" latitude="-3.33875" longitude="-79.06572" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3653962" name="Mulaló" latitude="-0.78064" longitude="-78.57534" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3653967" name="Muisne" latitude="0.61045" longitude="-80.0186" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3654020" name="Moraspungo" latitude="-1.17409" longitude="-79.22341" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3654033" name="Morales" latitude="-3.71873" longitude="-79.5432" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3654055" name="Montecristi" latitude="-1.04576" longitude="-80.65889" country.iso2="EC" feature_code="PPL" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3654063" name="Montalvo" latitude="-2.04934" longitude="-77.00856" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3654064" name="Montalvo" latitude="-1.79008" longitude="-79.28759" country.iso2="EC" feature_code="PPL" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3654066" name="Montalvo" latitude="1.05012" longitude="-79.31189" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3654135" name="Mocha" latitude="-1.4191" longitude="-78.66202" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3654137" name="Mocache" latitude="-1.18891" longitude="-79.50619" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3654173" name="Mira" latitude="0.55069" longitude="-78.04034" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3654182" name="Mindo" latitude="-0.05201" longitude="-78.77633" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3654215" name="Milagro" latitude="-2.13396" longitude="-79.59337" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3654247" name="Mera" latitude="-1.46053" longitude="-78.11348" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3654248" name="Santiago de Méndez" latitude="-2.71851" longitude="-78.31936" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3654255" name="Membrillal" latitude="-1.23781" longitude="-80.66546" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3654272" name="Matus" latitude="-1.55823" longitude="-78.50279" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3654340" name="Mariano Moreno" latitude="-2.8561" longitude="-78.73087" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3654341" name="Mariano Acosta" latitude="0.2966" longitude="-77.98287" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3654358" name="Marcos Espinel" latitude="-1.17402" longitude="-78.5242" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3654367" name="Marcabelí" latitude="-3.7839" longitude="-79.91227" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3654403" name="Manuel J. Calle" latitude="-2.35615" longitude="-79.39949" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3654405" name="San Antonio de Manú" latitude="-3.48638" longitude="-79.41077" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3654410" name="Manta" latitude="-0.94937" longitude="-80.73137" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3654460" name="Malvas" latitude="-3.65941" longitude="-79.62724" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3654474" name="Malimpia" latitude="0.41439" longitude="-79.42889" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3654475" name="Maldonado" latitude="1.06953" longitude="-78.90866" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3654484" name="Malacatos" latitude="-4.21908" longitude="-79.25991" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3654488" name="Majua" latitude="0.70384" longitude="-79.5293" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3654504" name="Madre Tierra" latitude="-1.5423" longitude="-78.03471" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3654529" name="Machalilla" latitude="-1.47382" longitude="-80.76384" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3654533" name="Machala" latitude="-3.25886" longitude="-79.95876" country.iso2="EC" feature_code="PPLA" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3654536" name="Machachi" latitude="-0.51273" longitude="-78.57066" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3654541" name="Macas" latitude="-2.30741" longitude="-78.12026" country.iso2="EC" feature_code="PPLA" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3654545" name="Macará" latitude="-4.38184" longitude="-79.94521" country.iso2="EC" feature_code="PPL" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3654613" name="Los Encuentros" latitude="-3.75993" longitude="-78.64803" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3654636" name="Los Andes" latitude="0.49808" longitude="-77.93833" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3654650" name="Lomas de Sargentillo" latitude="-1.88082" longitude="-80.08354" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3654667" name="Loja" latitude="-3.99313" longitude="-79.20422" country.iso2="EC" feature_code="PPLA" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3654709" name="Llano Chico" latitude="-0.12742" longitude="-78.44429" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3654724" name="Llacao" latitude="-2.86667" longitude="-78.88333" country.iso2="EC" feature_code="PPL" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3654740" name="Limoncocha" latitude="-0.41053" longitude="-76.62387" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3654764" name="Licto" latitude="-1.80539" longitude="-78.60409" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3654767" name="Lincán" latitude="-1.65284" longitude="-78.70592" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3654810" name="La Victoria de Imbana" latitude="-3.8468" longitude="-79.12021" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3654837" name="Laurel" latitude="-1.78474" longitude="-79.90908" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3654842" name="La Unión" latitude="-2.85" longitude="-78.78333" country.iso2="EC" feature_code="PPL" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3654845" name="La Unión" latitude="-1.70763" longitude="-79.39447" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3654849" name="La Unión" latitude="0.81017" longitude="-79.866" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3654853" name="La Troncal" latitude="-2.42466" longitude="-79.34159" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3654864" name="La Tingue" latitude="-3.91059" longitude="-79.5785" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3654870" name="Latacunga" latitude="-0.93424" longitude="-78.6152" country.iso2="EC" feature_code="PPLA" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3654910" name="Las Naves" latitude="-1.28584" longitude="-79.31473" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3654977" name="Lascano" latitude="-1.53068" longitude="-80.23042" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3655021" name="La Puntilla" latitude="-2.13556" longitude="-79.86588" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3655025" name="La Providencia" latitude="-1.55206" longitude="-78.54326" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3655048" name="La Paz" latitude="-3.701" longitude="-78.89673" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3655051" name="La Paz" latitude="0.50961" longitude="-77.86597" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3655086" name="La Merced de Buenos Aires" latitude="0.61765" longitude="-78.3175" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3655098" name="La Merced" latitude="-0.29286" longitude="-78.39977" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3655117" name="La Maná" latitude="-0.94096" longitude="-79.22655" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3655121" name="Magdalena" latitude="-1.66364" longitude="-79.06802" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3655131" name="La Libertad" latitude="-2.233" longitude="-80.91039" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3655132" name="La Libertad" latitude="0.65325" longitude="-77.94381" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3655141" name="La Joya de Los Sachas" latitude="-0.29394" longitude="-76.85573" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="3655185" name="Nueva Loja" latitude="0.086" longitude="-76.89528" country.iso2="EC" feature_code="PPLA" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3655233" name="La Esperanza" latitude="0.29791" longitude="-78.11935" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3655272" name="La Concordia" latitude="0.00801" longitude="-79.39462" country.iso2="EC" feature_code="PPLA2" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="3655276" name="Concepción" latitude="0.6054" longitude="-78.12651" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3655339" name="La Bocana" latitude="-3.689" longitude="-79.90254" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3655350" name="La Avanzada" latitude="-3.53779" longitude="-79.95881" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3655385" name="Junín" latitude="-0.92777" longitude="-80.20583" country.iso2="EC" feature_code="PPL" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3655398" name="Julcuy" latitude="-1.47698" longitude="-80.62584" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3655412" name="Juan Benigno Vela" latitude="-1.30173" longitude="-78.69407" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3655413" name="Padre Juan Bautista Aguirre" latitude="-1.87691" longitude="-79.86209" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3655424" name="Joséguango Bajo" latitude="-0.81842" longitude="-78.59521" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3655446" name="Jipijapa" latitude="-1.34841" longitude="-80.57913" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3655462" name="Jesús María" latitude="-2.56825" longitude="-79.54587" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3655522" name="Jama" latitude="-0.20172" longitude="-80.26358" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3655545" name="Izamba" latitude="-1.22704" longitude="-78.58631" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3655556" name="Isla de Bejucal" latitude="-1.6775" longitude="-79.64494" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3655557" name="Isinliví" latitude="-0.75932" longitude="-78.8698" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3655560" name="Isidro Ayora" latitude="-1.88048" longitude="-80.14509" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3655638" name="Imantag" latitude="0.35716" longitude="-78.24871" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3655652" name="Ilapo" latitude="-1.54201" longitude="-78.58667" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3655673" name="Ibarra" latitude="0.34881" longitude="-78.12462" country.iso2="EC" feature_code="PPLA" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3655687" name="Huertas" latitude="-3.60704" longitude="-79.63216" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3655720" name="Huaquillas" latitude="-3.47523" longitude="-80.23084" country.iso2="EC" feature_code="PPL" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3655733" name="Huambi" latitude="-2.53653" longitude="-78.16324" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3655734" name="Guambaló" latitude="-1.38807" longitude="-78.53221" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3655800" name="Antonio José de Holguín" latitude="-1.09798" longitude="-78.60374" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3655857" name="Yamana" latitude="-4.00016" longitude="-79.69839" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3656129" name="San Rafael" latitude="-0.31166" longitude="-78.45944" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3656943" name="Guaytacama" latitude="-0.82498" longitude="-78.64158" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3657455" name="Guizhaguiña" latitude="-3.69333" longitude="-79.55152" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3657458" name="El Güismi" latitude="-3.55671" longitude="-78.56439" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3657487" name="Uimbí" latitude="0.95798" longitude="-78.77188" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3657497" name="Guayquichuma" latitude="-3.82259" longitude="-79.57445" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3657509" name="Guayaquil" latitude="-2.19616" longitude="-79.88621" country.iso2="EC" feature_code="PPLA" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3657530" name="Guasuntos" latitude="-2.2324" longitude="-78.81334" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3657542" name="Guasaganda Centro" latitude="-0.80287" longitude="-79.16001" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3657571" name="Guaranda" latitude="-1.59106" longitude="-78.99903" country.iso2="EC" feature_code="PPLA" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3657582" name="Guanujo" latitude="-1.56046" longitude="-79.00888" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3657594" name="Guano" latitude="-1.60689" longitude="-78.63726" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3657613" name="Guanazán" latitude="-3.45935" longitude="-79.4921" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3657615" name="Guanando" latitude="-1.54566" longitude="-78.54385" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3657621" name="Guamote" latitude="-1.93499" longitude="-78.71043" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3657652" name="Gualel" latitude="-3.77022" longitude="-79.3756" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3657654" name="Guale" latitude="-1.63004" longitude="-80.23922" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3657661" name="Gualaquiza" latitude="-3.40352" longitude="-78.58148" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3657670" name="Gualaceo" latitude="-2.89418" longitude="-78.77907" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3657699" name="Guadalupe" latitude="-3.84664" longitude="-78.88896" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3657722" name="Guabo" latitude="-3.24401" longitude="-79.82874" country.iso2="EC" feature_code="PPL" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3657776" name="Gonzol" latitude="-2.26223" longitude="-78.84673" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3657778" name="Gonzanamá" latitude="-4.23081" longitude="-79.43545" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3657794" name="Girón" latitude="-3.16042" longitude="-79.14752" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3657796" name="Gima" latitude="-3.19109" longitude="-78.95787" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3657810" name="General Vernaza" latitude="-1.76275" longitude="-79.79105" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3657811" name="General Proaño" latitude="-2.26676" longitude="-78.12982" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3657813" name="General Morales" latitude="-2.40772" longitude="-79.02322" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3657814" name="General Leonidas Plaza Gutiérrez" latitude="-2.96677" longitude="-78.43207" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3657838" name="García Moreno" latitude="0.56017" longitude="-77.94819" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3657877" name="Galera" latitude="0.81656" longitude="-80.04648" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3657919" name="Flavio Alfaro" latitude="-0.40501" longitude="-79.90468" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3657928" name="Fernández Salvador" latitude="0.59999" longitude="-77.75227" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3657934" name="Febres Cordero" latitude="-1.99365" longitude="-79.35514" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3657936" name="Fátima" latitude="-1.42806" longitude="-77.99948" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3657940" name="Facundo Vela" latitude="-1.20551" longitude="-79.065" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3657990" name="Esmeraldas" latitude="0.9592" longitude="-79.65397" country.iso2="EC" feature_code="PPLA" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3658036" name="Emilio María Terán" latitude="-1.22326" longitude="-78.51252" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3658053" name="El Triunfo" latitude="-1.93333" longitude="-79.96667" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3658055" name="El Triunfo" latitude="-1.30496" longitude="-78.4043" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3658078" name="Tambo" latitude="-2.50987" longitude="-78.92746" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3658118" name="El Rosario" latitude="-3.78495" longitude="-79.60649" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3658186" name="El Pangui" latitude="-3.62575" longitude="-78.58836" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3658192" name="Eloy Alfaro" latitude="-2.16919" longitude="-79.83987" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3658194" name="Eloy Alfaro" latitude="-0.40133" longitude="-80.08017" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3658262" name="El Esfuerzo" latitude="-0.41645" longitude="-79.27563" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="3658263" name="El Eno" latitude="-0.06687" longitude="-76.87907" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3658293" name="El Corazón" latitude="-1.13663" longitude="-79.08137" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3658307" name="El Cisne" latitude="-3.85128" longitude="-79.42634" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3658314" name="El Chaco" latitude="-0.33904" longitude="-77.81115" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3658336" name="El Carmen" latitude="-0.27527" longitude="-79.46222" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3658379" name="El Ángel" latitude="0.62022" longitude="-77.94098" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3658380" name="Eloy Alfaro" latitude="-1.47121" longitude="-80.53392" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3658396" name="Echeandía" latitude="-1.43208" longitude="-79.28018" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3658444" name="Doctor Miguel Egas Cabezas" latitude="0.2502" longitude="-78.24371" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3658452" name="Diez de Agosto" latitude="-1.45829" longitude="-77.90637" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3658488" name="Déleg" latitude="-2.7725" longitude="-78.91913" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3658501" name="Daule" latitude="-1.86032" longitude="-79.97683" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3658502" name="Daule" latitude="0.40624" longitude="-80.01332" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3658533" name="Cuyabeno" latitude="-0.26501" longitude="-75.89186" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3658572" name="Curtincapa" latitude="-3.73102" longitude="-79.54934" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3658625" name="Cumbayá" latitude="-0.19874" longitude="-78.43013" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3658627" name="Cumbaratza" latitude="-3.99422" longitude="-78.86671" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3658628" name="Cumandá" latitude="-2.20497" longitude="-79.1358" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3658666" name="Cuenca" latitude="-2.8953" longitude="-78.9963" country.iso2="EC" feature_code="PPLA" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3658698" name="Cubijíes" latitude="-1.64471" longitude="-78.58815" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3658701" name="Cube" latitude="0.57364" longitude="-79.64418" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3658746" name="Cristóbal Colón" latitude="0.606" longitude="-77.81192" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3658778" name="Cotaló" latitude="-1.4315" longitude="-78.51301" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3658781" name="Cotacachi" latitude="0.29947" longitude="-78.26565" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3658822" name="Coronel Marcelino Maridueña" latitude="-2.21025" longitude="-79.43734" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3658854" name="Convento" latitude="-0.27689" longitude="-80.03679" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3658899" name="Concepción" latitude="1.03651" longitude="-78.82888" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3658932" name="Colón" latitude="-1.11295" longitude="-80.41389" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3658948" name="Colimes" latitude="-1.54566" longitude="-80.01158" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3658960" name="Colaisaca" latitude="-4.31809" longitude="-79.69301" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3658968" name="Cojimíes" latitude="0.36644" longitude="-80.03592" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659050" name="Yerbero" latitude="0.58543" longitude="-79.48398" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3659051" name="Chuquiribamba" latitude="-3.84181" longitude="-79.34495" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659072" name="Chunchi" latitude="-2.28971" longitude="-78.91987" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3659075" name="Chumundé" latitude="0.83098" longitude="-79.41922" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3659087" name="Chucchilán" latitude="-0.79953" longitude="-78.92072" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658766" timezone="America/Guayaquil" />
+  <City geoname_id="3659088" name="Chuga" latitude="0.37478" longitude="-77.90481" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3659119" name="Chordeleg" latitude="-2.92285" longitude="-78.77533" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3659126" name="Chontaduro" latitude="0.93059" longitude="-79.43588" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3659136" name="Chongón" latitude="-2.2364" longitude="-80.08249" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3659139" name="Chone" latitude="-0.6985" longitude="-80.0925" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659187" name="Chiquintad" latitude="-2.81326" longitude="-79.00248" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660431" timezone="America/Guayaquil" />
+  <City geoname_id="3659202" name="San Francisco de Chinimbimi" latitude="-2.67913" longitude="-78.2145" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="3659225" name="Chinca" latitude="0.77068" longitude="-79.56828" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3659256" name="Chillanes" latitude="-1.9429" longitude="-79.06646" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3659259" name="Chilla" latitude="-3.4581" longitude="-79.58122" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3659322" name="Chicaña" latitude="-3.72732" longitude="-78.74698" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="3659359" name="El Chaupi" latitude="-0.6021" longitude="-78.64294" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3659381" name="Charapotó" latitude="-0.83744" longitude="-80.48782" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659415" name="Chantaco" latitude="-3.87879" longitude="-79.32894" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659420" name="Changaimina" latitude="-4.22216" longitude="-79.52404" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659451" name="Chambo" latitude="-1.73101" longitude="-78.59672" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3659485" name="Chaguarpamba" latitude="-3.87776" longitude="-79.64455" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659516" name="Cevallos" latitude="-1.35496" longitude="-78.6164" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3659544" name="Celica" latitude="-4.10304" longitude="-79.95598" country.iso2="EC" feature_code="PPL" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659566" name="Cebadas" latitude="-1.91184" longitude="-78.64389" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3659578" name="Cayambe" latitude="0.04103" longitude="-78.14636" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3659592" name="Catarama" latitude="-1.57091" longitude="-79.47335" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3659599" name="Catamayo" latitude="-3.98661" longitude="-79.35763" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659602" name="Catacocha" latitude="-4.05031" longitude="-79.64982" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659633" name="Cascol" latitude="-1.66429" longitude="-80.45917" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659648" name="Casacay" latitude="-3.32298" longitude="-79.72281" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3659669" name="Carondelet" latitude="1.12589" longitude="-78.76242" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3659711" name="Cariamanga" latitude="-4.32804" longitude="-79.55575" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659780" name="Canuto" latitude="-0.79886" longitude="-80.12855" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659801" name="Canoa" latitude="-0.4638" longitude="-80.4545" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659814" name="Cangonamá" latitude="-3.96526" longitude="-79.70275" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3659852" name="Cañar" latitude="-2.55941" longitude="-78.93808" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3659892" name="Calpi" latitude="-1.64579" longitude="-78.74325" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3659919" name="Calderón" latitude="-0.10511" longitude="-78.43139" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3659926" name="Calceta" latitude="-0.84582" longitude="-80.16389" country.iso2="EC" feature_code="PPL" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3659958" name="Cahuasquí" latitude="0.51401" longitude="-78.21289" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3660060" name="Buenavista" latitude="-3.89194" longitude="-79.71572" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="3660061" name="Buena Vista" latitude="-3.36335" longitude="-79.84495" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3660073" name="San Jacinto de Buena Fé" latitude="-0.89409" longitude="-79.48985" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3660100" name="Boyacá" latitude="-0.56972" longitude="-80.17763" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3660110" name="Borbón" latitude="1.08814" longitude="-78.98954" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3660134" name="Pampanal de Bolívar" latitude="1.35251" longitude="-78.8936" country.iso2="EC" feature_code="PPL" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3660136" name="Bolívar" latitude="0.50245" longitude="-77.90533" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="3660152" name="Boca Suno" latitude="-0.69832" longitude="-77.14083" country.iso2="EC" feature_code="PPL" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="3660211" name="Biblián" latitude="-2.71343" longitude="-78.88976" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3660247" name="Bellavista" latitude="-1.3486" longitude="-80.28542" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3660254" name="Bella María" latitude="-3.49968" longitude="-79.89161" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3660346" name="Baños" latitude="-1.39699" longitude="-78.42289" country.iso2="EC" feature_code="PPL" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3660356" name="Balsas" latitude="-3.76146" longitude="-79.82422" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3660361" name="Balzar" latitude="-1.36553" longitude="-79.90507" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3660387" name="Balao" latitude="-2.9106" longitude="-79.81505" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3660401" name="Bahía de Caráquez" latitude="-0.60033" longitude="-80.42444" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3660418" name="Babahoyo" latitude="-1.80493" longitude="-79.52492" country.iso2="EC" feature_code="PPLA" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3660422" name="Baba" latitude="-1.78443" longitude="-79.6787" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3660434" name="Azogues" latitude="-2.73982" longitude="-78.84561" country.iso2="EC" feature_code="PPLA" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="3660449" name="Ayapamba" latitude="-3.61089" longitude="-79.6782" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3660478" name="Atuntaqui" latitude="0.32759" longitude="-78.21908" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="3660503" name="Atahualpa" latitude="-1.21803" longitude="-78.61148" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3660504" name="Camarones" latitude="0.85435" longitude="-78.965" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3660515" name="Atacames" latitude="0.86903" longitude="-79.84806" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3660518" name="Asunción" latitude="-1.66494" longitude="-79.03916" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="3660527" name="Ascázubi" latitude="-0.08333" longitude="-78.29314" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="3660559" name="Arenillas" latitude="-3.55399" longitude="-80.06682" country.iso2="EC" feature_code="PPL" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="3660573" name="Archidona" latitude="-0.9095" longitude="-77.80772" country.iso2="EC" feature_code="PPL" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3660581" name="Arajuno" latitude="-1.23302" longitude="-77.6875" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653392" timezone="America/Guayaquil" />
+  <City geoname_id="3660590" name="Antonio Sotomayor" latitude="-1.64229" longitude="-79.80217" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="3660651" name="Anchayacu" latitude="0.95464" longitude="-79.05901" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3660689" name="Ambato" latitude="-1.24908" longitude="-78.61675" country.iso2="EC" feature_code="PPLA" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3660690" name="Ambatillo" latitude="-1.22873" longitude="-78.65821" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="3660773" name="Alfredo Baquerizo Moreno" latitude="-1.91667" longitude="-79.51667" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="3660798" name="Alausí" latitude="-2.20128" longitude="-78.84781" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3660822" name="Ahuano" latitude="-1.05868" longitude="-77.54592" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="3660879" name="Achupallas" latitude="-2.28302" longitude="-78.76895" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="3660899" name="Abdón Calderón" latitude="-1.02979" longitude="-80.34285" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="3746294" name="Lagarto" latitude="1.04327" longitude="-79.28036" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="3827889" name="Gonzalo Pizarro" latitude="0.01674" longitude="-77.37924" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3827897" name="Sevilla" latitude="0.08516" longitude="-77.12609" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3827905" name="Jambelí" latitude="0.08451" longitude="-77.07557" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="3828058" name="Colón Eloy del María" latitude="1.0192" longitude="-78.90993" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="8472260" name="Barraganete" latitude="-0.77666" longitude="-79.69672" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="8472303" name="San Pedro de Suma" latitude="-0.21776" longitude="-79.54118" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="8472342" name="Cuatro de Diciembre" latitude="-0.25046" longitude="-79.48814" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="8472427" name="Valle Hermoso" latitude="-0.08726" longitude="-79.27944" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="8472428" name="Chigüilpe" latitude="-0.03793" longitude="-79.26008" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="8472517" name="Santa María del Toachi" latitude="-0.64004" longitude="-79.22955" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="8472536" name="Luz de América" latitude="-0.40579" longitude="-79.30323" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="9255326" name="Wilfrido Loor Moreira" latitude="-0.35294" longitude="-79.66033" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="12238029" name="Tres Postes" latitude="-1.98745" longitude="-79.60451" country.iso2="EC" feature_code="PPL" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="12238293" name="Oyambarillo" latitude="-0.19516" longitude="-78.33173" country.iso2="EC" feature_code="PPL" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12863953" name="Leonidas Plaza Gutiérrez" latitude="-0.62754" longitude="-80.42504" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654451" timezone="America/Guayaquil" />
+  <City geoname_id="12866234" name="Puerto Quito" latitude="0.12123" longitude="-79.25399" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866243" name="El Quinche" latitude="-0.11071" longitude="-78.29685" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866247" name="Salinas" latitude="0.49444" longitude="-78.13104" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="12866249" name="San José de Chaltura" latitude="0.35367" longitude="-78.19501" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="12866263" name="Vacas Galindo" latitude="0.30417" longitude="-78.56715" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="12866266" name="Rumipamba" latitude="-0.08423" longitude="-76.98602" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="12866269" name="Alangasí" latitude="-0.3074" longitude="-78.41609" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866276" name="San Jacinto de Bua" latitude="-0.14753" longitude="-79.39442" country.iso2="EC" feature_code="PPLA3" state.geoname_id="7062136" timezone="America/Guayaquil" />
+  <City geoname_id="12866278" name="Cangahua" latitude="-0.06304" longitude="-78.16718" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866281" name="Conocoto" latitude="-0.29341" longitude="-78.47569" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866284" name="San Antonio" latitude="-0.28881" longitude="-78.57724" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866291" name="Siete de Julio" latitude="-0.18574" longitude="-76.78229" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="12866305" name="Comité del Pueblo" latitude="-0.09497" longitude="-78.52776" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866306" name="Pacayacu" latitude="-0.04061" longitude="-76.58591" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="12866312" name="Tabacundo" latitude="0.04782" longitude="-78.2198" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866313" name="El Paraíso" latitude="-0.22615" longitude="-76.84804" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830306" timezone="America/Guayaquil" />
+  <City geoname_id="12866320" name="Piartal" latitude="0.56636" longitude="-77.77193" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659718" timezone="America/Guayaquil" />
+  <City geoname_id="12866324" name="Tonsupa" latitude="0.89018" longitude="-79.81023" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="12866327" name="Puembo" latitude="-0.17755" longitude="-78.35876" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653224" timezone="America/Guayaquil" />
+  <City geoname_id="12866332" name="San Vicente" latitude="-0.30394" longitude="-76.53565" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="12866333" name="La Dolorasa del Priorato" latitude="0.38479" longitude="-78.10934" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3655635" timezone="America/Guayaquil" />
+  <City geoname_id="12866350" name="Cuyuja" latitude="-0.41475" longitude="-78.02634" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3653890" timezone="America/Guayaquil" />
+  <City geoname_id="13068423" name="Chontaduro" latitude="0.73553" longitude="-79.75683" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="13068497" name="Valdez" latitude="0.98407" longitude="-78.89426" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="13068670" name="Santo Domingo de Onzole" latitude="0.79857" longitude="-79.07007" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657986" timezone="America/Guayaquil" />
+  <City geoname_id="13098687" name="Pañacocha" latitude="-0.45101" longitude="-76.06921" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="13098781" name="El Reventador" latitude="-0.04647" longitude="-77.52874" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="13098857" name="Aguas Negras" latitude="-0.13058" longitude="-76.29982" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3830305" timezone="America/Guayaquil" />
+  <City geoname_id="13099666" name="El Rosario" latitude="-1.05166" longitude="-79.8122" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="13099669" name="Huamboya" latitude="-1.94564" longitude="-77.991" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="13099674" name="Quinsaloma" latitude="-1.20601" longitude="-79.31383" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="13099677" name="El Triunfo" latitude="-2.33289" longitude="-79.40015" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="13099679" name="Loma de Franco" latitude="-3.34262" longitude="-79.79299" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13099686" name="San Pedro de Vilcabamba" latitude="-4.24269" longitude="-79.22164" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="13099696" name="San Luis de Pambil" latitude="-1.23396" longitude="-79.23981" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="13099702" name="San José de Chazo" latitude="-1.53032" longitude="-78.55303" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659237" timezone="America/Guayaquil" />
+  <City geoname_id="13099704" name="El Porvenir del Carmen" latitude="-4.54671" longitude="-79.03472" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="13099705" name="Las Mercedes" latitude="-1.27018" longitude="-79.32236" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="13099712" name="Sinaí" latitude="-2.09499" longitude="-78.05278" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="13099718" name="Pelileo Grande" latitude="-1.32969" longitude="-78.52784" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3650445" timezone="America/Guayaquil" />
+  <City geoname_id="13099721" name="Caluma" latitude="-1.63085" longitude="-79.25729" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3660130" timezone="America/Guayaquil" />
+  <City geoname_id="13099731" name="Ventura" latitude="-2.24811" longitude="-79.12386" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3659849" timezone="America/Guayaquil" />
+  <City geoname_id="13099732" name="La Susaya" latitude="-3.67736" longitude="-79.69068" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13099735" name="Torata" latitude="-3.6015" longitude="-79.88718" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13099736" name="Tarifa" latitude="-1.97887" longitude="-79.75455" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3657505" timezone="America/Guayaquil" />
+  <City geoname_id="13099740" name="La Esperanza" latitude="-0.96615" longitude="-79.42283" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654592" timezone="America/Guayaquil" />
+  <City geoname_id="13099745" name="Chiguinda" latitude="-3.2289" longitude="-78.71978" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654005" timezone="America/Guayaquil" />
+  <City geoname_id="13099748" name="San Francisco del Vergel" latitude="-4.67844" longitude="-79.0455" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3649953" timezone="America/Guayaquil" />
+  <City geoname_id="13117017" name="Chile" latitude="-4.28882" longitude="-79.50321" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="13117527" name="Amarillos" latitude="-3.8723" longitude="-79.69316" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3654665" timezone="America/Guayaquil" />
+  <City geoname_id="13178941" name="Uzhcurrumi" latitude="-3.32313" longitude="-79.59543" country.iso2="EC" feature_code="PPLA2" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178942" name="Sinsao" latitude="-3.66407" longitude="-79.58263" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178943" name="San José" latitude="-3.62781" longitude="-79.65517" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178944" name="Salvias" latitude="-3.63779" longitude="-79.54828" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178945" name="Puerto Jelí" latitude="-3.41444" longitude="-79.99503" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178946" name="Muluncay" latitude="-3.63625" longitude="-79.63615" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178947" name="Milagro" latitude="-3.628" longitude="-79.66126" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178948" name="Bella María" latitude="-3.76134" longitude="-79.84784" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178949" name="Arcapamba" latitude="-3.64804" longitude="-79.61741" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+  <City geoname_id="13178964" name="Cordoncillo" latitude="-3.59246" longitude="-79.64823" country.iso2="EC" feature_code="PPLA3" state.geoname_id="3658195" timezone="America/Guayaquil" />
+</SeedData>

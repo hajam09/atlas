@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="3576916" name="Turks and Caicos Islands" iso2="TC" iso3="TCA" numeric_code="796" currency.code="USD" capital="Cockburn Town" continent="NA" dialling_code="+1-649" languages="en-TC" timezones="America/Grand_Turk" />
+  <City geoname_id="3576905" name="Whitby" latitude="21.954" longitude="-71.96614" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+  <City geoname_id="3576922" name="The Bight Settlements" latitude="21.7796" longitude="-72.20421" country.iso2="TC" feature_code="PPLL" timezone="America/Grand_Turk" />
+  <City geoname_id="3576979" name="Kew" latitude="21.9134" longitude="-71.99265" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+  <City geoname_id="3576994" name="Cockburn Town" latitude="21.46122" longitude="-71.14188" country.iso2="TC" feature_code="PPLC" timezone="America/Grand_Turk" />
+  <City geoname_id="3577004" name="Five Cays Settlement" latitude="21.75711" longitude="-72.26772" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+  <City geoname_id="3577027" name="Cockburn Harbour" latitude="21.49293" longitude="-71.53304" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+  <City geoname_id="3577039" name="Bottle Creek Settlements" latitude="21.88362" longitude="-71.9223" country.iso2="TC" feature_code="PPLL" timezone="America/Grand_Turk" />
+  <City geoname_id="3577043" name="Blue Hills Settlements" latitude="21.80658" longitude="-72.27659" country.iso2="TC" feature_code="PPLL" timezone="America/Grand_Turk" />
+  <City geoname_id="11201380" name="Wheeland" latitude="21.814" longitude="-72.28213" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+  <City geoname_id="11250737" name="Palm Grove" latitude="21.45209" longitude="-71.14353" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+  <City geoname_id="11703857" name="Providenciales" latitude="21.78254" longitude="-72.25206" country.iso2="TC" feature_code="PPL" timezone="America/Grand_Turk" />
+</SeedData>

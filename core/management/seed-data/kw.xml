@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="KWD" name="Kuwaiti Dinar" />
+  <Country geoname_id="285570" name="Kuwait" iso2="KW" iso3="KWT" numeric_code="414" currency.code="KWD" capital="Kuwait City" continent="AS" dialling_code="965" languages="ar-KW,en" timezones="Asia/Kuwait" neighbours.iso2="SA,IQ" latitude="29.5" longitude="47.75" />
+  <State geoname_id="285628" name="Hawalli" country.iso2="KW" code="KW.08" type="ADM1" latitude="29.3" longitude="48.05" />
+  <State geoname_id="285788" name="Al Asimah" country.iso2="KW" code="KW.02" type="ADM1" latitude="29.33333" longitude="47.91667" />
+  <State geoname_id="285798" name="Al Jahra Governorate" country.iso2="KW" code="KW.05" type="ADM1" latitude="29.5" longitude="47.5" />
+  <State geoname_id="285816" name="Al Farwaniyah" country.iso2="KW" code="KW.07" type="ADM1" latitude="29.25" longitude="47.91667" />
+  <State geoname_id="285841" name="Al Aḩmadī" country.iso2="KW" code="KW.04" type="ADM1" latitude="28.91667" longitude="48" />
+  <State geoname_id="7733358" name="Mubārak al Kabīr" country.iso2="KW" code="KW.09" type="ADM1" latitude="29.225" longitude="48.05" />
+  <City geoname_id="285603" name="Janūb as Surrah" latitude="29.26917" longitude="47.97806" country.iso2="KW" feature_code="PPL" state.geoname_id="285816" timezone="Asia/Kuwait" />
+  <City geoname_id="285629" name="Ḩawallī" latitude="29.33278" longitude="48.02861" country.iso2="KW" feature_code="PPLA" state.geoname_id="285628" timezone="Asia/Kuwait" />
+  <City geoname_id="285663" name="Bayān" latitude="29.3032" longitude="48.04881" country.iso2="KW" feature_code="PPLX" state.geoname_id="285628" timezone="Asia/Kuwait" />
+  <City geoname_id="285673" name="Az Zawr" latitude="29.4425" longitude="48.27472" country.iso2="KW" feature_code="PPL" state.geoname_id="285788" timezone="Asia/Kuwait" />
+  <City geoname_id="285704" name="As Sālimīyah" latitude="29.33389" longitude="48.07611" country.iso2="KW" feature_code="PPLX" state.geoname_id="285628" timezone="Asia/Kuwait" />
+  <City geoname_id="285721" name="Ash Shāmīyah" latitude="29.34722" longitude="47.96167" country.iso2="KW" feature_code="PPLX" state.geoname_id="285788" timezone="Asia/Kuwait" />
+  <City geoname_id="285726" name="Ar Rumaythīyah" latitude="29.31167" longitude="48.07417" country.iso2="KW" feature_code="PPLX" state.geoname_id="285628" timezone="Asia/Kuwait" />
+  <City geoname_id="285728" name="Ar Riqqah" latitude="29.14583" longitude="48.09472" country.iso2="KW" feature_code="PPL" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285760" name="Al Wafrah" latitude="28.63917" longitude="47.93056" country.iso2="KW" feature_code="PPL" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285778" name="Al Manqaf" latitude="29.09611" longitude="48.13278" country.iso2="KW" feature_code="PPL" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285782" name="Al Mahbūlah" latitude="29.145" longitude="48.13028" country.iso2="KW" feature_code="PPL" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285787" name="Kuwait City" latitude="29.367" longitude="47.97429" country.iso2="KW" feature_code="PPLC" state.geoname_id="285788" timezone="Asia/Kuwait" />
+  <City geoname_id="285799" name="Al Jahrā’" latitude="29.3375" longitude="47.65806" country.iso2="KW" feature_code="PPLA" state.geoname_id="285798" timezone="Asia/Kuwait" />
+  <City geoname_id="285810" name="Al Funayţīs" latitude="29.22528" longitude="48.10167" country.iso2="KW" feature_code="PPL" state.geoname_id="7733358" timezone="Asia/Kuwait" />
+  <City geoname_id="285811" name="Al Faḩāḩīl" latitude="29.0825" longitude="48.13028" country.iso2="KW" feature_code="PPL" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285812" name="Al Finţās" latitude="29.17389" longitude="48.12111" country.iso2="KW" feature_code="PPL" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285815" name="Al Farwānīyah" latitude="29.2775" longitude="47.95861" country.iso2="KW" feature_code="PPLA" state.geoname_id="285816" timezone="Asia/Kuwait" />
+  <City geoname_id="285839" name="Al Aḩmadī" latitude="29.07694" longitude="48.08389" country.iso2="KW" feature_code="PPLA" state.geoname_id="285841" timezone="Asia/Kuwait" />
+  <City geoname_id="285856" name="Ad Dasmah" latitude="29.365" longitude="48.00139" country.iso2="KW" feature_code="PPL" state.geoname_id="285788" timezone="Asia/Kuwait" />
+  <City geoname_id="387958" name="Salwá" latitude="29.29583" longitude="48.07861" country.iso2="KW" feature_code="PPLX" state.geoname_id="285628" timezone="Asia/Kuwait" />
+  <City geoname_id="387994" name="Al Murqāb" latitude="29.36556" longitude="47.97806" country.iso2="KW" feature_code="PPLX" state.geoname_id="285788" timezone="Asia/Kuwait" />
+  <City geoname_id="388065" name="Ar Rābiyah" latitude="29.295" longitude="47.93306" country.iso2="KW" feature_code="PPLX" state.geoname_id="285788" timezone="Asia/Kuwait" />
+  <City geoname_id="412800" name="Şabāḩ as Sālim" latitude="29.25722" longitude="48.05722" country.iso2="KW" feature_code="PPL" state.geoname_id="7733358" timezone="Asia/Kuwait" />
+  <City geoname_id="7329411" name="Mubārak al Kabīr" latitude="29.18979" longitude="48.08716" country.iso2="KW" feature_code="PPLA" state.geoname_id="7733358" timezone="Asia/Kuwait" />
+  <City geoname_id="11579278" name="Mazāri‘ al ‘Abdalī" latitude="30.04219" longitude="47.72205" country.iso2="KW" feature_code="PPL" state.geoname_id="285798" timezone="Asia/Kuwait" />
+  <City geoname_id="11593497" name="Al-Masayel" latitude="29.2393" longitude="48.08862" country.iso2="KW" feature_code="PPL" state.geoname_id="7733358" timezone="Asia/Kuwait" />
+  <City geoname_id="11593499" name="Abu Fatira" latitude="29.19746" longitude="48.10278" country.iso2="KW" feature_code="PPL" state.geoname_id="7733358" timezone="Asia/Kuwait" />
+  <City geoname_id="11593501" name="Abu Al Hasaniya" latitude="29.19076" longitude="48.11355" country.iso2="KW" feature_code="PPL" state.geoname_id="7733358" timezone="Asia/Kuwait" />
+</SeedData>

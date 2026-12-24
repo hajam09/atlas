@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SOS" name="Somali Shilling" />
+  <Country geoname_id="51537" name="Somalia" iso2="SO" iso3="SOM" numeric_code="706" currency.code="SOS" capital="Mogadishu" continent="AF" dialling_code="252" languages="so-SO,ar-SO,it,en-SO" timezones="Africa/Mogadishu" neighbours.iso2="ET,KE,DJ" latitude="6" longitude="48" />
+  <State geoname_id="50360" name="Woqooyi Galbeed" country.iso2="SO" code="SO.20" type="ADM1" latitude="10" longitude="44.5" />
+  <State geoname_id="51230" name="Togdheer" country.iso2="SO" code="SO.19" type="ADM1" latitude="9.33333" longitude="45.41667" />
+  <State geoname_id="51966" name="Lower Shabeelle" country.iso2="SO" code="SO.14" type="ADM1" latitude="1.83333" longitude="44.41667" />
+  <State geoname_id="51967" name="Middle Shabele" country.iso2="SO" code="SO.13" type="ADM1" latitude="3" longitude="46" />
+  <State geoname_id="52187" name="Sanaag" country.iso2="SO" code="SO.12" type="ADM1" latitude="10.5" longitude="48" />
+  <State geoname_id="53477" name="Nugaal" country.iso2="SO" code="SO.18" type="ADM1" latitude="8.16667" longitude="49" />
+  <State geoname_id="53707" name="Mudug" country.iso2="SO" code="SO.10" type="ADM1" latitude="7" longitude="48" />
+  <State geoname_id="56083" name="Lower Juba" country.iso2="SO" code="SO.09" type="ADM1" latitude="0" longitude="42" />
+  <State geoname_id="56084" name="Middle Juba" country.iso2="SO" code="SO.08" type="ADM1" latitude="1.33333" longitude="42.66667" />
+  <State geoname_id="57060" name="Hiiraan" country.iso2="SO" code="SO.07" type="ADM1" latitude="4" longitude="45.5" />
+  <State geoname_id="58802" name="Gedo" country.iso2="SO" code="SO.06" type="ADM1" latitude="3" longitude="42" />
+  <State geoname_id="59362" name="Galguduud" country.iso2="SO" code="SO.05" type="ADM1" latitude="5" longitude="47" />
+  <State geoname_id="64538" name="Bay" country.iso2="SO" code="SO.04" type="ADM1" latitude="3" longitude="43.5" />
+  <State geoname_id="64661" name="Bari" country.iso2="SO" code="SO.03" type="ADM1" latitude="10" longitude="50" />
+  <State geoname_id="64833" name="Banaadir" country.iso2="SO" code="SO.02" type="ADM1" latitude="2.11667" longitude="45.4" />
+  <State geoname_id="64982" name="Bakool" country.iso2="SO" code="SO.01" type="ADM1" latitude="4" longitude="44" />
+  <State geoname_id="6268943" name="Awdal" country.iso2="SO" code="SO.21" type="ADM1" latitude="10.5" longitude="43.5" />
+  <State geoname_id="6268947" name="Sool" country.iso2="SO" code="SO.22" type="ADM1" latitude="8.66667" longitude="47.5" />
+  <City geoname_id="49593" name="Yeed" latitude="4.55" longitude="43.03333" country.iso2="SO" feature_code="PPL" state.geoname_id="64982" timezone="Africa/Mogadishu" />
+  <City geoname_id="49636" name="Yagoori" latitude="8.75167" longitude="46.96361" country.iso2="SO" feature_code="PPL" state.geoname_id="6268947" timezone="Africa/Mogadishu" />
+  <City geoname_id="49747" name="Xuddur" latitude="4.12129" longitude="43.88945" country.iso2="SO" feature_code="PPLA" state.geoname_id="64982" timezone="Africa/Mogadishu" />
+  <City geoname_id="50064" name="Xarardheere" latitude="4.6544" longitude="47.8575" country.iso2="SO" feature_code="PPL" state.geoname_id="53707" timezone="Africa/Mogadishu" />
+  <City geoname_id="50672" name="Wanlaweyn" latitude="2.6185" longitude="44.8938" country.iso2="SO" feature_code="PPL" state.geoname_id="51966" timezone="Africa/Mogadishu" />
+  <City geoname_id="50814" name="Waajid" latitude="3.80958" longitude="43.24627" country.iso2="SO" feature_code="PPL" state.geoname_id="64982" timezone="Africa/Mogadishu" />
+  <City geoname_id="51228" name="Tog Wajaale" latitude="9.59972" longitude="43.335" country.iso2="SO" feature_code="PPL" state.geoname_id="50360" timezone="Africa/Mogadishu" />
+  <City geoname_id="51299" name="Tayeeglow" latitude="4.01897" longitude="44.51111" country.iso2="SO" feature_code="PPL" state.geoname_id="64982" timezone="Africa/Mogadishu" />
+  <City geoname_id="52078" name="Saylac" latitude="11.3539" longitude="43.4731" country.iso2="SO" feature_code="PPL" state.geoname_id="6268943" timezone="Africa/Mogadishu" />
+  <City geoname_id="52381" name="Saacow" latitude="1.62794" longitude="42.44067" country.iso2="SO" feature_code="PPL" state.geoname_id="56084" timezone="Africa/Mogadishu" />
+  <City geoname_id="52407" name="Ruqi" latitude="9.97293" longitude="43.4276" country.iso2="SO" feature_code="PPL" state.geoname_id="6268943" timezone="Africa/Mogadishu" />
+  <City geoname_id="52867" name="Qoryooley" latitude="1.78784" longitude="44.52999" country.iso2="SO" feature_code="PPLA2" state.geoname_id="51966" timezone="Africa/Mogadishu" />
+  <City geoname_id="53157" name="Qandala" latitude="11.47197" longitude="49.87282" country.iso2="SO" feature_code="PPL" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="53372" name="Oodweyne" latitude="9.4092" longitude="45.06397" country.iso2="SO" feature_code="PPL" state.geoname_id="51230" timezone="Africa/Mogadishu" />
+  <City geoname_id="53654" name="Mogadishu" latitude="2.03711" longitude="45.34375" country.iso2="SO" feature_code="PPLC" state.geoname_id="64833" timezone="Africa/Mogadishu" />
+  <City geoname_id="54225" name="Marka" latitude="1.71594" longitude="44.77166" country.iso2="SO" feature_code="PPLA" state.geoname_id="51966" timezone="Africa/Mogadishu" />
+  <City geoname_id="54460" name="Mahaddayweyne" latitude="2.9726" longitude="45.5347" country.iso2="SO" feature_code="PPL" state.geoname_id="51967" timezone="Africa/Mogadishu" />
+  <City geoname_id="54715" name="Luuq" latitude="3.80315" longitude="42.54417" country.iso2="SO" feature_code="PPL" state.geoname_id="58802" timezone="Africa/Mogadishu" />
+  <City geoname_id="54746" name="Lughaye" latitude="10.68573" longitude="43.94397" country.iso2="SO" feature_code="PPLA2" state.geoname_id="6268943" timezone="Africa/Mogadishu" />
+  <City geoname_id="55223" name="Las Khorey" latitude="11.1595" longitude="48.1967" country.iso2="SO" feature_code="PPLA2" state.geoname_id="52187" timezone="Africa/Mogadishu" />
+  <City geoname_id="55671" name="Kismayo" latitude="-0.35817" longitude="42.54536" country.iso2="SO" feature_code="PPLA" state.geoname_id="56083" timezone="Africa/Mogadishu" />
+  <City geoname_id="56055" name="Kaambooni" latitude="-1.63772" longitude="41.5866" country.iso2="SO" feature_code="PPL" state.geoname_id="56083" timezone="Africa/Mogadishu" />
+  <City geoname_id="56166" name="Jilib" latitude="0.48829" longitude="42.78535" country.iso2="SO" feature_code="PPL" state.geoname_id="56084" timezone="Africa/Mogadishu" />
+  <City geoname_id="56335" name="Jawhar" latitude="2.78087" longitude="45.50048" country.iso2="SO" feature_code="PPLA" state.geoname_id="51967" timezone="Africa/Mogadishu" />
+  <City geoname_id="56399" name="Jamaame" latitude="0.06968" longitude="42.74497" country.iso2="SO" feature_code="PPL" state.geoname_id="56083" timezone="Africa/Mogadishu" />
+  <City geoname_id="56414" name="Jalalaqsi" latitude="3.3766" longitude="45.5996" country.iso2="SO" feature_code="PPL" state.geoname_id="57060" timezone="Africa/Mogadishu" />
+  <City geoname_id="56505" name="Iskushuban" latitude="10.2837" longitude="50.23" country.iso2="SO" feature_code="PPL" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="57000" name="Hobyo" latitude="5.3505" longitude="48.5268" country.iso2="SO" feature_code="PPLA2" state.geoname_id="53707" timezone="Africa/Mogadishu" />
+  <City geoname_id="57289" name="Hargeysa" latitude="9.56" longitude="44.065" country.iso2="SO" feature_code="PPLA" state.geoname_id="50360" timezone="Africa/Mogadishu" />
+  <City geoname_id="58143" name="Gorayacowl" latitude="9.86899" longitude="43.2275" country.iso2="SO" feature_code="PPL" state.geoname_id="6268943" timezone="Africa/Mogadishu" />
+  <City geoname_id="58831" name="Gebiley" latitude="9.70028" longitude="43.62444" country.iso2="SO" feature_code="PPL" state.geoname_id="50360" timezone="Africa/Mogadishu" />
+  <City geoname_id="58933" name="Garoowe" latitude="8.40207" longitude="48.48284" country.iso2="SO" feature_code="PPLA" state.geoname_id="53477" timezone="Africa/Mogadishu" />
+  <City geoname_id="58994" name="Garbahaarrey" latitude="3.32892" longitude="42.22091" country.iso2="SO" feature_code="PPLA" state.geoname_id="58802" timezone="Africa/Mogadishu" />
+  <City geoname_id="59140" name="Garadag" latitude="9.48828" longitude="46.8674" country.iso2="SO" feature_code="PPL" state.geoname_id="52187" timezone="Africa/Mogadishu" />
+  <City geoname_id="59611" name="Gaalkacyo" latitude="6.76972" longitude="47.43083" country.iso2="SO" feature_code="PPLA" state.geoname_id="53707" timezone="Africa/Mogadishu" />
+  <City geoname_id="60019" name="Eyl" latitude="7.9803" longitude="49.8164" country.iso2="SO" feature_code="PPL" state.geoname_id="53477" timezone="Africa/Mogadishu" />
+  <City geoname_id="60149" name="El Dibir" latitude="11.76667" longitude="51.21667" country.iso2="SO" feature_code="PPL" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="60457" name="Dujuuma" latitude="1.25311" longitude="42.57377" country.iso2="SO" feature_code="PPL" state.geoname_id="56084" timezone="Africa/Mogadishu" />
+  <City geoname_id="60809" name="Diinsoor" latitude="2.4085" longitude="42.9771" country.iso2="SO" feature_code="PPL" state.geoname_id="64538" timezone="Africa/Mogadishu" />
+  <City geoname_id="60928" name="Dhuusamarreeb" latitude="5.53597" longitude="46.38666" country.iso2="SO" feature_code="PPLA" state.geoname_id="59362" timezone="Africa/Mogadishu" />
+  <City geoname_id="60998" name="Dhummay" latitude="8.3314" longitude="47.06352" country.iso2="SO" feature_code="PPL" state.geoname_id="6268947" timezone="Africa/Mogadishu" />
+  <City geoname_id="61360" name="Dhamas" latitude="3.15296" longitude="41.33565" country.iso2="SO" feature_code="PPL" state.geoname_id="58802" timezone="Africa/Mogadishu" />
+  <City geoname_id="62691" name="Ceerigaabo" latitude="10.61616" longitude="47.36795" country.iso2="SO" feature_code="PPLA" state.geoname_id="52187" timezone="Africa/Mogadishu" />
+  <City geoname_id="62788" name="Ceeldheer" latitude="3.84878" longitude="47.18064" country.iso2="SO" feature_code="PPL" state.geoname_id="59362" timezone="Africa/Mogadishu" />
+  <City geoname_id="62821" name="Ceelbuur" latitude="4.68501" longitude="46.6176" country.iso2="SO" feature_code="PPL" state.geoname_id="59362" timezone="Africa/Mogadishu" />
+  <City geoname_id="62854" name="Ceek" latitude="8.99907" longitude="45.35824" country.iso2="SO" feature_code="PPL" state.geoname_id="51230" timezone="Africa/Mogadishu" />
+  <City geoname_id="63081" name="Caluula" latitude="11.96611" longitude="50.75694" country.iso2="SO" feature_code="PPLA2" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="63344" name="Cadale" latitude="2.7603" longitude="46.3222" country.iso2="SO" feature_code="PPL" state.geoname_id="51967" timezone="Africa/Mogadishu" />
+  <City geoname_id="63361" name="Adado" latitude="6.13603" longitude="46.62761" country.iso2="SO" feature_code="PPLA2" state.geoname_id="59362" timezone="Africa/Mogadishu" />
+  <City geoname_id="63400" name="Cabudwaaq" latitude="6.24585" longitude="46.2247" country.iso2="SO" feature_code="PPL" state.geoname_id="59362" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="63571" name="Buurhakaba" latitude="2.80257" longitude="44.07805" country.iso2="SO" feature_code="PPLA2" state.geoname_id="64538" timezone="Africa/Mogadishu" />
+  <City geoname_id="63580" name="Buur Gaabo" latitude="-1.21917" longitude="41.83725" country.iso2="SO" feature_code="PPL" state.geoname_id="56083" timezone="Africa/Mogadishu" />
+  <City geoname_id="63689" name="Buulobarde" latitude="3.85375" longitude="45.56744" country.iso2="SO" feature_code="PPL" state.geoname_id="57060" timezone="Africa/Mogadishu" />
+  <City geoname_id="63707" name="Buhodle" latitude="8.23056" longitude="46.32667" country.iso2="SO" feature_code="PPL" state.geoname_id="51230" timezone="Africa/Mogadishu" />
+  <City geoname_id="63795" name="Burao" latitude="9.52213" longitude="45.53363" country.iso2="SO" feature_code="PPLA" state.geoname_id="51230" timezone="Africa/Mogadishu" />
+  <City geoname_id="63949" name="Bu’aale" latitude="1.08333" longitude="42.58333" country.iso2="SO" feature_code="PPLA" state.geoname_id="56084" timezone="Africa/Mogadishu" />
+  <City geoname_id="64013" name="Bosaso" latitude="11.28421" longitude="49.18158" country.iso2="SO" feature_code="PPLA" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="64021" name="Borama" latitude="9.93611" longitude="43.18278" country.iso2="SO" feature_code="PPL" state.geoname_id="6268943" timezone="Africa/Mogadishu" />
+  <City geoname_id="64412" name="Bereeda" latitude="11.87037" longitude="51.05795" country.iso2="SO" feature_code="PPL" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="64435" name="Berbera" latitude="10.43959" longitude="45.01432" country.iso2="SO" feature_code="PPL" state.geoname_id="50360" timezone="Africa/Mogadishu" />
+  <City geoname_id="64460" name="Beledweyne" latitude="4.73583" longitude="45.20361" country.iso2="SO" feature_code="PPLA" state.geoname_id="57060" timezone="Africa/Mogadishu" />
+  <City geoname_id="64536" name="Baidoa" latitude="3.11383" longitude="43.6498" country.iso2="SO" feature_code="PPLA" state.geoname_id="64538" timezone="Africa/Mogadishu" />
+  <City geoname_id="64670" name="Bargaal" latitude="11.28636" longitude="51.0773" country.iso2="SO" feature_code="PPL" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="64814" name="Bandarbeyla" latitude="9.4942" longitude="50.8122" country.iso2="SO" feature_code="PPL" state.geoname_id="64661" timezone="Africa/Mogadishu" />
+  <City geoname_id="65170" name="Baardheere" latitude="2.34464" longitude="42.27644" country.iso2="SO" feature_code="PPLL" state.geoname_id="58802" timezone="Africa/Mogadishu" />
+  <City geoname_id="65722" name="Agabar" latitude="9.92618" longitude="43.91673" country.iso2="SO" feature_code="PPL" state.geoname_id="50360" timezone="Africa/Mogadishu" />
+  <City geoname_id="65785" name="Afgooye" latitude="2.1381" longitude="45.1212" country.iso2="SO" feature_code="PPLA2" state.geoname_id="51966" timezone="Africa/Mogadishu" />
+  <City geoname_id="342803" name="Balanbale" latitude="5.76897" longitude="45.76297" country.iso2="SO" feature_code="PPL" state.geoname_id="59362" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="400769" name="Laascaanood" latitude="8.47738" longitude="47.35971" country.iso2="SO" feature_code="PPLA" state.geoname_id="6268947" timezone="Africa/Mogadishu" />
+  <City geoname_id="6311111" name="Saaxo" latitude="6.77287" longitude="46.79689" country.iso2="SO" feature_code="PPL" state.geoname_id="53707" timezone="Africa/Mogadishu" />
+  <City geoname_id="6311126" name="Dhabad" latitude="6.43167" longitude="46.46194" country.iso2="SO" feature_code="PPL" state.geoname_id="59362" timezone="Africa/Mogadishu" />
+  <City geoname_id="8045596" name="Baki" latitude="9.89206" longitude="43.38531" country.iso2="SO" feature_code="PPL" state.geoname_id="6268943" timezone="Africa/Mogadishu" />
+  <City geoname_id="9259238" name="Baligubadle" latitude="9" longitude="44.00028" country.iso2="SO" feature_code="PPLA2" state.geoname_id="50360" timezone="Africa/Mogadishu" />
+  <City geoname_id="10228788" name="Dhobley" latitude="0.40997" longitude="41.00995" country.iso2="SO" feature_code="PPL" state.geoname_id="56083" timezone="Africa/Mogadishu" />
+  <City geoname_id="12212406" name="Beled Hawo" latitude="3.9284" longitude="41.87997" country.iso2="SO" feature_code="PPLA2" state.geoname_id="58802" timezone="Africa/Mogadishu" />
+  <City geoname_id="12534558" name="Diga gaw" latitude="5.69935" longitude="48.4664" country.iso2="SO" feature_code="PPL" state.geoname_id="53707" timezone="Africa/Mogadishu" />
+</SeedData>

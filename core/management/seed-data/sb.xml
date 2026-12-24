@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SBD" name="Solomon Islands Dollar" />
+  <Country geoname_id="2103350" name="Solomon Islands" iso2="SB" iso3="SLB" numeric_code="090" currency.code="SBD" capital="Honiara" continent="OC" dialling_code="677" languages="en-SB,tpi" timezones="Pacific/Guadalcanal" latitude="-8" longitude="159" />
+  <State geoname_id="2101556" name="Western Province" country.iso2="SB" code="SB.11" type="ADM1" latitude="-8" longitude="157" />
+  <State geoname_id="2106552" name="Malaita Province" country.iso2="SB" code="SB.03" type="ADM1" latitude="-9" longitude="161" />
+  <State geoname_id="2108262" name="Isabel Province" country.iso2="SB" code="SB.07" type="ADM1" latitude="-8.05379" longitude="159.13696" />
+  <State geoname_id="2108831" name="Guadalcanal Province" country.iso2="SB" code="SB.06" type="ADM1" latitude="-9.63333" longitude="160.2" />
+  <State geoname_id="2109495" name="Central Province" country.iso2="SB" code="SB.10" type="ADM1" latitude="-9.09667" longitude="160.24109" />
+  <State geoname_id="2178472" name="Temotu Province" country.iso2="SB" code="SB.09" type="ADM1" latitude="-10.72754" longitude="165.93884" />
+  <State geoname_id="2178730" name="Makira-Ulawa Province" country.iso2="SB" code="SB.08" type="ADM1" latitude="-10.55751" longitude="161.78517" />
+  <State geoname_id="7280292" name="Choiseul Province" country.iso2="SB" code="SB.12" type="ADM1" latitude="-6.99186" longitude="156.86279" />
+  <State geoname_id="7280293" name="Rennell and Bellona Province" country.iso2="SB" code="SB.13" type="ADM1" latitude="-11.60516" longitude="160.15457" />
+  <State geoname_id="9259067" name="Honiara" country.iso2="SB" code="SB.14" type="ADM1" latitude="-9.44167" longitude="159.96667" />
+  <City geoname_id="2101986" name="Vavaea" latitude="-9.43611" longitude="159.95702" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2102384" name="Tulagi" latitude="-9.10306" longitude="160.15056" country.iso2="SB" feature_code="PPLA" state.geoname_id="2109495" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2104533" name="Panatina" latitude="-9.43215" longitude="160.00607" country.iso2="SB" feature_code="PPLQ" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2104863" name="Noro" latitude="-8.22274" longitude="157.19978" country.iso2="SB" feature_code="PPL" state.geoname_id="2101556" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2105033" name="Nggosi" latitude="-9.43056" longitude="159.92103" country.iso2="SB" feature_code="PPLX" state.geoname_id="2108831" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2105575" name="Munda" latitude="-8.32799" longitude="157.26652" country.iso2="SB" feature_code="PPL" state.geoname_id="2101556" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2105734" name="Mbumburu" latitude="-9.43333" longitude="159.93333" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2106239" name="Mataniko" latitude="-9.43968" longitude="159.96257" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2106543" name="Malango" latitude="-9.69523" longitude="159.71734" country.iso2="SB" feature_code="PPLA2" state.geoname_id="2108831" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2107201" name="Kukum" latitude="-9.43468" longitude="159.98193" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2108502" name="Honiara" latitude="-9.43333" longitude="159.95" country.iso2="SB" feature_code="PPLC" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2108857" name="Gizo" latitude="-8.10303" longitude="156.84186" country.iso2="SB" feature_code="PPLA" state.geoname_id="2101556" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2109528" name="Buala" latitude="-8.14497" longitude="159.59212" country.iso2="SB" feature_code="PPLA" state.geoname_id="2108262" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2109701" name="Auki" latitude="-8.76778" longitude="160.69778" country.iso2="SB" feature_code="PPLA" state.geoname_id="2106552" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2178750" name="Lata" latitude="-10.725" longitude="165.79722" country.iso2="SB" feature_code="PPLA" state.geoname_id="2178472" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="2178753" name="Kirakira" latitude="-10.45442" longitude="161.92045" country.iso2="SB" feature_code="PPLA" state.geoname_id="2178730" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="11423653" name="Taro" latitude="-6.71111" longitude="156.39722" country.iso2="SB" feature_code="PPLA" state.geoname_id="7280292" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="13526997" name="Vuhokesa" latitude="-9.4357" longitude="159.96305" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="13526998" name="Kola'a" latitude="-9.44112" longitude="159.97002" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="13526999" name="Vura" latitude="-9.44203" longitude="159.98877" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="13527000" name="Rove - Lengakiki" latitude="-9.42954" longitude="159.94191" country.iso2="SB" feature_code="PPLX" state.geoname_id="9259067" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="13527001" name="Malango" latitude="-9.42497" longitude="160.05329" country.iso2="SB" feature_code="PPL" state.geoname_id="2108831" timezone="Pacific/Guadalcanal" />
+  <City geoname_id="13527002" name="Tandai" latitude="-9.44666" longitude="159.94549" country.iso2="SB" feature_code="PPL" state.geoname_id="2108831" timezone="Pacific/Guadalcanal" />
+</SeedData>

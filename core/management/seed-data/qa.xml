@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="QAR" name="Qatari Rial" />
+  <Country geoname_id="289688" name="Qatar" iso2="QA" iso3="QAT" numeric_code="634" currency.code="QAR" capital="Doha" continent="AS" dialling_code="974" languages="ar-QA,es" timezones="Asia/Qatar" neighbours.iso2="SA" latitude="25.5" longitude="51.25" />
+  <State geoname_id="389462" name="Madinat ash Shamal" country.iso2="QA" code="QA.08" type="ADM1" latitude="25.98333" longitude="51.2" />
+  <State geoname_id="389465" name="Al Khor" country.iso2="QA" code="QA.04" type="ADM1" latitude="25.76667" longitude="51.31667" />
+  <State geoname_id="389467" name="Umm Salal" country.iso2="QA" code="QA.09" type="ADM1" latitude="25.46667" longitude="51.33333" />
+  <State geoname_id="389469" name="Baladiyat ar Rayyan" country.iso2="QA" code="QA.06" type="ADM1" latitude="24.91667" longitude="51" />
+  <State geoname_id="389470" name="Baladiyat ad Dawhah" country.iso2="QA" code="QA.01" type="ADM1" latitude="25.3" longitude="51.5" />
+  <State geoname_id="389472" name="Al Wakrah" country.iso2="QA" code="QA.10" type="ADM1" latitude="24.85" longitude="51.33333" />
+  <State geoname_id="8030540" name="Al Daayen" country.iso2="QA" code="QA.13" type="ADM1" latitude="25.51667" longitude="51.45" />
+  <State geoname_id="11777514" name="Al-Shahaniya" country.iso2="QA" code="QA.14" type="ADM1" latitude="25.37381" longitude="50.98755" />
+  <City geoname_id="289511" name="Al ‘Unayzah" latitude="25.33759" longitude="51.50953" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="289523" name="Umm Şalāl Muḩammad" latitude="25.41524" longitude="51.40647" country.iso2="QA" feature_code="PPL" state.geoname_id="389467" timezone="Asia/Qatar" />
+  <City geoname_id="289524" name="Umm Şalāl ‘Alī" latitude="25.46972" longitude="51.3975" country.iso2="QA" feature_code="PPLA" state.geoname_id="389467" timezone="Asia/Qatar" />
+  <City geoname_id="289525" name="Musay‘īd" latitude="24.99226" longitude="51.55067" country.iso2="QA" feature_code="PPL" state.geoname_id="389472" timezone="Asia/Qatar" />
+  <City geoname_id="289545" name="Umm Ghuwaylīnah" latitude="25.58716" longitude="51.14986" country.iso2="QA" feature_code="PPL" state.geoname_id="11777514" timezone="Asia/Qatar" />
+  <City geoname_id="289548" name="Umm Bāb" latitude="25.21417" longitude="50.80722" country.iso2="QA" feature_code="PPL" state.geoname_id="389469" timezone="Asia/Qatar" />
+  <City geoname_id="289698" name="Nu‘ayjah" latitude="25.24617" longitude="51.53227" country.iso2="QA" feature_code="PPL" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="289716" name="Mu‘aydhir Rawḑat Rāshid" latitude="25.2617" longitude="51.39684" country.iso2="QA" feature_code="PPL" state.geoname_id="389469" timezone="Asia/Qatar" />
+  <City geoname_id="289738" name="Madīnat Khalīfah" latitude="25.32047" longitude="51.47787" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="289739" name="Madīnat ash Shamāl" latitude="26.12933" longitude="51.2009" country.iso2="QA" feature_code="PPLA" state.geoname_id="389462" timezone="Asia/Qatar" />
+  <City geoname_id="289813" name="Dukhān" latitude="25.42485" longitude="50.78227" country.iso2="QA" feature_code="PPL" state.geoname_id="11777514" timezone="Asia/Qatar" />
+  <City geoname_id="289847" name="Az̧ Z̧a‘āyin" latitude="25.57744" longitude="51.48306" country.iso2="QA" feature_code="PPLA" state.geoname_id="8030540" timezone="Asia/Qatar" />
+  <City geoname_id="289877" name="Ash Shīḩānīyah" latitude="25.37088" longitude="51.22264" country.iso2="QA" feature_code="PPLA" state.geoname_id="11777514" timezone="Asia/Qatar" />
+  <City geoname_id="289884" name="Ar Ruways" latitude="26.13978" longitude="51.21493" country.iso2="QA" feature_code="PPL" state.geoname_id="389462" timezone="Asia/Qatar" />
+  <City geoname_id="289888" name="Ar Rayyān" latitude="25.29194" longitude="51.42444" country.iso2="QA" feature_code="PPLA" state.geoname_id="389469" timezone="Asia/Qatar" />
+  <City geoname_id="289913" name="Al Wukayr" latitude="25.15107" longitude="51.53718" country.iso2="QA" feature_code="PPL" state.geoname_id="389472" timezone="Asia/Qatar" />
+  <City geoname_id="289915" name="Al Wakrah" latitude="25.17151" longitude="51.60337" country.iso2="QA" feature_code="PPLA" state.geoname_id="389472" timezone="Asia/Qatar" />
+  <City geoname_id="289962" name="Al Khawr" latitude="25.68389" longitude="51.50583" country.iso2="QA" feature_code="PPLA" state.geoname_id="389465" timezone="Asia/Qatar" />
+  <City geoname_id="289975" name="Al Jumaylīyah" latitude="25.61068" longitude="51.09108" country.iso2="QA" feature_code="PPL" state.geoname_id="11777514" timezone="Asia/Qatar" />
+  <City geoname_id="289993" name="Al Ghuwayrīyah" latitude="25.82882" longitude="51.24567" country.iso2="QA" feature_code="PPL" state.geoname_id="389465" timezone="Asia/Qatar" />
+  <City geoname_id="290030" name="Doha" latitude="25.28545" longitude="51.53096" country.iso2="QA" feature_code="PPLC" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="398806" name="Abū Samrah" latitude="24.7437" longitude="50.83174" country.iso2="QA" feature_code="PPL" state.geoname_id="389469" timezone="Asia/Qatar" />
+  <City geoname_id="406787" name="Fuwayriţ" latitude="26.02565" longitude="51.36971" country.iso2="QA" feature_code="PPL" state.geoname_id="389462" timezone="Asia/Qatar" />
+  <City geoname_id="411751" name="Al Markhīyah" latitude="25.32488" longitude="51.49836" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411752" name="As Sulţah al Jadīdah" latitude="25.2604" longitude="51.51403" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411758" name="Ad Dawḩah al Jadīdah" latitude="25.27707" longitude="51.53286" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411759" name="Al Manşūrah" latitude="25.26807" longitude="51.53219" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411760" name="An Najmah" latitude="25.26704" longitude="51.54322" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411763" name="Al Hilāl al Gharbīyah" latitude="25.2586" longitude="51.53098" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411768" name="Al Hilāl ash Sharqīyah" latitude="25.26042" longitude="51.54632" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411785" name="Al Hitmī" latitude="25.28488" longitude="51.54612" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411803" name="Al Ghānim" latitude="25.27987" longitude="51.54037" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="411820" name="As Sadd" latitude="25.28617" longitude="51.50074" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="11207824" name="Umm Lakhbā" latitude="25.34157" longitude="51.4706" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="11207882" name="Farīq al Hitmī" latitude="25.28631" longitude="51.53261" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12219797" name="Aţ Ţarfah" latitude="25.37335" longitude="51.48992" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12219798" name="Farīj Kulayb" latitude="25.31313" longitude="51.4929" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12242643" name="Al Maţār al ‘Atīq" latitude="25.25138" longitude="51.55569" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12242644" name="Ath Thumāmah Sab‘ah wa Arba‘ūn" latitude="25.23903" longitude="51.56333" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12242645" name="Ath Thumāmah Sittah wa Arba‘ūn" latitude="25.23404" longitude="51.54053" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12242646" name="Ath Thumāmah Khamsūn" latitude="25.21958" longitude="51.55323" country.iso2="QA" feature_code="PPLX" state.geoname_id="389470" timezone="Asia/Qatar" />
+  <City geoname_id="12242742" name="Farīj al Amīr" latitude="25.28733" longitude="51.47136" country.iso2="QA" feature_code="PPLX" state.geoname_id="389469" timezone="Asia/Qatar" />
+  <City geoname_id="13512674" name="Lusail" latitude="25.4175" longitude="51.5075" country.iso2="QA" feature_code="PPL" state.geoname_id="8030540" timezone="Asia/Qatar" />
+</SeedData>

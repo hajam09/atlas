@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NZD" name="New Zealand Dollar" />
+  <Country geoname_id="4030699" name="Pitcairn" iso2="PN" iso3="PCN" numeric_code="612" currency.code="NZD" capital="Adamstown" continent="OC" dialling_code="870" languages="en-PN" timezones="Pacific/Pitcairn" />
+  <City geoname_id="4030723" name="Adamstown" latitude="-25.06597" longitude="-130.10147" country.iso2="PN" feature_code="PPLC" timezone="Pacific/Pitcairn" />
+</SeedData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3164670" name="Vatican" iso2="VA" iso3="VAT" numeric_code="336" currency.code="EUR" capital="Vatican City" continent="EU" dialling_code="379" languages="la,it,fr" timezones="Europe/Vatican" neighbours.iso2="IT" latitude="41.90225" longitude="12.4533" />
+  <City geoname_id="6691831" name="Vatican City" latitude="41.90268" longitude="12.45414" country.iso2="VA" feature_code="PPLC" timezone="Europe/Vatican" />
+</SeedData>

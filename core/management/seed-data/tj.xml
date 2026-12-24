@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TJS" name="Somoni" />
+  <Country geoname_id="1220409" name="Tajikistan" iso2="TJ" iso3="TJK" numeric_code="762" currency.code="TJS" capital="Dushanbe" continent="AS" dialling_code="992" languages="tg,ru" timezones="Asia/Dushanbe" neighbours.iso2="CN,AF,KG,UZ" latitude="39" longitude="71" />
+  <State geoname_id="1221092" name="Sughd" country.iso2="TJ" code="TJ.03" type="ADM1" latitude="40" longitude="69" />
+  <State geoname_id="1221692" name="Gorno-Badakhshan" country.iso2="TJ" code="TJ.01" type="ADM1" latitude="38" longitude="73" />
+  <State geoname_id="1347488" name="Khatlon Province" country.iso2="TJ" code="TJ.02" type="ADM1" latitude="37.83333" longitude="69" />
+  <State geoname_id="6452615" name="Republican Subordination" country.iso2="TJ" code="TJ.RR" type="ADM1" latitude="38.86537" longitude="70.18066" />
+  <State geoname_id="7280679" name="Dushanbe" country.iso2="TJ" code="TJ.04" type="ADM1" latitude="38.5577" longitude="68.77974" />
+  <City geoname_id="1220112" name="Yovon" latitude="38.31408" longitude="69.03784" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220163" name="Hulbuk" latitude="37.80542" longitude="69.64516" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220164" name="Vorukh" latitude="39.85125" longitude="70.58012" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220197" name="Varzob" latitude="38.77369" longitude="68.81776" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220210" name="Vanj" latitude="38.37078" longitude="71.45474" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220219" name="Vakhsh" latitude="37.71485" longitude="68.83456" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220253" name="Istaravshan" latitude="39.9142" longitude="69.00328" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220324" name="Tavildara" latitude="38.69529" longitude="70.48422" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220380" name="Tartiki" latitude="37.58221" longitude="68.13347" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220401" name="Tagob" latitude="38.83827" longitude="68.89847" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220416" name="Tajikobod" latitude="39.12405" longitude="70.84009" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220446" name="Sovet" latitude="38.0467" longitude="69.58822" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220479" name="Shŭrobod" latitude="37.84137" longitude="70.04865" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220566" name="Shahrinav" latitude="38.57085" longitude="68.33498" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220571" name="Shahriston" latitude="39.77447" longitude="68.80929" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220576" name="Shahritus" latitude="37.26206" longitude="68.13849" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220628" name="Sarikhosor" latitude="38.53852" longitude="69.83077" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220685" name="Rŭshon" latitude="37.94487" longitude="71.55745" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220694" name="Roshtqal’a" latitude="37.25827" longitude="71.82591" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220701" name="Roghun" latitude="38.78257" longitude="69.87081" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220747" name="Bokhtar" latitude="37.83654" longitude="68.77762" country.iso2="TJ" feature_code="PPLA" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220750" name="Panj" latitude="37.23634" longitude="69.09911" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220798" name="Panjakent" latitude="39.49524" longitude="67.60931" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220826" name="Farkhor" latitude="37.49219" longitude="69.40356" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220853" name="Orzu" latitude="37.5582" longitude="68.81952" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220855" name="Vahdat" latitude="38.55632" longitude="69.01354" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220862" name="Ismoili Somoní" latitude="37.76627" longitude="68.80126" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220883" name="Obikiik" latitude="38.16033" longitude="68.66605" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220888" name="Obigarm" latitude="38.71731" longitude="69.70885" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220905" name="Norak" latitude="38.38917" longitude="69.32272" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220910" name="Panji Poyon" latitude="37.19443" longitude="68.57721" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220920" name="Nijoní" latitude="39.95943" longitude="68.92421" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220936" name="Novobod" latitude="39.01084" longitude="70.15082" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220962" name="Murghob" latitude="38.17023" longitude="73.96674" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220981" name="Muchun" latitude="39.88148" longitude="69.18219" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1220988" name="Moskva" latitude="37.66101" longitude="69.62849" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221089" name="Somoniyon" latitude="38.44173" longitude="68.77458" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221091" name="Mŭ’minobod" latitude="38.10714" longitude="70.03213" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221135" name="Bokhtariyon" latitude="37.88176" longitude="68.7297" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221136" name="Abdurahmoni Jomí" latitude="37.94636" longitude="68.80878" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221194" name="Kŭlob" latitude="37.91459" longitude="69.78454" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221250" name="Darband" latitude="38.86776" longitude="69.96642" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221259" name="Kolkhozobod" latitude="37.58823" longitude="68.65886" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221297" name="Kirov" latitude="37.81908" longitude="68.85905" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221321" name="Khovaling" latitude="38.34194" longitude="69.97531" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221328" name="Khorugh" latitude="37.49039" longitude="71.55337" country.iso2="TJ" feature_code="PPLA" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221344" name="Khodzha-Maston" latitude="38.74457" longitude="68.62702" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221494" name="Karakenja" latitude="39.23585" longitude="71.52412" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221549" name="Levakant" latitude="37.87136" longitude="68.92233" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221559" name="Qalaikhumb" latitude="38.45373" longitude="70.78902" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221583" name="Qubodiyon" latitude="37.40973" longitude="68.18644" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221614" name="Ishqoshim" latitude="36.72484" longitude="71.61331" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221692" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221714" name="Hisor" latitude="38.52504" longitude="68.55124" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221740" name="Rasht" latitude="39.02871" longitude="70.37446" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221748" name="Gharavŭtí" latitude="37.56703" longitude="68.44668" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221758" name="Ghonchí" latitude="39.96238" longitude="69.12966" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221774" name="Fayzobod" latitude="38.54731" longitude="69.3198" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221802" name="Vahdat" latitude="39.21966" longitude="71.19155" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221808" name="Jilikŭl" latitude="37.49167" longitude="68.53106" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221871" name="Dŭstí" latitude="37.34812" longitude="68.66398" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221874" name="Dushanbe" latitude="38.53575" longitude="68.77905" country.iso2="TJ" feature_code="PPLC" state.geoname_id="7280679" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221965" name="Danghara" latitude="38.09578" longitude="69.33998" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221970" name="Dalyoni Bolo" latitude="39.74897" longitude="68.99566" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1221997" name="Chubek" latitude="37.61453" longitude="69.70525" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222007" name="Chorbogh" latitude="39.42621" longitude="67.76025" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222009" name="Boshchorbogh" latitude="37.52027" longitude="68.12825" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222085" name="Bŭstonqal’a" latitude="37.84783" longitude="68.83125" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222107" name="Boshkengash" latitude="38.46613" longitude="68.80533" country.iso2="TJ" feature_code="PPL" state.geoname_id="7280679" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222175" name="Zarhalol" latitude="37.46471" longitude="68.16947" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222192" name="Baljuvon" latitude="38.30838" longitude="69.67672" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222222" name="Ayní" latitude="39.39406" longitude="68.53766" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1222286" name="Amondara" latitude="39.51435" longitude="67.8108" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1282601" name="Tursunzoda" latitude="38.51271" longitude="68.23163" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1346374" name="Roghun" latitude="38.69331" longitude="69.73692" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="1475483" name="Bahorí" latitude="37.40195" longitude="67.99446" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1475852" name="Avzikent" latitude="37.80333" longitude="69.27722" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514814" name="Zarxoq" latitude="40.26665" longitude="70.56596" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514815" name="Zafarobod" latitude="40.17603" longitude="68.84679" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514829" name="Istiqlol" latitude="40.57017" longitude="69.64175" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514831" name="Shŭrob" latitude="40.04605" longitude="70.54117" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514839" name="Proletar" latitude="40.16713" longitude="69.50163" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514843" name="Palos" latitude="40.31628" longitude="69.73743" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514844" name="Pakhtakoron" latitude="40.15709" longitude="68.74659" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514852" name="Neftobod" latitude="40.21524" longitude="70.57193" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514854" name="Navgarzan" latitude="40.99827" longitude="70.42749" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514856" name="Nov" latitude="40.1522" longitude="69.37076" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514870" name="Quruqsoy" latitude="40.57648" longitude="69.37962" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514877" name="Kim" latitude="40.20798" longitude="70.46882" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514879" name="Khujand" latitude="40.28256" longitude="69.62216" country.iso2="TJ" feature_code="PPLA" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514883" name="Qayroqqum" latitude="40.26598" longitude="69.79585" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514889" name="Konsoy" latitude="40.49155" longitude="69.70245" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514891" name="Konibodom" latitude="40.29414" longitude="70.43122" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514896" name="Isfara" latitude="40.12649" longitude="70.62526" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514900" name="Ghafurov" latitude="40.21571" longitude="69.72867" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514913" name="Bŭston" latitude="40.52286" longitude="69.33307" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514921" name="Shaydon" latitude="40.66992" longitude="70.3502" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514925" name="Oltintopkan" latitude="40.65425" longitude="69.59811" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1514929" name="Adrasmon" latitude="40.64928" longitude="69.98472" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="1538311" name="Buston" latitude="40.23417" longitude="69.69481" country.iso2="TJ" feature_code="PPL" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="8217253" name="Mehron" latitude="39.41691" longitude="69.28677" country.iso2="TJ" feature_code="PPLA2" state.geoname_id="1221092" timezone="Asia/Dushanbe" />
+  <City geoname_id="8416817" name="Moskovskiy" latitude="37.60931" longitude="68.58094" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+  <City geoname_id="13513025" name="Shhriston" latitude="38.55571" longitude="68.98987" country.iso2="TJ" feature_code="PPL" state.geoname_id="6452615" timezone="Asia/Dushanbe" />
+  <City geoname_id="13580001" name="20-solagii Istiḳlolijati Toçikiston" latitude="37.54749" longitude="68.46055" country.iso2="TJ" feature_code="PPL" state.geoname_id="1347488" timezone="Asia/Dushanbe" />
+</SeedData>

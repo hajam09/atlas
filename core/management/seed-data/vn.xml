@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="VND" name="Dong" />
+  <Country geoname_id="1562822" name="Vietnam" iso2="VN" iso3="VNM" numeric_code="704" currency.code="VND" capital="Hanoi" continent="AS" dialling_code="84" languages="vi,en,fr,zh,km" timezones="Asia/Ho_Chi_Minh" neighbours.iso2="CN,LA,KH" latitude="16.16667" longitude="107.83333" />
+  <State geoname_id="1559969" name="Nghệ An Province" country.iso2="VN" code="VN.40" type="ADM1" latitude="19.25" longitude="104.91667" />
+  <State geoname_id="1565033" name="Thừa Thiên Huế Province" country.iso2="VN" code="VN.46" type="ADM1" latitude="16.33333" longitude="107.58333" />
+  <State geoname_id="1566165" name="Thanh Hóa Province" country.iso2="VN" code="VN.38" type="ADM1" latitude="20.06667" longitude="105.33333" />
+  <State geoname_id="1567643" name="Sơn La Province" country.iso2="VN" code="VN.14" type="ADM1" latitude="21.16667" longitude="104" />
+  <State geoname_id="1568758" name="Quảng Ninh" country.iso2="VN" code="VN.22" type="ADM1" latitude="21.25" longitude="107.33333" />
+  <State geoname_id="1576632" name="Lạng Sơn Province" country.iso2="VN" code="VN.20" type="ADM1" latitude="21.83333" longitude="106.58333" />
+  <State geoname_id="1577954" name="Lai Châu Province" country.iso2="VN" code="VN.12" type="ADM1" latitude="22.28333" longitude="103.25" />
+  <State geoname_id="1580700" name="Hà Tĩnh Province" country.iso2="VN" code="VN.42" type="ADM1" latitude="18.33333" longitude="105.75" />
+  <State geoname_id="1581129" name="Hanoi" country.iso2="VN" code="VN.01" type="ADM1" latitude="21" longitude="105.75" />
+  <State geoname_id="1586182" name="Cao Bằng Province" country.iso2="VN" code="VN.04" type="ADM1" latitude="22.75" longitude="106.08333" />
+  <State geoname_id="1905099" name="Điện Biên Province" country.iso2="VN" code="VN.11" type="ADM1" latitude="21.33333" longitude="102.93333" />
+  <State geoname_id="13494334" name="Lao Cai" country.iso2="VN" code="VN.15" type="ADM1" latitude="22.06009" longitude="104.34919" />
+  <State geoname_id="13494335" name="Thai Nguyen" country.iso2="VN" code="VN.19" type="ADM1" latitude="22.02276" longitude="105.82555" />
+  <State geoname_id="13494344" name="Bac Ninh" country.iso2="VN" code="VN.24" type="ADM1" latitude="21.31419" longitude="106.41551" />
+  <State geoname_id="13494345" name="Phu Tho" country.iso2="VN" code="VN.25" type="ADM1" latitude="21.01455" longitude="105.28607" />
+  <State geoname_id="13494346" name="Hai Phong" country.iso2="VN" code="VN.31" type="ADM1" latitude="20.86998" longitude="106.51047" />
+  <State geoname_id="13494347" name="Hưng Yên Province" country.iso2="VN" code="VN.33" type="ADM1" latitude="20.61389" longitude="106.27725" />
+  <State geoname_id="13494348" name="Ninh Binh" country.iso2="VN" code="VN.37" type="ADM1" latitude="20.30759" longitude="106.05159" />
+  <State geoname_id="13494350" name="Quang Tri" country.iso2="VN" code="VN.44" type="ADM1" latitude="17.24451" longitude="106.52601" />
+  <State geoname_id="13494351" name="Da Nang City" country.iso2="VN" code="VN.48" type="ADM1" latitude="15.66899" longitude="108.18214" />
+  <State geoname_id="13494352" name="Quang Ngai" country.iso2="VN" code="VN.51" type="ADM1" latitude="14.76738" longitude="108.14496" />
+  <State geoname_id="13494353" name="Gia Lai" country.iso2="VN" code="VN.52" type="ADM1" latitude="13.88891" longitude="108.44108" />
+  <State geoname_id="13494354" name="Khanh Hoa" country.iso2="VN" code="VN.56" type="ADM1" latitude="12.13287" longitude="109.01688" />
+  <State geoname_id="13494355" name="Dak Lak" country.iso2="VN" code="VN.66" type="ADM1" latitude="12.92113" longitude="108.44507" />
+  <State geoname_id="13494356" name="Lam Dong" country.iso2="VN" code="VN.68" type="ADM1" latitude="11.67253" longitude="107.97082" />
+  <State geoname_id="13494357" name="Dong Nai" country.iso2="VN" code="VN.75" type="ADM1" latitude="11.43205" longitude="107.03526" />
+  <State geoname_id="13494358" name="Ho Chi Minh City (HCMC)" country.iso2="VN" code="VN.79" type="ADM1" latitude="10.86513" longitude="106.84581" />
+  <State geoname_id="13494359" name="Tay Ninh" country.iso2="VN" code="VN.80" type="ADM1" latitude="10.89973" longitude="106.31782" />
+  <State geoname_id="13494360" name="Dong Thap" country.iso2="VN" code="VN.82" type="ADM1" latitude="10.49439" longitude="105.90009" />
+  <State geoname_id="13494361" name="Vinh Long" country.iso2="VN" code="VN.86" type="ADM1" latitude="9.99207" longitude="106.2954" />
+  <State geoname_id="13494362" name="An Giang" country.iso2="VN" code="VN.91" type="ADM1" latitude="10.18289" longitude="105.02866" />
+  <State geoname_id="13494363" name="Can Tho City" country.iso2="VN" code="VN.92" type="ADM1" latitude="9.74168" longitude="105.76104" />
+  <State geoname_id="13494364" name="Ca Mau" country.iso2="VN" code="VN.96" type="ADM1" latitude="9.13175" longitude="105.18162" />
+  <State geoname_id="13494365" name="Tuyen Quang" country.iso2="VN" code="VN.08" type="ADM1" latitude="22.49057" longitude="105.10164" />
+  <City geoname_id="1560037" name="Yên Vinh" latitude="18.66667" longitude="105.66667" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1560038" name="Khánh Vĩnh Yên" latitude="18.46312" longitude="105.7131" country.iso2="VN" feature_code="PPLS" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560040" name="Yên Viên" latitude="21.08333" longitude="105.91667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1560065" name="Yên Thượng" latitude="18.88333" longitude="105.28333" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560078" name="Yên Thành" latitude="18.99856" longitude="105.47116" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1560121" name="Yên Phụ" latitude="21.03333" longitude="105.83333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1560143" name="Yên Ninh" latitude="20.18396" longitude="106.06121" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1560166" name="Thị Trấn Yên Minh" latitude="23.11792" longitude="105.14159" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1560227" name="Yến Lạc" latitude="22.23693" longitude="106.18149" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1560229" name="Yên Lạc" latitude="21.23646" longitude="105.57297" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1560336" name="Yên Châu" latitude="21.04584" longitude="104.30101" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1560344" name="Thị Trấn Yên Bình" latitude="21.72585" longitude="104.96346" country.iso2="VN" feature_code="PPL" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560349" name="Yên Bái" latitude="21.72288" longitude="104.9113" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1560452" name="Xuyên Mộc" latitude="10.56667" longitude="107.41667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560525" name="Xuân Sơn" latitude="17.61667" longitude="106.31667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1560551" name="Xuân Mai" latitude="20.9" longitude="105.58333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560565" name="Xuân Lộc" latitude="10.93333" longitude="107.23333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560578" name="Xuân Lạc" latitude="19" longitude="105.28333" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1560781" name="Nguyễn Du" latitude="21.01667" longitude="105.85" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1560830" name="Trại Khoai" latitude="21.13174" longitude="105.34479" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1561127" name="Ông Do" latitude="8.82432" longitude="105.00874" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1561210" name="Xóm Mỹ Xuân" latitude="10.61667" longitude="107.06667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1561914" name="Cái Đôi Vàm" latitude="8.85707" longitude="104.81199" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1561993" name="Xóm Bến Củi" latitude="11.26667" longitude="106.35" country.iso2="VN" feature_code="PPL" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562176" name="Trảng Bom" latitude="10.95358" longitude="107.00589" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562278" name="Xã Long Hải" latitude="10.38706" longitude="107.23884" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562279" name="Long Diền" latitude="10.48333" longitude="107.21667" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562308" name="Gia Ray" latitude="10.92615" longitude="107.40172" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562346" name="Xã Bình Giả" latitude="10.65" longitude="107.26667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562357" name="Xã An Ngãi" latitude="10.48333" longitude="107.23333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562414" name="Vũng Tàu" latitude="10.34599" longitude="107.08426" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562418" name="Vũng Liêm" latitude="10.09576" longitude="106.18548" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562456" name="Vụ Bản" latitude="20.4642" longitude="105.44348" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1562464" name="Võ Xu" latitude="11.18691" longitude="107.56025" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562538" name="Vị Thanh" latitude="9.78449" longitude="105.47012" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562548" name="Vĩnh Yên" latitude="21.30891" longitude="105.60489" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1562568" name="Thị Trấn Vĩnh Tuy" latitude="22.27441" longitude="104.89091" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1562570" name="Vĩnh Tuy" latitude="21" longitude="105.88333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1562578" name="Tú Trưng" latitude="21.19889" longitude="105.53278" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1562592" name="Vĩnh Thuận" latitude="9.50802" longitude="105.25747" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562611" name="Vĩnh Thạnh" latitude="14.10884" longitude="108.78381" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562693" name="Vĩnh Long" latitude="10.25369" longitude="105.9722" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562697" name="Vĩnh Lộc" latitude="20.05438" longitude="105.61567" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1562773" name="Vĩnh Châu" latitude="9.32439" longitude="105.98006" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562782" name="Vĩnh Bình" latitude="10.34498" longitude="106.58056" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562798" name="Vinh" latitude="18.67337" longitude="105.69232" country.iso2="VN" feature_code="PPLA" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1562818" name="Việt Yên" latitude="21.26667" longitude="106.13333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1562820" name="Việt Trì" latitude="21.32274" longitude="105.40198" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1562984" name="Văn Quan" latitude="21.86516" longitude="106.53925" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1563006" name="Vạn Giã" latitude="12.69203" longitude="109.22069" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563139" name="Vân Đình" latitude="20.73514" longitude="105.77236" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1563141" name="Văn Điển" latitude="20.9463" longitude="105.845" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1563169" name="Vân Canh" latitude="13.61945" longitude="108.99805" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563241" name="Thành Phố Uông Bí" latitude="21.03433" longitude="106.77049" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563265" name="Tuy Phước" latitude="13.82738" longitude="109.16651" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563281" name="Tuy Hòa" latitude="13.09546" longitude="109.32094" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563287" name="Tuyên Quang" latitude="21.82356" longitude="105.21424" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1563359" name="Hòa Bình" latitude="19.26393" longitude="104.47232" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1563370" name="Tư Nghĩa" latitude="15.08451" longitude="108.826" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563490" name="Tu Bông" latitude="12.76667" longitude="109.3" country.iso2="VN" feature_code="PPL" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563509" name="Tuần Giáo" latitude="21.58333" longitude="103.41667" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563543" name="Trương Xá Nội" latitude="19.91667" longitude="105.91667" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1563559" name="Trường Sơn" latitude="18.38333" longitude="105.73333" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563663" name="Trung Phụng" latitude="21" longitude="105.83333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1563683" name="Hồng Lĩnh" latitude="18.52861" longitude="105.70636" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1563704" name="Thị Trấn Trùng Khánh" latitude="22.83514" longitude="106.52496" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563823" name="Tri Tôn" latitude="10.4202" longitude="105.00073" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563875" name="Triều Khúc" latitude="20.98059" longitude="105.80228" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1563926" name="Trà Vinh" latitude="9.94719" longitude="106.34225" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1563977" name="Trà Ôn" latitude="9.96261" longitude="105.92168" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564046" name="Trảng Bàng" latitude="11.02987" longitude="106.35751" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564064" name="Long Bien" latitude="21.03333" longitude="105.9" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1564065" name="Thị Trấn Trạm Tấu" latitude="21.46659" longitude="104.37966" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564070" name="Trà My" latitude="15.33965" longitude="108.22065" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564075" name="Tràm Chim" latitude="10.67001" longitude="105.56469" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564238" name="Trà Cú" latitude="9.69774" longitude="106.25834" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564257" name="Trà Bồng" latitude="15.25569" longitude="108.51722" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564528" name="Thị Trấn Tĩnh Túc" latitude="22.65355" longitude="105.88491" country.iso2="VN" feature_code="PPL" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1564548" name="Tĩnh Gia" latitude="19.44645" longitude="105.77861" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1564555" name="Tịnh Biên" latitude="10.59591" longitude="104.93669" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564576" name="Tiểu Cần" latitude="9.81166" longitude="106.19067" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564589" name="Thị Trấn Tiên Yên" latitude="21.33133" longitude="107.40533" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564629" name="Tiên Phước" latitude="15.48819" longitude="108.30736" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564780" name="Thụy Phương" latitude="21.08333" longitude="105.78333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1564818" name="Thủ Thừa" latitude="10.60232" longitude="106.40207" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1564835" name="Thường Xuân" latitude="19.90294" longitude="105.34723" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1564896" name="Thường Nga" latitude="18.45" longitude="105.66667" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1564928" name="Vượng Lộc" latitude="18.4806" longitude="105.73372" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1564956" name="Thượng Cát" latitude="21.09342" longitude="105.73188" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1565019" name="Thủ Đức" latitude="10.84863" longitude="106.77209" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565022" name="Thủ Dầu Một" latitude="10.9804" longitude="106.6519" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565047" name="Thuận Thanh" latitude="21.046" longitude="106.079" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1565115" name="Thọ Xuân" latitude="19.93133" longitude="105.52179" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1565136" name="Thốt Nốt" latitude="10.27213" longitude="105.5338" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565140" name="Thổ Tăng" latitude="21.25532" longitude="105.48938" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1565157" name="Thới Lai" latitude="10.06522" longitude="105.55863" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565164" name="Thới Bình" latitude="9.35584" longitude="105.09929" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565495" name="Thôn La Vang Chinh" latitude="16.71667" longitude="107.23333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494350" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565760" name="Ái Tử" latitude="16.76886" longitude="107.16504" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1565969" name="Thị Trấn Thất Khê" latitude="22.25525" longitude="106.47359" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1565992" name="Than Uyên" latitude="21.95907" longitude="103.88001" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1577954" timezone="Asia/Bangkok" />
+  <City geoname_id="1566029" name="Phú Lộc" latitude="9.42838" longitude="105.74111" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566053" name="Thanh Sơn" latitude="21.19867" longitude="105.17892" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1566078" name="Thạnh Phú" latitude="9.94827" longitude="106.51629" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566083" name="Ho Chi Minh City" latitude="10.82302" longitude="106.62965" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566093" name="Thanh Nê" latitude="20.3881" longitude="106.43834" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1566126" name="Thanh Liệt" latitude="20.96667" longitude="105.81667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1566166" name="Thanh Hóa" latitude="19.8" longitude="105.76667" country.iso2="VN" feature_code="PPLA" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1566206" name="Thanh Chương" latitude="18.77877" longitude="105.33356" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1566226" name="Thanh Bình" latitude="10.5619" longitude="105.48411" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566319" name="Thái Nguyên" latitude="21.59422" longitude="105.84817" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1566346" name="Thái Bình" latitude="20.45" longitude="106.34002" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1566378" name="Kim Tân" latitude="20.13053" longitude="105.67454" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1566411" name="Thạch Hà" latitude="18.36788" longitude="105.86122" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1566545" name="Tây Tựu" latitude="21.073" longitude="105.73" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1566559" name="Tây Ninh" latitude="11.31004" longitude="106.09828" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566566" name="Tây Hồ" latitude="21.06895" longitude="105.81053" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1566570" name="Tây Đằng" latitude="21.19809" longitude="105.42217" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1566863" name="Đại Tân" latitude="15.83333" longitude="108.05" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566889" name="Đầm Dơi" latitude="8.99214" longitude="105.19602" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566912" name="Tân Kỳ" latitude="19.04756" longitude="105.26807" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1566958" name="Tánh Linh" latitude="11.08421" longitude="107.68095" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566960" name="Tân Hiệp" latitude="15.95" longitude="108.5" country.iso2="VN" feature_code="PPL" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566962" name="Tân Hiệp" latitude="10.44905" longitude="106.34386" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1566963" name="Tân Hiệp" latitude="10.11709" longitude="105.28578" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567032" name="Tân Châu" latitude="10.79832" longitude="105.23887" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567043" name="Tân Bình" latitude="10.8025" longitude="106.66" country.iso2="VN" feature_code="PPLX" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567069" name="Tân An" latitude="10.53589" longitude="106.41366" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567148" name="Tam Kỳ" latitude="15.57364" longitude="108.47403" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567167" name="Tam Giang" latitude="8.8" longitude="105.18333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567178" name="Tam Đảo" latitude="21.39324" longitude="105.61441" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1567201" name="Tam Bình" latitude="10.04811" longitude="106.00017" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567221" name="Thị Trấn Tà Lùng" latitude="22.4979" longitude="106.5669" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567523" name="Nha Bích" latitude="11.49117" longitude="106.69074" country.iso2="VN" feature_code="PPL" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567617" name="Sơn Tịnh" latitude="15.15856" longitude="108.79582" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567621" name="Sơn Tây" latitude="21.14053" longitude="105.50686" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1567646" name="Sơn Hà" latitude="15.04193" longitude="108.46973" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567649" name="Sơn Dương" latitude="21.69676" longitude="105.39901" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1567681" name="Sơn La" latitude="21.3256" longitude="103.91882" country.iso2="VN" feature_code="PPLA" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1567701" name="Sông Mã" latitude="21.05091" longitude="103.74987" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1567723" name="Sông Cầu" latitude="13.4556" longitude="109.22348" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567788" name="Sóc Trăng" latitude="9.59995" longitude="105.97193" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1567878" name="Thị Trấn Sìn Hồ" latitude="22.36647" longitude="103.23438" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1577954" timezone="Asia/Bangkok" />
+  <City geoname_id="1567902" name="Si Ma Cai" latitude="22.6951" longitude="104.27857" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1568039" name="Sà Phìn" latitude="23.26667" longitude="105.25" country.iso2="VN" feature_code="PPL" state.geoname_id="13494365" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568043" name="Sa Pa" latitude="22.34023" longitude="103.84415" country.iso2="VN" feature_code="PPL" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1568098" name="Sằng Uỷ" latitude="22.7" longitude="106.55" country.iso2="VN" feature_code="PPL" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1568142" name="Sầm Sơn" latitude="19.73333" longitude="105.9" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568212" name="Sa Dec" latitude="10.29085" longitude="105.75635" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568506" name="Rạch Gốc" latitude="8.61187" longitude="105.00507" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568510" name="Rạch Giá" latitude="10.01245" longitude="105.08091" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568526" name="Mường Chiên" latitude="21.8424" longitude="103.56608" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1568530" name="Quỳnh Lôi" latitude="20.98333" longitude="105.86667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1568540" name="Quỳnh Côi" latitude="20.66192" longitude="106.32744" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1568574" name="Qui Nhon" latitude="13.77648" longitude="109.22367" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568593" name="Quỳ Hợp" latitude="19.32546" longitude="105.18251" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1568605" name="Quy Đạt" latitude="17.80459" longitude="105.97044" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1568608" name="Quỳ Châu" latitude="19.55206" longitude="105.09387" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1568616" name="Đông Phú" latitude="15.67356" longitude="108.2201" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1568619" name="Kim Sơn" latitude="19.60409" longitude="104.91903" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1568706" name="Quan Hóa" latitude="20.38481" longitude="105.10024" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1568717" name="Quảng Yên" latitude="20.9421" longitude="106.8027" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1568728" name="Thị Trấn Quảng Uyên" latitude="22.69499" longitude="106.44235" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1568737" name="Ba Đồn" latitude="17.75353" longitude="106.42355" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1568759" name="Quán Hàu" latitude="17.40438" longitude="106.64072" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1568770" name="Quảng Ngãi" latitude="15.12047" longitude="108.79232" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1569620" name="Plei Kần" latitude="14.70495" longitude="107.6862" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1569684" name="Pleiku" latitude="13.98333" longitude="108" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1569806" name="Phù Yên" latitude="21.26331" longitude="104.64439" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1569850" name="Phú Vang" latitude="16.43911" longitude="107.71438" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="1569856" name="Từ Sơn" latitude="21.1" longitude="105.96667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1569857" name="Phú Túc" latitude="13.19682" longitude="108.69043" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1569898" name="Phủ Thông" latitude="22.27314" longitude="105.87943" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1569901" name="Phú Thọ" latitude="21.39963" longitude="105.22221" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1569973" name="Dương Đông" latitude="10.21716" longitude="103.95929" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1569991" name="Phú Phong" latitude="13.90964" longitude="108.91903" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570043" name="Phương Linh" latitude="21.46709" longitude="105.09871" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570178" name="Đại Đồng" latitude="15.87439" longitude="108.02133" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570209" name="Phước Hòa" latitude="12.1" longitude="107.11667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570243" name="Phước An" latitude="12.71298" longitude="108.30148" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570263" name="Phù Ninh" latitude="21.08333" longitude="105.95" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570310" name="Phụng Nghia" latitude="20.95" longitude="105.71667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1570319" name="Phụng Hiệp" latitude="9.77972" longitude="105.7338" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570352" name="Phù Mỹ" latitude="14.17182" longitude="109.04888" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570357" name="Phú Mỹ" latitude="10.63333" longitude="107.06667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570449" name="Phủ Lý" latitude="20.54531" longitude="105.91221" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1570549" name="Phú Khương" latitude="11.28333" longitude="106.13333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570643" name="Phú Đô" latitude="21.01667" longitude="105.76667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1570656" name="Phúc Yên" latitude="21.23695" longitude="105.70483" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1570668" name="Phúc Trạch" latitude="18.13333" longitude="105.76667" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570686" name="Phúc Sơn" latitude="18.96667" longitude="105.05" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570752" name="Phù Cát" latitude="14.00316" longitude="109.05804" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570762" name="Đại Cường" latitude="15.85" longitude="108.08333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570815" name="Phong Thổ" latitude="22.54433" longitude="103.29776" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1577954" timezone="Asia/Bangkok" />
+  <City geoname_id="1570819" name="Phong Thạnh" latitude="9.32361" longitude="105.34639" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570863" name="Phong Điền" latitude="16.58321" longitude="107.36438" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="1570864" name="Phong Điền" latitude="9.99753" longitude="105.6673" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570880" name="Thị Trấn Phố Lu" latitude="22.31918" longitude="104.18719" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570901" name="Phố Châu" latitude="18.51335" longitude="105.42411" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1570906" name="Bến Sung" latitude="19.63141" longitude="105.57815" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1570907" name="Thị Trấn Phố Bảng" latitude="23.25432" longitude="105.18448" country.iso2="VN" feature_code="PPL" state.geoname_id="13494365" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1570909" name="Thị Trấn Ba Chẽ" latitude="21.27158" longitude="107.28358" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1571029" name="Phát Diệm" latitude="20.09054" longitude="106.08323" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1571058" name="Phan Thiết" latitude="10.92889" longitude="108.10208" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571067" name="Phan Rang-Tháp Chàm" latitude="11.56432" longitude="108.98858" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571644" name="Ô Môn" latitude="10.10974" longitude="105.62318" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571725" name="Thị Trấn Nước Hai" latitude="22.73738" longitude="106.15216" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571768" name="Núi Đèo" latitude="20.91569" longitude="106.6744" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1571825" name="Đại Quang" latitude="15.86667" longitude="108.05" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571833" name="Nong Hạ" latitude="21.95" longitude="105.8" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571951" name="Ninh Hòa" latitude="12.49187" longitude="109.12495" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1571954" name="Ninh Giang" latitude="20.73083" longitude="106.39789" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1571968" name="Hoa Lư" latitude="20.25809" longitude="105.97965" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1572018" name="Như Quỳnh" latitude="20.98167" longitude="105.98486" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1572071" name="Nho Quan" latitude="20.32279" longitude="105.75189" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1572074" name="Nhơn Trạch" latitude="10.72294" longitude="106.88341" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572151" name="Nha Trang" latitude="12.24507" longitude="109.19432" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572221" name="Nhã Nam" latitude="21.45" longitude="106.1" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572249" name="Nhà Bè" latitude="10.69672" longitude="106.74032" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572251" name="Nhà Bàng" latitude="10.61772" longitude="105.00343" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572274" name="Thị Trấn Nguyên Bình" latitude="22.64995" longitude="105.95985" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1572368" name="Ngô Đồng" latitude="20.28296" longitude="106.44347" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1572446" name="Ngọc Lặc" latitude="20.09189" longitude="105.36761" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1572458" name="Ngọc Hồi" latitude="20.92189" longitude="105.85198" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1572508" name="Tiền Hải" latitude="20.40557" longitude="106.50365" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1572526" name="Nghi Xuân" latitude="18.658" longitude="105.752" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1572532" name="Nghi Sơn" latitude="19.32746" longitude="105.82145" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1572536" name="Quán Hành" latitude="18.77927" longitude="105.64597" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1572565" name="Nghĩa Lộ" latitude="21.6" longitude="104.51667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572575" name="Nghĩa Hành" latitude="15.04568" longitude="108.77724" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572585" name="Nghĩa Đô" latitude="21.05" longitude="105.8" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1572588" name="Nghĩa Đàn" latitude="19.3" longitude="105.43333" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572614" name="Nga Sơn" latitude="20.00722" longitude="105.97044" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1572628" name="Vân Tùng" latitude="22.43082" longitude="105.99687" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1572696" name="Thị Trấn Ngải Giao" latitude="10.6471" longitude="107.24577" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1572898" name="Thị Trấn Na Sầm" latitude="22.05639" longitude="106.6151" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1573111" name="Nằm Vi" latitude="22.21667" longitude="102.51667" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1573517" name="Nam Định" latitude="20.43389" longitude="106.17729" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1573524" name="Nam Đàn" latitude="18.728" longitude="105.498" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1573570" name="Năm Căn" latitude="8.75899" longitude="104.99285" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1573844" name="Thị Trấn Na Dương" latitude="21.7025" longitude="106.95552" country.iso2="VN" feature_code="PPL" state.geoname_id="1576632" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1573993" name="Mỹ Xuyên" latitude="9.56006" longitude="105.98984" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574023" name="Mỹ Tho" latitude="10.36004" longitude="106.35996" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574024" name="Mỹ Thọ" latitude="10.44267" longitude="105.69508" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574093" name="Mỹ Lộc" latitude="20.44111" longitude="106.10238" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1574109" name="Mỹ Lại" latitude="15.18764" longitude="108.88904" country.iso2="VN" feature_code="PPL" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574113" name="Mỹ Khê" latitude="15.15" longitude="108.9" country.iso2="VN" feature_code="PPL" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574148" name="Thạnh Mỹ" latitude="15.74889" longitude="107.83678" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574155" name="Mỹ Hào" latitude="20.91667" longitude="106.08333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1574250" name="Mường Nhé" latitude="22.19236" longitude="102.4579" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="1574257" name="Mường Lay" latitude="22" longitude="103.13333" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574263" name="Thị Trấn Mường Khương" latitude="22.76141" longitude="104.12156" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1574298" name="Mường Pồn" latitude="21.54077" longitude="103.01269" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574307" name="Mường Lát" latitude="20.52915" longitude="104.60138" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1574362" name="Mù Cang Chải" latitude="21.85125" longitude="104.08954" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1574507" name="Móng Cái" latitude="21.52471" longitude="107.96619" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1574546" name="Mộ Đức" latitude="14.95513" longitude="108.88586" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574561" name="Mộc Châu" latitude="20.85199" longitude="104.62177" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1574568" name="Mỏ Cày" latitude="10.13312" longitude="106.33519" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574638" name="Minh Lương" latitude="9.90248" longitude="105.1595" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574654" name="Minh Long" latitude="14.93218" longitude="108.70328" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574706" name="Thị Trấn Mèo Vạc" latitude="23.16411" longitude="105.40993" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1574873" name="Thị Trấn Mạo Khê" latitude="21.05858" longitude="106.59255" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575057" name="Mai Dịch" latitude="21.03333" longitude="105.78333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1575080" name="Ma Đa Gui" latitude="11.38702" longitude="107.53508" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575247" name="Lương Bằng" latitude="21.64841" longitude="105.02855" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575552" name="Lũng Cú" latitude="23.36106" longitude="105.31552" country.iso2="VN" feature_code="PPL" state.geoname_id="13494365" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575627" name="Long Xuyên" latitude="10.38639" longitude="105.43518" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575655" name="Long Thành" latitude="10.78909" longitude="106.95029" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575689" name="Long Phú" latitude="9.61025" longitude="106.11881" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575703" name="Long Mỹ" latitude="9.68141" longitude="105.57226" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575864" name="Lộc Ninh" latitude="11.84476" longitude="106.59073" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1575896" name="Lộc Bình" latitude="21.75873" longitude="106.92335" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1575963" name="Liễu Giai" latitude="21.03333" longitude="105.81667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1575965" name="Liễu Đề" latitude="20.22095" longitude="106.18747" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1575993" name="Liên Hương" latitude="11.22761" longitude="108.72366" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1576073" name="Kiến Giang" latitude="17.22328" longitude="106.79011" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1576233" name="Lấp Vò" latitude="10.36161" longitude="105.51924" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1576275" name="Lao Chải" latitude="22.31377" longitude="103.86844" country.iso2="VN" feature_code="PPL" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1576303" name="Lào Cai" latitude="22.48556" longitude="103.97066" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1576304" name="Lao Bảo" latitude="16.61406" longitude="106.60065" country.iso2="VN" feature_code="PPL" state.geoname_id="13494350" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1576633" name="Lạng Sơn" latitude="21.85264" longitude="106.76101" country.iso2="VN" feature_code="PPLA" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1576757" name="Thị Trấn Phước Bửu" latitude="10.53472" longitude="107.40202" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1577262" name="Phú Lộc" latitude="18.4408" longitude="105.67075" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1577285" name="Lũng Hồ" latitude="22.98479" longitude="105.23983" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1577635" name="Lang Chánh" latitude="20.15611" longitude="105.24223" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1577859" name="Thị Trấn Lam Sơn" latitude="19.9047" longitude="105.40562" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1577929" name="Lái Thiêu" latitude="10.90512" longitude="106.69949" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1577958" name="Lai Cách" latitude="20.93252" longitude="106.24756" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1577995" name="La Gi" latitude="10.65993" longitude="107.77206" country.iso2="VN" feature_code="PPL" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1578015" name="Liên Sơn" latitude="12.41086" longitude="108.17682" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1578066" name="Lạc Dương" latitude="12.00405" longitude="108.41905" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1578127" name="Mường Xén" latitude="19.39795" longitude="104.15239" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1578163" name="Kỳ Anh" latitude="18.06243" longitude="106.29832" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1578500" name="Kon Tum" latitude="14.35451" longitude="108.00759" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1578565" name="Kon Pang" latitude="11.73333" longitude="108.08333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1578828" name="Kinh Môn" latitude="20.98962" longitude="106.5551" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1578904" name="Kim Liên" latitude="18.88333" longitude="105.31667" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1578947" name="Kim Bài" latitude="20.85265" longitude="105.76963" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1578998" name="Kiên Lương" latitude="10.28624" longitude="104.64616" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1579018" name="Kiến An" latitude="20.80528" longitude="106.62556" country.iso2="VN" feature_code="PPL" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1579019" name="Kiến An" latitude="10.56667" longitude="105.36667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1579363" name="Khe Sanh" latitude="16.62825" longitude="106.73884" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1579615" name="Thị Trấn Khánh Yên" latitude="22.08935" longitude="104.25149" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1579635" name="Khánh Hòa" latitude="10.68333" longitude="105.16667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1579739" name="Kẻ Sặt" latitude="20.91007" longitude="106.14771" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1579743" name="Kế Sách" latitude="9.76743" longitude="105.98574" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1579752" name="Kép" latitude="21.4" longitude="106.26667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580001" name="Ich Hau" latitude="18.45" longitude="105.85" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1580019" name="Huyền Tụng" latitude="20.95" longitude="106.55" country.iso2="VN" feature_code="PPL" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1580054" name="Hữu Lũng" latitude="21.5056" longitude="106.34459" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1580092" name="Hương Trà" latitude="16.52539" longitude="107.4755" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="1580093" name="Hương Thủy" latitude="16.42184" longitude="107.63999" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580123" name="Hương Khê" latitude="18.17669" longitude="105.70019" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1580136" name="Hương Canh" latitude="21.27882" longitude="105.64697" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1580142" name="Hưng Yên" latitude="20.64637" longitude="106.05112" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1580160" name="Hưng Mỹ" latitude="8.9" longitude="104.98333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580240" name="Huế" latitude="16.4619" longitude="107.59546" country.iso2="VN" feature_code="PPLA" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="1580262" name="Hồ Xá" latitude="17.06836" longitude="107.0052" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1580349" name="Bình Long" latitude="11.64711" longitude="106.60586" country.iso2="VN" feature_code="PPL" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580400" name="Hồng Ngự" latitude="10.8" longitude="105.35" country.iso2="VN" feature_code="PPL" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580410" name="Hạ Long" latitude="20.95045" longitude="107.07336" country.iso2="VN" feature_code="PPLA" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1580421" name="Hòn Đất" latitude="10.18462" longitude="104.92959" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580541" name="Hoi An" latitude="15.87944" longitude="108.335" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580572" name="Hóc Môn" latitude="10.8891" longitude="106.59533" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580593" name="Hòa Vang" latitude="15.98764" longitude="108.13893" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580730" name="Hoang Cau" latitude="21.01667" longitude="105.83333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1580754" name="Hòa Mạc" latitude="20.64173" longitude="105.989" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1580793" name="Hoài Ân" latitude="14.36352" longitude="108.96476" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1580830" name="Hòa Bình" latitude="20.81717" longitude="105.33759" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1580914" name="Hiệp Đức" latitude="15.58224" longitude="108.11422" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581047" name="Hà Tĩnh" latitude="18.34282" longitude="105.90569" country.iso2="VN" feature_code="PPLA" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1581052" name="Hà Tiên" latitude="10.3831" longitude="104.48753" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581130" name="Hanoi" latitude="21.0245" longitude="105.84117" country.iso2="VN" feature_code="PPLC" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1581225" name="Hàm Ninh" latitude="10.18058" longitude="104.04769" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581268" name="Thị Trấn Thanh Nhật" latitude="22.68749" longitude="106.67004" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1581274" name="Hà Lam" latitude="15.73871" longitude="108.35062" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581298" name="Haiphong" latitude="20.86481" longitude="106.68345" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1581317" name="Hải Lăng" latitude="16.69347" longitude="107.25124" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1581326" name="Hải Dương" latitude="20.94099" longitude="106.33302" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1581331" name="Hải Châu" latitude="15.91667" longitude="108.13333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581339" name="Hạ Hòa" latitude="21.56302" longitude="105.00512" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1581341" name="Hạ Hiệu" latitude="22.43333" longitude="105.85" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581349" name="Hà Giang" latitude="22.82333" longitude="104.98357" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1581364" name="Hà Đông" latitude="20.97136" longitude="105.77876" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1581461" name="Gò Vấp" latitude="10.81667" longitude="106.68333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581483" name="Gò Quao" latitude="9.7332" longitude="105.27393" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581529" name="Gò Công" latitude="10.36667" longitude="106.66667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581613" name="Giồng Riềng" latitude="9.90974" longitude="105.31433" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581673" name="Gio Linh" latitude="16.9248" longitude="107.08438" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1581755" name="Giá Rai" latitude="9.23444" longitude="105.45833" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581800" name="Giáo Liêm" latitude="16.85" longitude="107.15" country.iso2="VN" feature_code="PPL" state.geoname_id="13494350" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1581834" name="Gia Nghĩa" latitude="12.00423" longitude="107.69074" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582062" name="Duy Xuyên" latitude="15.82898" longitude="108.25956" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582173" name="Đưc Trọng" latitude="11.73559" longitude="108.3733" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582175" name="Đức Thọ" latitude="18.53957" longitude="105.58302" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1582187" name="Đức Phong" latitude="11.81346" longitude="107.24433" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582190" name="Đức Phổ" latitude="14.81355" longitude="108.95931" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582203" name="Đắk Mil" latitude="12.44957" longitude="107.62237" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582367" name="Đố Sơn" latitude="20.71361" longitude="106.78944" country.iso2="VN" feature_code="PPL" state.geoname_id="13494346" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582431" name="Đồng Xuân" latitude="13.37732" longitude="109.10807" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582436" name="Đồng Xoài" latitude="11.53495" longitude="106.88324" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1582467" name="Thị Trấn Đồng Văn" latitude="23.27841" longitude="105.36291" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="1582497" name="Thị Trấn Đông Triều" latitude="21.08242" longitude="106.5138" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1582743" name="Đồng Mỏ" latitude="21.65701" longitude="106.57832" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1582863" name="Thị Trấn Đông Khê" latitude="22.42939" longitude="106.43194" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1582886" name="Đồng Hới" latitude="17.46885" longitude="106.62226" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1582926" name="Ðông Hà" latitude="16.81625" longitude="107.10031" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1582998" name="Thị Trấn Đồng Đăng" latitude="21.9511" longitude="106.69767" country.iso2="VN" feature_code="PPL" state.geoname_id="1576632" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583168" name="Anh Son" latitude="18.969" longitude="105.075" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1583240" name="Đoan Hùng" latitude="21.62254" longitude="105.18462" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1583342" name="Đình Lập" latitude="21.54633" longitude="107.09812" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1583393" name="Thị Trấn Đình Cả" latitude="21.75218" longitude="106.07522" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1583432" name="Di Linh" latitude="11.58153" longitude="108.07641" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583468" name="Diên Khánh" latitude="12.2549" longitude="109.09332" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583475" name="Diễn Thành" latitude="18.97652" longitude="105.60034" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1583477" name="Dien Bien Phu" latitude="21.38602" longitude="103.02301" country.iso2="VN" feature_code="PPLA" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="1583478" name="Điện Bàn" latitude="15.88853" longitude="108.25447" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583497" name="Diêm Điền" latitude="20.55832" longitude="106.56882" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1583503" name="Dịch Vọng" latitude="21.03333" longitude="105.8" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1583518" name="Dĩ An" latitude="10.90682" longitude="106.7694" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583699" name="Dầu Tiếng" latitude="11.2741" longitude="106.35879" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583752" name="Thị Trấn Đất Đỏ" latitude="10.49093" longitude="107.27014" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1583882" name="Đan Phượng" latitude="21.08917" longitude="105.6625" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1583992" name="Da Nang" latitude="16.06778" longitude="108.22083" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584023" name="Thị Trấn Đầm Hà" latitude="21.35314" longitude="107.59722" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1584071" name="Ðà Lạt" latitude="11.94646" longitude="108.44193" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584099" name="Đắk Song" latitude="12.25518" longitude="107.60924" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584242" name="Thị Trấn Đại Từ" latitude="21.63384" longitude="105.63766" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584287" name="Dại Mỗ" latitude="20.988" longitude="105.767" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1584301" name="Đại Lộc" latitude="15.88214" longitude="108.12092" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584427" name="Đắk Tô" latitude="14.66092" longitude="107.8389" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584601" name="Cửa Lô" latitude="18.81667" longitude="105.71667" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584613" name="Củng Sơn" latitude="13.04998" longitude="108.97895" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584661" name="Củ Chi" latitude="10.97333" longitude="106.49325" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584725" name="Cô Tô" latitude="10.35" longitude="105.01667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584784" name="Cờ Đỏ" latitude="10.09377" longitude="105.42916" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584807" name="Côn Sơn" latitude="8.68641" longitude="106.60824" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1584909" name="Con Cuông" latitude="19.04996" longitude="104.88124" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1584955" name="Cổ Lóa" latitude="21.11667" longitude="105.86667" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585011" name="Cổ Đô" latitude="21.27964" longitude="105.36404" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1585243" name="Chúc Sơn" latitude="20.92375" longitude="105.70155" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1585281" name="Chũ" latitude="21.37379" longitude="106.56649" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1585312" name="Chợ Rã" latitude="22.45" longitude="105.7" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585317" name="Chơn Thành" latitude="11.42821" longitude="106.63536" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585324" name="Chợ Mới" latitude="21.88374" longitude="105.77281" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1585327" name="Chợ Mới" latitude="10.55123" longitude="105.40441" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585330" name="Chợ Lớn" latitude="10.753" longitude="106.659" country.iso2="VN" feature_code="PPLX" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585332" name="Chợ Lách" latitude="10.26032" longitude="106.11892" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585343" name="Giồng Trôm" latitude="10.15021" longitude="106.50606" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585346" name="Chợ Gạo" latitude="10.34984" longitude="106.4634" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585356" name="Chợ Chu" latitude="21.90724" longitude="105.64219" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1585457" name="Chí Thạnh" latitude="13.30845" longitude="109.21522" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585478" name="Chi Nê" latitude="20.49056" longitude="105.778" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1585489" name="Chí Linh" latitude="21.06667" longitude="106.31667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494346" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585531" name="Chiềng Cơi" latitude="21.3" longitude="103.9" country.iso2="VN" feature_code="PPL" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1585639" name="Châu Phong" latitude="10.71667" longitude="105.13333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585660" name="Châu Đốc" latitude="10.7" longitude="105.11667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585975" name="Cầu Kè" latitude="9.8724" longitude="106.05497" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1585982" name="Cầu Giát" latitude="19.146" longitude="105.63089" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1586052" name="Cát Bà" latitude="20.72779" longitude="107.04819" country.iso2="VN" feature_code="PPL" state.geoname_id="13494346" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586112" name="Cao Thượng" latitude="21.38707" longitude="106.12931" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1586151" name="Cao Lãnh" latitude="10.46017" longitude="105.63294" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586153" name="Cao Ký" latitude="21.98333" longitude="105.85" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586185" name="Cao Bằng" latitude="22.66568" longitude="106.25786" country.iso2="VN" feature_code="PPLA" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1586203" name="Cần Thơ" latitude="10.03711" longitude="105.78825" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586288" name="Cần Giờ" latitude="10.41115" longitude="106.95474" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586295" name="Cần Đước" latitude="10.50966" longitude="106.60308" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586296" name="Cần Giuộc" latitude="10.60857" longitude="106.67135" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586316" name="Cẩm Xuyên" latitude="18.25029" longitude="106.00132" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="1586330" name="Cẩm Thủy" latitude="20.20866" longitude="105.4695" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="1586350" name="Cam Ranh" latitude="11.92144" longitude="109.15913" country.iso2="VN" feature_code="PPL" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586357" name="Cẩm Phả Mines" latitude="21.01667" longitude="107.3" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586360" name="Cẩm Phả" latitude="21.01004" longitude="107.27345" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1586384" name="Cam Lộ" latitude="16.80797" longitude="106.99405" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1586443" name="Cà Mau" latitude="9.17682" longitude="105.15242" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586502" name="Cái Tàu Hạ" latitude="10.25973" longitude="105.87044" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586517" name="Thị Trấn Cái Rồng" latitude="21.07124" longitude="107.42074" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1586519" name="Cái Răng" latitude="10.0009" longitude="105.75095" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586524" name="Cái Nước" latitude="8.94231" longitude="105.01411" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586530" name="Cái Nhum" latitude="10.17412" longitude="106.11051" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586551" name="Cai Lậy" latitude="10.4" longitude="106.11667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586781" name="Buôn Tur" latitude="12.5" longitude="108.01667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586798" name="Buôn Trấp" latitude="12.48478" longitude="108.02982" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586896" name="Buôn Ma Thuột" latitude="12.66747" longitude="108.03775" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1586989" name="Buôn Hồ" latitude="12.95226" longitude="108.2962" country.iso2="VN" feature_code="PPL" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587026" name="Ea Pốc" latitude="12.77795" longitude="108.07114" country.iso2="VN" feature_code="PPL" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587027" name="Ea Pô" latitude="12.7" longitude="107.88333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587048" name="Ea Na" latitude="12.54289" longitude="107.98978" country.iso2="VN" feature_code="PPL" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587254" name="Bùi Xá" latitude="18.38983" longitude="105.82503" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587406" name="Hoàn Lão" latitude="17.58436" longitude="106.53425" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="1587488" name="Bồng Sơn" latitude="14.42907" longitude="109.0156" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587605" name="Bố Hạ" latitude="21.45" longitude="106.2" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587613" name="Bù Đốp" latitude="11.95486" longitude="106.80018" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587759" name="Bình Thủy" latitude="10.07431" longitude="105.73974" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587791" name="Bình Sơn" latitude="15.29776" longitude="108.76124" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587826" name="Thị Trấn Bình Liêu" latitude="21.52365" longitude="107.39811" country.iso2="VN" feature_code="PPL" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="1587866" name="Bình Gia" latitude="21.96094" longitude="106.36448" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1587883" name="Bình Đại" latitude="10.18964" longitude="106.69149" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587888" name="Tân Túc" latitude="10.69541" longitude="106.59128" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587919" name="Bỉm Sơn" latitude="20.07806" longitude="105.86028" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587923" name="Biên Hòa" latitude="10.94469" longitude="106.82432" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587950" name="Bích Chu" latitude="21.20725" longitude="105.4755" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="1587976" name="Bến Tre" latitude="10.24147" longitude="106.37585" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1587985" name="Bến Thủy" latitude="18.65" longitude="105.7" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="1588057" name="Bến Cầu" latitude="11.11051" longitude="106.17924" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1588060" name="Bến Cát" latitude="11.15" longitude="106.6" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1588129" name="Ba Vì" latitude="21.08333" longitude="105.38333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1588178" name="Ba Tri" latitude="10.04427" longitude="106.5902" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1588182" name="Ba Tơ" latitude="14.7636" longitude="108.73223" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1588242" name="Thị Trấn Phố Ràng" latitude="22.23429" longitude="104.47643" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1588275" name="Bảo Lộc" latitude="11.54798" longitude="107.80772" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1588278" name="Thị Trấn Bảo Lạc" latitude="22.94924" longitude="105.68046" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="1588316" name="Bẩn Yên Nhân" latitude="20.93653" longitude="106.05711" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="1588946" name="Bản Sam Moun" latitude="21.26667" longitude="103.01667" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1589412" name="Nà Tấu" latitude="21.50635" longitude="103.1178" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1590225" name="Ít Ong" latitude="21.5175" longitude="104.02701" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1590428" name="Ea Hiao" latitude="13.2073" longitude="108.31644" country.iso2="VN" feature_code="PPL" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1590900" name="Thị Trấn Thuận Châu" latitude="21.43849" longitude="103.69" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1591236" name="Bà Nà" latitude="15.98333" longitude="107.98333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1591422" name="Bắc Yên" latitude="21.24626" longitude="104.43281" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="1591435" name="Bắc Sơn" latitude="21.89999" longitude="106.32077" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="1591440" name="Bắc Quang" latitude="22.48333" longitude="104.86667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494365" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1591449" name="Bắc Ninh" latitude="21.18608" longitude="106.07631" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1591468" name="Bắc Lũng" latitude="21.26667" longitude="106.38333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1591474" name="Bạc Liêu" latitude="9.29414" longitude="105.72776" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1591493" name="Bạch Mai" latitude="20.98333" longitude="105.83333" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="1591522" name="Bắc Hà" latitude="22.53911" longitude="104.29305" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="1591527" name="Bắc Giang" latitude="21.27307" longitude="106.1946" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1591538" name="Bắc Kạn" latitude="22.14701" longitude="105.83481" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1591661" name="Ấp Xuân Sơn" latitude="10.65" longitude="107.35" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592152" name="Tân Trụ" latitude="10.51271" longitude="106.50762" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592214" name="Ấp Tân Ngãi" latitude="10.23333" longitude="106.28333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592218" name="Ấp Tân Mỹ" latitude="10.61667" longitude="105.51667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592307" name="An Hòa" latitude="10.29693" longitude="105.74435" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592500" name="Ấp Phước Tĩnh" latitude="10.4" longitude="107.18333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592626" name="Ấp Phú Hòa" latitude="10.9" longitude="105.13333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592676" name="Ông Yến" latitude="9.483" longitude="105.34588" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592814" name="Ấp Ngã Cây" latitude="9.61667" longitude="105.48333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1592832" name="Lai Vung" latitude="10.25664" longitude="105.59329" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1593039" name="Ấp Long Thọ" latitude="10.13333" longitude="106.03333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1593041" name="Ấp Long Thạnh" latitude="10.76067" longitude="105.27428" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1593289" name="Ấp Hô Phòng" latitude="9.22583" longitude="105.41861" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1593306" name="Ấp Hòa Thanh" latitude="11.03333" longitude="108.16667" country.iso2="VN" feature_code="PPL" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1593889" name="Ấp Bình Châu" latitude="10.55" longitude="107.55" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1593890" name="Ấp Bình Chánh" latitude="10.55329" longitude="105.25808" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594005" name="Ba Chúc" latitude="10.49427" longitude="104.9072" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594188" name="An Trạch" latitude="9.06861" longitude="105.39583" country.iso2="VN" feature_code="PPL" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594211" name="An Thới" latitude="10.01914" longitude="104.01499" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594308" name="An Nhơn" latitude="13.88579" longitude="109.10823" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594371" name="An Lão" latitude="14.61241" longitude="108.8899" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594402" name="An Khê" latitude="13.95" longitude="108.655" country.iso2="VN" feature_code="PPL" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594436" name="An Hải" latitude="16.06667" longitude="108.23333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594437" name="An Hà" latitude="15.58333" longitude="108.48333" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594454" name="An Dương" latitude="20.86382" longitude="106.6133" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="1594496" name="An Châu" latitude="21.33465" longitude="106.84934" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="1594518" name="An Biên" latitude="9.81532" longitude="105.06366" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594525" name="An Bá" latitude="14.98333" longitude="108.85" country.iso2="VN" feature_code="PPL" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1594548" name="A Lưới" latitude="16.27228" longitude="107.23385" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="1904560" name="Quận Bảy" latitude="10.7118" longitude="106.73643" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1904564" name="Bình Thạnh" latitude="10.811" longitude="106.706" country.iso2="VN" feature_code="PPLX" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="1941427" name="Tam Điệp" latitude="20.15635" longitude="105.91737" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="1941661" name="Thị Trấn Ba Hàng" latitude="21.41546" longitude="105.8732" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="1942015" name="Châu Thành" latitude="9.86989" longitude="106.34939" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="7289846" name="Ba Dinh" latitude="21.037" longitude="105.836" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="7304197" name="Mui Ne" latitude="10.93314" longitude="108.28327" country.iso2="VN" feature_code="PPL" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="7910088" name="Tân Uyên" latitude="11.08416" longitude="106.78834" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8200099" name="Yên Lập" latitude="21.34705" longitude="105.05739" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8200205" name="Thanh Ba" latitude="21.49881" longitude="105.14104" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8200212" name="Sông Thao" latitude="21.4213" longitude="105.13374" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8200721" name="Xuân Trùng" latitude="21.05751" longitude="105.28383" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8200783" name="Hưng Hóa" latitude="21.25487" longitude="105.2953" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8200836" name="Phong Châu" latitude="21.4068" longitude="105.31228" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8201690" name="Phong Châu" latitude="21.23931" longitude="105.43247" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8232480" name="Pú Hồng" latitude="21.0696" longitude="103.23711" country.iso2="VN" feature_code="PPL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8260314" name="Ea H'Leo" latitude="13.19925" longitude="108.19387" country.iso2="VN" feature_code="PPL" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8309330" name="Thị Trấn Tân Yên" latitude="22.0655" longitude="105.0345" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8309683" name="Tân Việt" latitude="22.86407" longitude="105.45905" country.iso2="VN" feature_code="PPLA3" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="8309686" name="Pác Miầu" latitude="22.82968" longitude="105.49334" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="8310244" name="Lập Thạch" latitude="21.41539" longitude="105.46081" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8336866" name="An Châu" latitude="10.44559" longitude="105.38622" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8336885" name="Núi Sập" latitude="10.26478" longitude="105.26676" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8337787" name="Tân Ninh" latitude="10.33353" longitude="106.4449" country.iso2="VN" feature_code="PPL" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8337809" name="Tầm Vu" latitude="10.44114" longitude="106.46793" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8340623" name="Gia Bình" latitude="21.05938" longitude="106.17468" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8340640" name="Thứa" latitude="21.01937" longitude="106.20044" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8340649" name="Chờ" latitude="21.19491" longitude="105.95471" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8340703" name="Hồ" latitude="21.06308" longitude="106.0857" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8340720" name="Lim" latitude="21.14388" longitude="106.02018" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8340760" name="Cung Kiệm" latitude="21.18697" longitude="106.16076" country.iso2="VN" feature_code="PPL" state.geoname_id="13494344" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8341023" name="Thị Trấn Gành Hào" latitude="9.03183" longitude="105.42115" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8341032" name="Thị Trấn Ngan Dừa" latitude="9.56703" longitude="105.45019" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8341039" name="Thị Trấn Phước Long" latitude="9.43753" longitude="105.46217" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8341049" name="Thị Trấn Giá Rai" latitude="9.23789" longitude="105.45524" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8341067" name="Thị Trấn Hòa Bình" latitude="9.28471" longitude="105.62916" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8375952" name="Cái Dầu" latitude="10.56982" longitude="105.22953" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8376452" name="Cầu Gồ" latitude="21.47679" longitude="106.12653" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8376497" name="Đồi Ngô" latitude="21.30626" longitude="106.38673" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8376580" name="Neo" latitude="21.20048" longitude="106.24739" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8376599" name="Bích Động" latitude="21.27421" longitude="106.10069" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8376620" name="Thắng" latitude="21.35505" longitude="105.98344" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494344" timezone="Asia/Bangkok" />
+  <City geoname_id="8381808" name="Bộc Bố" latitude="22.61206" longitude="105.66707" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="8381874" name="Bằng Lũng" latitude="22.15777" longitude="105.59559" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="8421407" name="Thị Trấn Long Điền" latitude="10.48557" longitude="107.21226" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8421418" name="Suối Nghệ" latitude="10.59194" longitude="107.21619" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8425634" name="Mường Chà" latitude="21.76172" longitude="103.09783" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8425650" name="Thị Trấn Tủa Chùa" latitude="21.85771" longitude="103.3426" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="8425679" name="Điện Biên Đông" latitude="21.29673" longitude="103.22009" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="8425689" name="Thị Trấn Điện Biên" latitude="21.2596" longitude="103.0344" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="8456727" name="Tam Đường" latitude="22.31812" longitude="103.62619" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1577954" timezone="Asia/Bangkok" />
+  <City geoname_id="8456741" name="Lai Châu" latitude="22.39644" longitude="103.45824" country.iso2="VN" feature_code="PPLA" state.geoname_id="1577954" timezone="Asia/Bangkok" />
+  <City geoname_id="8456777" name="Thị Trấn Mường Tè" latitude="22.38067" longitude="102.82011" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1577954" timezone="Asia/Bangkok" />
+  <City geoname_id="8473973" name="Thị Trấn Tam Sơn" latitude="23.0674" longitude="104.98926" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8473987" name="Thị Trấn Vị Xuyên" latitude="22.66762" longitude="104.98191" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8473988" name="Thị Trấn Việt Lâm" latitude="22.62486" longitude="104.95988" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8473997" name="Thị Trấn Việt Quang" latitude="22.41509" longitude="104.80682" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8474004" name="Yên Phú" latitude="22.73223" longitude="105.37145" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8474041" name="Thị Trấn Vinh Quang" latitude="22.74085" longitude="104.67956" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8474046" name="Yên Bình" latitude="22.40989" longitude="104.57949" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8476780" name="Thị Trấn Thông Nông" latitude="22.7841" longitude="105.9832" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="8476806" name="Thị Trấn Xuân Hoà" latitude="22.90243" longitude="106.07737" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="8476898" name="Thị Trấn Hùng Quốc" latitude="22.82898" longitude="106.32335" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1586182" timezone="Asia/Bangkok" />
+  <City geoname_id="8522260" name="Thị Trấn Cao Lộc" latitude="21.8665" longitude="106.76833" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="8522285" name="Chi Lăng" latitude="21.57356" longitude="106.50258" country.iso2="VN" feature_code="PPL" state.geoname_id="1576632" timezone="Asia/Bangkok" />
+  <City geoname_id="8523103" name="Thị Trấn Vĩnh Lộc" latitude="22.1436" longitude="105.27192" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8526353" name="Sơn Thịnh" latitude="21.56252" longitude="104.5948" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="8526370" name="Nông Trường Trần Phú" latitude="21.48235" longitude="104.72878" country.iso2="VN" feature_code="PPL" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="8526401" name="Cổ Phúc" latitude="21.75585" longitude="104.82768" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="8526448" name="Thị Trấn Yên Thế" latitude="22.11075" longitude="104.76748" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="8531735" name="Phu Quoc" latitude="10.22409" longitude="103.97156" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8538202" name="Thị Trấn Na Hang" latitude="22.34917" longitude="105.38241" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494365" timezone="Asia/Bangkok" />
+  <City geoname_id="8539621" name="Bình Minh" latitude="10.06821" longitude="105.82221" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8540986" name="An Phú" latitude="10.81591" longitude="105.09038" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8540990" name="Phú Mỹ" latitude="10.59236" longitude="105.35573" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8541545" name="Thị Trấn Phú Mỹ" latitude="10.6036" longitude="107.054" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8541991" name="Bát Xát" latitude="22.54311" longitude="103.88989" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="8545216" name="Hát Lót" latitude="21.19733" longitude="104.10595" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1567643" timezone="Asia/Bangkok" />
+  <City geoname_id="8549745" name="Thị Trấn Vân Du" latitude="20.15186" longitude="105.73097" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8549842" name="Quảng Xương" latitude="19.72948" longitude="105.78273" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8549844" name="Nông Cống" latitude="19.62403" longitude="105.64941" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8549876" name="Quan Sơn" latitude="20.25909" longitude="104.94521" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8549965" name="Yên Cát" latitude="19.66327" longitude="105.42854" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550048" name="Bút Sơn" latitude="19.85797" longitude="105.85482" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550086" name="Cành Nàng" latitude="20.34803" longitude="105.22881" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550102" name="Hậu Lộc" latitude="19.91444" longitude="105.88615" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550248" name="Triệu Sơn" latitude="19.81913" longitude="105.60392" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550302" name="Thị Trấn Sao Vàng" latitude="19.88862" longitude="105.46189" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550330" name="Quán Lào" latitude="19.97153" longitude="105.65106" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550371" name="Hà Trung" latitude="20.01285" longitude="105.85322" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550774" name="Rừng Thông" latitude="19.81906" longitude="105.73279" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8550778" name="Vạn Hà" latitude="19.88659" longitude="105.67879" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1566165" timezone="Asia/Bangkok" />
+  <City geoname_id="8551344" name="Đà Bắc" latitude="20.87714" longitude="105.25417" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551391" name="Mường Khến" latitude="20.61441" longitude="105.27948" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551433" name="Hàng Trạm" latitude="20.39472" longitude="105.6224" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551451" name="Thị Trấn Thanh Hà" latitude="20.59451" longitude="105.67929" country.iso2="VN" feature_code="PPL" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551473" name="Bo" latitude="20.67264" longitude="105.53625" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551496" name="Lương Sơn" latitude="20.87148" longitude="105.52568" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551505" name="Kỳ Sơn" latitude="20.88668" longitude="105.35244" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8551531" name="Cao Phong" latitude="20.70446" longitude="105.32063" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8553243" name="Me" latitude="20.34697" longitude="105.83615" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8553249" name="Thiên Tồn" latitude="20.29905" longitude="105.95198" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8553308" name="Thị Trấn Bình Minh" latitude="19.99096" longitude="106.06268" country.iso2="VN" feature_code="PPL" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8553328" name="Yên Thịnh" latitude="20.16245" longitude="106.00697" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8554356" name="Xuân Trường" latitude="20.29227" longitude="106.33275" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8554357" name="Yên Định" latitude="20.20145" longitude="106.29578" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8554466" name="Hanoi" latitude="20.32773" longitude="106.01208" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8554483" name="Gôi" latitude="20.33335" longitude="106.07826" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8554539" name="Nam Giang" latitude="20.33322" longitude="106.17754" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8554560" name="Cổ Lễ" latitude="20.32336" longitude="106.26584" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8555963" name="Côn Đảo" latitude="8.70287" longitude="106.64892" country.iso2="VN" feature_code="PPL" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8564034" name="Quế" latitude="20.58064" longitude="105.87266" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8564068" name="Vĩnh Trụ" latitude="20.5602" longitude="106.02812" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8564079" name="Bình Mỹ" latitude="20.49121" longitude="106.00955" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8564088" name="Thanh Lưu" latitude="20.47398" longitude="105.95268" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="8569519" name="Hưng Hà" latitude="20.5904" longitude="106.22445" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8569541" name="Vũ Thư" latitude="20.43671" longitude="106.29116" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8569646" name="Đông Hưng" latitude="20.55651" longitude="106.35532" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8594709" name="Thành Phố Bà Rịa" latitude="10.49626" longitude="107.1685" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8594715" name="Thị Trấn Tuần Giáo" latitude="21.58992" longitude="103.42179" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="8594716" name="Mường Ảng" latitude="21.51993" longitude="103.22294" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1905099" timezone="Asia/Bangkok" />
+  <City geoname_id="8595083" name="An Lão" latitude="20.82294" longitude="106.55575" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8595111" name="Tiên Lãng" latitude="20.72464" longitude="106.55391" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8595146" name="Núi Đối" latitude="20.75078" longitude="106.66894" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8595948" name="Quảng Hà" latitude="21.4506" longitude="107.75592" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="8596004" name="Trới" latitude="21.03141" longitude="106.99101" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="8596063" name="Cô Tô" latitude="20.97268" longitude="107.76578" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1568758" timezone="Asia/Bangkok" />
+  <City geoname_id="8607120" name="Thanh Miện" latitude="20.78714" longitude="106.24623" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8607137" name="Nam Sách" latitude="20.99205" longitude="106.33613" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8607197" name="Gia Lộc" latitude="20.86783" longitude="106.3" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8607207" name="Tứ Kỳ" latitude="20.81914" longitude="106.40661" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8607221" name="Thanh Hà" latitude="20.89816" longitude="106.42612" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8607234" name="Phú Thái" latitude="20.96278" longitude="106.5095" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="8607797" name="Đu" latitude="21.73847" longitude="105.70388" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="8607905" name="Hương Sơn" latitude="21.46014" longitude="105.97814" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="8607921" name="Chùa Hang" latitude="21.62384" longitude="105.84168" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="8608557" name="Thanh Thủy" latitude="21.17548" longitude="105.28388" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8608578" name="Lâm Thao" latitude="21.3201" longitude="105.29156" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8609125" name="Mê Linh" latitude="21.158" longitude="105.739" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8609151" name="Vĩnh Tường" latitude="21.2165" longitude="105.51249" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8609160" name="Hợp Hòa" latitude="21.37525" longitude="105.54256" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="8612735" name="Văn Giang" latitude="20.94301" longitude="105.93119" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8612761" name="Yên Mỹ" latitude="20.88557" longitude="106.0356" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8612781" name="Khoái Châu" latitude="20.83912" longitude="105.97755" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8612792" name="Lương Bằng" latitude="20.74003" longitude="106.05998" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8612808" name="Ân Thi" latitude="20.81835" longitude="106.09118" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8612817" name="Trần Cao" latitude="20.72952" longitude="106.17971" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8612829" name="Vương" latitude="20.7011" longitude="106.11751" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494347" timezone="Asia/Bangkok" />
+  <City geoname_id="8615817" name="Liên Quan" latitude="21.05723" longitude="105.57919" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8615841" name="Phúc Thọ" latitude="21.10345" longitude="105.54551" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8615856" name="Phùng" latitude="21.08902" longitude="105.65901" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8615873" name="Trôi" latitude="21.06953" longitude="105.70646" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8615881" name="Quốc Oai" latitude="20.99019" longitude="105.64088" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8615957" name="Thường Tín" latitude="20.86874" longitude="105.86125" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8615973" name="Phú Xuyên" latitude="20.74549" longitude="105.91363" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616004" name="Đại Nghĩa" latitude="20.68667" longitude="105.74471" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616016" name="Sóc Sơn" latitude="21.25782" longitude="105.84894" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616040" name="Đông Anh" latitude="21.13962" longitude="105.84926" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616055" name="Cầu Diễn" latitude="21.03929" longitude="105.76659" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616067" name="Trâu Quỳ" latitude="21.01951" longitude="105.93694" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616113" name="Cầu Giấy" latitude="21.03228" longitude="105.80073" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616118" name="Thanh Xuân" latitude="20.99472" longitude="105.79977" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616121" name="Đống Đa" latitude="21.013" longitude="105.825" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616124" name="Hoàn Kiếm" latitude="21.02857" longitude="105.85064" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616127" name="Hai Bà Trưng" latitude="21.01341" longitude="105.84772" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8616216" name="Tây Mỗ" latitude="21.00247" longitude="105.7457" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="8627929" name="Hưng Nguyên" latitude="18.67165" longitude="105.62882" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="8628018" name="Bản Na Hỷ" latitude="19.56361" longitude="104.53459" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8628059" name="Thái Hòa" latitude="18.92031" longitude="104.97441" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8637745" name="Vũ Quang" latitude="18.38385" longitude="105.5059" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="8637813" name="Nghèn" latitude="18.45119" longitude="105.77969" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="8646553" name="Đồng Lê" latitude="17.88389" longitude="106.02536" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="8650753" name="Krông Klang" latitude="16.68906" longitude="106.8874" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494350" timezone="Asia/Bangkok" />
+  <City geoname_id="8656112" name="Khe Tre" latitude="16.1691" longitude="107.71793" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="8656203" name="Sịa" latitude="16.57452" longitude="107.51066" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="8656219" name="Hương Nguyên" latitude="16.23873" longitude="107.44103" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="8656223" name="A Roàng Hai" latitude="16.11247" longitude="107.39699" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Bangkok" />
+  <City geoname_id="8656249" name="Lăng Cô" latitude="16.23866" longitude="108.08041" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8656376" name="Thanh Khê" latitude="16.0706" longitude="108.19102" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8656395" name="Cẩm Lệ" latitude="16.01771" longitude="108.20381" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8656396" name="Sơn Trà" latitude="16.06068" longitude="108.23256" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8656409" name="Liên Chiểu" latitude="16.07272" longitude="108.15815" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8656412" name="Ngũ Hành Sơn" latitude="16.01618" longitude="108.25335" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8657105" name="Hòa Cường" latitude="16.04314" longitude="108.18209" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8668502" name="Prao" latitude="15.92438" longitude="107.64814" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8668521" name="Khâm Đức" latitude="15.44508" longitude="107.79337" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8668557" name="Núi Thành" latitude="15.43194" longitude="108.65946" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8668697" name="Phú Ninh" latitude="15.55473" longitude="108.41142" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8673079" name="Tây Trà" latitude="15.16948" longitude="108.35998" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8673396" name="Lý Sơn" latitude="15.37198" longitude="109.11891" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8675891" name="Đắk Glei" latitude="15.08642" longitude="107.73577" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8675937" name="Sa Thầy" latitude="14.41377" longitude="107.79339" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8675967" name="Đắk Hà" latitude="14.51345" longitude="107.92102" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8675975" name="Đắk Rve" latitude="14.50717" longitude="108.2473" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8675985" name="Măng Đen" latitude="14.60064" longitude="108.29088" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494352" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8695369" name="Đăk Đoa" latitude="13.99501" longitude="108.11207" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701187" name="K Bang" latitude="14.14453" longitude="108.59908" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701220" name="Kông Chro" latitude="13.77532" longitude="108.52558" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701230" name="Ia Pa" latitude="13.53361" longitude="108.45529" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701253" name="A Yun Pa" latitude="13.40025" longitude="108.43503" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701288" name="Chư Sê" latitude="13.69153" longitude="108.08023" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701301" name="Chư Prông" latitude="13.75684" longitude="107.88624" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701320" name="Chư Ty" latitude="13.80507" longitude="107.6961" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701330" name="Ia Kha" latitude="13.96242" longitude="107.84484" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701345" name="Phú Hòa" latitude="14.10005" longitude="107.96896" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8701374" name="Kon Dơng" latitude="14.03886" longitude="108.25011" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494353" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8719315" name="Hai Riêng" latitude="12.97908" longitude="108.89732" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8724967" name="Ea Súp" latitude="13.06616" longitude="107.88546" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8724987" name="Ea Drăng" latitude="13.2045" longitude="108.21029" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8725000" name="Krông Năng" latitude="12.9517" longitude="108.34425" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8725037" name="Quảng Phú" latitude="12.81965" longitude="108.07738" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8725054" name="Ea Kar" latitude="12.80816" longitude="108.44901" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8725113" name="Krông Kmar" latitude="12.5045" longitude="108.33288" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8725127" name="M’Đrăk" latitude="12.74624" longitude="108.74281" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494355" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8743021" name="Khánh Vĩnh" latitude="12.28355" longitude="108.9047" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8743031" name="Tô Hạp" latitude="12.00582" longitude="108.94868" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8743057" name="Cam Lâm" latitude="12.05398" longitude="109.16004" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8746448" name="Ea T’ling" latitude="12.58904" longitude="107.89578" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8746533" name="Đắk Mâm" latitude="12.45789" longitude="107.86246" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8991407" name="Đinh Văn" latitude="11.78624" longitude="108.24282" country.iso2="VN" feature_code="PPL" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8991425" name="Thạnh Mỹ" latitude="11.76165" longitude="108.49473" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8991482" name="Lộc Thắng" latitude="11.62836" longitude="107.83508" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8991503" name="Đồng Nai" latitude="11.57981" longitude="107.36518" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8991515" name="Đạ Tẻh" latitude="11.51148" longitude="107.49092" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8993912" name="Bác Ái" latitude="11.84104" longitude="108.90316" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8993916" name="Tân Sơn" latitude="11.77521" longitude="108.7848" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8993931" name="Phước Dân" latitude="11.52696" longitude="108.92996" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8993961" name="Khánh Hải" latitude="11.59105" longitude="109.04052" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8998414" name="Chợ Lầu" latitude="11.22158" longitude="108.50707" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8998439" name="Ma Lâm" latitude="11.07297" longitude="108.12997" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="8998450" name="Thuận Nam" latitude="10.85004" longitude="107.87864" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9000266" name="Phú Quý" latitude="10.5166" longitude="108.93292" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9075694" name="Tân Phú" latitude="11.27221" longitude="107.43655" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9075713" name="Vĩnh An" latitude="11.08901" longitude="107.03516" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9075749" name="Thống Nhất" latitude="10.95055" longitude="107.14571" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9075789" name="Long Khánh" latitude="10.92655" longitude="107.24783" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9078184" name="Tân Phú" latitude="11.45119" longitude="106.86811" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494357" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9081295" name="Tân Châu" latitude="11.55202" longitude="106.17245" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9081304" name="Tân Biên" latitude="11.54441" longitude="106.01161" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9081315" name="Châu Thành" latitude="11.31167" longitude="106.0295" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9081327" name="Hòa Thành" latitude="11.28696" longitude="106.12936" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9081340" name="Gò Dầu" latitude="11.0885" longitude="106.26346" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9081358" name="Dương Minh Châu" latitude="11.38414" longitude="106.23078" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9101346" name="Tân Hưng" latitude="10.83476" longitude="105.66135" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9101373" name="Vĩnh Hưng" latitude="10.89067" longitude="105.78495" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9101389" name="Tân Thạnh" latitude="10.60666" longitude="106.04714" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9101395" name="Thạnh Hóa" latitude="10.65744" longitude="106.18081" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9101404" name="Đông Thành" latitude="10.89221" longitude="106.30614" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9101411" name="Hậu Nghĩa" latitude="10.89434" longitude="106.39695" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494359" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9113556" name="Mỹ Phước" latitude="10.47711" longitude="106.19256" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9113580" name="Tân Hòa" latitude="10.31906" longitude="106.71128" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9280687" name="Thứ Mười Một" latitude="9.61144" longitude="104.9465" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9289561" name="Sa Rài" latitude="10.87016" longitude="105.46583" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9290486" name="Long Hồ" latitude="10.19281" longitude="106.01229" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9292220" name="Duyên Hải" latitude="9.63497" longitude="106.49237" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9531891" name="Châu Thành" latitude="10.30122" longitude="106.35701" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494361" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9533392" name="Vĩnh Thạnh" latitude="10.22263" longitude="105.39841" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9533488" name="Khu Vực Hai" latitude="10.09849" longitude="105.71371" country.iso2="VN" feature_code="PPL" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534523" name="Nàng Mau" latitude="9.75129" longitude="105.53448" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534547" name="Ngã Bảy" latitude="9.81371" longitude="105.82096" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534553" name="Ngã Sáu" latitude="9.92303" longitude="105.80542" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534559" name="Một Ngàn" latitude="9.92402" longitude="105.62964" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534593" name="Ấp Một" latitude="9.84217" longitude="105.53602" country.iso2="VN" feature_code="PPL" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534807" name="Cù Lao Dung" latitude="9.593" longitude="106.206" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534824" name="Châu Thành" latitude="9.7007" longitude="105.90202" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9534829" name="Huỳnh Hữu Nghĩa" latitude="9.63537" longitude="105.81165" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9643200" name="U Minh" latitude="9.41286" longitude="104.97353" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9643221" name="Trần Văn Thời" latitude="9.07713" longitude="104.97914" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9643257" name="Ngọc Hiển" latitude="8.65724" longitude="105.06021" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645048" name="Quận Hai" latitude="10.79156" longitude="106.74948" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645059" name="Quận Chín" latitude="10.8397" longitude="106.77093" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645071" name="Quận Bốn" latitude="10.76684" longitude="106.70574" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645072" name="Quận Sáu" latitude="10.7468" longitude="106.64903" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645073" name="Quận Năm" latitude="10.75567" longitude="106.66745" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645074" name="Quận Một" latitude="10.78069" longitude="106.69944" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645075" name="Quận Phú Nhuận" latitude="10.79475" longitude="106.6763" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645083" name="Quận Tân Phú" latitude="10.78379" longitude="106.63704" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645084" name="Quận Mười Một" latitude="10.76383" longitude="106.64355" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645085" name="Quận Mười" latitude="10.76823" longitude="106.66632" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645086" name="Quận Ba" latitude="10.77494" longitude="106.68628" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9645087" name="Quận Bình Thạnh" latitude="10.80325" longitude="106.69666" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="9871722" name="Gia Lâm" latitude="21.02" longitude="105.939" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="10126715" name="Gành Hào" latitude="9.02827" longitude="105.42116" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494364" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="10178260" name="Xóm Mười Lăm" latitude="19.2232" longitude="105.65717" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="10182229" name="Cửa Nam" latitude="21.02115" longitude="105.85231" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="10275035" name="Tân Tiến" latitude="18.43135" longitude="105.79603" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="10275082" name="Thuần Thiện" latitude="18.47422" longitude="105.78691" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="10275425" name="Hòa Hợp" latitude="18.3114" longitude="105.9099" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="10631710" name="Cát Cát" latitude="22.33052" longitude="103.82485" country.iso2="VN" feature_code="PPL" state.geoname_id="13494334" timezone="Asia/Bangkok" />
+  <City geoname_id="11496088" name="Kiên Hải" latitude="9.97274" longitude="104.8475" country.iso2="VN" feature_code="PPL" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="11496092" name="Hoàng Sa" latitude="16.66657" longitude="112.72541" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="11790693" name="Tra Que Vegetable Village" latitude="15.90223" longitude="108.33884" country.iso2="VN" feature_code="PPLF" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12166273" name="Quận Đức Thịnh" latitude="10.30989" longitude="105.73855" country.iso2="VN" feature_code="PPLA2" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12166276" name="Quận Lấp Vò" latitude="10.35554" longitude="105.58125" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494360" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12166277" name="Hoàng Sa" latitude="16.83517" longitude="112.33873" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494351" timezone="Asia/Shanghai" />
+  <City geoname_id="12217184" name="Huyện Lâm Hà" latitude="11.81554" longitude="108.21444" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217190" name="Huyện Bảo Lâm" latitude="11.69958" longitude="107.76252" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217192" name="Xã Phúc Thọ" latitude="11.80701" longitude="108.12875" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217193" name="Thôn Phúc Hưng" latitude="11.77227" longitude="108.18599" country.iso2="VN" feature_code="PPLA4" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217194" name="Thôn Phúc Thanh" latitude="11.78706" longitude="108.17264" country.iso2="VN" feature_code="PPLA4" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217195" name="Thôn Phúc Tân" latitude="11.79164" longitude="108.15629" country.iso2="VN" feature_code="PPLA4" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217196" name="Xã Tân Hà" latitude="11.73475" longitude="108.2023" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217197" name="Xã Tân Văn" latitude="11.77545" longitude="108.22464" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217198" name="Xã Hoài Đức" latitude="11.74475" longitude="108.14689" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217199" name="Xã Tân Thanh" latitude="11.7522" longitude="108.06967" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12217200" name="Xã Đạ K'Nàng" latitude="11.89361" longitude="108.13481" country.iso2="VN" feature_code="PPLA3" state.geoname_id="13494356" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12253704" name="Phú Quốc" latitude="10.28715" longitude="104.01047" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12261368" name="thị xã Quảng Trị" latitude="16.75083" longitude="107.18278" country.iso2="VN" feature_code="PPL" state.geoname_id="13494350" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12382295" name="Quang Minh" latitude="21.18884" longitude="105.77269" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12382296" name="Thuận An" latitude="10.9239" longitude="106.71428" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494358" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12489739" name="Đại Nghĩa" latitude="15.87901" longitude="108.08903" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12808881" name="Ô Chợ Dừa" latitude="21.02146" longitude="105.82464" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="12808882" name="Láng Thượng" latitude="21.02374" longitude="105.8036" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13405688" name="Óc Eo" latitude="10.24212" longitude="105.155" country.iso2="VN" feature_code="PPLA2" state.geoname_id="13494362" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13405933" name="Bắc Từ Liêm" latitude="21.06532" longitude="105.74661" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13494162" name="Đường Lâm" latitude="21.1533" longitude="105.4712" country.iso2="VN" feature_code="PPLA3" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13494190" name="Vinhomes Ocean Park" latitude="20.9948" longitude="105.9465" country.iso2="VN" feature_code="PPLL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13494192" name="Ecopark" latitude="20.9621" longitude="105.9318" country.iso2="VN" feature_code="PPLL" state.geoname_id="13494347" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13494193" name="Vinhomes Smart City" latitude="21.0045" longitude="105.7404" country.iso2="VN" feature_code="PPLL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13494194" name="Vinhomes Times City" latitude="20.9945" longitude="105.8677" country.iso2="VN" feature_code="PPLL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13494195" name="Vinhomes Royal City" latitude="21.0028" longitude="105.8151" country.iso2="VN" feature_code="PPLL" state.geoname_id="1581129" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13494293" name="Long Cốc" latitude="21.11842" longitude="105.06047" country.iso2="VN" feature_code="PPLF" state.geoname_id="13494345" timezone="Asia/Bangkok" />
+  <City geoname_id="13494381" name="Lay Nưa" latitude="22.01758" longitude="103.11625" country.iso2="VN" feature_code="PPLA3" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512656" name="Kim Song Trường" latitude="18.46343" longitude="105.68731" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512681" name="A Ngo" latitude="16.25772" longitude="107.2438" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512682" name="Đông Sơn" latitude="16.11259" longitude="107.31998" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512683" name="Hồng Bắc" latitude="16.27728" longitude="107.18339" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512684" name="Hồng Hạ" latitude="16.30055" longitude="107.31292" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512685" name="Hồng Kim" latitude="16.33523" longitude="107.23719" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512686" name="Hồng Thái" latitude="16.18436" longitude="107.20714" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512687" name="Hồng Thượng" latitude="16.18567" longitude="107.26085" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512688" name="Hồng Vân" latitude="16.36458" longitude="107.12174" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512689" name="Phú Vinh" latitude="16.22798" longitude="107.29625" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512690" name="Lâm Đớt" latitude="16.07565" longitude="107.35555" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512691" name="Quảng Nhâm" latitude="16.231" longitude="107.18371" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512692" name="Sơn Thủy" latitude="16.25282" longitude="107.27268" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512694" name="Trung Sơn" latitude="16.32497" longitude="107.16051" country.iso2="VN" feature_code="PPL" state.geoname_id="1565033" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13512695" name="Thổ Châu" latitude="9.30313" longitude="103.4755" country.iso2="VN" feature_code="PPL" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13513035" name="Si Pa Phìn" latitude="21.80147" longitude="102.96263" country.iso2="VN" feature_code="PPLL" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13513036" name="Phổng Lăng" latitude="21.46463" longitude="103.67036" country.iso2="VN" feature_code="PPLL" state.geoname_id="1567643" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13513037" name="Thành phố Sông Công" latitude="21.4772" longitude="105.84137" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13526660" name="Na Lay" latitude="22.03509" longitude="103.15347" country.iso2="VN" feature_code="PPLX" state.geoname_id="1905099" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13526847" name="Đồng Lộc" latitude="18.37606" longitude="105.71747" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13535606" name="Ngã Năm" latitude="9.56513" longitude="105.59897" country.iso2="VN" feature_code="PPLA" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13535608" name="Bạch Long Vĩ" latitude="20.13148" longitude="107.73078" country.iso2="VN" feature_code="PPL" state.geoname_id="13494346" timezone="Asia/Bangkok" />
+  <City geoname_id="13535707" name="Yên Hòa" latitude="21.02185" longitude="105.79147" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13546124" name="Vạn Thạnh" latitude="12.67075" longitude="109.40382" country.iso2="VN" feature_code="PPL" state.geoname_id="13494354" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13546524" name="Linh Đàm" latitude="20.96441" longitude="105.83054" country.iso2="VN" feature_code="PPLX" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13546525" name="Bồ Đề" latitude="21.05618" longitude="105.86675" country.iso2="VN" feature_code="PPLX" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13562438" name="Hoàng Mai" latitude="19.26758" longitude="105.71594" country.iso2="VN" feature_code="PPL" state.geoname_id="1559969" timezone="Asia/Bangkok" />
+  <City geoname_id="13589184" name="Yên Lộc" latitude="18.46476" longitude="105.70884" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13589185" name="Thanh Lộc" latitude="18.4784" longitude="105.71213" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589186" name="Vĩnh Lộc" latitude="18.44949" longitude="105.72107" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589187" name="Gia Hanh" latitude="18.42446" longitude="105.68717" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589188" name="Khánh Lộc" latitude="18.44309" longitude="105.74056" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589189" name="Kim Lộc" latitude="18.49069" longitude="105.68313" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589190" name="Mỹ Lộc" latitude="18.36531" longitude="105.75327" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589191" name="Quang Lộc" latitude="18.40362" longitude="105.76944" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589192" name="Song Lộc" latitude="18.48036" longitude="105.67873" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589193" name="Sơn Lộc" latitude="18.37189" longitude="105.77953" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589194" name="Thiên Lộc" latitude="18.50421" longitude="105.76884" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589195" name="Thượng Lộc" latitude="18.39099" longitude="105.69995" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589196" name="Tiến Lộc" latitude="18.42942" longitude="105.79552" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589197" name="Trung Lộc" latitude="18.42402" longitude="105.73203" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589198" name="Trường Lộc" latitude="18.46586" longitude="105.69331" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589199" name="Tùng Lộc" latitude="18.45761" longitude="105.81484" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589200" name="Xuân Lộc" latitude="18.41897" longitude="105.75842" country.iso2="VN" feature_code="PPL" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13589354" name="Phổ Yên" latitude="21.41978" longitude="105.8899" country.iso2="VN" feature_code="PPL" state.geoname_id="13494335" timezone="Asia/Bangkok" />
+  <City geoname_id="13607800" name="Thanh Nguyên" latitude="20.41498" longitude="105.92587" country.iso2="VN" feature_code="PPL" state.geoname_id="13494348" timezone="Asia/Bangkok" />
+  <City geoname_id="13631655" name="Na Mèo" latitude="20.29155" longitude="104.64657" country.iso2="VN" feature_code="PPL" state.geoname_id="1566165" timezone="Asia/Vientiane" />
+  <City geoname_id="13645257" name="Thiên Cầm" latitude="18.27836" longitude="106.07867" country.iso2="VN" feature_code="PPLA2" state.geoname_id="1580700" timezone="Asia/Bangkok" />
+  <City geoname_id="13645258" name="A Rooi" latitude="15.87548" longitude="107.62824" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645259" name="A Ting" latitude="15.98626" longitude="107.82744" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645260" name="Ba" latitude="15.96281" longitude="107.90649" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645261" name="Ka Dăng" latitude="15.8807" longitude="107.80847" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645262" name="Jơ Ngây" latitude="15.92861" longitude="107.77349" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645263" name="Mà Cooi" latitude="15.83646" longitude="107.69428" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645264" name="Sông Kôn" latitude="15.99395" longitude="107.76734" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645265" name="Tà Lu" latitude="15.96747" longitude="107.68839" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645266" name="Tư" latitude="16.01692" longitude="107.91044" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645267" name="Za Hung" latitude="15.89226" longitude="107.67665" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645268" name="A Nông" latitude="15.97078" longitude="107.47161" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645269" name="A Tiêng" latitude="15.90577" longitude="107.49077" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645270" name="A Vương" latitude="15.96545" longitude="107.54911" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645271" name="A Xan" latitude="15.80769" longitude="107.31603" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645272" name="Bha Lê" latitude="15.97318" longitude="107.51049" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645273" name="Ch’ Ơm" latitude="15.79656" longitude="107.26949" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645274" name="Dang" latitude="15.82668" longitude="107.57861" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645275" name="Ga Ri" latitude="15.74658" longitude="107.2655" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645276" name="Lăng" latitude="15.82581" longitude="107.45631" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13645277" name="Tr'Hy" latitude="15.79595" longitude="107.36554" country.iso2="VN" feature_code="PPL" state.geoname_id="13494351" timezone="Asia/Ho_Chi_Minh" />
+  <City geoname_id="13680012" name="Yên Nghĩa" latitude="20.95414" longitude="105.73474" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680013" name="Dương Nội" latitude="20.97736" longitude="105.75383" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680014" name="Định Công" latitude="20.98389" longitude="105.82694" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680015" name="Đông Ngạc" latitude="21.08063" longitude="105.77397" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680016" name="Giảng Võ" latitude="21.03066" longitude="105.81252" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680017" name="Hoàng Liệt" latitude="20.96403" longitude="105.84055" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680018" name="Khương Đình" latitude="20.98366" longitude="105.81537" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680019" name="Kiến Hưng" latitude="20.95833" longitude="105.78972" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680020" name="Lĩnh Nam" latitude="20.97966" longitude="105.89044" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680021" name="Phúc Lợi" latitude="21.04507" longitude="105.9294" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680022" name="Phú Thương" latitude="21.08734" longitude="105.80671" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13680023" name="Tương Mai" latitude="20.9888" longitude="105.85525" country.iso2="VN" feature_code="PPL" state.geoname_id="1581129" timezone="Asia/Bangkok" />
+  <City geoname_id="13733255" name="Khu Vực Chín" latitude="10.06258" longitude="105.76286" country.iso2="VN" feature_code="PPLX" state.geoname_id="13494363" timezone="Asia/Ho_Chi_Minh" />
+</SeedData>

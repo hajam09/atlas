@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="2110297" name="Tuvalu" iso2="TV" iso3="TUV" numeric_code="798" currency.code="AUD" capital="Funafuti" continent="OC" dialling_code="688" languages="tvl,en,sm,gil" timezones="Pacific/Funafuti" latitude="-8.51719" longitude="179.14478" />
+  <State geoname_id="2110341" name="Nui" country.iso2="TV" code="TV.NUI" type="ADM1" latitude="-7.23247" longitude="177.15205" />
+  <State geoname_id="2110345" name="Nanumea" country.iso2="TV" code="TV.NMA" type="ADM1" latitude="-5.65545" longitude="176.08818" />
+  <State geoname_id="2110384" name="Funafuti" country.iso2="TV" code="TV.FUN" type="ADM1" latitude="-8.51719" longitude="179.13054" />
+  <State geoname_id="7601979" name="Niutao" country.iso2="TV" code="TV.NIT" type="ADM1" latitude="-6.10717" longitude="177.34215" />
+  <State geoname_id="7601980" name="Nanumanga" country.iso2="TV" code="TV.NMG" type="ADM1" latitude="-6.2897" longitude="176.31958" />
+  <State geoname_id="7601981" name="Vaitupu" country.iso2="TV" code="TV.VAI" type="ADM1" latitude="-7.4742" longitude="178.67456" />
+  <State geoname_id="7601982" name="Nukufetau" country.iso2="TV" code="TV.NKF" type="ADM1" latitude="-8.00025" longitude="178.37111" />
+  <State geoname_id="7601983" name="Nukulaelae" country.iso2="TV" code="TV.NKL" type="ADM1" latitude="-9.38412" longitude="179.84559" />
+  <City geoname_id="2110302" name="Toga Village" latitude="-6.28764" longitude="176.31472" country.iso2="TV" feature_code="PPLA" state.geoname_id="7601980" timezone="Pacific/Funafuti" />
+  <City geoname_id="2110322" name="Tanrake Village" latitude="-7.24562" longitude="177.14511" country.iso2="TV" feature_code="PPLA" state.geoname_id="2110341" timezone="Pacific/Funafuti" />
+  <City geoname_id="2110377" name="Kulia Village" latitude="-6.10819" longitude="177.33393" country.iso2="TV" feature_code="PPLA" state.geoname_id="7601979" timezone="Pacific/Funafuti" />
+  <City geoname_id="2110394" name="Funafuti" latitude="-8.52425" longitude="179.19417" country.iso2="TV" feature_code="PPLC" state.geoname_id="2110384" timezone="Pacific/Funafuti" />
+  <City geoname_id="2110415" name="Asau Village" latitude="-7.49026" longitude="178.68016" country.iso2="TV" feature_code="PPLA" state.geoname_id="7601981" timezone="Pacific/Funafuti" />
+  <City geoname_id="7601977" name="Vaiaku Village" latitude="-8.52544" longitude="179.1941" country.iso2="TV" feature_code="PPLX" state.geoname_id="2110384" timezone="Pacific/Funafuti" />
+  <City geoname_id="7602271" name="Motufoua School" latitude="-7.48996" longitude="178.69256" country.iso2="TV" feature_code="PPL" state.geoname_id="7601981" timezone="Pacific/Funafuti" />
+  <City geoname_id="7602373" name="Savave Village" latitude="-8.02731" longitude="178.31351" country.iso2="TV" feature_code="PPLA" state.geoname_id="7601982" timezone="Pacific/Funafuti" />
+  <City geoname_id="7602506" name="Alapi Village" latitude="-8.52074" longitude="179.1968" country.iso2="TV" feature_code="PPLX" state.geoname_id="2110384" timezone="Pacific/Funafuti" />
+  <City geoname_id="7602507" name="Senala Village" latitude="-8.5174" longitude="179.19829" country.iso2="TV" feature_code="PPLX" state.geoname_id="2110384" timezone="Pacific/Funafuti" />
+  <City geoname_id="7602508" name="Fakaifou Village" latitude="-8.51758" longitude="179.20094" country.iso2="TV" feature_code="PPLX" state.geoname_id="2110384" timezone="Pacific/Funafuti" />
+  <City geoname_id="7602537" name="Teone Village" latitude="-8.49922" longitude="179.19502" country.iso2="TV" feature_code="PPLX" state.geoname_id="2110384" timezone="Pacific/Funafuti" />
+</SeedData>

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="CVE" name="Cabo Verde Escudo" />
+  <Country geoname_id="3374766" name="Cabo Verde" iso2="CV" iso3="CPV" numeric_code="132" currency.code="CVE" capital="Praia" continent="AF" dialling_code="238" languages="pt-CV" timezones="Atlantic/Cape_Verde" latitude="16" longitude="-24" />
+  <State geoname_id="3374161" name="Tarrafal" country.iso2="CV" code="CV.20" type="ADM1" latitude="15.26667" longitude="-23.71667" />
+  <State geoname_id="3374198" name="São Vicente" country.iso2="CV" code="CV.11" type="ADM1" latitude="16.83333" longitude="-25" />
+  <State geoname_id="3374226" name="Santa Catarina" country.iso2="CV" code="CV.15" type="ADM1" latitude="15.1" longitude="-23.7" />
+  <State geoname_id="3374249" name="Sal" country.iso2="CV" code="CV.08" type="ADM1" latitude="16.75" longitude="-22.91667" />
+  <State geoname_id="3374274" name="Ribeira Grande" country.iso2="CV" code="CV.07" type="ADM1" latitude="17.13333" longitude="-25.11667" />
+  <State geoname_id="3374332" name="Praia" country.iso2="CV" code="CV.14" type="ADM1" latitude="14.95" longitude="-23.51667" />
+  <State geoname_id="3374391" name="Paul" country.iso2="CV" code="CV.05" type="ADM1" latitude="17.11667" longitude="-25.01667" />
+  <State geoname_id="3374487" name="Maio" country.iso2="CV" code="CV.04" type="ADM1" latitude="15.21667" longitude="-23.16667" />
+  <State geoname_id="3374832" name="Brava" country.iso2="CV" code="CV.02" type="ADM1" latitude="14.86667" longitude="-24.7" />
+  <State geoname_id="3374855" name="Boa Vista" country.iso2="CV" code="CV.01" type="ADM1" latitude="16.08333" longitude="-22.83333" />
+  <State geoname_id="3411924" name="Mosteiros" country.iso2="CV" code="CV.13" type="ADM1" latitude="15" longitude="-24.35" />
+  <State geoname_id="3411925" name="Santa Cruz" country.iso2="CV" code="CV.16" type="ADM1" latitude="15.1" longitude="-23.56667" />
+  <State geoname_id="3411926" name="São Domingos" country.iso2="CV" code="CV.17" type="ADM1" latitude="15.01667" longitude="-23.53333" />
+  <State geoname_id="3411927" name="São Filipe" country.iso2="CV" code="CV.18" type="ADM1" latitude="14.93333" longitude="-24.43333" />
+  <State geoname_id="3411928" name="São Miguel" country.iso2="CV" code="CV.19" type="ADM1" latitude="15.2" longitude="-23.65" />
+  <State geoname_id="7602868" name="Porto Novo" country.iso2="CV" code="CV.21" type="ADM1" latitude="17.01667" longitude="-25.2" />
+  <State geoname_id="7602869" name="Ribeira Brava" country.iso2="CV" code="CV.22" type="ADM1" latitude="16.61667" longitude="-24.2" />
+  <State geoname_id="7602870" name="Santa Catarina do Fogo" country.iso2="CV" code="CV.24" type="ADM1" latitude="14.9" longitude="-24.33333" />
+  <State geoname_id="7602871" name="São Salvador do Mundo" country.iso2="CV" code="CV.26" type="ADM1" latitude="15.08333" longitude="-23.63333" />
+  <State geoname_id="7602872" name="Tarrafal de São Nicolau" country.iso2="CV" code="CV.27" type="ADM1" latitude="16.6" longitude="-24.35" />
+  <State geoname_id="7602873" name="São Lourenço dos Órgãos" country.iso2="CV" code="CV.25" type="ADM1" latitude="15.06667" longitude="-23.6" />
+  <State geoname_id="7603281" name="Ribeira Grande de Santiago" country.iso2="CV" code="CV.23" type="ADM1" latitude="14.98333" longitude="-23.65" />
+  <City geoname_id="3374117" name="Nova Sintra" latitude="14.87139" longitude="-24.69556" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374832" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374118" name="Vila Nova" latitude="14.9328" longitude="-23.51069" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374120" name="Vila do Maio" latitude="15.13823" longitude="-23.21158" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374487" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374121" name="Ribeira Brava" latitude="16.61583" longitude="-24.29833" country.iso2="CV" feature_code="PPLA" state.geoname_id="7602869" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374153" name="Tongom" latitude="14.92534" longitude="-24.47523" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374156" name="Telha" latitude="16.56537" longitude="-24.35713" country.iso2="CV" feature_code="PPLX" state.geoname_id="7602872" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374164" name="Tarrafal de Monte Trigo" latitude="16.95868" longitude="-25.31036" country.iso2="CV" feature_code="PPL" state.geoname_id="7602868" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374165" name="Tarrafal de São Nicolau" latitude="16.56622" longitude="-24.35793" country.iso2="CV" feature_code="PPLA" state.geoname_id="7602872" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374166" name="Tarrafal" latitude="15.27881" longitude="-23.75192" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374161" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374201" name="São Pedro" latitude="16.82895" longitude="-25.06578" country.iso2="CV" feature_code="PPL" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374204" name="São Martinho Grande" latitude="14.92455" longitude="-23.5681" country.iso2="CV" feature_code="PPL" state.geoname_id="7603281" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374206" name="São Jorge" latitude="15.01319" longitude="-24.42901" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374210" name="São Filipe" latitude="14.8961" longitude="-24.49556" country.iso2="CV" feature_code="PPLA" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374211" name="São Domingos" latitude="15.02438" longitude="-23.5625" country.iso2="CV" feature_code="PPLA" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374218" name="Santa Maria" latitude="16.59796" longitude="-22.90509" country.iso2="CV" feature_code="PPL" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374221" name="Santa Cruz" latitude="15.13403" longitude="-23.55945" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374235" name="Sal Rei" latitude="16.17611" longitude="-22.91722" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374855" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374247" name="Salamansa" latitude="16.90313" longitude="-24.9436" country.iso2="CV" feature_code="PPL" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374251" name="Rui Vaz" latitude="15.03524" longitude="-23.59983" country.iso2="CV" feature_code="PPL" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374270" name="Ribeirão Chiqueiro" latitude="15.00597" longitude="-23.52438" country.iso2="CV" feature_code="PPL" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374273" name="Ribeira Ilhéu" latitude="15.03683" longitude="-24.37729" country.iso2="CV" feature_code="PPL" state.geoname_id="3411924" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374275" name="Ribeira Grande" latitude="17.1825" longitude="-25.065" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374283" name="Ribeira da Prata" latitude="15.22948" longitude="-23.74534" country.iso2="CV" feature_code="PPL" state.geoname_id="3374161" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374287" name="Ribeira da Barca" latitude="15.13737" longitude="-23.75945" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374291" name="Relva" latitude="14.9774" longitude="-24.29782" country.iso2="CV" feature_code="PPL" state.geoname_id="3411924" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374301" name="Rabil" latitude="16.12977" longitude="-22.88667" country.iso2="CV" feature_code="PPL" state.geoname_id="3374855" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374315" name="Preguiça" latitude="16.56311" longitude="-24.28086" country.iso2="CV" feature_code="PPL" state.geoname_id="7602869" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374329" name="Praia Baixo" latitude="15.05913" longitude="-23.47247" country.iso2="CV" feature_code="PPL" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374333" name="Praia" latitude="14.93152" longitude="-23.51254" country.iso2="CV" feature_code="PPLC" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374335" name="Rincão" latitude="15.06115" longitude="-23.76475" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374336" name="Porto Novo" latitude="17.01969" longitude="-25.06471" country.iso2="CV" feature_code="PPLA" state.geoname_id="7602868" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374345" name="São Francisco" latitude="14.97888" longitude="-23.4926" country.iso2="CV" feature_code="PPL" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374346" name="Ponta do Sol" latitude="17.20171" longitude="-25.09217" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374351" name="Pombas" latitude="17.15026" longitude="-25.02007" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374391" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374360" name="Picos" latitude="15.0836" longitude="-23.63236" country.iso2="CV" feature_code="PPLA" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374394" name="Patim" latitude="14.87308" longitude="-24.42602" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374403" name="Palmeira" latitude="16.75754" longitude="-22.98348" country.iso2="CV" feature_code="PPL" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374457" name="Montagarro" latitude="14.94577" longitude="-23.51462" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374462" name="Mindelo" latitude="16.89014" longitude="-24.98042" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374480" name="Achada Monte" latitude="15.23455" longitude="-23.64391" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374542" name="Janela" latitude="17.1203" longitude="-24.9864" country.iso2="CV" feature_code="PPL" state.geoname_id="3374391" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374555" name="Igreja" latitude="15.03333" longitude="-24.33333" country.iso2="CV" feature_code="PPLA" state.geoname_id="3411924" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374582" name="Galinheiros" latitude="14.99872" longitude="-24.44378" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374589" name="Furna" latitude="14.887" longitude="-24.68093" country.iso2="CV" feature_code="PPL" state.geoname_id="3374832" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374591" name="Fundura" latitude="15.16816" longitude="-23.69578" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374633" name="Figueira das Naus" latitude="15.18204" longitude="-23.73159" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374707" name="Cova Figueira" latitude="14.89054" longitude="-24.29343" country.iso2="CV" feature_code="PPLA" state.geoname_id="7602870" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374725" name="Cidade Velha" latitude="14.91531" longitude="-23.60527" country.iso2="CV" feature_code="PPLA" state.geoname_id="7603281" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374748" name="Chã da Igreja" latitude="17.15787" longitude="-25.16385" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374793" name="Calheta" latitude="15.23043" longitude="-23.21406" country.iso2="CV" feature_code="PPL" state.geoname_id="3374487" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374794" name="Calheta de São Miguel" latitude="15.18613" longitude="-23.59228" country.iso2="CV" feature_code="PPLA" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374800" name="Calhau" latitude="16.85219" longitude="-24.86687" country.iso2="CV" feature_code="PPL" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="3374888" name="Assomada" latitude="15.1" longitude="-23.68333" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="7669156" name="Faja de Baixo" latitude="16.64869" longitude="-24.32373" country.iso2="CV" feature_code="PPL" state.geoname_id="7602869" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="8441167" name="João Teves" latitude="15.06694" longitude="-23.58917" country.iso2="CV" feature_code="PPLA" state.geoname_id="7602873" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="8441169" name="Pedra Badejo" latitude="15.1375" longitude="-23.53083" country.iso2="CV" feature_code="PPLA" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="8521418" name="Espargos" latitude="16.75524" longitude="-22.9446" country.iso2="CV" feature_code="PPLA" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11103073" name="Horta Seca" latitude="16.87028" longitude="-24.97889" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11103159" name="Cancelo" latitude="15.149" longitude="-23.567" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11103434" name="Ponta Verde" latitude="15.19918" longitude="-23.60003" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11103473" name="Tira Chapeu" latitude="14.91389" longitude="-23.52278" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11125820" name="Garça de Cima" latitude="17.114" longitude="-25.165" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11204611" name="Boa Entrada" latitude="15.115" longitude="-23.668" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11204761" name="Ponta de Água" latitude="14.9359" longitude="-23.51126" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11204800" name="Palmarejo" latitude="14.9098" longitude="-23.53053" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11204898" name="Terra Branca" latitude="14.92069" longitude="-23.52258" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205028" name="Achada Eugénio Lima" latitude="14.92874" longitude="-23.52068" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205044" name="Chã de Monte Sossego" latitude="16.875" longitude="-24.98804" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205056" name="Achada Grande Frente" latitude="14.91804" longitude="-23.50077" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205082" name="Achada Santo Antonio" latitude="14.91034" longitude="-23.51749" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205549" name="Veneza" latitude="15.19254" longitude="-23.59664" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205553" name="Fazenda" latitude="14.9255" longitude="-23.5078" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11205741" name="Alto Mira" latitude="17.1" longitude="-25.217" country.iso2="CV" feature_code="PPL" state.geoname_id="7602868" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11237555" name="Corda" latitude="17.136" longitude="-25.088" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11257206" name="Achadinha Pires" latitude="14.929" longitude="-23.505" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11257311" name="Cruz João Évora" latitude="16.88979" longitude="-24.98015" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11287473" name="Pico Leao" latitude="15.04394" longitude="-23.65168" country.iso2="CV" feature_code="PPL" state.geoname_id="7603281" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11287961" name="Campanas de Baixo" latitude="15.01613" longitude="-24.40853" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11353142" name="Gil Bispo" latitude="15.10863" longitude="-23.65992" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11395514" name="Eito" latitude="17.143" longitude="-25.024" country.iso2="CV" feature_code="PPL" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11395777" name="Safende" latitude="14.94111" longitude="-23.515" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11395866" name="Fonte Inês" latitude="16.89056" longitude="-24.97806" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11395952" name="Cha de Tanque" latitude="15.0922" longitude="-23.7024" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11397272" name="Fonte Francês" latitude="16.87861" longitude="-24.98056" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11428037" name="Ribeirao Manuel" latitude="15.1077" longitude="-23.7053" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11428100" name="Ribeirinha" latitude="16.88814" longitude="-24.97553" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11428149" name="Lem Ferreira" latitude="14.92181" longitude="-23.50224" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11467852" name="Achada Leitão" latitude="15.097" longitude="-23.618" country.iso2="CV" feature_code="PPL" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11467908" name="Ribeira de Craquinha" latitude="16.87029" longitude="-24.97972" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11468067" name="Nhagar" latitude="15.10465" longitude="-23.67258" country.iso2="CV" feature_code="PPL" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11495929" name="Lomba" latitude="14.969" longitude="-24.45" country.iso2="CV" feature_code="PPL" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11496152" name="Achada Lem" latitude="15.13867" longitude="-23.67775" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11497782" name="Vila Nova/Lombo Tanque" latitude="16.88831" longitude="-24.98288" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="11608863" name="Porto Mosquito" latitude="14.95085" longitude="-23.68457" country.iso2="CV" feature_code="PPL" state.geoname_id="7603281" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13162793" name="Abafadouro" latitude="17.01913" longitude="-25.07162" country.iso2="CV" feature_code="PPLX" state.geoname_id="7602868" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13162894" name="Lajedo" latitude="17.02004" longitude="-25.17242" country.iso2="CV" feature_code="PPL" state.geoname_id="7602868" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13162959" name="Camp de Cão" latitude="17.13371" longitude="-25.03959" country.iso2="CV" feature_code="PPL" state.geoname_id="3374391" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13163025" name="Fajã de Domingas Bento" latitude="17.15275" longitude="-25.07146" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13233304" name="Bela Vista" latitude="16.88026" longitude="-24.97288" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13233323" name="Fernando Pau" latitude="16.87369" longitude="-24.98102" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13233331" name="Madeiralzinho" latitude="16.89515" longitude="-24.98516" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13233355" name="Chã de Alecrim" latitude="16.89916" longitude="-24.98731" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13255371" name="Terra Boa" latitude="16.79167" longitude="-22.95172" country.iso2="CV" feature_code="PPL" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13255393" name="Chão de Matias" latitude="16.7632" longitude="-22.94012" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13255394" name="Ribeira Funda" latitude="16.76218" longitude="-22.94605" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13255399" name="São João" latitude="16.75984" longitude="-22.94758" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13303098" name="Estância de Baixo" latitude="16.13837" longitude="-22.87509" country.iso2="CV" feature_code="PPL" state.geoname_id="3374855" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13307047" name="Chão Bom" latitude="15.25554" longitude="-23.73948" country.iso2="CV" feature_code="PPL" state.geoname_id="3374161" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13318907" name="Terra Branca" latitude="15.13324" longitude="-23.55408" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13318918" name="Espinho Branco" latitude="15.20826" longitude="-23.63463" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13318929" name="Achada Tenda" latitude="15.24754" longitude="-23.66034" country.iso2="CV" feature_code="PPL" state.geoname_id="3374161" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13318946" name="Pilão Cão" latitude="15.19684" longitude="-23.63212" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13318961" name="Tagarra" latitude="15.16319" longitude="-23.61855" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13318979" name="Rocha Lama" latitude="15.12805" longitude="-23.53091" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319066" name="Salinas" latitude="15.13368" longitude="-23.53199" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319072" name="João Dias" latitude="15.15114" longitude="-23.66847" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319169" name="Saltos de Cima" latitude="15.13948" longitude="-23.64186" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319217" name="Achada Abaixo" latitude="15.15156" longitude="-23.56218" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319291" name="Cutelo Gomes" latitude="15.16337" longitude="-23.6473" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319408" name="Ponta da Achada" latitude="15.13296" longitude="-23.53967" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13319448" name="Achada Laje" latitude="15.16573" longitude="-23.57555" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13371684" name="Palha Carga" latitude="15.0717" longitude="-23.69796" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398545" name="Achada Fazenda" latitude="15.11943" longitude="-23.51911" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398615" name="Pinha de Engenho" latitude="15.07882" longitude="-23.66364" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398629" name="Milho Branco" latitude="15.02682" longitude="-23.52129" country.iso2="CV" feature_code="PPL" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398653" name="Achada Igreja" latitude="15.08035" longitude="-23.62892" country.iso2="CV" feature_code="PPL" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398722" name="Chã da Silva" latitude="15.11526" longitude="-23.5523" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398741" name="Fonte Lima" latitude="15.08892" longitude="-23.65931" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398749" name="Achada Gomes" latitude="15.10164" longitude="-23.68008" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398789" name="Bolanha" latitude="15.09712" longitude="-23.66149" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398847" name="Matinho" latitude="15.10346" longitude="-23.57894" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398875" name="Praia Formosa" latitude="15.03864" longitude="-23.51387" country.iso2="CV" feature_code="PPL" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398878" name="Bombardeiro" latitude="15.08479" longitude="-23.67808" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398879" name="Achada Galego" latitude="15.09342" longitude="-23.68279" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398971" name="Renque de Purga" latitude="15.08091" longitude="-23.52515" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13398985" name="Cumbem" latitude="15.09124" longitude="-23.6685" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13399000" name="Picos Acima" latitude="15.07491" longitude="-23.64586" country.iso2="CV" feature_code="PPL" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13399141" name="Aboboreiro" latitude="15.08379" longitude="-23.64814" country.iso2="CV" feature_code="PPL" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13399187" name="Água de Gato" latitude="15.03464" longitude="-23.58169" country.iso2="CV" feature_code="PPL" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13399208" name="Junco" latitude="15.08154" longitude="-23.65316" country.iso2="CV" feature_code="PPL" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403279" name="Pensamento" latitude="14.9339" longitude="-23.51983" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403297" name="Coqueiro Castelão" latitude="14.93554" longitude="-23.4953" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403307" name="Paiol" latitude="14.92714" longitude="-23.50502" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403317" name="São Martinho Pequeno" latitude="14.94526" longitude="-23.5628" country.iso2="CV" feature_code="PPL" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403338" name="Simão Ribeiro" latitude="14.93649" longitude="-23.52755" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403339" name="São Pedro Latada" latitude="14.93839" longitude="-23.52406" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403349" name="Palmarejo Grande" latitude="14.92031" longitude="-23.54036" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403356" name="São Filipe Praia" latitude="14.95606" longitude="-23.51585" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403358" name="Cova do Minhoto" latitude="14.90517" longitude="-23.52967" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403367" name="Salineiro" latitude="14.93775" longitude="-23.60281" country.iso2="CV" feature_code="PPL" state.geoname_id="7603281" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403411" name="Bairro Craveiro Lopes" latitude="14.92226" longitude="-23.51209" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403412" name="Calabaceira" latitude="14.9339" longitude="-23.51475" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403434" name="Achada Grande Trás" latitude="14.92074" longitude="-23.48727" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13403447" name="Achada da Água Funda" latitude="14.94805" longitude="-23.49024" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13457929" name="Preguiça" latitude="16.75768" longitude="-22.94709" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458350" name="Bel Bel" latitude="15.14662" longitude="-23.58205" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458355" name="Principal" latitude="15.20324" longitude="-23.67292" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458905" name="Leitão Grande" latitude="15.08274" longitude="-23.63012" country.iso2="CV" feature_code="PPL" state.geoname_id="7602871" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458922" name="Pedra Barro" latitude="15.09888" longitude="-23.67323" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458926" name="Cutelo" latitude="15.10889" longitude="-23.67501" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458952" name="Lem Cachorro" latitude="14.93229" longitude="-23.50644" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13458955" name="Achadinha" latitude="14.92833" longitude="-23.51171" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13459411" name="Santana" latitude="14.99123" longitude="-23.63623" country.iso2="CV" feature_code="PPL" state.geoname_id="7603281" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13490893" name="Santo António" latitude="14.94383" longitude="-24.48043" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13490922" name="Santa Filomena" latitude="14.89647" longitude="-24.48925" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13490935" name="Ribeira Filipe" latitude="14.9873" longitude="-24.43136" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13491006" name="Ponta Verde" latitude="14.98205" longitude="-24.45985" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13631896" name="City Center of Mindelo" latitude="16.88599" longitude="-24.98772" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13632010" name="Platô" latitude="14.91843" longitude="-23.50784" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645680" name="Fontes Almeida" latitude="15.00068" longitude="-23.5522" country.iso2="CV" feature_code="PPL" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645700" name="Achada Mato/Covão Mendes" latitude="14.92819" longitude="-23.49851" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645703" name="Várzea" latitude="14.91743" longitude="-23.51342" country.iso2="CV" feature_code="PPLX" state.geoname_id="3411926" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645705" name="Vale Palmarejo" latitude="14.92185" longitude="-23.54512" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645708" name="Tira Chapeu Industrial" latitude="14.91737" longitude="-23.52142" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645709" name="Achada Limpo" latitude="14.94331" longitude="-23.50301" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645710" name="Bela Vista" latitude="14.92581" longitude="-23.52427" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374332" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645759" name="Achada Tossa" latitude="15.1299" longitude="-23.69631" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645760" name="Cruz Grande" latitude="15.12988" longitude="-23.67244" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645761" name="Fonteana" latitude="15.11546" longitude="-23.67678" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645763" name="Mancholy" latitude="15.13264" longitude="-23.68597" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645764" name="Mato Gege" latitude="15.06964" longitude="-23.67425" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645771" name="Centro (Cidade)" latitude="15.09606" longitude="-23.66557" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645772" name="Achada Riba" latitude="15.09177" longitude="-23.666" country.iso2="CV" feature_code="PPL" state.geoname_id="3374226" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645774" name="Monte Negro" latitude="15.06423" longitude="-23.51836" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645775" name="Ribeira Seca" latitude="15.10151" longitude="-23.53344" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645778" name="Achada Fatima" latitude="15.13854" longitude="-23.53451" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645780" name="Cutelinho" latitude="15.13814" longitude="-23.52902" country.iso2="CV" feature_code="PPL" state.geoname_id="3411928" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645781" name="Porto Baixo" latitude="15.13971" longitude="-23.52855" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645782" name="Zona Tenda" latitude="15.13645" longitude="-23.54047" country.iso2="CV" feature_code="PPL" state.geoname_id="3411925" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645783" name="Queimada Guincho" latitude="15.04132" longitude="-24.33426" country.iso2="CV" feature_code="PPL" state.geoname_id="3411924" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645878" name="Centro Histórico" latitude="14.89544" longitude="-24.49911" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645880" name="Lem de Cima" latitude="14.89569" longitude="-24.49706" country.iso2="CV" feature_code="PPL" state.geoname_id="3411927" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645884" name="Lem Rural" latitude="14.8817" longitude="-24.69918" country.iso2="CV" feature_code="PPL" state.geoname_id="3374832" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645886" name="Tomé Barraz" latitude="14.85686" longitude="-24.72635" country.iso2="CV" feature_code="PPL" state.geoname_id="3374832" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645891" name="Fontona" latitude="15.14376" longitude="-23.21267" country.iso2="CV" feature_code="PPL" state.geoname_id="3374487" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645895" name="Bom Sossego" latitude="16.17733" longitude="-22.91802" country.iso2="CV" feature_code="PPL" state.geoname_id="3374855" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645896" name="Santa Maria Centro" latitude="16.59871" longitude="-22.90437" country.iso2="CV" feature_code="PPL" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645899" name="São Paulo" latitude="16.60249" longitude="-22.90311" country.iso2="CV" feature_code="PPL" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645900" name="Alto Santo Cruz" latitude="16.76534" longitude="-22.94447" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645901" name="África 70" latitude="16.76107" longitude="-22.93594" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645902" name="Alto Electra" latitude="16.75553" longitude="-22.93664" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645903" name="Bairro Novo I" latitude="16.7593" longitude="-22.9384" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645904" name="Hortelã de Baixo" latitude="16.75813" longitude="-22.93892" country.iso2="CV" feature_code="PPL" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645905" name="Hortelã de Cima" latitude="16.7539" longitude="-22.94035" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645906" name="Bairro Novo II" latitude="16.75456" longitude="-22.9323" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645908" name="Alto Fontainhas" latitude="16.56135" longitude="-24.35567" country.iso2="CV" feature_code="PPLX" state.geoname_id="7602872" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645910" name="Amarelo Pintado" latitude="16.56928" longitude="-24.35447" country.iso2="CV" feature_code="PPLX" state.geoname_id="7602872" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645914" name="Zona Militar" latitude="16.89537" longitude="-24.98729" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645918" name="Campinho" latitude="16.87857" longitude="-24.99008" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645919" name="Dji d'Sal" latitude="16.8788" longitude="-24.99208" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645920" name="Fonte Filipe" latitude="16.88846" longitude="-24.98236" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645921" name="Monte/Craca" latitude="16.8813" longitude="-24.98882" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645922" name="Monte Sossego" latitude="16.87773" longitude="-24.98752" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645923" name="Ribeira Bote" latitude="16.88407" longitude="-24.98404" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645924" name="Ribeira de Julião" latitude="16.8631" longitude="-24.98392" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645969" name="Imobiliária Fundiária e Habitat" latitude="16.75279" longitude="-22.94434" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374249" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645972" name="Atrás do Cemitério" latitude="16.87189" longitude="-24.98762" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645973" name="Pedra Rolada" latitude="16.88166" longitude="-24.96937" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645974" name="Ribeira de Passarão" latitude="16.86782" longitude="-24.97479" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645975" name="Alto Solarine" latitude="16.88935" longitude="-24.98289" country.iso2="CV" feature_code="PPLX" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645977" name="Ribeira Julião" latitude="16.85587" longitude="-24.98711" country.iso2="CV" feature_code="PPL" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645978" name="Ribeira da Vinha" latitude="16.8618" longitude="-24.99969" country.iso2="CV" feature_code="PPL" state.geoname_id="3374198" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645995" name="Lugar de Guene" latitude="17.16871" longitude="-25.06967" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13645996" name="Pinhão" latitude="17.16472" longitude="-25.05666" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13646000" name="Chã de Pedras" latitude="17.12567" longitude="-25.11381" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13664935" name="Berlim" latitude="17.02112" longitude="-25.07199" country.iso2="CV" feature_code="PPLX" state.geoname_id="7602868" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13665035" name="Figueiral" latitude="17.15589" longitude="-25.09857" country.iso2="CV" feature_code="PPL" state.geoname_id="3374274" timezone="Atlantic/Cape_Verde" />
+  <City geoname_id="13665036" name="Cabo da Ribeira" latitude="17.12199" longitude="-25.04997" country.iso2="CV" feature_code="PPL" state.geoname_id="3374391" timezone="Atlantic/Cape_Verde" />
+</SeedData>

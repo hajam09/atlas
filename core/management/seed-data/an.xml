@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ANG" name="Guilder" />
+  <Country geoname_id="8505032" name="Netherlands Antilles" iso2="AN" iso3="ANT" numeric_code="530" currency.code="ANG" capital="Willemstad" continent="NA" dialling_code="599" languages="nl-AN,en,es" neighbours.iso2="GP" />
+</SeedData>

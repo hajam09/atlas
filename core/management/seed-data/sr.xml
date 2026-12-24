@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SRD" name="Surinam Dollar" />
+  <Country geoname_id="3382998" name="Suriname" iso2="SR" iso3="SUR" numeric_code="740" currency.code="SRD" capital="Paramaribo" continent="SA" dialling_code="597" languages="nl-SR,en,srn,hns,jv" timezones="America/Paramaribo" neighbours.iso2="GY,BR,GF" latitude="4" longitude="-56" />
+  <State geoname_id="3382761" name="Wanica District" country.iso2="SR" code="SR.19" type="ADM1" latitude="5.75" longitude="-55.25" />
+  <State geoname_id="3383062" name="Sipaliwini District" country.iso2="SR" code="SR.18" type="ADM1" latitude="4" longitude="-56" />
+  <State geoname_id="3383110" name="Saramacca District" country.iso2="SR" code="SR.17" type="ADM1" latitude="5.66667" longitude="-55.58333" />
+  <State geoname_id="3383329" name="Paramaribo District" country.iso2="SR" code="SR.16" type="ADM1" latitude="5.86667" longitude="-55.16667" />
+  <State geoname_id="3383337" name="Para District" country.iso2="SR" code="SR.15" type="ADM1" latitude="5.41667" longitude="-55.33333" />
+  <State geoname_id="3383438" name="Nickerie District" country.iso2="SR" code="SR.14" type="ADM1" latitude="5.66667" longitude="-56.83333" />
+  <State geoname_id="3383560" name="Marowijne District" country.iso2="SR" code="SR.13" type="ADM1" latitude="5.58333" longitude="-54.33333" />
+  <State geoname_id="3384397" name="Coronie District" country.iso2="SR" code="SR.12" type="ADM1" latitude="5.58333" longitude="-56.25" />
+  <State geoname_id="3384418" name="Commewijne District" country.iso2="SR" code="SR.11" type="ADM1" latitude="5.75" longitude="-54.91667" />
+  <State geoname_id="3384481" name="Brokopondo District" country.iso2="SR" code="SR.10" type="ADM1" latitude="4.75" longitude="-55.16667" />
+  <City geoname_id="3382783" name="Wageningen" latitude="5.7601" longitude="-56.66523" country.iso2="SR" feature_code="PPL" state.geoname_id="3383438" timezone="America/Paramaribo" />
+  <City geoname_id="3382867" name="Totness" latitude="5.87618" longitude="-56.32572" country.iso2="SR" feature_code="PPLA" state.geoname_id="3384397" timezone="America/Paramaribo" />
+  <City geoname_id="3382978" name="Tamanredjo" latitude="5.78621" longitude="-55.02482" country.iso2="SR" feature_code="PPL" state.geoname_id="3384418" timezone="America/Paramaribo" />
+  <City geoname_id="3383188" name="Rainville" latitude="5.83436" longitude="-55.13769" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="3383209" name="Powakka" latitude="5.44521" longitude="-55.08024" country.iso2="SR" feature_code="PPL" state.geoname_id="3383337" timezone="America/Paramaribo" />
+  <City geoname_id="3383330" name="Paramaribo" latitude="5.86638" longitude="-55.16682" country.iso2="SR" feature_code="PPLC" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="3383334" name="Paradijs" latitude="5.89783" longitude="-56.90384" country.iso2="SR" feature_code="PPL" state.geoname_id="3383438" timezone="America/Paramaribo" />
+  <City geoname_id="3383384" name="Onverwacht" latitude="5.58983" longitude="-55.19462" country.iso2="SR" feature_code="PPLA" state.geoname_id="3383337" timezone="America/Paramaribo" />
+  <City geoname_id="3383427" name="Nieuw Nickerie" latitude="5.92606" longitude="-56.97297" country.iso2="SR" feature_code="PPLA" state.geoname_id="3383438" timezone="America/Paramaribo" />
+  <City geoname_id="3383434" name="Nieuw Amsterdam" latitude="5.88573" longitude="-55.08871" country.iso2="SR" feature_code="PPLA" state.geoname_id="3384418" timezone="America/Paramaribo" />
+  <City geoname_id="3383494" name="Moengo" latitude="5.61411" longitude="-54.40121" country.iso2="SR" feature_code="PPL" state.geoname_id="3383560" timezone="America/Paramaribo" />
+  <City geoname_id="3383527" name="Meerzorg" latitude="5.80789" longitude="-55.1408" country.iso2="SR" feature_code="PPL" state.geoname_id="3384418" timezone="America/Paramaribo" />
+  <City geoname_id="3383570" name="Mariënburg" latitude="5.87722" longitude="-55.04322" country.iso2="SR" feature_code="PPL" state.geoname_id="3384418" timezone="America/Paramaribo" />
+  <City geoname_id="3383694" name="Livorno" latitude="5.78048" longitude="-55.18108" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="3383714" name="Lelydorp" latitude="5.7" longitude="-55.23333" country.iso2="SR" feature_code="PPLA" state.geoname_id="3382761" timezone="America/Paramaribo" />
+  <City geoname_id="3383943" name="Kampong Baroe" latitude="5.75" longitude="-55.4" country.iso2="SR" feature_code="PPLA2" state.geoname_id="3383110" timezone="America/Paramaribo" />
+  <City geoname_id="3384125" name="Groningen" latitude="5.8" longitude="-55.46667" country.iso2="SR" feature_code="PPLA" state.geoname_id="3383110" timezone="America/Paramaribo" />
+  <City geoname_id="3384199" name="Glasgow" latitude="5.91667" longitude="-56.91667" country.iso2="SR" feature_code="PPL" state.geoname_id="3383438" timezone="America/Paramaribo" />
+  <City geoname_id="3384242" name="Flora" latitude="5.8" longitude="-55.2" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="3384461" name="Calcutta" latitude="5.8387" longitude="-55.67406" country.iso2="SR" feature_code="PPL" state.geoname_id="3383110" timezone="America/Paramaribo" />
+  <City geoname_id="3384475" name="Brownsweg" latitude="5.00435" longitude="-55.15333" country.iso2="SR" feature_code="PPL" state.geoname_id="3384481" timezone="America/Paramaribo" />
+  <City geoname_id="3384482" name="Brokopondo" latitude="5.05594" longitude="-54.98043" country.iso2="SR" feature_code="PPLA" state.geoname_id="3384481" timezone="America/Paramaribo" />
+  <City geoname_id="3384562" name="Blauwgrond" latitude="5.84342" longitude="-55.11929" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="3384788" name="Alkmaar" latitude="5.84905" longitude="-55.01773" country.iso2="SR" feature_code="PPL" state.geoname_id="3384418" timezone="America/Paramaribo" />
+  <City geoname_id="3384792" name="Albina" latitude="5.49788" longitude="-54.05522" country.iso2="SR" feature_code="PPLA" state.geoname_id="3383560" timezone="America/Paramaribo" />
+  <City geoname_id="6692148" name="Benzdorp (Monte Hermon)" latitude="3.67207" longitude="-54.10355" country.iso2="SR" feature_code="PPLL" state.geoname_id="3383062" timezone="America/Paramaribo" />
+  <City geoname_id="8220838" name="Munder Buiten" latitude="5.84116" longitude="-55.18247" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="8220851" name="Tammenga" latitude="5.82893" longitude="-55.202" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="8220924" name="Welgelegen" latitude="5.84213" longitude="-55.21863" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="8220949" name="Beekhuizen" latitude="5.80575" longitude="-55.17367" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="13535826" name="Van Pettenpolder" latitude="5.9283" longitude="-56.99304" country.iso2="SR" feature_code="PPLF" state.geoname_id="3383438" timezone="America/Paramaribo" />
+  <City geoname_id="13607830" name="Pontbuiten" latitude="5.78808" longitude="-55.20895" country.iso2="SR" feature_code="PPLX" state.geoname_id="3382761" timezone="America/Paramaribo" />
+  <City geoname_id="13607831" name="Latour" latitude="5.79668" longitude="-55.20858" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="13607832" name="Weg naar Zee" latitude="5.87126" longitude="-55.2149" country.iso2="SR" feature_code="PPLX" state.geoname_id="3383329" timezone="America/Paramaribo" />
+  <City geoname_id="13607834" name="Jarikaba" latitude="5.80784" longitude="-55.32703" country.iso2="SR" feature_code="PPL" state.geoname_id="3383110" timezone="America/Paramaribo" />
+</SeedData>

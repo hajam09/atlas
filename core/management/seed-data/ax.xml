@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="661882" name="Aland Islands" iso2="AX" iso3="ALA" numeric_code="248" currency.code="EUR" capital="Mariehamn" continent="EU" dialling_code="+358-18" languages="sv-AX" timezones="Europe/Mariehamn" />
+  <State geoname_id="9611689" name="Mariehamn" country.iso2="AX" code="AX.211" type="ADM1" latitude="60.08348" longitude="19.94307" />
+  <State geoname_id="9611692" name="Ålands landsbygd" country.iso2="AX" code="AX.212" type="ADM1" latitude="60.22496" longitude="19.93363" />
+  <State geoname_id="9611694" name="Ålands skärgård" country.iso2="AX" code="AX.213" type="ADM1" latitude="60.17575" longitude="20.71799" />
+  <City geoname_id="630705" name="Ytterby" latitude="60.16667" longitude="20.01667" country.iso2="AX" feature_code="PPL" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="632421" name="Vårdö" latitude="60.25" longitude="20.38333" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611694" timezone="Europe/Mariehamn" />
+  <City geoname_id="635815" name="Sund" latitude="60.25" longitude="20.11667" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="636158" name="Sottunga" latitude="60.13023" longitude="20.66683" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611694" timezone="Europe/Mariehamn" />
+  <City geoname_id="637878" name="Saltvik" latitude="60.28333" longitude="20.05" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="647455" name="Lumparland" latitude="60.11695" longitude="20.25819" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="648382" name="Lemland" latitude="60.07178" longitude="20.08472" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="650395" name="Kumlinge" latitude="60.26013" longitude="20.77892" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611694" timezone="Europe/Mariehamn" />
+  <City geoname_id="651986" name="Kökar" latitude="59.92051" longitude="20.90883" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611694" timezone="Europe/Mariehamn" />
+  <City geoname_id="659823" name="Godby" latitude="60.22995" longitude="19.9881" country.iso2="AX" feature_code="PPL" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="659949" name="Föglö" latitude="60.01392" longitude="20.41377" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611694" timezone="Europe/Mariehamn" />
+  <City geoname_id="660521" name="Brändö" latitude="60.41165" longitude="21.04534" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611694" timezone="Europe/Mariehamn" />
+  <City geoname_id="660567" name="Bomarsund" latitude="60.21234" longitude="20.24023" country.iso2="AX" feature_code="PPL" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041666" name="Tjudö" latitude="60.33333" longitude="19.95" country.iso2="AX" feature_code="PPL" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041732" name="Mariehamn" latitude="60.09726" longitude="19.93481" country.iso2="AX" feature_code="PPLC" state.geoname_id="9611689" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041760" name="Jomala" latitude="60.14902" longitude="19.951" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041776" name="Hammarland" latitude="60.21667" longitude="19.75" country.iso2="AX" feature_code="PPL" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041792" name="Geta" latitude="60.37453" longitude="19.84455" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041798" name="Finström" latitude="60.26667" longitude="19.93333" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="3041807" name="Eckerö" latitude="60.21249" longitude="19.61442" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+  <City geoname_id="13527044" name="Yomala" latitude="60.16689" longitude="19.93341" country.iso2="AX" feature_code="PPLA2" state.geoname_id="9611692" timezone="Europe/Mariehamn" />
+</SeedData>

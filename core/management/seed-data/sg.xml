@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SGD" name="Singapore Dollar" />
+  <Country geoname_id="1880251" name="Singapore" iso2="SG" iso3="SGP" numeric_code="702" currency.code="SGD" capital="Singapore" continent="AS" dialling_code="65" languages="cmn,en-SG,ms-SG,ta-SG,zh-SG" timezones="Asia/Singapore" latitude="1.36667" longitude="103.8" />
+  <City geoname_id="1880131" name="Tanjong Pagar" latitude="1.28333" longitude="103.83333" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880135" name="Yio Chu Kang" latitude="1.39111" longitude="103.85139" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880137" name="Yew Tee" latitude="1.39665" longitude="103.74738" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880144" name="West Coast Village" latitude="1.31667" longitude="103.75" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880155" name="Mount Vernon" latitude="1.33583" longitude="103.8975" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880159" name="Ulu Bedok" latitude="1.33333" longitude="103.93333" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880163" name="Tyersall Park" latitude="1.31056" longitude="103.81361" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880176" name="Toa Payoh New Town" latitude="1.33611" longitude="103.85" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880177" name="Tiong Bahru Estate" latitude="1.28333" longitude="103.83278" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880184" name="Thomson" latitude="1.34917" longitude="103.84361" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880214" name="Tanglin" latitude="1.31667" longitude="103.81667" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880216" name="Tampines Estate" latitude="1.35806" longitude="103.94028" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880219" name="Tai Seng" latitude="1.33611" longitude="103.90361" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880226" name="Sungai Simpang" latitude="1.43806" longitude="103.82667" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880243" name="Somapah" latitude="1.34167" longitude="103.96361" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880252" name="Singapore" latitude="1.28967" longitude="103.85007" country.iso2="SG" feature_code="PPLC" timezone="Asia/Singapore" />
+  <City geoname_id="1880268" name="Serangoon Garden" latitude="1.36389" longitude="103.8575" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880271" name="Serangoon" latitude="1.36278" longitude="103.8975" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880274" name="Sennett Estate" latitude="1.33194" longitude="103.87167" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880281" name="Sembawang Hills Estate" latitude="1.37278" longitude="103.83028" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880283" name="Sembawang Estate" latitude="1.45083" longitude="103.82861" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880348" name="Punggol" latitude="1.41444" longitude="103.90694" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880398" name="Paya Lebar" latitude="1.35389" longitude="103.89056" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880401" name="Pasir Panjang" latitude="1.29278" longitude="103.77083" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880437" name="Nee Soon Estate" latitude="1.40278" longitude="103.81778" country.iso2="SG" feature_code="PPLH" timezone="Asia/Singapore" />
+  <City geoname_id="1880463" name="Matilda Estate" latitude="1.39944" longitude="103.90278" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880469" name="Marsiling" latitude="1.43254" longitude="103.77407" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880486" name="Loyang" latitude="1.37861" longitude="103.97167" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880490" name="Leedon Park" latitude="1.31694" longitude="103.79417" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880493" name="Lam San Village" latitude="1.37694" longitude="103.73139" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880515" name="Kent Ridge" latitude="1.29306" longitude="103.78444" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880517" name="Keat Hong Village" latitude="1.37778" longitude="103.74417" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880530" name="Kampong Ulu Pandan" latitude="1.34611" longitude="103.745" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880532" name="Kampong Ubi" latitude="1.31667" longitude="103.9" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880562" name="Radin Mas" latitude="1.27389" longitude="103.82417" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880566" name="Kampong Potong Pasir" latitude="1.33333" longitude="103.86667" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880574" name="Kampong Pasir Ris" latitude="1.37833" longitude="103.93194" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880586" name="Kampong Loyang" latitude="1.37778" longitude="103.95944" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880594" name="Kembangan" latitude="1.32228" longitude="103.91135" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880597" name="Kampong Java Teban" latitude="1.33333" longitude="103.73333" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880628" name="Kallang" latitude="1.33333" longitude="103.86667" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880650" name="Hong Kah" latitude="1.35944" longitude="103.72278" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880651" name="Holland Village" latitude="1.31194" longitude="103.79333" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880668" name="Geylang" latitude="1.31953" longitude="103.88689" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880712" name="Chia Keng" latitude="1.36" longitude="103.89167" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880723" name="Changi Village" latitude="1.39037" longitude="103.98674" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880739" name="Bulim" latitude="1.37444" longitude="103.71778" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880744" name="Bukit Timah" latitude="1.328" longitude="103.791" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880750" name="Bukit Merah Estate" latitude="1.28417" longitude="103.82306" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880751" name="Bukit Mandai Village" latitude="1.41222" longitude="103.75667" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880756" name="Brickworks Estate" latitude="1.28722" longitude="103.80833" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880760" name="Braddell Heights Estate" latitude="1.34528" longitude="103.86528" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1880761" name="Boon Lay" latitude="1.311" longitude="103.694" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1880825" name="Alexandra Estate" latitude="1.29389" longitude="103.81972" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1881919" name="Bishan New Town" latitude="1.3504" longitude="103.84875" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1881921" name="Bukit Batok New Town" latitude="1.35903" longitude="103.76368" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1881922" name="Bukit Ho Swee Estate" latitude="1.28778" longitude="103.83" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1881946" name="Henderson Estate" latitude="1.28917" longitude="103.82333" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1881948" name="Hougang New Town" latitude="1.35667" longitude="103.89083" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1881952" name="Jurong East" latitude="1.32888" longitude="103.73995" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1881953" name="Jurong Town" latitude="1.33417" longitude="103.72278" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1881955" name="Jurong West" latitude="1.35028" longitude="103.72278" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1881957" name="Kaki Bukit Estate" latitude="1.3375" longitude="103.90917" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882033" name="MacPherson" latitude="1.32713" longitude="103.88413" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1882044" name="Outram Park" latitude="1.2825" longitude="103.83806" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882101" name="Serangoon New Town" latitude="1.35083" longitude="103.87083" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882103" name="Simei New Town" latitude="1.34111" longitude="103.95611" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882115" name="Tampines New Town" latitude="1.34917" longitude="103.94972" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882118" name="Tanglin Halt" latitude="1.30139" longitude="103.7975" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882155" name="Yishun New Town" latitude="1.43333" longitude="103.83111" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1882316" name="Woodlands" latitude="1.43801" longitude="103.78877" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1882402" name="Kangkar" latitude="1.37611" longitude="103.90167" country.iso2="SG" feature_code="PPLH" timezone="Asia/Singapore" />
+  <City geoname_id="1882691" name="Hillcrest Park" latitude="1.33472" longitude="103.80917" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882700" name="Pandan Valley" latitude="1.31833" longitude="103.77583" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882703" name="Faber Hills" latitude="1.32083" longitude="103.75972" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882706" name="Ghim Moh" latitude="1.31111" longitude="103.78778" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882712" name="One Tree Hill" latitude="1.30167" longitude="103.82694" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882719" name="Mount Emily Park" latitude="1.30472" longitude="103.84722" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882774" name="Lucky Hills" latitude="1.32556" longitude="103.95278" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1882778" name="Marine Parade" latitude="1.30306" longitude="103.90778" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1884365" name="Ang Mo Kio New Town" latitude="1.38028" longitude="103.83972" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1884367" name="Bukit Panjang New Town" latitude="1.37972" longitude="103.76472" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1884382" name="Bedok New Town" latitude="1.32639" longitude="103.94167" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1884384" name="Clementi Housing Estate" latitude="1.31583" longitude="103.76472" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1884385" name="Pasir Ris New Town" latitude="1.37222" longitude="103.94778" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1884386" name="Queenstown Estate" latitude="1.29417" longitude="103.8025" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="1884403" name="Telok Blangah" latitude="1.27472" longitude="103.81167" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="1884737" name="Choa Chu Kang New Town" latitude="1.3825" longitude="103.74972" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="7281987" name="Novena" latitude="1.31697" longitude="103.8438" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="7289731" name="Eunos" latitude="1.32252" longitude="103.89822" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="7289737" name="Bugis" latitude="1.30056" longitude="103.85493" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="7289739" name="Admiralty" latitude="1.44069" longitude="103.80093" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="7289740" name="Orchard" latitude="1.30256" longitude="103.83469" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="7289745" name="Lavender" latitude="1.30717" longitude="103.86301" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="7289746" name="Newton" latitude="1.30902" longitude="103.83757" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="7289760" name="Sengkang New Town" latitude="1.39167" longitude="103.89444" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="7289766" name="HarbourFront" latitude="1.2652" longitude="103.8201" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="8354422" name="Marina Bay" latitude="1.28105" longitude="103.85972" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="10171214" name="Sentosa" latitude="1.24969" longitude="103.83119" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="11237888" name="River Valley" latitude="1.29606" longitude="103.83608" country.iso2="SG" feature_code="PPLS" timezone="Asia/Singapore" />
+  <City geoname_id="13100482" name="Fajar" latitude="1.38436" longitude="103.77059" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13100483" name="Saujana" latitude="1.38254" longitude="103.7679" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13100484" name="Bangkit" latitude="1.37982" longitude="103.77251" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118119" name="Dover" latitude="1.30458" longitude="103.78031" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118121" name="Holland Drive" latitude="1.31001" longitude="103.79289" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118122" name="Margaret Drive" latitude="1.29682" longitude="103.80839" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118124" name="One North" latitude="1.30016" longitude="103.78711" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118125" name="Institution Hill" latitude="1.30049" longitude="103.83257" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118126" name="Leonie Hill" latitude="1.29819" longitude="103.83226" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118127" name="Oxley" latitude="1.29786" longitude="103.84102" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118129" name="Bencoolen" latitude="1.29867" longitude="103.85018" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118130" name="Rochor" latitude="1.30415" longitude="103.85239" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="13118131" name="Farrer Park" latitude="1.31304" longitude="103.85369" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118134" name="Dairy Farm" latitude="1.36639" longitude="103.77449" country.iso2="SG" feature_code="PPLL" timezone="Asia/Singapore" />
+  <City geoname_id="13118135" name="Jelebu" latitude="1.37953" longitude="103.76286" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118136" name="Senja" latitude="1.38516" longitude="103.76073" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118137" name="Nature Reserve" latitude="1.3732" longitude="103.77625" country.iso2="SG" feature_code="PPLL" timezone="Asia/Singapore" />
+  <City geoname_id="13118138" name="Anak Bukit" latitude="1.34067" longitude="103.77301" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="13118139" name="Peng Siang" latitude="1.37995" longitude="103.74066" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+  <City geoname_id="13118140" name="Teck Whye" latitude="1.3803" longitude="103.75197" country.iso2="SG" feature_code="PPL" timezone="Asia/Singapore" />
+  <City geoname_id="13118141" name="Woodlands North Coast" latitude="1.45102" longitude="103.78373" country.iso2="SG" feature_code="PPLX" timezone="Asia/Singapore" />
+</SeedData>

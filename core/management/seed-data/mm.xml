@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MMK" name="Kyat" />
+  <Country geoname_id="1327865" name="Myanmar" iso2="MM" iso3="MMR" numeric_code="104" currency.code="MMK" capital="Nay Pyi Taw" continent="AS" dialling_code="95" languages="my" timezones="Asia/Yangon" neighbours.iso2="CN,LA,TH,BD,IN" latitude="21" longitude="96" />
+  <State geoname_id="1293118" name="Tanintharyi Region" country.iso2="MM" code="MM.12" type="ADM1" latitude="13" longitude="99" />
+  <State geoname_id="1297099" name="Shan State" country.iso2="MM" code="MM.11" type="ADM1" latitude="22" longitude="98" />
+  <State geoname_id="1298480" name="Sagaing Region" country.iso2="MM" code="MM.10" type="ADM1" latitude="23.5" longitude="95.5" />
+  <State geoname_id="1298822" name="Yangon" country.iso2="MM" code="MM.17" type="ADM1" latitude="17" longitude="96.16667" />
+  <State geoname_id="1298852" name="Rakhine" country.iso2="MM" code="MM.01" type="ADM1" latitude="19" longitude="94.25" />
+  <State geoname_id="1300463" name="Bago Region" country.iso2="MM" code="MM.16" type="ADM1" latitude="18.25" longitude="96.25" />
+  <State geoname_id="1308528" name="Mon" country.iso2="MM" code="MM.13" type="ADM1" latitude="16.25" longitude="97.75" />
+  <State geoname_id="1311871" name="Mandalay Region" country.iso2="MM" code="MM.08" type="ADM1" latitude="21" longitude="96" />
+  <State geoname_id="1312604" name="Magway" country.iso2="MM" code="MM.15" type="ADM1" latitude="20.5" longitude="94.75" />
+  <State geoname_id="1319539" name="Kayah State" country.iso2="MM" code="MM.06" type="ADM1" latitude="19.25" longitude="97.5" />
+  <State geoname_id="1320233" name="Kayin State" country.iso2="MM" code="MM.05" type="ADM1" latitude="17.5" longitude="97.75" />
+  <State geoname_id="1321702" name="Kachin State" country.iso2="MM" code="MM.04" type="ADM1" latitude="26" longitude="97.5" />
+  <State geoname_id="1321850" name="Ayeyarwady" country.iso2="MM" code="MM.03" type="ADM1" latitude="17" longitude="95" />
+  <State geoname_id="1327132" name="Chin State" country.iso2="MM" code="MM.02" type="ADM1" latitude="22" longitude="93.5" />
+  <State geoname_id="8239588" name="Nay Pyi Taw" country.iso2="MM" code="MM.18" type="ADM1" latitude="19.8822" longitude="96.14182" />
+  <City geoname_id="1283760" name="Zwe Bar Kone Tan" latitude="16.53163" longitude="96.3576" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1283878" name="Zigon" latitude="18.33559" longitude="95.6215" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1283976" name="Zi Byu Gon" latitude="16.73718" longitude="95.91683" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1284120" name="Za Yat Kwin" latitude="17.15188" longitude="96.31343" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1284225" name="Zalun" latitude="17.47941" longitude="95.55924" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1284467" name="Ywar Thit Gyi" latitude="16.62182" longitude="96.4206" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1284569" name="Ywar Ma West" latitude="16.89672" longitude="96.09173" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1284616" name="Ywar Tan Shey" latitude="16.64297" longitude="96.08063" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1284789" name="Yoe Gwa" latitude="16.95817" longitude="95.96383" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1285002" name="Ye-u" latitude="22.76722" longitude="95.42758" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1285094" name="Yesagyo" latitude="21.63241" longitude="95.24619" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1285173" name="Yenangyaung" latitude="20.46504" longitude="94.8712" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1285198" name="Ye Mun" latitude="17.14281" longitude="96.28308" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1285319" name="Yae Kyaw" latitude="16.7799" longitude="96.00861" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1285321" name="Yae Kyaw" latitude="16.70114" longitude="96.34205" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1285331" name="Ye Chaung Wa" latitude="16.71301" longitude="96.13952" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1285424" name="Yae Twin Kone" latitude="17.11747" longitude="95.91273" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1285457" name="Yedashe" latitude="19.15633" longitude="96.34593" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1285606" name="Ye" latitude="15.24645" longitude="97.85506" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1285693" name="Yawnghwe" latitude="20.65973" longitude="96.93376" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1285871" name="Nyaungdon" latitude="17.04459" longitude="95.63957" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1285890" name="Yana" latitude="25.61501" longitude="95.44476" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1285899" name="Yamethin" latitude="20.43189" longitude="96.13875" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1286026" name="Wundwin" latitude="21.09417" longitude="96.02803" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1286321" name="Wet Kaik" latitude="16.37391" longitude="96.23289" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1286466" name="Wea Gyi" latitude="16.6389" longitude="96.4608" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1286504" name="Webula" latitude="23.01667" longitude="93.91667" country.iso2="MM" feature_code="PPL" state.geoname_id="1327132" timezone="Asia/Yangon" />
+  <City geoname_id="1286591" name="Waw" latitude="17.47702" longitude="96.67828" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1288322" name="Pangkham" latitude="22.17924" longitude="99.16666" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1289709" name="War Net Kone" latitude="17.12959" longitude="96.26851" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1289828" name="Wakema" latitude="16.60333" longitude="95.18278" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1290046" name="War Ba Lauk Thauk" latitude="16.5167" longitude="96.17086" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1290164" name="U Yin" latitude="16.61378" longitude="96.4154" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1290372" name="Twen Te Wa" latitude="16.66602" longitude="95.85877" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1290374" name="Twante" latitude="16.70836" longitude="95.9336" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1290535" name="Htu Gyi" latitude="16.69718" longitude="96.10075" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1290596" name="Taungoo" latitude="18.94291" longitude="96.43408" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1290814" name="To" latitude="12.86724" longitude="98.65982" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1291193" name="Thongwa" latitude="16.75998" longitude="96.52498" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1291198" name="Thon Gwa" latitude="16.41957" longitude="95.99309" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1291451" name="Thin Gan Kyun Gyi" latitude="16.95735" longitude="96.15541" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1291690" name="Thea Kone Tan" latitude="16.46127" longitude="96.20475" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1291986" name="Tha Yet Taw" latitude="16.50637" longitude="96.26349" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292016" name="Tha Yet Pin Chaung" latitude="16.9132" longitude="96.33854" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292037" name="Thayetmyo" latitude="19.32076" longitude="95.18272" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1292208" name="Tha Wun Taw" latitude="16.76117" longitude="95.93605" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292257" name="Taung Kone" latitude="16.45663" longitude="96.3146" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292288" name="Thaton" latitude="16.91867" longitude="97.37001" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1292313" name="Tharyarwady" latitude="17.65399" longitude="95.78813" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1292443" name="Thanhlyin" latitude="16.78195" longitude="96.24678" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292507" name="Thanbyuzayat" latitude="15.96893" longitude="97.72745" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1292579" name="Thanatpin" latitude="17.29136" longitude="96.57523" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1292630" name="Tha Min Chan" latitude="16.48772" longitude="96.23757" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292732" name="Tha Khut Pin" latitude="16.60551" longitude="96.2294" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292837" name="Tha Byu San" latitude="16.5208" longitude="95.99423" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1292931" name="Tha Pyay Kone" latitude="16.73284" longitude="96.14139" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1293047" name="Tha Bawt Chaung" latitude="17.08479" longitude="95.93204" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1293120" name="Tanintharyi" latitude="12.09032" longitude="99.01165" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1293405" name="Taw Pyar" latitude="16.48637" longitude="96.22091" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1293508" name="Taw Lan" latitude="16.45278" longitude="96.23886" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1293521" name="Taw Kha Lu" latitude="16.48567" longitude="96.27777" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1293586" name="Taw Pyar" latitude="12.21627" longitude="98.45449" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1293625" name="Dawei" latitude="14.0823" longitude="98.19151" country.iso2="MM" feature_code="PPLA" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1293696" name="Taungup" latitude="18.85609" longitude="94.24078" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1293960" name="Taunggyi" latitude="20.78919" longitude="97.03776" country.iso2="MM" feature_code="PPLA" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1294041" name="Taungdwingyi" latitude="20.0065" longitude="95.54531" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1294204" name="Taukkyan" latitude="17.04351" longitude="96.13629" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1294250" name="Tatkon" latitude="24.679" longitude="95.07416" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1294503" name="Htan Ta Pin" latitude="16.49187" longitude="96.20609" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1294547" name="Tangyan" latitude="22.49441" longitude="98.39277" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1294761" name="Tamu" latitude="24.21663" longitude="94.31216" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1294959" name="Ta Hlaing Hmi" latitude="17.12677" longitude="95.7976" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1294974" name="Kone Ta La Paung" latitude="17.00845" longitude="96.14971" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1295087" name="Taikkyi" latitude="17.31439" longitude="95.96293" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1295089" name="Taik Gyi" latitude="16.4537" longitude="95.90547" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1295219" name="Ta Ge Hle" latitude="16.7461" longitude="95.9877" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1295275" name="Ta Dar U" latitude="21.41961" longitude="95.87578" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1295301" name="Tachilek" latitude="20.4475" longitude="99.88083" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1295395" name="Thanlyin" latitude="16.76887" longitude="96.24503" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1295765" name="Sittwe" latitude="20.14624" longitude="92.89835" country.iso2="MM" feature_code="PPLA" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1295807" name="Sitpin" latitude="16.95499" longitude="96.23094" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1295991" name="Sinpon" latitude="16.95434" longitude="96.19939" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1296357" name="Si In" latitude="24.24537" longitude="97.29221" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1296536" name="Shwe Lin Ban" latitude="16.89659" longitude="96.06801" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1296614" name="Shwegyin" latitude="17.92118" longitude="96.87676" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1296645" name="Shwegu" latitude="24.22673" longitude="96.79085" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1296736" name="Shwebo" latitude="22.56925" longitude="95.69818" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1297165" name="Shan Te Gyi Upper" latitude="17.03739" longitude="96.30293" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1297246" name="Sha Bwa" latitude="16.60935" longitude="95.93794" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1297424" name="Seinnan" latitude="25.93654" longitude="95.60578" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1297508" name="Seik Gyi" latitude="16.40446" longitude="96.02249" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1297516" name="Seikgyi" latitude="16.75863" longitude="96.11618" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1297965" name="San Kauk" latitude="16.5331" longitude="96.0019" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298021" name="San Kin Gyi" latitude="17.05589" longitude="95.86647" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298063" name="Sane" latitude="19.21628" longitude="93.73234" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1298073" name="Thandwe" latitude="18.46537" longitude="94.36563" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1298383" name="Saing Di Kone" latitude="17.12281" longitude="96.34977" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298482" name="Sagaing" latitude="21.8787" longitude="95.97965" country.iso2="MM" feature_code="PPLA2" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1298558" name="Sar Ta Lin" latitude="17.06227" longitude="96.30805" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298559" name="Sar Taing Hmut" latitude="16.5366" longitude="96.24952" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298577" name="Sar Hpyu Su" latitude="16.85313" longitude="95.94641" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298601" name="Sar Bu Taung" latitude="17.21299" longitude="96.22972" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298824" name="Yangon" latitude="16.80528" longitude="96.15611" country.iso2="MM" feature_code="PPLA" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1298911" name="Pyu" latitude="18.4813" longitude="96.43742" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1298987" name="Pyinmana" latitude="19.7381" longitude="96.20742" country.iso2="MM" feature_code="PPL" state.geoname_id="8239588" timezone="Asia/Yangon" />
+  <City geoname_id="1299154" name="Pyay" latitude="18.81996" longitude="95.21562" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1299182" name="Pyawbwe" latitude="20.59193" longitude="96.05202" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1299184" name="Pyawbwe Gyi" latitude="16.67735" longitude="96.14391" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1299213" name="Byauk Yoe" latitude="16.78312" longitude="96.05259" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1299225" name="Pya Tha Taik" latitude="16.64254" longitude="95.91808" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1299237" name="Pyapon" latitude="16.28543" longitude="95.67882" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1299371" name="Putao" latitude="27.35264" longitude="97.40038" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1299570" name="Boe Yin Ka Lay" latitude="17.03633" longitude="96.25929" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1299750" name="Hpoe Nat Pay" latitude="17.06182" longitude="95.83491" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1299781" name="Pokthinnyo" latitude="17.32161" longitude="96.13567" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1299806" name="Pok Pa" latitude="16.47037" longitude="95.89495" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300066" name="Pi La Khat" latitude="16.64245" longitude="96.3777" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300067" name="Pi La Khat" latitude="16.46168" longitude="96.26459" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300310" name="Pèkon" latitude="19.86766" longitude="97.00668" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1300352" name="Pein Hne Kone" latitude="16.63814" longitude="96.03009" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300438" name="Peik Swei" latitude="16.72593" longitude="96.06932" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300466" name="Bago" latitude="17.33521" longitude="96.48135" country.iso2="MM" feature_code="PPLA" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1300567" name="Pazundaung" latitude="16.79574" longitude="96.17493" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300608" name="Payo" latitude="25.99882" longitude="95.3997" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1300700" name="Hpa Yar Gyi Su" latitude="16.73993" longitude="96.05901" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300701" name="Hpa Yar Gyi" latitude="16.65567" longitude="96.01853" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1300969" name="Paungde" latitude="18.49167" longitude="95.50591" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1301005" name="Paung" latitude="16.61753" longitude="97.45851" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1301072" name="Pauk Taw" latitude="16.68935" longitude="96.01393" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1301321" name="Papun" latitude="18.06207" longitude="97.44233" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="1301614" name="Pangtara" latitude="20.94318" longitude="96.66266" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1301804" name="Panglong" latitude="24.10051" longitude="98.31264" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1302349" name="Pu Law Kone" latitude="13.01426" longitude="98.68045" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1302439" name="Pakokku" latitude="21.33489" longitude="95.08438" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1302788" name="Par Da Gyi" latitude="16.65679" longitude="96.32383" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1302799" name="Pāchaung" latitude="26.04366" longitude="95.56047" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1302849" name="Hpa-An" latitude="16.88953" longitude="97.63482" country.iso2="MM" feature_code="PPLA" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="1302895" name="Ohn Hne Kone" latitude="17.10699" longitude="96.2563" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1303351" name="Nyaung-U" latitude="21.20056" longitude="94.90827" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1303360" name="Nyaung Ta Chan" latitude="17.11214" longitude="96.27448" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1303361" name="Nyaungshwe" latitude="20.66084" longitude="96.93405" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1303406" name="Nyaunglebin" latitude="17.95363" longitude="96.72247" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1303455" name="Nyaung Chaung" latitude="16.63308" longitude="96.2218" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1303524" name="Nyaung Gon" latitude="16.5418" longitude="95.90443" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1303691" name="Nyaung Pin Thar" latitude="16.48693" longitude="96.12407" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1303769" name="Nyaung Pin" latitude="16.9222" longitude="96.327" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1303830" name="Nwe Khway" latitude="17.0231" longitude="96.1458" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1304530" name="Ngapali" latitude="18.43664" longitude="94.32215" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1304759" name="Ngar Bat Gyi" latitude="24.17675" longitude="96.80486" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1304811" name="Ne Byaw" latitude="17.02758" longitude="95.87416" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1305698" name="Nattalin" latitude="18.42958" longitude="95.55279" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1305715" name="Nat Sin Kone" latitude="16.59729" longitude="96.05138" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1305949" name="Nanyun" latitude="26.97997" longitude="96.16855" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1305975" name="Nan Ti" latitude="17.23509" longitude="96.19443" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1306160" name="Nangtaw" latitude="21.7724" longitude="98.8756" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1306349" name="Namtu" latitude="23.07661" longitude="97.40336" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1306443" name="Nansang" latitude="20.89184" longitude="97.71672" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1307101" name="Namhkam" latitude="23.83342" longitude="97.67984" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1307658" name="Mrauk U" latitude="20.59" longitude="93.19062" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1307741" name="Myitkyina" latitude="25.38327" longitude="97.39637" country.iso2="MM" feature_code="PPLA" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1307835" name="Myingyan" latitude="21.46002" longitude="95.3884" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1308052" name="Myawaddy" latitude="16.68911" longitude="98.50893" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="1308078" name="Myaungmya" latitude="16.59875" longitude="94.92111" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1308204" name="Myanaung" latitude="18.28651" longitude="95.32014" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1308236" name="Mya Kaing" latitude="16.58588" longitude="96.52793" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1308318" name="Mu-se" latitude="23.99742" longitude="97.90109" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1308415" name="Mudon" latitude="16.25624" longitude="97.7246" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1308464" name="Mawlamyinegyunn" latitude="16.3772" longitude="95.26488" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1308465" name="Mawlamyine" latitude="16.49051" longitude="97.62825" country.iso2="MM" feature_code="PPLA" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1308522" name="Monywa" latitude="22.10856" longitude="95.13583" country.iso2="MM" feature_code="PPLA" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1308567" name="Möng Yang" latitude="21.8478" longitude="99.67651" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1308608" name="Möng Pawk" latitude="22.00648" longitude="99.3106" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1308910" name="Mohnyin" latitude="24.77822" longitude="96.36863" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1308937" name="Mogok" latitude="22.91766" longitude="96.50982" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1308946" name="Mogaung" latitude="25.30543" longitude="96.93537" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1309106" name="Minsin" latitude="25.52972" longitude="95.37909" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1309205" name="Min Kone" latitude="17.3519" longitude="96.2103" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1309230" name="Min Ga Lun" latitude="16.57786" longitude="96.4619" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1309233" name="Mingaladon" latitude="16.92406" longitude="96.09768" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1309289" name="Minbu" latitude="20.18059" longitude="94.87595" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1309333" name="Mikenaungea" latitude="15.95846" longitude="98.42721" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="1309401" name="Mee Pya" latitude="16.54489" longitude="96.32128" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1309611" name="Myeik" latitude="12.43954" longitude="98.60028" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1309793" name="Meiktila" latitude="20.87776" longitude="95.85844" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1309866" name="Me Taw" latitude="11.71716" longitude="98.6303" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1309937" name="Pyin Oo Lwin" latitude="22.03501" longitude="96.45683" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1310024" name="Ma Yan" latitude="16.46315" longitude="96.00368" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1310048" name="Ma Wun" latitude="16.84762" longitude="95.98229" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1310120" name="Mawlaik" latitude="23.64254" longitude="94.40478" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1310236" name="Ma Au" latitude="16.96459" longitude="96.35806" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1310362" name="Maubin" latitude="16.73148" longitude="95.65441" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1310460" name="Martaban" latitude="16.52834" longitude="97.6157" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1311484" name="Mān Kawngleng" latitude="22.01819" longitude="98.79151" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1311854" name="Man Ga leik" latitude="16.48219" longitude="95.9649" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1311874" name="Mandalay" latitude="21.97473" longitude="96.08359" country.iso2="MM" feature_code="PPLA" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1311909" name="Manaung" latitude="18.85479" longitude="93.72913" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1312081" name="Mākmang" latitude="21.94228" longitude="98.87622" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1312344" name="Mahlwagon" latitude="16.80418" longitude="96.18376" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1312609" name="Magway" latitude="20.14956" longitude="94.93246" country.iso2="MM" feature_code="PPLA" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1312649" name="Madaya" latitude="22.21148" longitude="96.10387" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1313479" name="Loikaw" latitude="19.67798" longitude="97.20975" country.iso2="MM" feature_code="PPLA" state.geoname_id="1319539" timezone="Asia/Yangon" />
+  <City geoname_id="1313682" name="Linhpa" latitude="25.80948" longitude="95.53347" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1313795" name="Lewe" latitude="19.63606" longitude="96.10998" country.iso2="MM" feature_code="PPL" state.geoname_id="8239588" timezone="Asia/Yangon" />
+  <City geoname_id="1314014" name="Let Pan" latitude="17.0616" longitude="96.25024" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1314042" name="Letpandan" latitude="17.78664" longitude="95.75076" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1314079" name="Let Khoke Kone" latitude="16.33924" longitude="96.16153" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1314619" name="Lawksawk" latitude="21.2481" longitude="96.86731" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1314759" name="Lashio" latitude="22.9359" longitude="97.7498" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1315056" name="Lakang" latitude="24.66051" longitude="97.18923" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1315244" name="Labutta" latitude="16.14948" longitude="94.75898" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1315581" name="Kyun Kone" latitude="17.0753" longitude="96.2636" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1315592" name="Kyun Ka Lay" latitude="17.08506" longitude="96.19835" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1315749" name="Kyonpyaw" latitude="17.30132" longitude="95.19833" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1315810" name="Kyon Kan" latitude="16.66676" longitude="96.44561" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1315863" name="Kyi" latitude="21.69567" longitude="95.37433" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1315989" name="Kyi Tan" latitude="16.75717" longitude="96.01883" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1316173" name="Kyeintali" latitude="18.00611" longitude="94.49" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1316233" name="Kye" latitude="12.79827" longitude="98.72254" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1316313" name="Kyaw" latitude="21.92772" longitude="94.35775" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1316499" name="Kyauktaw" latitude="20.84468" longitude="92.97527" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1316539" name="Kyauktan" latitude="24.2782" longitude="95.89487" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1316574" name="Kyauktan" latitude="16.63736" longitude="96.32512" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1316642" name="Kyauktaga" latitude="17.49468" longitude="96.97758" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1316703" name="Kyaukse" latitude="21.6056" longitude="96.13508" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1316752" name="Kyaukpyu" latitude="19.42793" longitude="93.55134" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1316870" name="Kyaukpadaung" latitude="20.84158" longitude="95.1267" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1316943" name="Kyaukme" latitude="22.5392" longitude="97.03434" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1317281" name="Kya Man" latitude="17.19812" longitude="95.80328" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1317343" name="Kyar Inn West" latitude="17.17402" longitude="96.1381" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1317375" name="Kyaikto" latitude="17.30858" longitude="97.01124" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1317397" name="Kyaiklat" latitude="16.44502" longitude="95.72373" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1317402" name="Kyaikkami" latitude="16.07686" longitude="97.56388" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1317416" name="Kya Khat Kone Gyi" latitude="16.39038" longitude="96.17691" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1317451" name="Kyar Kan" latitude="16.6775" longitude="96.35346" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1317511" name="Kungyangon" latitude="16.44258" longitude="96.0194" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1317682" name="Kutkai" latitude="23.45789" longitude="97.93799" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1317815" name="Kwa Hnee" latitude="16.55095" longitude="96.38163" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1318168" name="Kon Wet Chaung" latitude="16.68917" longitude="95.92141" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1318819" name="Koe Taung" latitude="16.60029" longitude="96.14155" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1319364" name="Kēng Tung" latitude="21.63093" longitude="99.92676" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1319389" name="Kyimyindine" latitude="16.80852" longitude="96.12415" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1319451" name="Ka Zi Ta Dar U" latitude="13.89731" longitude="98.27241" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1319533" name="Kayan" latitude="16.90802" longitude="96.56037" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1319538" name="Kha Yaik Kha Ni" latitude="16.53717" longitude="96.20092" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1319573" name="Kawthoung" latitude="9.98238" longitude="98.55034" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1319898" name="Kawkareik" latitude="16.55543" longitude="98.2371" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="1319949" name="Kawt Dun" latitude="16.43735" longitude="96.16611" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320031" name="Kaunghein" latitude="25.67657" longitude="95.42224" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1320051" name="Kauktaung-ashe" latitude="25.72558" longitude="95.45266" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1320052" name="Kauktaung-anauk" latitude="25.71481" longitude="95.4416" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1320085" name="Khat Hti Ya Ywar Thit" latitude="16.88498" longitude="95.8456" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320155" name="Katha" latitude="24.17541" longitude="96.34144" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1320189" name="Kasin" latitude="16.88672" longitude="96.08247" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320257" name="Ka Pin Gyi" latitude="16.61408" longitude="95.83121" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320386" name="Ka Nyin Kone" latitude="16.33719" longitude="96.12515" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320912" name="Kan Pyaung" latitude="16.68325" longitude="96.41117" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320944" name="Kanbe" latitude="16.70728" longitude="96.00168" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320974" name="Kanbalu" latitude="23.20328" longitude="95.51695" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1320979" name="Kant Ma Lar" latitude="16.41232" longitude="96.20577" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1320997" name="Kanaungto" latitude="16.76385" longitude="96.097" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1321004" name="Kha Naung Ywar Ma" latitude="16.70341" longitude="96.18311" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1321137" name="Ka Mar Ka Loke" latitude="16.55016" longitude="96.41383" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1321188" name="Ka Lok" latitude="16.67381" longitude="95.92348" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1321209" name="Kalewa" latitude="23.19762" longitude="94.30221" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1321218" name="Kalemyo" latitude="23.19014" longitude="94.06405" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1321275" name="Kalaw" latitude="20.63459" longitude="96.56454" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1321288" name="Kha Lauk Chaik" latitude="16.84119" longitude="96.06279" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1321921" name="Inn Taing" latitude="17.1153" longitude="96.3228" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1321937" name="Insein" latitude="16.88874" longitude="96.10257" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1322028" name="In Gyin Thay Taw" latitude="21.04227" longitude="95.45295" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1322050" name="Ingyinbin" latitude="23.70472" longitude="96.49" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1322059" name="Ingyi" latitude="23.79699" longitude="96.52687" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1322089" name="Ingongyi" latitude="23.04474" longitude="94.42914" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1322124" name="Ingaung" latitude="20.6989" longitude="96.76668" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1322148" name="Ingabu" latitude="17.81192" longitude="95.27044" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1322167" name="Indein" latitude="20.46102" longitude="96.8415" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1322192" name="Indaw" latitude="24.22052" longitude="96.14232" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1322301" name="Inbawhkon" latitude="20.4459" longitude="96.89594" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1323011" name="Hsupwo" latitude="21.83606" longitude="98.82949" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1323082" name="Hsipaw" latitude="22.61659" longitude="97.30033" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1323174" name="Hsenwi" latitude="23.3026" longitude="97.96569" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1323815" name="Hpākān" latitude="25.6138" longitude="96.31482" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1323949" name="Hopin" latitude="24.99146" longitude="96.52681" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1323954" name="Hopang" latitude="23.42526" longitude="98.75187" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1324074" name="Homalin" latitude="24.86667" longitude="94.90916" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="1324268" name="Hnget Gyi Daung" latitude="16.39862" longitude="96.19162" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1324378" name="Hmaw Daw" latitude="16.48484" longitude="95.89326" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1324384" name="Hmawbi" latitude="17.10311" longitude="96.03615" country.iso2="MM" feature_code="PPLA3" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1324385" name="Hmaw Bi" latitude="16.63557" longitude="97.61526" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1324469" name="Hle Seik" latitude="17.24385" longitude="95.88166" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1324494" name="Hlegu" latitude="17.09567" longitude="96.22056" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1324528" name="Hlaw Kar" latitude="17.00039" longitude="96.07009" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1324820" name="Kha Yan Gyi" latitude="16.82455" longitude="96.00412" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1325211" name="Hinthada" latitude="17.64944" longitude="95.45705" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1325259" name="Heho" latitude="20.72315" longitude="96.82278" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1325443" name="Hakha" latitude="22.64452" longitude="93.61076" country.iso2="MM" feature_code="PPLA" state.geoname_id="1327132" timezone="Asia/Yangon" />
+  <City geoname_id="1325467" name="Haing Ku" latitude="17.277" longitude="96.19017" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1325814" name="Gwa" latitude="17.59369" longitude="94.57996" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1326105" name="Falam" latitude="22.91335" longitude="93.67779" country.iso2="MM" feature_code="PPL" state.geoname_id="1327132" timezone="Asia/Yangon" />
+  <City geoname_id="1326279" name="Don Wun" latitude="17.14201" longitude="97.27444" country.iso2="MM" feature_code="PPL" state.geoname_id="1308528" timezone="Asia/Yangon" />
+  <City geoname_id="1326431" name="Day Da Naw" latitude="16.47165" longitude="96.04791" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1326447" name="Da Yei Lu" latitude="16.43762" longitude="96.1941" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1326703" name="Dawbon" latitude="16.51634" longitude="95.60285" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1326745" name="Daunt Gyi" latitude="17.00129" longitude="95.88448" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1326812" name="Darling" latitude="22.10967" longitude="93.20106" country.iso2="MM" feature_code="PPL" state.geoname_id="1327132" timezone="Asia/Yangon" />
+  <City geoname_id="1326951" name="Daik-u" latitude="17.79506" longitude="96.66983" country.iso2="MM" feature_code="PPL" state.geoname_id="1300463" timezone="Asia/Yangon" />
+  <City geoname_id="1327565" name="Chaung Wa" latitude="16.58565" longitude="96.28374" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1327659" name="Chauk" latitude="20.89921" longitude="94.81784" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1327854" name="Buthidaung Town" latitude="20.87537" longitude="92.53" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1327995" name="Botataung" latitude="16.77182" longitude="96.17332" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1328076" name="Bokpyin" latitude="11.26576" longitude="98.76087" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="1328121" name="Bogale" latitude="16.29415" longitude="95.39742" country.iso2="MM" feature_code="PPL" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1328122" name="Boet Din" latitude="16.4699" longitude="96.15" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1328218" name="Bhamo" latitude="24.25256" longitude="97.23357" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="1328328" name="Baw Lel" latitude="17.16021" longitude="95.78879" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1328338" name="Baw Ga Lut" latitude="16.59181" longitude="96.30404" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1328348" name="Bawhan" latitude="19.86773" longitude="96.83192" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1328421" name="Pathein" latitude="16.77919" longitude="94.73212" country.iso2="MM" feature_code="PPLA" state.geoname_id="1321850" timezone="Asia/Yangon" />
+  <City geoname_id="1328865" name="Aungban" latitude="20.6606" longitude="96.63488" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1328872" name="Ann" latitude="19.79537" longitude="94.04791" country.iso2="MM" feature_code="PPL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="1328955" name="Ah Twin Pa Dan" latitude="16.87159" longitude="96.0295" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1329044" name="Ah Se" latitude="16.5967" longitude="96.46297" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1329064" name="Ah Hpyauk" latitude="16.61644" longitude="96.04749" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1329221" name="Amarapura" latitude="21.90709" longitude="96.04894" country.iso2="MM" feature_code="PPLA3" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="1329239" name="Myaydo" latitude="19.36838" longitude="95.21512" country.iso2="MM" feature_code="PPL" state.geoname_id="1312604" timezone="Asia/Yangon" />
+  <City geoname_id="1329336" name="Ale Gyaung" latitude="16.58927" longitude="95.8676" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1329548" name="Ahlone" latitude="16.78897" longitude="96.12649" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1329575" name="A Dun" latitude="16.71155" longitude="95.85189" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463025" name="Kyaung Kone" latitude="17.00058" longitude="96.08275" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463026" name="Pyin Ma Pin" latitude="16.9958" longitude="96.13152" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463068" name="Da La Ban" latitude="16.94398" longitude="96.3602" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463081" name="Zee Kone" latitude="16.94964" longitude="96.10227" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463085" name="Ah Lel" latitude="16.9224" longitude="96.06344" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463094" name="Kalagyisu" latitude="16.88268" longitude="96.0304" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463098" name="Kha Yan Wa" latitude="16.83967" longitude="96.00206" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463102" name="Shan Chaung" latitude="16.86034" longitude="96.09011" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463105" name="Oke Kan" latitude="16.85299" longitude="96.06562" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463107" name="Nyaung" latitude="16.83458" longitude="96.08796" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463186" name="Ta Dar Chaung" latitude="16.73949" longitude="96.17307" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463188" name="Ta Man Gyi Ta Khun Taing" latitude="16.80497" longitude="96.02395" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463193" name="Let Pan Gwa" latitude="16.76191" longitude="96.06709" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463201" name="Gyaung Waing Gyi" latitude="16.78501" longitude="96.09334" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463204" name="Kan" latitude="16.78834" longitude="96.04026" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463209" name="San" latitude="16.69835" longitude="96.01162" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463210" name="Kyaik Tha Le" latitude="16.67286" longitude="96.0135" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463211" name="Za Yat Kone" latitude="16.64705" longitude="96.02258" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463217" name="Tha Yaw Tan" latitude="16.65239" longitude="96.09251" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463228" name="Shwe Pyauk" latitude="16.6605" longitude="96.31287" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463232" name="Nyaung Waing" latitude="16.66722" longitude="96.32301" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463262" name="Sit Ta Pin" latitude="16.59284" longitude="96.53877" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463264" name="Boe Ba" latitude="16.57592" longitude="96.516" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463267" name="Kyan Pin" latitude="16.62399" longitude="96.39267" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463268" name="Ywar Thit Ka Lay" latitude="16.59728" longitude="96.40877" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463276" name="Kayin Chaung" latitude="16.56995" longitude="96.41176" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463278" name="Tha Nat Pin Chin" latitude="16.60379" longitude="96.29829" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463287" name="Kyon Da Yei" latitude="16.57076" longitude="96.21418" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463291" name="Kywe Lu Aing" latitude="16.6348" longitude="96.12446" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463292" name="Yae Hpyu Twin" latitude="16.62111" longitude="96.08984" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463297" name="Ma Gyi Kan" latitude="16.56483" longitude="96.05889" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463302" name="Taung Chaung" latitude="16.55298" longitude="96.0362" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463311" name="Sa Bagan" latitude="16.48863" longitude="96.06309" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463313" name="Let Khaik" latitude="16.52224" longitude="96.07016" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463314" name="Lar Wa Di" latitude="16.51343" longitude="96.07035" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463316" name="In Ga Lone" latitude="16.4844" longitude="96.06002" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463318" name="Ka Mar Ka Nee" latitude="16.56326" longitude="96.18126" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463319" name="Ma Wun" latitude="16.54217" longitude="96.14425" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463324" name="Pyar Hmut" latitude="16.49039" longitude="96.15765" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463325" name="Kyu Taw Chaung" latitude="16.54807" longitude="96.23161" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463326" name="Tar Taik" latitude="16.50331" longitude="96.24481" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463332" name="Pa Kauk" latitude="16.45663" longitude="96.25205" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463344" name="Yae Tein" latitude="16.47761" longitude="96.0945" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1463346" name="Nyaung Ngu" latitude="16.46815" longitude="96.0437" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480047" name="Gway Tauk Aing" latitude="17.2942" longitude="96.19146" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480133" name="Ngazutaung" latitude="17.21098" longitude="96.20858" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480148" name="Sa Khan Gyi" latitude="17.12323" longitude="96.22" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480164" name="Zee Pin Wea" latitude="17.08361" longitude="96.21991" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480171" name="Kyauk Ku Din" latitude="17.1714" longitude="96.21762" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480231" name="Kalein" latitude="17.00145" longitude="96.00816" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480237" name="Ye Su" latitude="17.0556" longitude="96.12869" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480266" name="San Chaung" latitude="17.0953" longitude="96.0992" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480753" name="Tha Nat Pyin" latitude="17.07997" longitude="96.31551" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480773" name="Thakutpin" latitude="17.01622" longitude="96.34559" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1480872" name="Moke Soe Nyaung Pin" latitude="17.0578" longitude="96.25026" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481644" name="Okpo" latitude="16.97266" longitude="96.0882" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481655" name="Shwenatha" latitude="16.98837" longitude="96.16219" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481671" name="Pawgan" latitude="16.90842" longitude="96.09778" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481673" name="Kan Nar West" latitude="16.88099" longitude="96.09251" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481693" name="Pauktaw" latitude="16.8834" longitude="96.0948" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481694" name="Peinnegon" latitude="16.88177" longitude="96.10346" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481696" name="Kyo Kone West" latitude="16.87333" longitude="96.11306" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481706" name="Sinngu" latitude="16.9132" longitude="96.0974" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481708" name="Ananbin" latitude="16.91318" longitude="96.13335" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481794" name="Ah Lat Chaung" latitude="16.79787" longitude="96.10749" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481818" name="Wazu" latitude="16.78804" longitude="96.19058" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481890" name="Setsan" latitude="16.81025" longitude="96.11401" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481898" name="Ah Pyin Pa Dan" latitude="16.86061" longitude="96.02815" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481927" name="Set Ka Lay" latitude="16.81435" longitude="96.11393" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1481929" name="Myenigon" latitude="16.80623" longitude="96.13506" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482070" name="Pyawbwe Lay" latitude="16.7458" longitude="96.0917" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482073" name="Htaw Lower" latitude="16.71917" longitude="96.11992" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482074" name="Ye Chaung" latitude="16.71458" longitude="96.15311" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482076" name="Nyaung Ngoke To" latitude="16.72757" longitude="96.13958" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482097" name="Htan Pin Chaung" latitude="16.51731" longitude="96.02687" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482152" name="Kan Thone Kan" latitude="16.57972" longitude="96.13844" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482155" name="Nyaung Pin" latitude="16.62525" longitude="96.15058" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482245" name="Yae Kyaw Su" latitude="16.67635" longitude="96.04359" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482250" name="Tone Tin Gan South" latitude="16.6617" longitude="96.19424" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1482256" name="Shwe Hlay Chaung Pa" latitude="16.66652" longitude="96.14558" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="1847816" name="Möng Yawng" latitude="21.17924" longitude="100.35761" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="1847826" name="Möng La" latitude="21.67112" longitude="100.01267" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="6262487" name="Taungtalok" latitude="16.96798" longitude="96.26226" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="6262518" name="Pan Taw" latitude="16.62658" longitude="96.3461" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="6611854" name="Nay Pyi Taw" latitude="19.745" longitude="96.12972" country.iso2="MM" feature_code="PPLC" state.geoname_id="8239588" timezone="Asia/Yangon" />
+  <City geoname_id="8740157" name="Hlaingthaya" latitude="16.85" longitude="96.06667" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="10242629" name="Htantabin" latitude="17.1333" longitude="95.9167" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="10793787" name="Danai" latitude="26.35926" longitude="96.71997" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="11072083" name="Tedim" latitude="23.37583" longitude="93.65389" country.iso2="MM" feature_code="PPL" state.geoname_id="1327132" timezone="Asia/Yangon" />
+  <City geoname_id="11524872" name="Tagondaing" latitude="16.0675" longitude="97.90694" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="11548637" name="Tamoowoug" latitude="16.03447" longitude="97.91458" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="11548638" name="Dellok" latitude="16.04072" longitude="97.91773" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="11548693" name="Pulei" latitude="16.06243" longitude="97.8828" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="11548704" name="Klonhtoug" latitude="15.95411" longitude="98.4325" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="11778166" name="Payathonzu" latitude="15.31771" longitude="98.38836" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="11810635" name="Kyain Seikgyi" latitude="15.82288" longitude="98.25257" country.iso2="MM" feature_code="PPLS" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="12104779" name="No (1) Ward" latitude="18.46724" longitude="94.36116" country.iso2="MM" feature_code="PPLL" state.geoname_id="1298852" timezone="Asia/Yangon" />
+  <City geoname_id="12217376" name="Hledan" latitude="16.82646" longitude="96.13016" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12239171" name="Cangva" latitude="22.26844" longitude="93.83891" country.iso2="MM" feature_code="PPL" state.geoname_id="1327132" timezone="Asia/Yangon" />
+  <City geoname_id="12242238" name="Hta Min Ma Sar" latitude="13.11676" longitude="98.63706" country.iso2="MM" feature_code="PPL" state.geoname_id="1293118" timezone="Asia/Yangon" />
+  <City geoname_id="12253851" name="Thar Yar Kone" latitude="21.85717" longitude="96.06315" country.iso2="MM" feature_code="PPL" state.geoname_id="1311871" timezone="Asia/Yangon" />
+  <City geoname_id="12402636" name="Thaung Gyi" latitude="16.63561" longitude="96.36742" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402646" name="Na Ywe Chaung" latitude="16.57319" longitude="96.5093" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402658" name="Wa Gauk Taw" latitude="16.43114" longitude="95.95239" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402667" name="Taw Ku Ah Shey" latitude="16.43894" longitude="96.11591" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402669" name="Taw Ku Ah Nauk" latitude="16.43159" longitude="96.1076" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402671" name="Taw Kha Yan Lay" latitude="16.4229" longitude="95.92105" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402675" name="Taw Kha Yan Ah Shey" latitude="16.41009" longitude="96.05215" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402676" name="Taw Kha Yan Ah Nauk" latitude="16.40815" longitude="96.04138" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402680" name="Hsu Ka Lat" latitude="16.45379" longitude="95.95922" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402684" name="Mei Ya Kone" latitude="16.4338" longitude="96.21047" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402691" name="Min Ga Lun Kya Khat Kone Lay" latitude="16.35896" longitude="96.12545" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402710" name="Hti Pha" latitude="16.5118" longitude="95.9539" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402776" name="Wa Thin Kha" latitude="16.49836" longitude="95.90459" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402782" name="Ta Lok Taw" latitude="16.58208" longitude="95.91724" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402786" name="Ta Gu Pon" latitude="16.57136" longitude="95.96694" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402792" name="Pyin Ka Do" latitude="16.57581" longitude="95.90933" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402797" name="Nat Yae Twin" latitude="16.60818" longitude="95.96909" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402801" name="Myauk Chaung" latitude="16.54715" longitude="96.03914" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402807" name="Ma Se Zeik" latitude="16.53232" longitude="95.92238" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402808" name="Kyon La Ta" latitude="16.43132" longitude="95.8765" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402811" name="Kyaik Htaw South" latitude="16.51451" longitude="95.85516" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402812" name="Kyaik Htaw North" latitude="16.51757" longitude="95.85997" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402815" name="Kha Laung Ywa Ma" latitude="16.60193" longitude="95.90492" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402818" name="Kan Yin Ngu" latitude="16.61519" longitude="95.92787" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402819" name="Hnget Aw San" latitude="16.56136" longitude="95.96894" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402820" name="Auk Kyaung" latitude="16.50842" longitude="95.84739" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402824" name="Ma Ngay Su" latitude="16.9345" longitude="95.90199" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402826" name="Yae Paw Thaung" latitude="17.23294" longitude="95.84985" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402839" name="Than Pu Yar Khon" latitude="16.9411" longitude="95.95557" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402873" name="Pet Inn Ka Lay" latitude="16.9822" longitude="95.93014" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402885" name="Ne Tha Mein" latitude="17.03742" longitude="95.82138" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402892" name="Me Pa Li" latitude="17.21117" longitude="95.82272" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402945" name="Htein Hnit Pin" latitude="16.96716" longitude="95.99132" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402958" name="Chaung Nyi Ah Ko" latitude="17.00953" longitude="95.95636" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12402967" name="Ah Twin Yae Kyaw" latitude="16.59729" longitude="95.89001" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403053" name="War Yon Sun" latitude="17.08466" longitude="96.34039" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403064" name="Sit Pin North" latitude="16.9624" longitude="96.23424" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403072" name="Ma Yan Chaung" latitude="17.40539" longitude="96.2136" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403073" name="Ma Lit West" latitude="16.98748" longitude="96.23837" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403077" name="Ka Li Htaw West" latitude="17.13744" longitude="96.21996" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403080" name="Ka Li Htaw East" latitude="17.14627" longitude="96.22474" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403081" name="Hpe Kha Me" latitude="17.07623" longitude="96.38987" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403083" name="Hpaung Gyi West" latitude="17.32838" longitude="96.17298" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403084" name="Hpaung Gyi East" latitude="17.33455" longitude="96.17541" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403088" name="Dar Pein South" latitude="17.02999" longitude="96.36601" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403091" name="Dar Pein North" latitude="17.03728" longitude="96.3661" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403092" name="Bar Lar Upper" latitude="16.9892" longitude="96.18" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403093" name="Ah Waing West" latitude="17.00645" longitude="96.25268" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403096" name="Ah Lan Ga Po" latitude="17.12326" longitude="96.34364" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403100" name="Rakhine Chaung North" latitude="16.65968" longitude="96.17999" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403106" name="Kha Naung" latitude="16.70735" longitude="96.18891" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12403108" name="Da Noke San Pya" latitude="16.61758" longitude="96.21713" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404092" name="Yangon Pauk" latitude="16.71245" longitude="96.04631" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404093" name="Yae Twin Kone" latitude="16.81761" longitude="95.96" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404106" name="Tet Thit" latitude="16.87012" longitude="95.98" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404107" name="Ta Mar Ta Kaw Ah Htet" latitude="16.82112" longitude="96.04708" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404109" name="Ta Loke Htaw" latitude="16.70881" longitude="95.96113" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404111" name="Ta Gun Daing" latitude="16.74474" longitude="95.88041" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404118" name="Shwe Hle Gyaung" latitude="16.66135" longitude="95.86095" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404140" name="Kywe Da Yut" latitude="16.88961" longitude="95.92697" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404142" name="Kyun Ka Lay" latitude="16.78079" longitude="96.08214" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404145" name="Kyun Bet" latitude="16.64774" longitude="95.85188" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404149" name="Kyi Seik" latitude="16.85528" longitude="95.98671" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404150" name="Kyaung Su" latitude="16.55913" longitude="95.85519" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404156" name="Ah Ka La" latitude="16.8944" longitude="95.86617" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404158" name="Htein Ta Pin" latitude="16.86123" longitude="95.96425" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404163" name="Kan Beit" latitude="16.72491" longitude="95.99371" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404165" name="Ka Tha Paung" latitude="16.91201" longitude="95.89474" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404170" name="Ka Li Htaw" latitude="16.77868" longitude="95.99299" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404171" name="Ka Don" latitude="16.61871" longitude="95.91503" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404176" name="Htaw Tho" latitude="16.69987" longitude="95.97845" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404178" name="Hpa Yar Ngoke To South" latitude="16.71435" longitude="96.03093" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404179" name="Hpa Yar Ngoke To North" latitude="16.7173" longitude="96.02874" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404184" name="Hnget Pyaw San" latitude="16.64832" longitude="95.94578" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404189" name="Ga Yet La Mi" latitude="16.63475" longitude="95.85423" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12404193" name="Ah Shey Ah Yoe Taung" latitude="16.6306" longitude="95.96894" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="12452729" name="Tha Yet Kone" latitude="24.82763" longitude="96.36492" country.iso2="MM" feature_code="PPL" state.geoname_id="1321702" timezone="Asia/Yangon" />
+  <City geoname_id="13494766" name="Laukkai" latitude="23.69611" longitude="98.76214" country.iso2="MM" feature_code="PPLA2" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13513213" name="Pan Set" latitude="23.04885" longitude="94.71488" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526950" name="Aung Myay" latitude="25.96399" longitude="95.72346" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526951" name="Sin Thay" latitude="26.02343" longitude="95.66348" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526952" name="Zee Hpyu Kone" latitude="25.99045" longitude="95.69677" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526953" name="Saung Lin" latitude="25.92169" longitude="95.45465" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526954" name="Kha Maung" latitude="25.99076" longitude="95.50782" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526958" name="Kin Taw" latitude="26.03124" longitude="95.82293" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526959" name="Hman Pin" latitude="26.02203" longitude="95.75618" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526960" name="Nant Hpar" latitude="26.06813" longitude="95.80374" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526961" name="Pa Du Mone" latitude="26.00669" longitude="95.8647" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526962" name="Hpaung Saing" latitude="26.05244" longitude="95.78703" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526963" name="Taik Tee" latitude="26.27098" longitude="96.06983" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526964" name="Paw Maing" latitude="25.99743" longitude="95.65073" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526965" name="Pi Naung Sut" latitude="27.10864" longitude="96.40949" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13526966" name="Kye Tha Yauk(Sun Par)" latitude="27.10811" longitude="96.37406" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Yangon" />
+  <City geoname_id="13546334" name="Pa-San Pya" latitude="17.04802" longitude="96.1331" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546335" name="Du-San Pya" latitude="17.03819" longitude="96.14" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546336" name="Baw Lone Kwin" latitude="17.05254" longitude="96.13131" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546337" name="Aye Ka Rit" latitude="17.04957" longitude="96.13839" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546338" name="Bago Lan" latitude="17.04421" longitude="96.13863" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546339" name="Ti Law Kar Yon" latitude="17.04137" longitude="96.12676" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546340" name="Pauk Kone" latitude="16.94566" longitude="96.14569" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546366" name="Chit Tee Kone" latitude="16.93153" longitude="96.15921" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546367" name="Htauk Kyant Toe Cheit" latitude="17.03191" longitude="96.13959" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546368" name="Kyan Khin Su" latitude="16.89506" longitude="96.14205" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546369" name="San Gyi Wa" latitude="16.93503" longitude="96.13747" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546370" name="Tat Ma Daw San Pya" latitude="16.94547" longitude="96.13294" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546371" name="Min Ga Lar Don Zay" latitude="16.92316" longitude="96.11643" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546372" name="Pyan Lel Nay Yar Cha Htar Ye" latitude="16.97189" longitude="96.1274" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546373" name="Pyi Taw Thar" latitude="16.93592" longitude="96.12686" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546374" name="Taw Taik" latitude="16.95822" longitude="96.11501" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546398" name="Kan Nar Middle" latitude="16.88052" longitude="96.09703" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546399" name="Kwet Thit" latitude="16.88695" longitude="96.09845" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546400" name="Zay Kone West" latitude="16.88589" longitude="96.10177" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546401" name="Zay Kone East" latitude="16.88353" longitude="96.10963" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546402" name="Myo Thit Ga" latitude="16.86508" longitude="96.09879" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546403" name="Myo Thit Ka" latitude="16.87373" longitude="96.09702" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546404" name="Kyo Kone East" latitude="16.88578" longitude="96.11463" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546405" name="Saw Bwar Gyi Kone" latitude="16.88644" longitude="96.12818" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546406" name="Nant Thar Kone" latitude="16.89275" longitude="96.11144" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546407" name="Taung Thu Kone" latitude="16.89815" longitude="96.11018" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546408" name="Ywar Ma East" latitude="16.8993" longitude="96.10319" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546409" name="Ywar Ma Middle" latitude="16.8951" longitude="96.09702" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546410" name="Aung San" latitude="16.92153" longitude="96.09715" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546411" name="Da Nyin Kone" latitude="16.93342" longitude="96.0931" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546412" name="Pa Thi" latitude="16.67728" longitude="95.87461" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546414" name="Tu Chaung Gyi" latitude="16.81595" longitude="95.87418" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546417" name="Mar La Kar Rubber Chan" latitude="16.81618" longitude="96.08332" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546418" name="Yangon Rubber Chan" latitude="16.68074" longitude="95.93943" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546419" name="Rakhine Chaung South" latitude="16.65667" longitude="96.1786" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546420" name="Boe Hpyu Chaung" latitude="16.62677" longitude="96.17309" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546421" name="Kha Naung Upper" latitude="16.69724" longitude="96.17341" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546422" name="Than Man Chaung" latitude="16.66941" longitude="96.13512" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546423" name="Pay Kone" latitude="16.41717" longitude="95.99889" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546446" name="Tha Meit" latitude="16.4636" longitude="95.86973" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546447" name="Aye Kyant" latitude="21.97418" longitude="98.89689" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13546448" name="Hnget Yawng" latitude="21.99761" longitude="98.78175" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13546449" name="Man Wein" latitude="21.94123" longitude="98.98184" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13546450" name="Yawng Au" latitude="21.65425" longitude="98.92404" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13546451" name="Wein Nawng" latitude="21.83578" longitude="98.58703" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13546452" name="Min Yan Aung" latitude="21.82417" longitude="98.64245" country.iso2="MM" feature_code="PPL" state.geoname_id="1297099" timezone="Asia/Yangon" />
+  <City geoname_id="13546462" name="Ward 1" latitude="16.91342" longitude="96.18941" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546463" name="Ward 2" latitude="16.89158" longitude="96.20589" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546464" name="Ward 3" latitude="16.90454" longitude="96.20028" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546465" name="Ward 4" latitude="16.89787" longitude="96.1973" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13546466" name="Ward 5" latitude="16.89272" longitude="96.19986" country.iso2="MM" feature_code="PPLX" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13561226" name="Shwe Kokko" latitude="16.82082" longitude="98.53085" country.iso2="MM" feature_code="PPL" state.geoname_id="1320233" timezone="Asia/Yangon" />
+  <City geoname_id="13562013" name="La Mu Tan Gyi" latitude="17.03093" longitude="95.9596" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13562172" name="Dimawso" latitude="19.54982" longitude="97.15604" country.iso2="MM" feature_code="PPL" state.geoname_id="1319539" timezone="Asia/Yangon" />
+  <City geoname_id="13589382" name="Sangyoung" latitude="16.80607" longitude="96.13355" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13589383" name="Mingala Tangnyunt" latitude="16.78855" longitude="96.17234" country.iso2="MM" feature_code="PPL" state.geoname_id="1298822" timezone="Asia/Yangon" />
+  <City geoname_id="13645768" name="Longwa" latitude="26.66172" longitude="95.22004" country.iso2="MM" feature_code="PPL" state.geoname_id="1298480" timezone="Asia/Kolkata" />
+</SeedData>

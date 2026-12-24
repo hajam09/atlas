@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="FKP" name="Falkland Islands Pound" />
+  <Country geoname_id="3474414" name="Falkland Islands" iso2="FK" iso3="FLK" numeric_code="238" currency.code="FKP" capital="Stanley" continent="SA" dialling_code="500" languages="en-FK" timezones="Atlantic/Stanley" />
+  <City geoname_id="3426691" name="Stanley" latitude="-51.69382" longitude="-57.85701" country.iso2="FK" feature_code="PPLC" timezone="Atlantic/Stanley" />
+</SeedData>

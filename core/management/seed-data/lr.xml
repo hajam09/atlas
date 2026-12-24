@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="LRD" name="Liberian Dollar" />
+  <Country geoname_id="2275384" name="Liberia" iso2="LR" iso3="LBR" numeric_code="430" currency.code="LRD" capital="Monrovia" continent="AF" dialling_code="231" languages="en-LR" timezones="Africa/Monrovia" neighbours.iso2="SL,CI,GN" latitude="6.5" longitude="-9.5" />
+  <State geoname_id="2273898" name="Sinoe County" country.iso2="LR" code="LR.10" type="ADM1" latitude="5.33333" longitude="-8.76667" />
+  <State geoname_id="2274688" name="Nimba" country.iso2="LR" code="LR.09" type="ADM1" latitude="6.81667" longitude="-8.78333" />
+  <State geoname_id="2274890" name="Montserrado County" country.iso2="LR" code="LR.14" type="ADM1" latitude="6.5" longitude="-10.56667" />
+  <State geoname_id="2275099" name="Maryland County" country.iso2="LR" code="LR.13" type="ADM1" latitude="4.75" longitude="-7.75" />
+  <State geoname_id="2275344" name="Lofa County" country.iso2="LR" code="LR.20" type="ADM1" latitude="8.03333" longitude="-9.85" />
+  <State geoname_id="2276622" name="Grand Gedeh County" country.iso2="LR" code="LR.19" type="ADM1" latitude="5.96667" longitude="-8.2" />
+  <State geoname_id="2276627" name="Grand Cape Mount County" country.iso2="LR" code="LR.12" type="ADM1" latitude="7.13333" longitude="-11.05" />
+  <State geoname_id="2276630" name="Grand Bassa County" country.iso2="LR" code="LR.11" type="ADM1" latitude="6.23333" longitude="-9.83333" />
+  <State geoname_id="2278292" name="Bong County" country.iso2="LR" code="LR.01" type="ADM1" latitude="6.96667" longitude="-9.63333" />
+  <State geoname_id="2278324" name="Bomi County" country.iso2="LR" code="LR.15" type="ADM1" latitude="6.73333" longitude="-10.81667" />
+  <State geoname_id="2588490" name="Grand Kru County" country.iso2="LR" code="LR.16" type="ADM1" latitude="4.78333" longitude="-8.21667" />
+  <State geoname_id="2588491" name="Margibi County" country.iso2="LR" code="LR.17" type="ADM1" latitude="6.55" longitude="-10.31667" />
+  <State geoname_id="2588492" name="River Cess County" country.iso2="LR" code="LR.18" type="ADM1" latitude="5.91667" longitude="-9.36667" />
+  <State geoname_id="2593119" name="Gbarpolu County" country.iso2="LR" code="LR.21" type="ADM1" latitude="7.36667" longitude="-10.31667" />
+  <State geoname_id="2593120" name="River Gee County" country.iso2="LR" code="LR.22" type="ADM1" latitude="5.31667" longitude="-7.8" />
+  <City geoname_id="2272491" name="Zwedru" latitude="6.06846" longitude="-8.13559" country.iso2="LR" feature_code="PPLA" state.geoname_id="2276622" timezone="Africa/Monrovia" />
+  <City geoname_id="2272534" name="Zorzor" latitude="7.77944" longitude="-9.43028" country.iso2="LR" feature_code="PPL" state.geoname_id="2275344" timezone="Africa/Monrovia" />
+  <City geoname_id="2272790" name="New Yekepa" latitude="7.57944" longitude="-8.53778" country.iso2="LR" feature_code="PPL" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+  <City geoname_id="2273312" name="Voinjama" latitude="8.42194" longitude="-9.74778" country.iso2="LR" feature_code="PPLA" state.geoname_id="2275344" timezone="Africa/Monrovia" />
+  <City geoname_id="2273435" name="Tubmanburg" latitude="6.87064" longitude="-10.8211" country.iso2="LR" feature_code="PPLA" state.geoname_id="2278324" timezone="Africa/Monrovia" />
+  <City geoname_id="2273638" name="Fish Town" latitude="5.19739" longitude="-7.87579" country.iso2="LR" feature_code="PPLA" state.geoname_id="2593120" timezone="Africa/Monrovia" />
+  <City geoname_id="2274129" name="Sanniquellie" latitude="7.36215" longitude="-8.71326" country.iso2="LR" feature_code="PPLA" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+  <City geoname_id="2274222" name="Saclepea" latitude="6.9625" longitude="-8.84056" country.iso2="LR" feature_code="PPL" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+  <City geoname_id="2274275" name="Robertsport" latitude="6.75329" longitude="-11.3671" country.iso2="LR" feature_code="PPLA" state.geoname_id="2276627" timezone="Africa/Monrovia" />
+  <City geoname_id="2274286" name="River Gbeh" latitude="5.21194" longitude="-7.66806" country.iso2="LR" feature_code="PPL" state.geoname_id="2593120" timezone="Africa/Monrovia" />
+  <City geoname_id="2274288" name="River Cess" latitude="5.45683" longitude="-9.58167" country.iso2="LR" feature_code="PPLA" state.geoname_id="2588492" timezone="Africa/Monrovia" />
+  <City geoname_id="2274372" name="Pleebo City" latitude="4.58953" longitude="-7.67218" country.iso2="LR" feature_code="PPL" state.geoname_id="2275099" timezone="Africa/Monrovia" />
+  <City geoname_id="2274895" name="Monrovia" latitude="6.30054" longitude="-10.7969" country.iso2="LR" feature_code="PPLC" state.geoname_id="2274890" timezone="Africa/Monrovia" />
+  <City geoname_id="2276086" name="Kakata" latitude="6.53104" longitude="-10.35368" country.iso2="LR" feature_code="PPLA" state.geoname_id="2588491" timezone="Africa/Monrovia" />
+  <City geoname_id="2276103" name="Karnplay" latitude="7.26972" longitude="-8.50389" country.iso2="LR" feature_code="PPL" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+  <City geoname_id="2276492" name="Harper" latitude="4.3782" longitude="-7.71081" country.iso2="LR" feature_code="PPLA" state.geoname_id="2275099" timezone="Africa/Monrovia" />
+  <City geoname_id="2276506" name="Harbel" latitude="6.24683" longitude="-10.35642" country.iso2="LR" feature_code="PPL" state.geoname_id="2588491" timezone="Africa/Monrovia" />
+  <City geoname_id="2276600" name="Greenville" latitude="5.01133" longitude="-9.0388" country.iso2="LR" feature_code="PPLA" state.geoname_id="2273898" timezone="Africa/Monrovia" />
+  <City geoname_id="2277060" name="Gbarnga" latitude="6.99543" longitude="-9.47122" country.iso2="LR" feature_code="PPLA" state.geoname_id="2278292" timezone="Africa/Monrovia" />
+  <City geoname_id="2277197" name="Ganta" latitude="7.30222" longitude="-8.53083" country.iso2="LR" feature_code="PPL" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+  <City geoname_id="2277241" name="Ganta" latitude="7.235" longitude="-8.98444" country.iso2="LR" feature_code="PPL" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+  <City geoname_id="2277301" name="Foya Kamara" latitude="8.36028" longitude="-10.20639" country.iso2="LR" feature_code="PPL" state.geoname_id="2275344" timezone="Africa/Monrovia" />
+  <City geoname_id="2278158" name="Buchanan" latitude="5.87693" longitude="-10.04964" country.iso2="LR" feature_code="PPLA" state.geoname_id="2276630" timezone="Africa/Monrovia" />
+  <City geoname_id="2278248" name="Bopolu" latitude="7.06667" longitude="-10.4875" country.iso2="LR" feature_code="PPLA" state.geoname_id="2593119" timezone="Africa/Monrovia" />
+  <City geoname_id="2278682" name="Bensonville" latitude="6.44716" longitude="-10.61283" country.iso2="LR" feature_code="PPLA" state.geoname_id="2274890" timezone="Africa/Monrovia" />
+  <City geoname_id="2278889" name="Barclayville" latitude="4.67443" longitude="-8.23306" country.iso2="LR" feature_code="PPLA" state.geoname_id="2588490" timezone="Africa/Monrovia" />
+  <City geoname_id="8260265" name="Buutuo" latitude="6.8275" longitude="-8.3428" country.iso2="LR" feature_code="PPLA2" state.geoname_id="2274688" timezone="Africa/Monrovia" />
+</SeedData>

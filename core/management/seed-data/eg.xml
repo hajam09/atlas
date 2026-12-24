@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EGP" name="Egyptian Pound" />
+  <Country geoname_id="357994" name="Egypt" iso2="EG" iso3="EGY" numeric_code="818" currency.code="EGP" capital="Cairo" continent="AF" dialling_code="20" languages="ar-EG,en,fr" timezones="Africa/Cairo" neighbours.iso2="LY,SD,IL,PS" latitude="27" longitude="30" />
+  <State geoname_id="347794" name="Sohag" country.iso2="EG" code="EG.24" type="ADM1" latitude="26.5" longitude="31.7" />
+  <State geoname_id="349401" name="North Sinai" country.iso2="EG" code="EG.27" type="ADM1" latitude="30.5" longitude="33.7" />
+  <State geoname_id="350546" name="Qena" country.iso2="EG" code="EG.23" type="ADM1" latitude="25.81667" longitude="32.78333" />
+  <State geoname_id="352603" name="Matruh" country.iso2="EG" code="EG.22" type="ADM1" latitude="29.8" longitude="27" />
+  <State geoname_id="354500" name="Kafr el-Sheikh" country.iso2="EG" code="EG.21" type="ADM1" latitude="31.3" longitude="30.9" />
+  <State geoname_id="355182" name="South Sinai" country.iso2="EG" code="EG.26" type="ADM1" latitude="29" longitude="33.8" />
+  <State geoname_id="358044" name="Damietta" country.iso2="EG" code="EG.20" type="ADM1" latitude="31.35" longitude="31.75" />
+  <State geoname_id="358617" name="Port Said" country.iso2="EG" code="EG.19" type="ADM1" latitude="31.12339" longitude="32.41926" />
+  <State geoname_id="359171" name="Beni Suweif" country.iso2="EG" code="EG.18" type="ADM1" latitude="28.9" longitude="30.8" />
+  <State geoname_id="359781" name="Asyut" country.iso2="EG" code="EG.17" type="ADM1" latitude="27.2" longitude="31.1" />
+  <State geoname_id="359787" name="Aswan" country.iso2="EG" code="EG.16" type="ADM1" latitude="23.88333" longitude="32.8" />
+  <State geoname_id="359797" name="Suez" country.iso2="EG" code="EG.15" type="ADM1" latitude="29.6" longitude="32.2" />
+  <State geoname_id="360016" name="Sharqia" country.iso2="EG" code="EG.14" type="ADM1" latitude="30.7" longitude="31.8" />
+  <State geoname_id="360483" name="New Valley" country.iso2="EG" code="EG.13" type="ADM1" latitude="24.9" longitude="28.3" />
+  <State geoname_id="360621" name="Qalyubia" country.iso2="EG" code="EG.12" type="ADM1" latitude="30.3" longitude="31.25" />
+  <State geoname_id="360631" name="Cairo" country.iso2="EG" code="EG.11" type="ADM1" latitude="30.05" longitude="31.65" />
+  <State geoname_id="360688" name="Minya" country.iso2="EG" code="EG.10" type="ADM1" latitude="28" longitude="30.9" />
+  <State geoname_id="360689" name="Monufia" country.iso2="EG" code="EG.09" type="ADM1" latitude="30.5" longitude="31" />
+  <State geoname_id="360997" name="Giza" country.iso2="EG" code="EG.08" type="ADM1" latitude="29.99776" longitude="31.05286" />
+  <State geoname_id="361056" name="Ismailia" country.iso2="EG" code="EG.07" type="ADM1" latitude="30.6" longitude="32.4" />
+  <State geoname_id="361059" name="Alexandria" country.iso2="EG" code="EG.06" type="ADM1" latitude="31" longitude="29.75" />
+  <State geoname_id="361294" name="Gharbia" country.iso2="EG" code="EG.05" type="ADM1" latitude="30.9" longitude="31" />
+  <State geoname_id="361323" name="Faiyum" country.iso2="EG" code="EG.04" type="ADM1" latitude="29.3" longitude="30.6" />
+  <State geoname_id="361370" name="Beheira" country.iso2="EG" code="EG.03" type="ADM1" latitude="30.6" longitude="30.2" />
+  <State geoname_id="361468" name="Red Sea" country.iso2="EG" code="EG.02" type="ADM1" latitude="27.18624" longitude="33.78845" />
+  <State geoname_id="361849" name="Dakahlia" country.iso2="EG" code="EG.01" type="ADM1" latitude="31" longitude="31.38" />
+  <State geoname_id="7603259" name="Luxor" country.iso2="EG" code="EG.28" type="ADM1" latitude="25.7" longitude="32.65" />
+  <City geoname_id="346030" name="Zefta" latitude="30.7142" longitude="31.24425" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="346067" name="Zāwyat Umm ar Rakham" latitude="31.39596" longitude="27.04526" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="346201" name="Zaafarana" latitude="29.11007" longitude="32.66012" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="347196" name="Tūnis" latitude="26.61238" longitude="31.68748" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="347236" name="Ţūkh" latitude="30.35487" longitude="31.20105" country.iso2="EG" feature_code="PPL" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="347289" name="Timayy al Imdīd" latitude="30.94384" longitude="31.52926" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="347296" name="Ţimā" latitude="26.90843" longitude="31.43469" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="347422" name="Ţūd" latitude="25.58278" longitude="32.5329" country.iso2="EG" feature_code="PPL" state.geoname_id="7603259" timezone="Africa/Cairo" />
+  <City geoname_id="347497" name="Tanta" latitude="30.78847" longitude="31.00192" country.iso2="EG" feature_code="PPLA" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="347542" name="Ţāmiyah" latitude="29.47639" longitude="30.96119" country.iso2="EG" feature_code="PPL" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="347591" name="Ţalkhā" latitude="31.0539" longitude="31.37787" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="347612" name="Talā" latitude="30.6798" longitude="30.94364" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="347634" name="Ţahţā" latitude="26.76866" longitude="31.50198" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="347702" name="Taba" latitude="29.49199" longitude="34.89572" country.iso2="EG" feature_code="PPL" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="347749" name="Sumusţā as Sulţānī" latitude="28.91667" longitude="30.85" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="347751" name="Sumusţā al Waqf" latitude="28.92095" longitude="30.85367" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="347796" name="Sohag" latitude="26.55695" longitude="31.69478" country.iso2="EG" feature_code="PPLA" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="347863" name="Sīwah" latitude="29.2032" longitude="25.51965" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="347883" name="Sirs al Layyānah" latitude="30.4428" longitude="30.96975" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="347907" name="Sinnūris" latitude="29.41345" longitude="30.86579" country.iso2="EG" feature_code="PPL" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="348112" name="Sīdī Sālim" latitude="31.27133" longitude="30.78617" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="348507" name="Sīdī Ghāzī" latitude="31.21114" longitude="31.05119" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="348548" name="Sīdī Barānī" latitude="31.61166" longitude="25.92539" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="348962" name="Şidfā" latitude="26.96637" longitude="31.37953" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="349058" name="Shubrākhīt" latitude="31.02795" longitude="30.71493" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="349076" name="Shubrā al Khaymah" latitude="30.12511" longitude="31.25053" country.iso2="EG" feature_code="PPLA2" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="349114" name="Shirbīn" latitude="31.19688" longitude="31.5243" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="349156" name="Shibīn al Qanāţir" latitude="30.31269" longitude="31.32018" country.iso2="EG" feature_code="PPL" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="349158" name="Shibīn al Kawm" latitude="30.55258" longitude="31.00904" country.iso2="EG" feature_code="PPLA" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="349340" name="Sharm el-Sheikh" latitude="27.91582" longitude="34.32995" country.iso2="EG" feature_code="PPL" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="349600" name="Sāqultah" latitude="26.65817" longitude="31.67137" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="349653" name="Şān al Ḩajar al Qiblīyah" latitude="30.97478" longitude="31.87231" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="349715" name="Samannūd" latitude="30.9616" longitude="31.24069" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="349717" name="Samālūţ" latitude="28.31214" longitude="30.71007" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="350203" name="Rosetta" latitude="31.39951" longitude="30.41718" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="350207" name="Ras Gharib" latitude="28.35831" longitude="33.07829" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="350211" name="Râs el-Barr" latitude="31.51027" longitude="31.82851" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="350350" name="Rafaḩ" latitude="31.28204" longitude="34.23869" country.iso2="EG" feature_code="PPLA2" state.geoname_id="349401" timezone="Africa/Cairo" />
+  <City geoname_id="350370" name="Quwaysinā" latitude="30.56482" longitude="31.15777" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="350376" name="Quţūr" latitude="30.97225" longitude="30.95614" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="350422" name="Qūş" latitude="25.91544" longitude="32.76287" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="350550" name="Qina" latitude="26.16418" longitude="32.72671" country.iso2="EG" feature_code="PPLA" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="350560" name="Qifţ" latitude="25.99845" longitude="32.81808" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="350661" name="Qaşr al Farāfirah" latitude="27.0568" longitude="27.96979" country.iso2="EG" feature_code="PPL" state.geoname_id="360483" timezone="Africa/Cairo" />
+  <City geoname_id="350789" name="Qalyub" latitude="30.17922" longitude="31.2056" country.iso2="EG" feature_code="PPL" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="350797" name="Qillīn" latitude="31.0475" longitude="30.85487" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="350831" name="Qahā" latitude="30.28011" longitude="31.20531" country.iso2="EG" feature_code="PPL" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="350893" name="Nuwaybi‘a" latitude="29.04681" longitude="34.6634" country.iso2="EG" feature_code="PPL" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="351356" name="Naqādah" latitude="25.90107" longitude="32.72392" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="351434" name="Nag Hammâdi" latitude="26.04949" longitude="32.24142" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="351708" name="Nabarūh" latitude="31.09755" longitude="31.30312" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="351748" name="Muţūbas" latitude="31.29443" longitude="30.52248" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="351766" name="Mūţ" latitude="25.48742" longitude="28.97918" country.iso2="EG" feature_code="PPL" state.geoname_id="360483" timezone="Africa/Cairo" />
+  <City geoname_id="352124" name="Mīt Salsīl" latitude="31.16757" longitude="31.80125" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="352181" name="Mīt Ghamr" latitude="30.71524" longitude="31.2592" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="352250" name="Mīt Abū Ghālib" latitude="31.28837" longitude="31.67719" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="352262" name="Heliopolis" latitude="30.10882" longitude="31.37924" country.iso2="EG" feature_code="PPLX" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="352344" name="Minyat an Naşr" latitude="31.12624" longitude="31.64313" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="352352" name="Minyā al Qamḩ" latitude="30.51552" longitude="31.34629" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="352354" name="Munūf" latitude="30.46597" longitude="30.93199" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="352440" name="Munsha‘at Abū ‘Umar" latitude="30.90711" longitude="32.02341" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="352628" name="Maţāy" latitude="28.41866" longitude="30.77861" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="352679" name="Mashtūl as Sūq" latitude="30.36056" longitude="31.3776" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="352733" name="Marsá Maţrūḩ" latitude="31.3529" longitude="27.23725" country.iso2="EG" feature_code="PPLA" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="352736" name="Marsa Alam" latitude="25.06305" longitude="34.89005" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="352878" name="Manshīyat al Qanāţir" latitude="30.18479" longitude="31.10649" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="352913" name="Manfalūţ" latitude="27.3126" longitude="30.96987" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="352951" name="Mallawī" latitude="27.73264" longitude="30.84129" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="353136" name="Maḩallat Damanah" latitude="31.07287" longitude="31.49503" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="353183" name="Maghāghah" latitude="28.64776" longitude="30.841" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="353219" name="6th of October City" latitude="29.81667" longitude="31.05" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="353223" name="Madīnat as Sādāt" latitude="30.36742" longitude="30.50871" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="353225" name="Madīnat an Naşr" latitude="30.06667" longitude="31.3" country.iso2="EG" feature_code="PPLX" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="353229" name="Al ‘Āshir min Ramaḑān" latitude="30.29636" longitude="31.74633" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="353471" name="Ash Shaykh Zuwayd" latitude="31.2163" longitude="34.11074" country.iso2="EG" feature_code="PPLA2" state.geoname_id="349401" timezone="Africa/Cairo" />
+  <City geoname_id="353492" name="Kirdāsah" latitude="30.03103" longitude="31.11109" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="353802" name="Kom Ombo" latitude="24.47669" longitude="32.94626" country.iso2="EG" feature_code="PPL" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="353828" name="Kawm Ḩamādah" latitude="30.76128" longitude="30.69972" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="354076" name="Kafr Shukr" latitude="30.54972" longitude="31.24444" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="354105" name="Kafr Şaqr" latitude="30.79336" longitude="31.62575" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="354123" name="Kafr Sa‘d" latitude="31.35573" longitude="31.68484" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="354365" name="Kafr az Zayyāt" latitude="30.8248" longitude="30.81805" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="354440" name="Aş Şalāḩāt" latitude="31.00205" longitude="31.62626" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="354502" name="Kafr ash Shaykh" latitude="31.11174" longitude="30.93991" country.iso2="EG" feature_code="PPLA" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="354605" name="Kafr al Kurdī" latitude="31.16844" longitude="31.7655" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="354699" name="Kafr al Baţţīkh" latitude="31.40398" longitude="31.73778" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="354775" name="Kafr ad Dawwār" latitude="31.13379" longitude="30.12969" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="354981" name="Juhaynah" latitude="26.67418" longitude="31.49686" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="355026" name="Girga" latitude="26.33721" longitude="31.89295" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="355174" name="Jarājūs" latitude="25.87198" longitude="32.75585" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="355392" name="‘Izbat al Burj" latitude="31.5084" longitude="31.84106" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="355417" name="Ītāy al Bārūd" latitude="30.88697" longitude="30.66724" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="355420" name="Iţsā" latitude="29.2376" longitude="30.78944" country.iso2="EG" feature_code="PPL" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="355449" name="Esna" latitude="25.29336" longitude="32.55402" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="355595" name="Ihnāsyā al Madīnah" latitude="29.0895" longitude="30.94319" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="355596" name="Ihnāsīyah" latitude="29.09285" longitude="31.02043" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="355628" name="Idkū" latitude="31.3073" longitude="30.2981" country.iso2="EG" feature_code="PPLA2" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="355635" name="Edfu" latitude="24.97916" longitude="32.87722" country.iso2="EG" feature_code="PPL" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="355648" name="Ibshawāy" latitude="29.35896" longitude="30.68061" country.iso2="EG" feature_code="PPL" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="355795" name="Ḩalwān" latitude="29.84144" longitude="31.30084" country.iso2="EG" feature_code="PPL" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="355939" name="Hihyā" latitude="30.6713" longitude="31.58801" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="356000" name="Ḩawsh ‘Īsá" latitude="30.9128" longitude="30.29019" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="356436" name="Ḩadā’iq al Qubbah" latitude="30.08843" longitude="31.28351" country.iso2="EG" feature_code="PPLX" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="356806" name="Fuwwah" latitude="31.20365" longitude="30.54908" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="356933" name="Farshūţ" latitude="26.05501" longitude="32.16274" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="356945" name="Fāraskūr" latitude="31.32977" longitude="31.71507" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="356989" name="Fāqūs" latitude="30.72816" longitude="31.79697" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="357039" name="Fāyīd" latitude="30.31263" longitude="32.30935" country.iso2="EG" feature_code="PPL" state.geoname_id="361056" timezone="Africa/Cairo" />
+  <City geoname_id="358048" name="Damietta" latitude="31.41648" longitude="31.81332" country.iso2="EG" feature_code="PPLA" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="358095" name="Diyarb Najm" latitude="30.75438" longitude="31.44016" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="358108" name="Disūq" latitude="31.13259" longitude="30.64784" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="358115" name="Dishnā" latitude="26.12242" longitude="32.46749" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="358172" name="Dikirnis" latitude="31.08898" longitude="31.59478" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="358245" name="Dahab" latitude="28.48208" longitude="34.49505" country.iso2="EG" feature_code="PPL" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="358269" name="Dayrūţ" latitude="27.55642" longitude="30.81057" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="358274" name="Dayr Mawās" latitude="27.64148" longitude="30.85012" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="358388" name="Darāw" latitude="24.40796" longitude="32.92324" country.iso2="EG" feature_code="PPL" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="358448" name="Damanhur" latitude="31.03408" longitude="30.46823" country.iso2="EG" feature_code="PPLA" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="358600" name="Būsh" latitude="29.14816" longitude="31.12733" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="358619" name="Port Said" latitude="31.26531" longitude="32.3019" country.iso2="EG" feature_code="PPLA" state.geoname_id="358617" timezone="Africa/Cairo" />
+  <City geoname_id="358620" name="Safaga" latitude="26.74906" longitude="33.93891" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="358631" name="Burj al ‘Arab" latitude="30.90316" longitude="29.55276" country.iso2="EG" feature_code="PPL" state.geoname_id="361059" timezone="Africa/Cairo" />
+  <City geoname_id="358683" name="Būlāq Abū al ‘Ilā" latitude="30.06041" longitude="31.23147" country.iso2="EG" feature_code="PPLX" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="358726" name="Biyalā" latitude="31.17419" longitude="31.2218" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="358769" name="Birkat as Sab‘" latitude="30.62914" longitude="31.08235" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="358821" name="Bilqās" latitude="31.21452" longitude="31.35798" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="358840" name="Bilbeis" latitude="30.42039" longitude="31.56223" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="358870" name="Bibā" latitude="28.92406" longitude="30.98544" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="358970" name="Basyūn" latitude="30.93976" longitude="30.81338" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="359169" name="Banī ‘Ubayd" latitude="27.95243" longitude="30.78082" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="359173" name="Banī Suwayf" latitude="29.07441" longitude="31.09785" country.iso2="EG" feature_code="PPLA" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="359212" name="Banī Mazār" latitude="28.49456" longitude="30.80526" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="359280" name="Banhā" latitude="30.45977" longitude="31.1842" country.iso2="EG" feature_code="PPLA" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="359304" name="Balţīm" latitude="31.55582" longitude="31.08918" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="359480" name="Az Zaynīyah Qiblī" latitude="25.75089" longitude="32.6776" country.iso2="EG" feature_code="PPL" state.geoname_id="7603259" timezone="Africa/Cairo" />
+  <City geoname_id="359493" name="Zagazig" latitude="30.58768" longitude="31.502" country.iso2="EG" feature_code="PPLA" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="359541" name="Al ‘Ayn as Sukhnah" latitude="29.58902" longitude="32.33597" country.iso2="EG" feature_code="PPL" state.geoname_id="359797" timezone="Africa/Cairo" />
+  <City geoname_id="359576" name="Awsīm" latitude="30.12303" longitude="31.13571" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="359678" name="El-Tor" latitude="28.24168" longitude="33.6222" country.iso2="EG" feature_code="PPLA" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="359710" name="At Tall al Kabīr" latitude="30.54323" longitude="31.78504" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="359749" name="Aţfīḩ" latitude="29.4075" longitude="31.2525" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="359783" name="Assiut" latitude="27.18096" longitude="31.18368" country.iso2="EG" feature_code="PPLA" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="359792" name="Aswān" latitude="24.09082" longitude="32.89942" country.iso2="EG" feature_code="PPLA" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="359796" name="Suez" latitude="29.97371" longitude="32.52627" country.iso2="EG" feature_code="PPLA" state.geoname_id="359797" timezone="Africa/Cairo" />
+  <City geoname_id="359815" name="As Sinbillāwayn" latitude="30.88251" longitude="31.46275" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="359823" name="As Sibā‘īyah" latitude="25.19413" longitude="32.6771" country.iso2="EG" feature_code="PPL" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="359841" name="As Sarw" latitude="31.23867" longitude="31.65379" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="359849" name="As Sanţah" latitude="30.74614" longitude="31.12964" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="359867" name="As Sallūm" latitude="31.55371" longitude="25.15793" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="359892" name="As Sāḩil" latitude="27.06309" longitude="31.34425" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="359900" name="Aş Şaff" latitude="29.56472" longitude="31.28111" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="359953" name="Ash Shuhadā’" latitude="30.59683" longitude="30.89931" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="360048" name="Ashmūn" latitude="30.29735" longitude="30.97641" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="360150" name="Ar Raḩmānīyah" latitude="31.10483" longitude="30.64135" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="360159" name="Ar Radīsīyah Qiblī" latitude="24.90652" longitude="32.88563" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="360170" name="Armant" latitude="25.61988" longitude="32.54305" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="360456" name="Al Yāsīnīyah" latitude="30.95" longitude="30.06667" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="360464" name="Al Wāsiţah" latitude="29.33778" longitude="31.20556" country.iso2="EG" feature_code="PPL" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="360471" name="Al Waqf" latitude="26.08657" longitude="32.42265" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="360502" name="Luxor" latitude="25.69893" longitude="32.6421" country.iso2="EG" feature_code="PPLA" state.geoname_id="7603259" timezone="Africa/Cairo" />
+  <City geoname_id="360526" name="Al Qūşīyah" latitude="27.44023" longitude="30.81712" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="360531" name="Al Quşayr" latitude="26.10611" longitude="34.27716" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="360542" name="Al Qurayn" latitude="30.61618" longitude="31.73514" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="360577" name="Al Qaşşāşīn" latitude="30.56412" longitude="31.93386" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="360610" name="Al Qanţarah" latitude="30.85711" longitude="32.31183" country.iso2="EG" feature_code="PPL" state.geoname_id="361056" timezone="Africa/Cairo" />
+  <City geoname_id="360612" name="Al Qanāyāt" latitude="30.61927" longitude="31.46165" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="360615" name="Al Qanāţir al Khayrīyah" latitude="30.19327" longitude="31.13703" country.iso2="EG" feature_code="PPL" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="360630" name="Cairo" latitude="30.06263" longitude="31.24967" country.iso2="EG" feature_code="PPLC" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="360686" name="Minya" latitude="28.09193" longitude="30.75813" country.iso2="EG" feature_code="PPLA" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="360716" name="Al Maţarīyah" latitude="31.18287" longitude="32.03108" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="360748" name="Al Marāghah" latitude="26.69981" longitude="31.60464" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="360754" name="Al Manzalah" latitude="31.15823" longitude="31.936" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="360761" name="Al Mansurah" latitude="31.03637" longitude="31.38069" country.iso2="EG" feature_code="PPLA" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="360773" name="Al Minshāh" latitude="26.4775" longitude="31.80394" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="360819" name="Al Maḩmūdīyah" latitude="31.18352" longitude="30.52448" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="360829" name="Al Maḩallah al Kubrá" latitude="30.97063" longitude="31.1669" country.iso2="EG" feature_code="PPL" state.geoname_id="361294" timezone="Africa/Cairo" />
+  <City geoname_id="360890" name="Al Khuşūş" latitude="30.15293" longitude="31.31501" country.iso2="EG" feature_code="PPLA2" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="360923" name="Al Khārjah" latitude="25.45101" longitude="30.54653" country.iso2="EG" feature_code="PPLA" state.geoname_id="360483" timezone="Africa/Cairo" />
+  <City geoname_id="360928" name="Al Khānkah" latitude="30.21035" longitude="31.36812" country.iso2="EG" feature_code="PPL" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="360995" name="Giza" latitude="30.00944" longitude="31.20861" country.iso2="EG" feature_code="PPLA" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="361029" name="Al Jammālīyah" latitude="31.18065" longitude="31.86497" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="361055" name="Ismailia" latitude="30.60427" longitude="32.27225" country.iso2="EG" feature_code="PPLA" state.geoname_id="361056" timezone="Africa/Cairo" />
+  <City geoname_id="361058" name="Alexandria" latitude="31.20176" longitude="29.91582" country.iso2="EG" feature_code="PPLA" state.geoname_id="361059" timezone="Africa/Cairo" />
+  <City geoname_id="361098" name="Al ‘Idwah" latitude="28.69919" longitude="30.7673" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="361103" name="Al Ibrāhīmīyah" latitude="30.71877" longitude="31.56299" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="361119" name="‘Izbat ‘Alī as Sayyid" latitude="31.15671" longitude="30.14775" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="361125" name="Al Ḩusaynīyah" latitude="30.86163" longitude="31.91809" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="361179" name="Al Ḩawāmidīyah" latitude="29.9" longitude="31.25" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="361213" name="Al Ḩāmūl" latitude="31.31146" longitude="31.14766" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="361219" name="Al Ḩammām" latitude="30.84532" longitude="29.38818" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="361291" name="Hurghada" latitude="27.25738" longitude="33.81291" country.iso2="EG" feature_code="PPLA" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="361301" name="Al Ghanāyim" latitude="26.87524" longitude="31.32963" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="361320" name="Al Fayyum" latitude="29.30995" longitude="30.8418" country.iso2="EG" feature_code="PPLA" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="361329" name="Al Fashn" latitude="28.82306" longitude="30.89903" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="361360" name="Al Burj" latitude="31.58229" longitude="30.98095" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="361391" name="Al Bayāḑīyah" latitude="25.66477" longitude="32.63539" country.iso2="EG" feature_code="PPL" state.geoname_id="7603259" timezone="Africa/Cairo" />
+  <City geoname_id="361394" name="Al Bawīţī" latitude="28.34827" longitude="28.86936" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="361405" name="Al Başalīyah Baḩrī" latitude="25.15" longitude="32.71667" country.iso2="EG" feature_code="PPL" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="361435" name="Al Balyanā" latitude="26.23648" longitude="32.00387" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="361457" name="Al Bājūr" latitude="30.43046" longitude="31.03679" country.iso2="EG" feature_code="PPL" state.geoname_id="360689" timezone="Africa/Cairo" />
+  <City geoname_id="361473" name="Al Badrashayn" latitude="29.85" longitude="31.26667" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="361478" name="Al Badārī" latitude="26.99306" longitude="31.41605" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="361495" name="Al ‘Ayyāţ" latitude="29.61972" longitude="31.2575" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="361546" name="Arīsh" latitude="31.13159" longitude="33.79844" country.iso2="EG" feature_code="PPLA" state.geoname_id="349401" timezone="Africa/Cairo" />
+  <City geoname_id="361612" name="Al ‘Alamayn" latitude="30.83007" longitude="28.95502" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="361661" name="Akhmīm" latitude="26.5622" longitude="31.74566" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="361702" name="Aga" latitude="30.94162" longitude="31.29039" country.iso2="EG" feature_code="PPL" state.geoname_id="361849" timezone="Africa/Cairo" />
+  <City geoname_id="361827" name="Ad Dilinjāt" latitude="30.82796" longitude="30.53552" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="361871" name="El Dabaa" latitude="31.02819" longitude="28.44498" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="361995" name="Abū Ţisht" latitude="26.12039" longitude="32.09543" country.iso2="EG" feature_code="PPL" state.geoname_id="350546" timezone="Africa/Cairo" />
+  <City geoname_id="362004" name="Abū Tīj" latitude="27.04514" longitude="31.31845" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="362028" name="Abu Suweir-el-Mahatta" latitude="30.56977" longitude="32.1146" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="362041" name="Abu Simbel" latitude="22.3457" longitude="31.61624" country.iso2="EG" feature_code="PPL" state.geoname_id="359787" timezone="Africa/Cairo" />
+  <City geoname_id="362277" name="Abū Qurqāş" latitude="27.93043" longitude="30.83826" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="362288" name="Abū Qīr" latitude="31.31104" longitude="30.06121" country.iso2="EG" feature_code="PPL" state.geoname_id="361059" timezone="Africa/Cairo" />
+  <City geoname_id="362485" name="Abū Kabīr" latitude="30.72508" longitude="31.67148" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="362552" name="Abū Ḩummuş" latitude="31.09311" longitude="30.31418" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="362615" name="Abū Ḩammād" latitude="30.53766" longitude="31.67875" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="362865" name="Abū an Numrus" latitude="29.95" longitude="31.2" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="362882" name="Abū al Maţāmīr" latitude="30.91018" longitude="30.17438" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="362973" name="Abnūb" latitude="27.26881" longitude="31.15232" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="374290" name="Hala'ib" latitude="22.22273" longitude="36.64679" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="408919" name="An Nūbārīyah" latitude="30.6687" longitude="30.07391" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="409361" name="Awlād Şaqr" latitude="30.93055" longitude="31.69864" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="410142" name="Bi’r al ‘Abd" latitude="31.01887" longitude="33.0098" country.iso2="EG" feature_code="PPLA2" state.geoname_id="349401" timezone="Africa/Cairo" />
+  <City geoname_id="410366" name="Al-Manākh" latitude="31.26786" longitude="32.28464" country.iso2="EG" feature_code="PPLX" state.geoname_id="358617" timezone="Africa/Cairo" />
+  <City geoname_id="415561" name="Badr" latitude="30.136" longitude="31.715" country.iso2="EG" feature_code="PPL" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="416047" name="Ar Riyāḑ" latitude="31.24193" longitude="30.94504" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="419435" name="Az Zarqā" latitude="31.20864" longitude="31.63528" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="421251" name="Dumyāţ al Jadīdah" latitude="31.43482" longitude="31.67506" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="421600" name="Badr" latitude="30.575" longitude="30.71111" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="433441" name="Banī Suwayf al Jadīdah" latitude="29.033" longitude="31.11408" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="433774" name="Aş Şāliḩīyah al Jadīdah" latitude="30.63146" longitude="31.93927" country.iso2="EG" feature_code="PPL" state.geoname_id="360016" timezone="Africa/Cairo" />
+  <City geoname_id="434129" name="Burj al ‘Arab al Jadīdah" latitude="30.88525" longitude="29.57721" country.iso2="EG" feature_code="PPL" state.geoname_id="361059" timezone="Africa/Cairo" />
+  <City geoname_id="434170" name="Madīnat Wādī an Naţrūn" latitude="30.37746" longitude="30.35032" country.iso2="EG" feature_code="PPL" state.geoname_id="361370" timezone="Africa/Cairo" />
+  <City geoname_id="434418" name="An Nāşirīyah" latitude="27.20583" longitude="31.19639" country.iso2="EG" feature_code="PPL" state.geoname_id="359781" timezone="Africa/Cairo" />
+  <City geoname_id="444473" name="Dār as Salām" latitude="26.27845" longitude="32.05608" country.iso2="EG" feature_code="PPL" state.geoname_id="347794" timezone="Africa/Cairo" />
+  <City geoname_id="6692512" name="El Gouna" latitude="27.39417" longitude="33.67825" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="6692518" name="Makadi Bay" latitude="26.99123" longitude="33.89952" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="7521348" name="Ain Sukhna" latitude="29.60018" longitude="32.31671" country.iso2="EG" feature_code="PPL" state.geoname_id="359797" timezone="Africa/Cairo" />
+  <City geoname_id="7799991" name="New Cairo" latitude="30.03" longitude="31.47" country.iso2="EG" feature_code="PPL" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="7799998" name="El Shorouk" latitude="30.13806" longitude="31.61556" country.iso2="EG" feature_code="PPL" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="7911550" name="Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī" latitude="30.03253" longitude="31.29625" country.iso2="EG" feature_code="PPLX" state.geoname_id="360631" timezone="Africa/Cairo" />
+  <City geoname_id="8134081" name="Al Qāhirah al Jadīdah" latitude="30.04214" longitude="31.44446" country.iso2="EG" feature_code="PPLX" timezone="Africa/Cairo" />
+  <City geoname_id="8134082" name="Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah" latitude="30.05618" longitude="31.42256" country.iso2="EG" feature_code="PPLX" timezone="Africa/Cairo" />
+  <City geoname_id="8521413" name="Saint Catherine" latitude="28.56191" longitude="33.94934" country.iso2="EG" feature_code="PPL" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="8555994" name="Shalateen" latitude="23.13235" longitude="35.59094" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="9073431" name="Aţ Ţārif" latitude="25.73826" longitude="32.63684" country.iso2="EG" feature_code="PPL" state.geoname_id="360483" timezone="Africa/Cairo" />
+  <City geoname_id="9075170" name="Būr Fu’ād" latitude="31.24408" longitude="32.31955" country.iso2="EG" feature_code="PPL" state.geoname_id="358617" timezone="Africa/Cairo" />
+  <City geoname_id="11608775" name="Munshāt ‘Alī Āghā" latitude="31.15791" longitude="30.70177" country.iso2="EG" feature_code="PPL" state.geoname_id="354500" timezone="Africa/Cairo" />
+  <City geoname_id="12056179" name="Shalātīn" latitude="23.13905" longitude="35.59821" country.iso2="EG" feature_code="PPL" state.geoname_id="361468" timezone="Africa/Cairo" />
+  <City geoname_id="12451089" name="Al-'Ubūr" latitude="30.22886" longitude="31.48149" country.iso2="EG" feature_code="PPLA2" state.geoname_id="360621" timezone="Africa/Cairo" />
+  <City geoname_id="12536488" name="Sānt Kātrīnā" latitude="28.56199" longitude="33.95005" country.iso2="EG" feature_code="PPLA2" state.geoname_id="355182" timezone="Africa/Cairo" />
+  <City geoname_id="12640357" name="Al-Khārijah" latitude="25.25" longitude="30.55" country.iso2="EG" feature_code="PPL" state.geoname_id="360483" timezone="Africa/Cairo" />
+  <City geoname_id="12640359" name="Al-Minyā al-Jadīdah" latitude="28.08639" longitude="30.81464" country.iso2="EG" feature_code="PPL" state.geoname_id="360688" timezone="Africa/Cairo" />
+  <City geoname_id="12640361" name="An-Najaylah" latitude="31.4071" longitude="26.5832" country.iso2="EG" feature_code="PPL" state.geoname_id="352603" timezone="Africa/Cairo" />
+  <City geoname_id="12640363" name="Ar-Rawḍah" latitude="31.32336" longitude="31.76122" country.iso2="EG" feature_code="PPL" state.geoname_id="358044" timezone="Africa/Cairo" />
+  <City geoname_id="12640364" name="Ash-Shaykh Zāyid" latitude="30.02" longitude="31" country.iso2="EG" feature_code="PPL" state.geoname_id="360997" timezone="Africa/Cairo" />
+  <City geoname_id="12640381" name="Yūsuf aṣ-Ṣiddīq" latitude="29.385" longitude="30.557" country.iso2="EG" feature_code="PPL" state.geoname_id="361323" timezone="Africa/Cairo" />
+  <City geoname_id="13118928" name="New Bani Sewif City" latitude="29.03556" longitude="31.11792" country.iso2="EG" feature_code="PPL" state.geoname_id="359171" timezone="Africa/Cairo" />
+  <City geoname_id="13680148" name="Aḍ-Ḍawāḥy" latitude="31.24408" longitude="32.27731" country.iso2="EG" feature_code="PPL" state.geoname_id="358617" timezone="Africa/Cairo" />
+  <City geoname_id="13680149" name="Az-Zuhūr" latitude="31.26504" longitude="32.26405" country.iso2="EG" feature_code="PPL" state.geoname_id="358617" timezone="Africa/Cairo" />
+</SeedData>

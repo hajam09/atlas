@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="1559582" name="Palau" iso2="PW" iso3="PLW" numeric_code="585" currency.code="USD" capital="Melekeok" continent="OC" dialling_code="680" languages="pau,sov,en-PW,tox,ja,fil,zh" timezones="Pacific/Palau" />
+  <State geoname_id="1559532" name="Ngatpang" country.iso2="PW" code="PW.11" type="ADM1" latitude="7.4869" longitude="134.51978" />
+  <State geoname_id="1559630" name="Sonsorol" country.iso2="PW" code="PW.16" type="ADM1" latitude="5.331" longitude="132.2206" />
+  <State geoname_id="1559774" name="Kayangel" country.iso2="PW" code="PW.05" type="ADM1" latitude="8.08353" longitude="134.7187" />
+  <State geoname_id="1559776" name="Hatohobei" country.iso2="PW" code="PW.04" type="ADM1" latitude="3.009" longitude="131.1236" />
+  <State geoname_id="1559964" name="Aimeliik" country.iso2="PW" code="PW.01" type="ADM1" latitude="7.445" longitude="134.49" />
+  <State geoname_id="4037645" name="Airai" country.iso2="PW" code="PW.02" type="ADM1" latitude="7.36698" longitude="134.51866" />
+  <State geoname_id="4037653" name="Angaur" country.iso2="PW" code="PW.03" type="ADM1" latitude="6.91118" longitude="134.13803" />
+  <State geoname_id="4037892" name="Koror" country.iso2="PW" code="PW.06" type="ADM1" latitude="7.339" longitude="134.4785" />
+  <State geoname_id="4037930" name="Melekeok" country.iso2="PW" code="PW.07" type="ADM1" latitude="7.494" longitude="134.6345" />
+  <State geoname_id="4037962" name="Ngaraard" country.iso2="PW" code="PW.08" type="ADM1" latitude="7.62" longitude="134.625" />
+  <State geoname_id="4037976" name="Ngchesar" country.iso2="PW" code="PW.12" type="ADM1" latitude="7.47" longitude="134.6" />
+  <State geoname_id="4038037" name="Ngarchelong" country.iso2="PW" code="PW.09" type="ADM1" latitude="7.708" longitude="134.62" />
+  <State geoname_id="4038043" name="Ngardmau" country.iso2="PW" code="PW.10" type="ADM1" latitude="7.6" longitude="134.573" />
+  <State geoname_id="4038068" name="Ngeremlengui" country.iso2="PW" code="PW.13" type="ADM1" latitude="7.53653" longitude="134.53826" />
+  <State geoname_id="4038179" name="Ngiwal" country.iso2="PW" code="PW.14" type="ADM1" latitude="7.558" longitude="134.621" />
+  <State geoname_id="4038261" name="Peleliu" country.iso2="PW" code="PW.15" type="ADM1" latitude="6.993" longitude="134.231" />
+  <City geoname_id="1559350" name="Ngermid Hamlet" latitude="7.33983" longitude="134.50163" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559400" name="Ngerbeched Hamlet" latitude="7.33249" longitude="134.47623" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559446" name="Koror" latitude="7.33978" longitude="134.47326" country.iso2="PW" feature_code="PPLA" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559484" name="Idid Hamlet" latitude="7.34299" longitude="134.48373" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559513" name="Ngerchemai Hamlet" latitude="7.35" longitude="134.4889" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559543" name="Ulimang" latitude="7.62416" longitude="134.64208" country.iso2="PW" feature_code="PPLA" state.geoname_id="4037962" timezone="Pacific/Palau" />
+  <City geoname_id="1559694" name="Meketii Hamlet" latitude="7.34708" longitude="134.48299" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559703" name="Ngerekebesang Hamlet" latitude="7.35444" longitude="134.44648" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559769" name="Ikelau Hamlet" latitude="7.34139" longitude="134.48201" country.iso2="PW" feature_code="PPLX" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559797" name="Meyungs Hamlet" latitude="7.35381" longitude="134.45963" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559804" name="Melekeok Village" latitude="7.49567" longitude="134.63671" country.iso2="PW" feature_code="PPLA" state.geoname_id="4037930" timezone="Pacific/Palau" />
+  <City geoname_id="1559814" name="Medalaii Hamlet" latitude="7.34391" longitude="134.46588" country.iso2="PW" feature_code="PPLX" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559820" name="Ngereklmadel" latitude="7.48826" longitude="134.48562" country.iso2="PW" feature_code="PPLA" state.geoname_id="1559532" timezone="Pacific/Palau" />
+  <City geoname_id="1559847" name="Iyebukel Hamlet" latitude="7.34929" longitude="134.48594" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="1559864" name="Imeong Hamlet" latitude="7.53134" longitude="134.52713" country.iso2="PW" feature_code="PPLA" state.geoname_id="4038068" timezone="Pacific/Palau" />
+  <City geoname_id="4036778" name="Ngchesar Hamlet" latitude="7.46932" longitude="134.60991" country.iso2="PW" feature_code="PPLA" state.geoname_id="4037976" timezone="Pacific/Palau" />
+  <City geoname_id="4038014" name="Ngerkeai" latitude="7.55456" longitude="134.63612" country.iso2="PW" feature_code="PPLA" state.geoname_id="4038179" timezone="Pacific/Palau" />
+  <City geoname_id="4038084" name="Ngerkeseuaol Hamlet" latitude="7.34301" longitude="134.48949" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="4038170" name="Mengellang" latitude="7.6957" longitude="134.63054" country.iso2="PW" feature_code="PPLA" state.geoname_id="4038037" timezone="Pacific/Palau" />
+  <City geoname_id="4038282" name="Angaur State" latitude="6.90601" longitude="134.12997" country.iso2="PW" feature_code="PPLA" state.geoname_id="4037653" timezone="Pacific/Palau" />
+  <City geoname_id="7670730" name="Tobi Village" latitude="3.00488" longitude="131.12168" country.iso2="PW" feature_code="PPLA" state.geoname_id="1559776" timezone="Pacific/Palau" />
+  <City geoname_id="7670816" name="Sonsorol Village" latitude="5.32608" longitude="132.21943" country.iso2="PW" feature_code="PPLA" state.geoname_id="1559630" timezone="Pacific/Palau" />
+  <City geoname_id="7670994" name="Kayangel" latitude="8.08228" longitude="134.71725" country.iso2="PW" feature_code="PPLA" state.geoname_id="1559774" timezone="Pacific/Palau" />
+  <City geoname_id="7671223" name="Kloulklubed" latitude="7.04192" longitude="134.25561" country.iso2="PW" feature_code="PPLA" state.geoname_id="4038261" timezone="Pacific/Palau" />
+  <City geoname_id="7701549" name="Ngetkib" latitude="7.36451" longitude="134.51484" country.iso2="PW" feature_code="PPLA" state.geoname_id="4037645" timezone="Pacific/Palau" />
+  <City geoname_id="7732276" name="Ngchemiangel" latitude="7.44613" longitude="134.47678" country.iso2="PW" feature_code="PPLA" state.geoname_id="1559964" timezone="Pacific/Palau" />
+  <City geoname_id="7732297" name="Ngardmau" latitude="7.60986" longitude="134.5744" country.iso2="PW" feature_code="PPLA" state.geoname_id="4038043" timezone="Pacific/Palau" />
+  <City geoname_id="7732415" name="Koror Town" latitude="7.34257" longitude="134.47888" country.iso2="PW" feature_code="PPL" state.geoname_id="4037892" timezone="Pacific/Palau" />
+  <City geoname_id="8063361" name="Ngerulmud" latitude="7.50077" longitude="134.6238" country.iso2="PW" feature_code="PPLC" state.geoname_id="4037930" timezone="Pacific/Palau" />
+</SeedData>

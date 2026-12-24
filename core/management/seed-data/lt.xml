@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="597427" name="Lithuania" iso2="LT" iso3="LTU" numeric_code="440" currency.code="EUR" capital="Vilnius" continent="EU" dialling_code="370" languages="lt,ru,pl" timezones="Europe/Vilnius" neighbours.iso2="PL,BY,RU,LV" latitude="55.41667" longitude="24" />
+  <State geoname_id="864389" name="Alytus" country.iso2="LT" code="LT.56" type="ADM1" latitude="54.16667" longitude="24.16667" />
+  <State geoname_id="864477" name="Kaunas" country.iso2="LT" code="LT.57" type="ADM1" latitude="55.16667" longitude="24" />
+  <State geoname_id="864478" name="Klaipėda County" country.iso2="LT" code="LT.58" type="ADM1" latitude="55.66667" longitude="21.33333" />
+  <State geoname_id="864479" name="Marijampolė County" country.iso2="LT" code="LT.59" type="ADM1" latitude="54.75" longitude="23.25" />
+  <State geoname_id="864480" name="Panevėžys" country.iso2="LT" code="LT.60" type="ADM1" latitude="55.91667" longitude="24.83333" />
+  <State geoname_id="864481" name="Siauliai" country.iso2="LT" code="LT.61" type="ADM1" latitude="56" longitude="23.33333" />
+  <State geoname_id="864482" name="Tauragė County" country.iso2="LT" code="LT.62" type="ADM1" latitude="55.33333" longitude="22.5" />
+  <State geoname_id="864483" name="Telsiai" country.iso2="LT" code="LT.63" type="ADM1" latitude="56.08333" longitude="22.16667" />
+  <State geoname_id="864484" name="Utena" country.iso2="LT" code="LT.64" type="ADM1" latitude="55.5" longitude="25.75" />
+  <State geoname_id="864485" name="Vilnius" country.iso2="LT" code="LT.65" type="ADM1" latitude="54.83333" longitude="25.33333" />
+  <City geoname_id="592778" name="Žiežmariai" latitude="54.80725" longitude="24.44073" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="592828" name="Žemaičių Naumiestis" latitude="55.35941" longitude="21.70364" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="592891" name="Zarasai" latitude="55.73225" longitude="26.25115" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="592942" name="Žagarė" latitude="56.36149" longitude="23.25094" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="593063" name="Visaginas" latitude="55.59678" longitude="26.43984" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="593086" name="Virbalis" latitude="54.62858" longitude="22.82272" country.iso2="LT" feature_code="PPL" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="593116" name="Vilnius" latitude="54.68916" longitude="25.2798" country.iso2="LT" feature_code="PPLC" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="593144" name="Vilkija" latitude="55.04609" longitude="23.58552" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="593153" name="Vilkaviskis" latitude="54.65167" longitude="23.03222" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="593191" name="Vievis" latitude="54.77258" longitude="24.81129" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="593218" name="Viekšniai" latitude="56.23598" longitude="22.51667" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="593222" name="Viečiūnai" latitude="54.055" longitude="24.055" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="593295" name="Vepriai" latitude="55.15079" longitude="24.57384" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="593303" name="Venta" latitude="56.19162" longitude="22.69528" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="593338" name="Veisiejai" latitude="54.1011" longitude="23.69614" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="593378" name="Varniai" latitude="55.74435" longitude="22.37251" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="593405" name="Senoji Varėna" latitude="54.25044" longitude="24.55088" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="593406" name="Varėna" latitude="54.21546" longitude="24.57538" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="593561" name="Vabalninkas" latitude="55.98151" longitude="24.74828" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="593572" name="Užventis" latitude="55.78264" longitude="22.65142" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="593672" name="Utena" latitude="55.4978" longitude="25.60462" country.iso2="LT" feature_code="PPLA" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="593733" name="Ukmerge" latitude="55.25" longitude="24.75" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="593746" name="Tytuvėnėliai" latitude="55.62345" longitude="23.17162" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="593748" name="Tytuvėnai" latitude="55.59791" longitude="23.20212" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="593871" name="Trakai" latitude="54.63783" longitude="24.93433" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="593926" name="Telsiai" latitude="55.98139" longitude="22.24722" country.iso2="LT" feature_code="PPLA" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="593959" name="Taurage" latitude="55.25222" longitude="22.28972" country.iso2="LT" feature_code="PPLA" state.geoname_id="864482" timezone="Europe/Vilnius" />
+  <City geoname_id="594050" name="Šventoji" latitude="56.0261" longitude="21.08411" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="594064" name="Švenčionys" latitude="55.135" longitude="26.159" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="594067" name="Švenčionėliai" latitude="55.16163" longitude="26.00177" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="594073" name="Šveicarija" latitude="55.04776" longitude="24.26475" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="594429" name="Smalininkai" latitude="55.07567" longitude="22.58363" country.iso2="LT" feature_code="PPL" state.geoname_id="864482" timezone="Europe/Vilnius" />
+  <City geoname_id="594488" name="Skuodas" latitude="56.27057" longitude="21.53208" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="594562" name="Būgai" latitude="55.41387" longitude="22.60894" country.iso2="LT" feature_code="PPL" state.geoname_id="864482" timezone="Europe/Vilnius" />
+  <City geoname_id="594585" name="Skaidiškės" latitude="54.61398" longitude="25.39573" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="594607" name="Širvintos" latitude="55.044" longitude="24.95446" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="594639" name="Simnas" latitude="54.382" longitude="23.646" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="594656" name="Silute" latitude="55.34889" longitude="21.48306" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="594693" name="Šilalė" latitude="55.4898" longitude="22.18692" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864482" timezone="Europe/Vilnius" />
+  <City geoname_id="594739" name="Šiauliai" latitude="55.93333" longitude="23.31667" country.iso2="LT" feature_code="PPLA" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="594744" name="Šiaulėnai" latitude="55.67835" longitude="23.40219" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="594767" name="Šėta" latitude="55.28063" longitude="24.25423" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="594776" name="Šeštokai" latitude="54.35842" longitude="23.44545" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="594814" name="Senieji Trakai" latitude="54.609" longitude="24.98" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="594848" name="Seirijai" latitude="54.22864" longitude="23.81735" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="594861" name="Šeduva" latitude="55.7493" longitude="23.7561" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="594867" name="Seda" latitude="56.16854" longitude="22.09071" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="594943" name="Sargėnai" latitude="54.94933" longitude="23.88316" country.iso2="LT" feature_code="PPLX" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="595016" name="Šalčininkai" latitude="54.30864" longitude="25.38677" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="595020" name="Salantai" latitude="56.0565" longitude="21.5689" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="595044" name="Šakiai" latitude="54.95339" longitude="23.04779" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="595087" name="Rusnė" latitude="55.2982" longitude="21.3712" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="595160" name="Rūdiškės" latitude="54.51609" longitude="24.83084" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="595174" name="Rudamina" latitude="54.59306" longitude="25.35047" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="595213" name="Rokiškis" latitude="55.95867" longitude="25.59466" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="595284" name="Rietavas" latitude="55.72708" longitude="21.92343" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="595356" name="Raudondvaris" latitude="54.94356" longitude="23.77141" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="595378" name="Raseiniai" latitude="55.37973" longitude="23.12386" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="595387" name="Ramygala" latitude="55.514" longitude="24.3" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="595393" name="Ramučiai" latitude="54.9483" longitude="24.0305" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="595449" name="Radviliskis" latitude="55.81667" longitude="23.53333" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="595596" name="Prienai" latitude="54.636" longitude="23.94585" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="595598" name="Priekulė" latitude="55.55427" longitude="21.31903" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="595689" name="Plunge" latitude="55.91139" longitude="21.84417" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="595726" name="Plateliai" latitude="56.04657" longitude="21.81615" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="595842" name="Pervalka" latitude="55.41486" longitude="21.09774" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="595997" name="Pasvalys" latitude="56.06251" longitude="24.39965" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="596102" name="Papilė" latitude="56.15091" longitude="22.79502" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="596128" name="Panevėžys" latitude="55.73186" longitude="24.35983" country.iso2="LT" feature_code="PPLA" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="596144" name="Pandėlys" latitude="56.0265" longitude="25.2264" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="596178" name="Paluknys" latitude="54.50126" longitude="24.9855" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="596238" name="Palanga" latitude="55.9175" longitude="21.06861" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="596260" name="Pakruojis" latitude="55.97889" longitude="23.85508" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="596399" name="Pagėgiai" latitude="55.13793" longitude="21.91378" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864482" timezone="Europe/Vilnius" />
+  <City geoname_id="596473" name="Pabradė" latitude="54.981" longitude="25.761" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="596479" name="Fabijoniškės" latitude="54.73333" longitude="25.24167" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="596544" name="Obeliai" latitude="55.96895" longitude="25.15648" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="596612" name="Nida" latitude="55.3086" longitude="20.99651" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="596643" name="Neringa" latitude="55.37194" longitude="21.06472" country.iso2="LT" feature_code="PPLL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="596661" name="Nemėžis" latitude="54.63629" longitude="25.35455" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="596664" name="Nemenčinė" latitude="54.84776" longitude="25.46992" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="596713" name="Naujoji Vilnia" latitude="54.69515" longitude="25.41969" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="596719" name="Naujoji Akmene" latitude="56.31667" longitude="22.9" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="596758" name="Naujamiestis" latitude="55.68691" longitude="24.15369" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="596867" name="Molėtai" latitude="55.22469" longitude="25.41688" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="597070" name="Merkinė" latitude="54.16252" longitude="24.18523" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="597188" name="Mazeikiai" latitude="56.31667" longitude="22.33333" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="597199" name="Matuizos" latitude="54.2753" longitude="24.68003" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="597231" name="Marijampolė" latitude="54.55787" longitude="23.35004" country.iso2="LT" feature_code="PPLA" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="597440" name="Linkuva" latitude="56.08596" longitude="23.97061" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="597532" name="Lentvaris" latitude="54.64364" longitude="25.05162" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="597568" name="Leipalingis" latitude="54.09091" longitude="23.8587" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="597596" name="Lazdijai" latitude="54.23326" longitude="23.51466" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="597602" name="Lavoriškės" latitude="54.706" longitude="25.643" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="597729" name="Kybartai" latitude="54.63858" longitude="22.76316" country.iso2="LT" feature_code="PPL" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="597769" name="Kuršėnai" latitude="56.00318" longitude="22.93662" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="597806" name="Kupiskis" latitude="55.84027" longitude="24.97976" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="597881" name="Kulautuva" latitude="54.94212" longitude="23.64218" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="597904" name="Kudirkos Naumiestis" latitude="54.77353" longitude="22.86138" country.iso2="LT" feature_code="PPL" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="597989" name="Kretinga" latitude="55.8888" longitude="21.24448" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="598098" name="Klaipėda" latitude="55.7068" longitude="21.13912" country.iso2="LT" feature_code="PPLA" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="598257" name="Kelmė" latitude="55.63009" longitude="22.9349" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="598272" name="Kėdainiai" latitude="55.28782" longitude="23.97275" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598286" name="Kazlų Rūda" latitude="54.749" longitude="23.49" country.iso2="LT" feature_code="PPL" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="598304" name="Kavarskas" latitude="55.434" longitude="24.928" country.iso2="LT" feature_code="PPL" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="598316" name="Kaunas" latitude="54.90156" longitude="23.90909" country.iso2="LT" feature_code="PPLA" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598392" name="Karmėlava" latitude="54.97055" longitude="24.06182" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598512" name="Kalvarija" latitude="54.417" longitude="23.223" country.iso2="LT" feature_code="PPL" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="598567" name="Kaišiadorys" latitude="54.86528" longitude="24.46815" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598599" name="Kačerginė" latitude="54.93321" longitude="23.71605" country.iso2="LT" feature_code="PPLX" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598655" name="Jurbarkas" latitude="55.07556" longitude="22.76416" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864482" timezone="Europe/Vilnius" />
+  <City geoname_id="598657" name="Juragiai" latitude="54.79483" longitude="23.80337" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598690" name="Juodupė" latitude="56.087" longitude="25.607" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="598706" name="Juodkrantė" latitude="55.53727" longitude="21.11802" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="598796" name="Joniškis" latitude="56.23939" longitude="23.61541" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="598818" name="Jonava" latitude="55.08014" longitude="24.27544" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598854" name="Jieznas" latitude="54.59937" longitude="24.17593" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="598998" name="Ignalina" latitude="55.34063" longitude="26.16049" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="599142" name="Grinkiškis" latitude="55.55516" longitude="23.63659" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="599161" name="Grigiškės" latitude="54.68333" longitude="25.08333" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="599420" name="Gelgaudiškis" latitude="55.07688" longitude="22.97699" country.iso2="LT" feature_code="PPL" state.geoname_id="864479" timezone="Europe/Vilnius" />
+  <City geoname_id="599504" name="Garliava" latitude="54.82139" longitude="23.8713" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="599506" name="Gargždai" latitude="55.70951" longitude="21.39441" country.iso2="LT" feature_code="PPL" state.geoname_id="864478" timezone="Europe/Vilnius" />
+  <City geoname_id="599579" name="Ežerėlis" latitude="54.88315" longitude="23.60396" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="599602" name="Elektrėnai" latitude="54.78544" longitude="24.66302" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="599614" name="Eišiškės" latitude="54.17414" longitude="24.99917" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="599628" name="Eigirdžiai" latitude="56.00978" longitude="22.37662" country.iso2="LT" feature_code="PPL" state.geoname_id="864483" timezone="Europe/Vilnius" />
+  <City geoname_id="599686" name="Dusetos" latitude="55.74635" longitude="25.84562" country.iso2="LT" feature_code="PPL" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="599727" name="Dūkštas" latitude="55.522" longitude="26.321" country.iso2="LT" feature_code="PPL" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="599757" name="Druskininkai" latitude="54.01573" longitude="23.98703" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="599808" name="Dotnuva" latitude="55.36832" longitude="23.88408" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="599815" name="Domeikava" latitude="54.96758" longitude="23.91615" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="600040" name="Daugai" latitude="54.36667" longitude="24.33333" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="600213" name="Butrimonys" latitude="54.50321" longitude="24.25549" country.iso2="LT" feature_code="PPL" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="600438" name="Birzai" latitude="56.2" longitude="24.75" country.iso2="LT" feature_code="PPL" state.geoname_id="864480" timezone="Europe/Vilnius" />
+  <City geoname_id="600443" name="Birštonas" latitude="54.608" longitude="24.034" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="600688" name="Baltoji Vokė" latitude="54.60002" longitude="25.19318" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="600765" name="Baisogala" latitude="55.64" longitude="23.733" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="600887" name="Aukštelkai" latitude="55.84844" longitude="23.6331" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="600896" name="Aukstadvaris" latitude="54.57946" longitude="24.52683" country.iso2="LT" feature_code="PPL" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="600962" name="Ariogala" latitude="55.262" longitude="23.477" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="600994" name="Anykščiai" latitude="55.52557" longitude="25.10264" country.iso2="LT" feature_code="PPL" state.geoname_id="864484" timezone="Europe/Vilnius" />
+  <City geoname_id="601041" name="Antakalnis" latitude="54.70781" longitude="25.31706" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="601084" name="Alytus" latitude="54.39574" longitude="24.03885" country.iso2="LT" feature_code="PPLA" state.geoname_id="864389" timezone="Europe/Vilnius" />
+  <City geoname_id="601116" name="Alksniupiai" latitude="55.81494" longitude="23.77639" country.iso2="LT" feature_code="PPL" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="601138" name="Aleksotas" latitude="54.88037" longitude="23.90842" country.iso2="LT" feature_code="PPLX" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="601182" name="Akmenė" latitude="56.25" longitude="22.75" country.iso2="LT" feature_code="PPLA2" state.geoname_id="864481" timezone="Europe/Vilnius" />
+  <City geoname_id="6618486" name="Dainava (Kaunas)" latitude="54.91525" longitude="23.96831" country.iso2="LT" feature_code="PPLX" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="6955408" name="Naujininkai" latitude="54.66425" longitude="25.28418" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="7117229" name="Linksmakalnis" latitude="54.75792" longitude="23.92848" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="8714608" name="Karoliniškės" latitude="54.69034" longitude="25.21903" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="9610004" name="Šilainiai" latitude="54.92911" longitude="23.88599" country.iso2="LT" feature_code="PPLX" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="9610008" name="Eiguliai" latitude="54.93133" longitude="23.93243" country.iso2="LT" feature_code="PPLX" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="9610015" name="Akademija (Kaunas)" latitude="54.8964" longitude="23.82411" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="9610016" name="Noreikiškės" latitude="54.88737" longitude="23.84771" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="9610406" name="Mastaiciai" latitude="54.81998" longitude="23.84462" country.iso2="LT" feature_code="PPL" state.geoname_id="864477" timezone="Europe/Vilnius" />
+  <City geoname_id="10062599" name="Pašilaičiai" latitude="54.73429" longitude="25.21912" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062600" name="Pilaitė" latitude="54.69981" longitude="25.18393" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062601" name="Justiniškės" latitude="54.71664" longitude="25.2174" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062602" name="Šeškinė" latitude="54.70972" longitude="25.25053" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062605" name="Lazdynai" latitude="54.66815" longitude="25.20684" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062606" name="Vilkpėdė" latitude="54.66969" longitude="25.2477" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062607" name="Naujamiestis" latitude="54.67951" longitude="25.26855" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+  <City geoname_id="10062609" name="Rasos" latitude="54.67877" longitude="25.31173" country.iso2="LT" feature_code="PPLX" state.geoname_id="864485" timezone="Europe/Vilnius" />
+</SeedData>

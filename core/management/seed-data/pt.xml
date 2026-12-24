@@ -1,0 +1,1105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="2264397" name="Portugal" iso2="PT" iso3="PRT" numeric_code="620" currency.code="EUR" capital="Lisbon" continent="EU" dialling_code="351" languages="pt-PT,mwl" timezones="Atlantic/Azores,Atlantic/Madeira,Europe/Lisbon" neighbours.iso2="ES" latitude="39.6945" longitude="-8.13057" />
+  <State geoname_id="2262961" name="Setúbal" country.iso2="PT" code="PT.19" type="ADM1" latitude="38.34957" longitude="-8.58651" />
+  <State geoname_id="2263478" name="Santarém" country.iso2="PT" code="PT.18" type="ADM1" latitude="39.28881" longitude="-8.50192" />
+  <State geoname_id="2264507" name="Portalegre" country.iso2="PT" code="PT.16" type="ADM1" latitude="39.25" longitude="-7.58333" />
+  <State geoname_id="2267056" name="Lisbon" country.iso2="PT" code="PT.14" type="ADM1" latitude="39" longitude="-9.13333" />
+  <State geoname_id="2267094" name="Leiria" country.iso2="PT" code="PT.13" type="ADM1" latitude="39.7205" longitude="-8.81403" />
+  <State geoname_id="2268337" name="Faro" country.iso2="PT" code="PT.09" type="ADM1" latitude="37.2" longitude="-8.16667" />
+  <State geoname_id="2268404" name="Évora" country.iso2="PT" code="PT.08" type="ADM1" latitude="38.58333" longitude="-7.83333" />
+  <State geoname_id="2269513" name="Castelo Branco" country.iso2="PT" code="PT.06" type="ADM1" latitude="39.95658" longitude="-7.52323" />
+  <State geoname_id="2270984" name="Beja" country.iso2="PT" code="PT.03" type="ADM1" latitude="37.84204" longitude="-7.91855" />
+  <State geoname_id="2593105" name="Madeira" country.iso2="PT" code="PT.10" type="ADM1" latitude="32.76737" longitude="-16.94699" />
+  <State geoname_id="2732264" name="Viseu" country.iso2="PT" code="PT.22" type="ADM1" latitude="40.82747" longitude="-7.79816" />
+  <State geoname_id="2732437" name="Vila Real" country.iso2="PT" code="PT.21" type="ADM1" latitude="41.54355" longitude="-7.59915" />
+  <State geoname_id="2732772" name="Viana do Castelo" country.iso2="PT" code="PT.20" type="ADM1" latitude="41.89649" longitude="-8.5063" />
+  <State geoname_id="2735941" name="Porto" country.iso2="PT" code="PT.17" type="ADM1" latitude="41.22852" longitude="-8.32691" />
+  <State geoname_id="2738782" name="Guarda" country.iso2="PT" code="PT.11" type="ADM1" latitude="40.64223" longitude="-7.2185" />
+  <State geoname_id="2740636" name="Coimbra" country.iso2="PT" code="PT.07" type="ADM1" latitude="40.1925" longitude="-8.32963" />
+  <State geoname_id="2742026" name="Bragança" country.iso2="PT" code="PT.05" type="ADM1" latitude="41.83615" longitude="-6.76346" />
+  <State geoname_id="2742031" name="Braga" country.iso2="PT" code="PT.04" type="ADM1" latitude="41.54821" longitude="-8.42545" />
+  <State geoname_id="2742610" name="Aveiro" country.iso2="PT" code="PT.02" type="ADM1" latitude="40.72974" longitude="-8.4815" />
+  <State geoname_id="3411865" name="Azores" country.iso2="PT" code="PT.23" type="ADM1" latitude="37.80847" longitude="-25.47466" />
+  <City geoname_id="2261447" name="Zibreira" latitude="39.48257" longitude="-8.60994" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2261486" name="Zambujeira do Mar" latitude="37.52799" longitude="-8.78483" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2261572" name="Vimeiro" latitude="39.17768" longitude="-9.31702" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2261577" name="Vila Viçosa" latitude="38.7777" longitude="-7.41793" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2261582" name="Vila Verde dos Francos" latitude="39.15489" longitude="-9.11512" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2261584" name="Vila Velha de Ródão" latitude="39.65646" longitude="-7.6767" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2261598" name="Vila Real de Santo António" latitude="37.195" longitude="-7.41766" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2261617" name="Vila Nova de Milfontes" latitude="37.72377" longitude="-8.78278" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2261620" name="Vila Nova da Barquinha" latitude="39.46081" longitude="-8.43588" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2261639" name="Vila Franca de Xira" latitude="38.95525" longitude="-8.98966" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2261643" name="Vila Flor" latitude="41.30904" longitude="-7.15378" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2261648" name="Vila do Bispo" latitude="37.08317" longitude="-8.91144" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2261649" name="Vila de Rei" latitude="39.67604" longitude="-8.14577" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2261654" name="Vila Chã de Ourique" latitude="39.17219" longitude="-8.76658" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2261658" name="Vila Baleira" latitude="33.05919" longitude="-16.33371" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2261673" name="Vieira de Leiria" latitude="39.86945" longitude="-8.93238" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2261675" name="Vidigueira" latitude="38.20995" longitude="-7.8005" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2261687" name="Vidais" latitude="39.36886" longitude="-9.04916" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2261694" name="Viana do Alentejo" latitude="38.33458" longitude="-8.0044" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2261697" name="Vialonga" latitude="38.87206" longitude="-9.07805" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2261698" name="Vestiaria" latitude="39.55271" longitude="-8.9979" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2261732" name="Ventosa" latitude="39.12696" longitude="-9.08423" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2261740" name="Vendas Novas" latitude="38.67706" longitude="-8.45792" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2261760" name="Venda do Pinheiro" latitude="38.92365" longitude="-9.23178" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262029" name="Vale do Paraíso" latitude="39.11529" longitude="-8.88575" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262092" name="Vale de Santarém" latitude="39.19052" longitude="-8.72735" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2262189" name="Vale de Figueira" latitude="39.30569" longitude="-8.62876" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2262373" name="Vale da Amoreira" latitude="39.06969" longitude="-7.69849" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2262432" name="Valado de Frades" latitude="39.58432" longitude="-9.0229" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262461" name="Urra" latitude="39.2283" longitude="-7.39856" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2262465" name="Unhos" latitude="38.81958" longitude="-9.12007" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262471" name="Ulmeiro" latitude="39.67401" longitude="-8.65882" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262478" name="Turquel" latitude="39.46411" longitude="-8.97743" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262481" name="Tunes" latitude="37.16592" longitude="-8.25919" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2262506" name="Trigaches" latitude="38.09064" longitude="-7.97196" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2262540" name="Tramagal" latitude="39.45" longitude="-8.25" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2262544" name="Trafaria" latitude="38.67222" longitude="-9.23268" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2262581" name="Torres Vedras" latitude="39.09109" longitude="-9.2586" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262582" name="Torres Novas" latitude="39.47581" longitude="-8.54348" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2262644" name="Tomar" latitude="39.60199" longitude="-8.40924" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2262687" name="Terrugem" latitude="38.70647" longitude="-9.28693" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262712" name="Telheiro" latitude="39.71082" longitude="-8.91181" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262744" name="Tavira" latitude="37.12734" longitude="-7.64861" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2262812" name="Soutocico" latitude="39.70042" longitude="-8.74002" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262815" name="Souto da Carpalhosa" latitude="39.84867" longitude="-8.83506" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262865" name="Sobreda" latitude="38.64961" longitude="-9.18977" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2262867" name="Sobralinho" latitude="38.91703" longitude="-9.02656" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262871" name="Sobral de Monte Agraço" latitude="39.01958" longitude="-9.15081" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262912" name="Sintra" latitude="38.4757" longitude="-9.38833" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262917" name="Sines" latitude="37.95622" longitude="-8.86979" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2262926" name="Silves" latitude="37.18921" longitude="-8.43822" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2262944" name="Silveira" latitude="39.1112" longitude="-9.3643" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262957" name="Sesimbra" latitude="38.44451" longitude="-9.10149" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2262963" name="Setúbal" latitude="38.5244" longitude="-8.8882" country.iso2="PT" feature_code="PPLA" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2262968" name="Sete Rios" latitude="38.74134" longitude="-9.16133" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2262984" name="Sismaria" latitude="39.88059" longitude="-8.8654" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2262987" name="Sertã" latitude="39.80205" longitude="-8.09589" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2263016" name="Serra do Bouro" latitude="39.45461" longitude="-9.17819" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263025" name="Serra de El-Rei" latitude="39.33291" longitude="-9.26843" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263049" name="Serpa" latitude="37.94581" longitude="-7.59754" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263071" name="Senhora da Luz" latitude="37.08771" longitude="-8.72649" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263072" name="Senhora da Graça dos Padrões" latitude="37.56481" longitude="-7.97133" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263115" name="Seixal" latitude="38.64008" longitude="-9.10141" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263117" name="Seixal" latitude="32.82322" longitude="-17.10941" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263166" name="Sarilhos Pequenos" latitude="38.68176" longitude="-8.98231" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263172" name="Sardoal" latitude="39.53449" longitude="-8.16119" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263190" name="São Vicente do Paul" latitude="39.34946" longitude="-8.62221" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263197" name="São Vicente" latitude="32.79673" longitude="-17.04323" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263207" name="São Teotónio" latitude="37.51282" longitude="-8.70708" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263228" name="São Roque" latitude="32.66667" longitude="-16.91667" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263245" name="São Pedro da Cadeira" latitude="39.06983" longitude="-9.37174" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263262" name="São Miguel de Rio Torto" latitude="39.43333" longitude="-8.21667" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263273" name="São Matias" latitude="38.10932" longitude="-7.85638" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263275" name="São Martinho do Porto" latitude="39.51444" longitude="-9.13111" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263284" name="São Martinho" latitude="32.6448" longitude="-16.93843" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263286" name="São Marcos da Serra" latitude="37.361" longitude="-8.37764" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263298" name="São Luis" latitude="37.71556" longitude="-8.66472" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263309" name="São Julião do Tojal" latitude="38.86032" longitude="-9.12773" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263311" name="São Julião" latitude="39.32268" longitude="-7.31106" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2263319" name="São Jorge" latitude="39.63518" longitude="-8.84661" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263320" name="São Jorge" latitude="32.81667" longitude="-16.9" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263322" name="São João dos Montes" latitude="38.93944" longitude="-9.01892" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263326" name="São João da Talha" latitude="38.82378" longitude="-9.09719" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263327" name="São João das Lampas" latitude="38.87376" longitude="-9.39842" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263341" name="São Gonçalo" latitude="32.65772" longitude="-16.87088" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263352" name="São Domingos de Rana" latitude="38.70194" longitude="-9.34083" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263375" name="São Brissos" latitude="38.07203" longitude="-7.9465" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263377" name="São Brás de Alportel" latitude="37.1531" longitude="-7.88751" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263393" name="São Bartolomeu de Messines" latitude="37.25648" longitude="-8.28672" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263401" name="São Bartolomeu" latitude="39.27511" longitude="-9.27885" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263418" name="Santo da Serra" latitude="32.72246" longitude="-16.81991" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263426" name="Santo António da Charneca" latitude="38.62561" longitude="-9.03043" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263432" name="Santo António" latitude="32.66138" longitude="-16.93482" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263434" name="Santo Antão do Tojal" latitude="38.85151" longitude="-9.13975" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263438" name="Santo André" latitude="39.05532" longitude="-8.24414" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2263439" name="Santo André" latitude="38.06078" longitude="-8.7822" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263458" name="Santiago do Cacém" latitude="38.01693" longitude="-8.69475" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263464" name="Santa Vitória" latitude="37.96891" longitude="-8.02664" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263480" name="Santarém" latitude="39.23379" longitude="-8.68617" country.iso2="PT" feature_code="PPLA" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263491" name="Santana" latitude="32.8" longitude="-16.88333" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263496" name="Santa Maria Maior" latitude="32.64838" longitude="-16.89087" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263508" name="Santa Margarida da Coutada" latitude="39.45" longitude="-8.31667" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263518" name="Santa Luzia" latitude="37.10224" longitude="-7.66202" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263519" name="Santa Luzia" latitude="32.65675" longitude="-16.9054" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263523" name="Santa Iria da Azóia" latitude="38.8411" longitude="-9.09908" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263540" name="Santa Cruz" latitude="32.68806" longitude="-16.79388" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263541" name="Santa Clara de Louredo" latitude="37.97106" longitude="-7.872" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263547" name="Santa Catarina da Serra" latitude="39.6796" longitude="-8.68679" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263558" name="Santa Bárbara de Nexe" latitude="37.10619" longitude="-7.96648" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263584" name="Samouco" latitude="38.72035" longitude="-9.00471" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263586" name="Samora Correia" latitude="38.93709" longitude="-8.87178" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263596" name="Salvaterra de Magos" latitude="39.02788" longitude="-8.7935" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263600" name="Salvada" latitude="37.93771" longitude="-7.77448" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2263609" name="Salir de Matos" latitude="39.43186" longitude="-9.09479" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263650" name="Sagres" latitude="37.00864" longitude="-8.94311" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2263667" name="Sacavém" latitude="38.79202" longitude="-9.10801" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263732" name="Rosairinho" latitude="38.67734" longitude="-9.00836" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2263823" name="Rio Maior" latitude="39.33732" longitude="-8.93906" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263827" name="Rio de Mouro" latitude="38.76613" longitude="-9.32804" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2263905" name="Ribeira Brava" latitude="32.67483" longitude="-17.06288" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2263923" name="Riachos" latitude="39.44472" longitude="-8.5142" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2263968" name="Reixida" latitude="39.68312" longitude="-8.77934" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263974" name="Reguengos de Monsaraz" latitude="38.42529" longitude="-7.53494" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2263977" name="Reguengo do Fetal" latitude="39.64066" longitude="-8.76367" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2263982" name="Reguengo" latitude="39.29801" longitude="-7.39234" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2264009" name="Redondo" latitude="38.64872" longitude="-7.54708" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2264087" name="Ramada" latitude="38.80368" longitude="-9.1877" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264169" name="Quinta do Anjo" latitude="38.56753" longitude="-8.94228" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2264181" name="Quinta de Santo António" latitude="38.65314" longitude="-9.23542" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2264268" name="Queluz" latitude="38.75657" longitude="-9.25451" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264269" name="Quelfes" latitude="37.06003" longitude="-7.82158" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2264270" name="Queijas" latitude="38.71925" longitude="-9.26255" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264299" name="Quarteira" latitude="37.06946" longitude="-8.10064" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2264314" name="Proença-a-Nova" latitude="39.7522" longitude="-7.9239" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2264324" name="Prazeres" latitude="32.75104" longitude="-17.20433" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2264330" name="Praia do Ribatejo" latitude="39.46667" longitude="-8.35" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2264341" name="Pragal" latitude="38.67459" longitude="-9.16981" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2264351" name="Póvoa e Meadas" latitude="39.51046" longitude="-7.51765" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2264357" name="Póvoa de Santo Adrião" latitude="38.8" longitude="-9.16667" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264359" name="Póvoa de Santa Iria" latitude="38.86101" longitude="-9.06453" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264403" name="Porto Salvo" latitude="38.72293" longitude="-9.30473" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264412" name="Porto Moniz" latitude="32.86681" longitude="-17.16667" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2264427" name="Porto de Mós" latitude="39.60191" longitude="-8.81839" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2264428" name="Porto de Mós" latitude="37.08534" longitude="-8.68366" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2264440" name="Porto da Cruz" latitude="32.76667" longitude="-16.83333" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2264442" name="Porto Covo" latitude="37.85256" longitude="-8.79018" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2264444" name="Porto Carro" latitude="39.64391" longitude="-8.89396" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2264456" name="Portimão" latitude="37.13856" longitude="-8.53775" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2264503" name="Portel" latitude="38.30697" longitude="-7.70244" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2264508" name="Portalegre" latitude="39.29379" longitude="-7.43122" country.iso2="PT" feature_code="PPLA" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2264519" name="Porches" latitude="37.12665" longitude="-8.40162" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2264526" name="Pontinha" latitude="38.76771" longitude="-9.19935" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264527" name="Pontével" latitude="39.14945" longitude="-8.8388" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2264538" name="Ponte de Sôr" latitude="39.24964" longitude="-8.01009" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2264557" name="Ponta do Sol" latitude="32.6798" longitude="-17.1" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2264558" name="Ponta do Pargo" latitude="32.81137" longitude="-17.24862" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2264575" name="Pombal" latitude="39.91674" longitude="-8.62847" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2264644" name="Poceirão" latitude="38.83095" longitude="-8.79365" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2264691" name="Pinheiro Grande" latitude="39.39212" longitude="-8.4341" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2264718" name="Pinhal Novo" latitude="38.63106" longitude="-8.91376" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2264736" name="Piedade" latitude="38.67005" longitude="-9.15852" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2264811" name="Pero Pinheiro" latitude="38.85783" longitude="-9.32352" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264847" name="Pereiro da Palhacana" latitude="39.04345" longitude="-9.11099" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2264900" name="Pêra" latitude="37.12296" longitude="-8.34115" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2264923" name="Peniche" latitude="39.3558" longitude="-9.38112" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2264933" name="Penedo Gordo" latitude="37.98477" longitude="-7.91651" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2264988" name="Pego" latitude="39.46146" longitude="-8.14955" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2265000" name="Pedrógão Grande" latitude="39.91835" longitude="-8.1459" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265003" name="Pedrógão" latitude="39.52218" longitude="-8.59217" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2265098" name="Paul do Mar" latitude="32.75898" longitude="-17.23025" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2265120" name="Pataias" latitude="39.66978" longitude="-8.9958" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265169" name="Parede" latitude="38.69282" longitude="-9.35412" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265180" name="Parchal" latitude="37.13827" longitude="-8.51703" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2265223" name="Palmela" latitude="38.56902" longitude="-8.90126" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2265300" name="Paialvo" latitude="39.56176" longitude="-8.46679" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2265315" name="Paderne" latitude="37.17935" longitude="-8.2015" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2265326" name="Paço de Arcos" latitude="38.69569" longitude="-9.29143" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265386" name="Ourique" latitude="37.6539" longitude="-8.22569" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2265388" name="Ourém" latitude="39.64167" longitude="-8.5919" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2265394" name="Ota" latitude="39.11199" longitude="-8.99105" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265422" name="Olival Basto" latitude="38.79079" longitude="-9.16621" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265428" name="Olival" latitude="38.77079" longitude="-9.25015" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265432" name="Olivais" latitude="38.76994" longitude="-9.10674" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265434" name="Olhos de Água" latitude="37.09024" longitude="-8.19168" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2265437" name="Olho Marinho" latitude="39.32791" longitude="-9.23179" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265447" name="Olhão" latitude="37.0286" longitude="-7.8411" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2265448" name="Olhalvo" latitude="39.09893" longitude="-9.06545" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265450" name="Oleiros" latitude="39.91893" longitude="-7.9137" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2265454" name="Ulgueira" latitude="38.78642" longitude="-9.47594" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265464" name="Oeiras" latitude="38.69105" longitude="-9.31085" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265467" name="Odivelas" latitude="38.79269" longitude="-9.1838" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265472" name="Odemira" latitude="37.59798" longitude="-8.63972" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2265485" name="Óbidos" latitude="39.36055" longitude="-9.1567" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265494" name="Nossa Senhora do Monte" latitude="32.66667" longitude="-16.9" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2265525" name="Nisa" latitude="39.51499" longitude="-7.64908" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2265537" name="Neves" latitude="38.0227" longitude="-7.81344" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2265552" name="Nazaré" latitude="39.60289" longitude="-9.06836" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265589" name="Nadrupe" latitude="39.23803" longitude="-9.28238" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265591" name="Nadadouro" latitude="39.41927" longitude="-9.19091" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265680" name="Mourão" latitude="38.38356" longitude="-7.34189" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2265686" name="Moura" latitude="38.1401" longitude="-7.44856" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2265726" name="Moscavide e Portela" latitude="38.77929" longitude="-9.10222" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2265762" name="Mora" latitude="38.94351" longitude="-8.16434" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2265788" name="Montijo" latitude="38.70675" longitude="-8.97388" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2265841" name="Monte Redondo" latitude="39.8993" longitude="-8.83171" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265844" name="Monte Real" latitude="39.8521" longitude="-8.86349" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2265888" name="Montemor-o-Novo" latitude="38.64812" longitude="-8.21455" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2265914" name="Monte Gordo" latitude="37.18192" longitude="-7.45225" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2265927" name="Monte Estoril" latitude="38.70636" longitude="-9.40595" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266234" name="Montargil" latitude="39.07771" longitude="-8.17044" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2266235" name="Montalvo" latitude="39.48333" longitude="-8.3" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266240" name="Montalvinho" latitude="39.48423" longitude="-8.30685" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266249" name="Monsanto" latitude="39.46203" longitude="-8.7118" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266259" name="Monforte" latitude="39.05318" longitude="-7.43689" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2266268" name="Monchique" latitude="37.31775" longitude="-8.55529" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2266272" name="Moncarapacho" latitude="37.0836" longitude="-7.78763" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2266275" name="Mombeja" latitude="38.02405" longitude="-8.03778" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2266277" name="Moleanos" latitude="39.50349" longitude="-8.77788" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266298" name="Moita dos Ferreiros" latitude="39.24825" longitude="-9.22355" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266319" name="Moita" latitude="38.65078" longitude="-8.99038" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2266334" name="Moinhos" latitude="39.85012" longitude="-8.90844" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266335" name="Moinhos" latitude="39.75094" longitude="-8.84291" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266380" name="Mira" latitude="39.54315" longitude="-8.71505" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266388" name="Minde" latitude="39.51631" longitude="-8.68799" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266389" name="Minas de São Domingos" latitude="37.67322" longitude="-7.49765" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2266411" name="Milharado" latitude="38.94732" longitude="-9.19914" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266415" name="Milagres" latitude="39.79002" longitude="-8.79351" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266425" name="Mexilhoeira Grande" latitude="37.15858" longitude="-8.61487" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2266442" name="Mértola" latitude="37.64304" longitude="-7.6611" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2266464" name="Mem Martins" latitude="38.79443" longitude="-9.34284" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266501" name="Meia Via" latitude="39.47465" longitude="-8.49887" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266523" name="Meca" latitude="39.08178" longitude="-9.03459" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266606" name="Mata" latitude="39.80764" longitude="-8.76937" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266621" name="Massamá" latitude="38.75279" longitude="-9.2811" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266629" name="Marvila" latitude="38.73981" longitude="-9.10165" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266633" name="Marvão" latitude="39.39377" longitude="-7.37663" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2266648" name="Martinchel" latitude="39.53622" longitude="-8.3118" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266680" name="Marmelete" latitude="37.31014" longitude="-8.66813" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2266702" name="Marinhais" latitude="39.0473" longitude="-8.70236" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266703" name="Marinha Grande" latitude="39.74769" longitude="-8.93228" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266762" name="Manta Rota" latitude="37.16849" longitude="-7.51804" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2266777" name="Malveira" latitude="38.93213" longitude="-9.25779" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266865" name="Mafra" latitude="38.93793" longitude="-9.32756" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266880" name="Madalena do Mar" latitude="32.7007" longitude="-17.13542" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2266882" name="Madalena" latitude="39.57133" longitude="-8.44635" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266895" name="Machico" latitude="32.7162" longitude="-16.76758" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2266909" name="Maceirinha" latitude="39.67328" longitude="-8.90136" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266914" name="Maceira" latitude="39.68853" longitude="-8.89423" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266924" name="Mação" latitude="39.55573" longitude="-7.99421" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2266938" name="Luz" latitude="37.09216" longitude="-7.70433" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2266940" name="Lumiar" latitude="38.77478" longitude="-9.15601" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266944" name="Lugar de Baixo" latitude="32.67984" longitude="-17.08657" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2266961" name="Lourinhã" latitude="39.24166" longitude="-9.31254" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266974" name="Louriçal" latitude="40.0039" longitude="-8.73736" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266977" name="Loures" latitude="38.83091" longitude="-9.16845" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2266983" name="Loureira" latitude="39.65997" longitude="-8.68787" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2266988" name="Loulé" latitude="37.13772" longitude="-8.01968" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2267057" name="Lisbon" latitude="38.72509" longitude="-9.1498" country.iso2="PT" feature_code="PPLC" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2267060" name="Linhó" latitude="38.76603" longitude="-9.38289" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2267067" name="Linda-a-Velha" latitude="38.71446" longitude="-9.2422" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2267095" name="Leiria" latitude="39.74362" longitude="-8.80705" country.iso2="PT" feature_code="PPLA" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2267112" name="Lavradio" latitude="38.66808" longitude="-9.05204" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2267131" name="Laranjeiro" latitude="37.06799" longitude="-7.8078" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2267141" name="Laranjeiro" latitude="38.65599" longitude="-9.15376" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2267191" name="Lamarosa" latitude="39.52205" longitude="-8.47032" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2267226" name="Lagos" latitude="37.10202" longitude="-8.67422" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2267234" name="Lagoa do Furadouro" latitude="39.6171" longitude="-8.55061" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2267254" name="Lagoa" latitude="37.13535" longitude="-8.45319" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2267310" name="Juncal" latitude="39.60243" longitude="-8.89928" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2267362" name="Jardoeira" latitude="39.66623" longitude="-8.83243" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2267427" name="Idanha-a-Nova" latitude="39.92316" longitude="-7.24082" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2267489" name="Guia" latitude="37.12959" longitude="-8.29963" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2267538" name="Grândola" latitude="38.17718" longitude="-8.56675" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2267622" name="Golpilheira" latitude="39.69217" longitude="-8.81999" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2267624" name="Golegã" latitude="39.40474" longitude="-8.48625" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2267681" name="Gavião" latitude="39.46443" longitude="-7.93449" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2267783" name="Gaeiras" latitude="39.37356" longitude="-9.1287" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2267785" name="Gáfete" latitude="39.4108" longitude="-7.68365" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2267792" name="Fuzeta" latitude="37.05429" longitude="-7.74699" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2267827" name="Funchal" latitude="32.66568" longitude="-16.92547" country.iso2="PT" feature_code="PPLA" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2267832" name="Fronteira" latitude="39.05629" longitude="-7.64868" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2267937" name="Foz do Arelho" latitude="39.43672" longitude="-9.21374" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2267962" name="Fortios" latitude="39.32494" longitude="-7.50057" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2268053" name="Fontes" latitude="39.60674" longitude="-8.23137" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268126" name="Fontanelas" latitude="38.84806" longitude="-9.43942" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268141" name="Fontainhas" latitude="39.66421" longitude="-8.5133" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268188" name="Figueiró dos Vinhos" latitude="39.90413" longitude="-8.27511" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268246" name="Ferrel" latitude="39.36398" longitude="-9.31541" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268250" name="Ferreiras" latitude="37.12926" longitude="-8.23759" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2268251" name="Ferreira do Zêzere" latitude="39.69406" longitude="-8.29213" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268252" name="Ferreira do Alentejo" latitude="38.05972" longitude="-8.11408" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2268282" name="Ferragudo" latitude="37.12474" longitude="-8.51915" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2268313" name="Fazendas de Almeirim" latitude="39.17553" longitude="-8.56927" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268326" name="Fátima" latitude="39.62071" longitude="-8.65237" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268336" name="Faro do Alentejo" latitude="38.14888" longitude="-7.94173" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2268339" name="Faro" latitude="37.01869" longitude="-7.92716" country.iso2="PT" feature_code="PPLA" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2268351" name="Faniqueira" latitude="39.67644" longitude="-8.83266" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268352" name="Fanhões" latitude="38.88151" longitude="-9.15283" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268358" name="Famões" latitude="38.78804" longitude="-9.21033" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268359" name="Famalicão" latitude="39.70656" longitude="-8.7749" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268360" name="Famalicão" latitude="39.53642" longitude="-9.08308" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268373" name="Falagueira" latitude="38.76392" longitude="-9.22804" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268382" name="Fajã da Ovelha" latitude="32.77457" longitude="-17.23412" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2268388" name="Faial" latitude="32.78333" longitude="-16.85" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2268403" name="Évora Monte" latitude="38.76484" longitude="-7.71686" country.iso2="PT" feature_code="PPL" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2268405" name="Évora" latitude="39.51595" longitude="-8.97095" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268406" name="Évora" latitude="38.56587" longitude="-7.90405" country.iso2="PT" feature_code="PPLA" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2268411" name="Estremoz" latitude="38.84432" longitude="-7.58585" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2268418" name="Estreito de Câmara de Lobos" latitude="32.6612" longitude="-17.00014" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2268419" name="Estreito da Calheta" latitude="32.73704" longitude="-17.18674" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2268436" name="Estoril" latitude="38.70571" longitude="-9.39773" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268437" name="Estômbar" latitude="37.14629" longitude="-8.48505" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2268438" name="Estói" latitude="37.09503" longitude="-7.89445" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2268561" name="Ermidas" latitude="37.99966" longitude="-8.37968" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2268563" name="Ericeira" latitude="38.96275" longitude="-9.41563" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268575" name="Entroncamento" latitude="39.46667" longitude="-8.46667" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268615" name="Elvas" latitude="38.8815" longitude="-7.16282" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2268728" name="Damaia" latitude="38.75141" longitude="-9.21227" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268746" name="Curral das Freiras" latitude="32.72029" longitude="-16.96993" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2268789" name="Cuba" latitude="38.16544" longitude="-7.8924" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2268803" name="Cruz da Légua" latitude="39.60098" longitude="-8.87582" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2268874" name="Cova da Moura" latitude="39.05609" longitude="-9.34787" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2268916" name="Costa de Caparica" latitude="38.64458" longitude="-9.23556" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2268937" name="Corujeira de Dentro" latitude="32.66667" longitude="-16.91667" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2268946" name="Coruche" latitude="38.95955" longitude="-8.52524" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2268980" name="Cortes" latitude="39.70112" longitude="-8.78616" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269041" name="Corroios" latitude="38.64004" longitude="-9.1508" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2269049" name="Corredoura" latitude="39.60092" longitude="-8.83183" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269088" name="Constância" latitude="39.47796" longitude="-8.33636" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2269108" name="Conceição" latitude="37.14789" longitude="-7.60426" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2269114" name="Comporta" latitude="38.38059" longitude="-8.78608" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2269119" name="Comenda" latitude="39.39997" longitude="-7.78112" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2269132" name="Colmeias" latitude="39.80077" longitude="-8.71081" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269142" name="Colares" latitude="38.79921" longitude="-9.44691" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269153" name="Coimbrão" latitude="39.89808" longitude="-8.88435" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269185" name="Cobre" latitude="38.71281" longitude="-9.43541" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269251" name="Chelas" latitude="38.74116" longitude="-9.12014" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269280" name="Charneca" latitude="38.78351" longitude="-9.14348" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269282" name="Charneca de Caparica" latitude="38.62032" longitude="-9.19426" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2269347" name="Chainça" latitude="39.6666" longitude="-8.70964" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269413" name="Cercal" latitude="37.80129" longitude="-8.674" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2269429" name="Cela" latitude="39.54075" longitude="-9.03449" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269449" name="Caxias" latitude="38.70314" longitude="-9.27666" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269464" name="Cavalinhos" latitude="39.70963" longitude="-8.87528" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269494" name="Castro Verde" latitude="37.69828" longitude="-8.08581" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2269496" name="Castro Marim" latitude="37.22068" longitude="-7.4435" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2269508" name="Castelo de Vide" latitude="39.41624" longitude="-7.4568" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2269514" name="Castelo Branco" latitude="39.82364" longitude="-7.49101" country.iso2="PT" feature_code="PPLA" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2269556" name="Castanheira do Ribatejo" latitude="38.99298" longitude="-8.97346" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269557" name="Castanheira de Pera" latitude="40.00717" longitude="-8.21048" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2269594" name="Cascais" latitude="38.69681" longitude="-9.42147" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2269945" name="Carvoeiro" latitude="39.62472" longitude="-7.92325" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2269946" name="Carvoeiro" latitude="37.09736" longitude="-8.46846" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2269948" name="Carvoeira" latitude="39.71561" longitude="-8.54475" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2269952" name="Carvide" latitude="39.86309" longitude="-8.8944" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270023" name="Cartaxo" latitude="39.16022" longitude="-8.78741" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2270059" name="Carreira" latitude="39.86802" longitude="-8.85415" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270084" name="Carregado" latitude="39.02362" longitude="-8.97692" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270148" name="Carnide" latitude="38.76667" longitude="-9.18333" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270157" name="Carnaxide" latitude="38.72706" longitude="-9.24671" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270184" name="Carcavelos" latitude="38.69105" longitude="-9.32215" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270211" name="Caranguejeira" latitude="39.74619" longitude="-8.7074" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270229" name="Caparica" latitude="38.66179" longitude="-9.20032" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2270251" name="Cano" latitude="38.96234" longitude="-7.75896" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2270258" name="Caniço" latitude="32.65078" longitude="-16.83749" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270266" name="Caniçal" latitude="32.73834" longitude="-16.73836" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270273" name="Canhas" latitude="32.69465" longitude="-17.1127" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270290" name="Caneças" latitude="38.81321" longitude="-9.22679" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270336" name="Campo Maior" latitude="39.01774" longitude="-7.06497" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2270338" name="Campolide" latitude="38.72946" longitude="-9.16486" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270339" name="Campo Grande" latitude="38.75471" longitude="-9.16651" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270357" name="Campelos" latitude="39.19678" longitude="-9.23519" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270361" name="Campanário" latitude="32.66578" longitude="-17.03576" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270377" name="Camarate" latitude="38.80358" longitude="-9.12809" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270380" name="Câmara de Lobos" latitude="32.65043" longitude="-16.97718" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270385" name="Camacha" latitude="33.08665" longitude="-16.34253" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270386" name="Camacha" latitude="32.67919" longitude="-16.84462" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270393" name="Calvaria de Cima" latitude="39.64359" longitude="-8.86407" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270408" name="Calheta" latitude="32.72753" longitude="-17.17893" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270418" name="Caldelas" latitude="39.73188" longitude="-8.70298" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270437" name="Caldas da Rainha" latitude="39.40326" longitude="-9.13839" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270475" name="Cadaval" latitude="39.24298" longitude="-9.10327" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270479" name="Cadafais" latitude="39.00461" longitude="-9.00419" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270486" name="Cacilhas" latitude="38.68638" longitude="-9.14938" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2270503" name="Cacém" latitude="38.76698" longitude="-9.29793" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270530" name="Cabo Ruivo" latitude="38.75604" longitude="-9.09671" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270581" name="Cabeça Gorda" latitude="37.92401" longitude="-7.7929" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2270607" name="Cabanas de Torres" latitude="39.15581" longitude="-9.06588" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270629" name="Buraca" latitude="38.73333" longitude="-9.2" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270649" name="Bucelas" latitude="38.90193" longitude="-9.11885" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270713" name="Brancas de Cima" latitude="39.64677" longitude="-8.81757" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270755" name="Borba" latitude="38.80553" longitude="-7.45465" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2270770" name="Bombarral" latitude="39.26723" longitude="-9.15795" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270774" name="Boliqueime" latitude="37.13718" longitude="-8.1582" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2270813" name="Bobadela" latitude="38.80774" longitude="-9.09925" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270814" name="Boavista dos Pinheiros" latitude="37.58058" longitude="-8.66441" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2270825" name="Boa Vista" latitude="39.78413" longitude="-8.75225" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270843" name="Boaventura" latitude="32.81846" longitude="-16.97268" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2270927" name="Beringel" latitude="38.05656" longitude="-7.98427" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2270930" name="Bensafrim" latitude="37.15583" longitude="-8.7352" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2270935" name="Benedita" latitude="39.4247" longitude="-8.96996" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2270940" name="Benavente" latitude="38.97919" longitude="-8.80759" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2270961" name="Bemfica" latitude="39.14325" longitude="-8.68717" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2270962" name="Benfica" latitude="38.75087" longitude="-9.20282" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270978" name="Belém" latitude="38.69875" longitude="-9.19289" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270981" name="Belas" latitude="38.7767" longitude="-9.26353" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2270985" name="Beja" latitude="38.01469" longitude="-7.86284" country.iso2="PT" feature_code="PPLA" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2271001" name="Beato António" latitude="38.73327" longitude="-9.10335" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271006" name="Batalha" latitude="39.66025" longitude="-8.82475" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271063" name="Barreiros" latitude="39.78633" longitude="-8.84738" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271071" name="Barreiro" latitude="38.66314" longitude="-9.0724" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2271096" name="Barrancos" latitude="38.13446" longitude="-6.97604" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2271140" name="Barcarena" latitude="38.73245" longitude="-9.28" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271162" name="Barão de São João" latitude="37.1388" longitude="-8.77757" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271231" name="Bairro do Alto da Boavista" latitude="38.73506" longitude="-9.20628" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271235" name="Bairro da Madre de Deus" latitude="38.73539" longitude="-9.11761" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271240" name="Bairro" latitude="39.57718" longitude="-8.59209" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2271266" name="Azueira" latitude="39.00698" longitude="-9.28875" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271270" name="Azoia" latitude="39.71393" longitude="-8.83066" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271271" name="Azoia" latitude="38.77586" longitude="-9.47664" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271296" name="Azinhaga" latitude="39.34877" longitude="-8.53005" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2271297" name="Azinhaga" latitude="39.05" longitude="-9.35" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271307" name="Azenhas do Mar" latitude="38.84119" longitude="-9.4583" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271337" name="Azambuja" latitude="39.07029" longitude="-8.86822" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271340" name="Avis" latitude="39.05391" longitude="-7.89156" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2271348" name="Avelar" latitude="39.92373" longitude="-8.3583" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271350" name="Aveiras de Cima" latitude="39.13796" longitude="-8.89932" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271354" name="Atouguia da Baleia" latitude="39.33814" longitude="-9.3263" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271388" name="Atalaia" latitude="39.45551" longitude="-7.87295" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2271438" name="Arruda dos Vinhos" latitude="38.98411" longitude="-9.07746" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271448" name="Arronches" latitude="39.12242" longitude="-7.28619" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2271461" name="Arrimal" latitude="39.49168" longitude="-8.87973" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271473" name="Arrentela" latitude="38.625" longitude="-9.10151" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2271483" name="Arranhó" latitude="38.95378" longitude="-9.13465" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271488" name="Arraiolos" latitude="38.72363" longitude="-7.98478" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2271542" name="Armação de Pêra" latitude="37.10256" longitude="-8.35695" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271547" name="Areeiro" latitude="38.741" longitude="-9.138" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271598" name="Arco da Calheta" latitude="32.71502" longitude="-17.14974" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2271623" name="Apelação" latitude="38.81387" longitude="-9.13225" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271650" name="Ansião" latitude="39.91177" longitude="-8.43568" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271680" name="Amora" latitude="38.62961" longitude="-9.11557" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2271682" name="Amor" latitude="39.80404" longitude="-8.85984" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271712" name="Amiães de Baixo" latitude="39.44296" longitude="-8.73358" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2271772" name="Amadora" latitude="38.75382" longitude="-9.23083" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271775" name="Alvorninha" latitude="39.38224" longitude="-9.03674" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271782" name="Alvor" latitude="37.12994" longitude="-8.59174" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271789" name="Alvito" latitude="38.25611" longitude="-7.99158" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2271796" name="Alvide" latitude="38.71497" longitude="-9.42366" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271814" name="Alvaiázere" latitude="39.82256" longitude="-8.37999" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271823" name="Altura" latitude="37.1756" longitude="-7.50064" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271841" name="Alter do Chão" latitude="39.19741" longitude="-7.65893" country.iso2="PT" feature_code="PPL" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2271860" name="Alqueidão da Serra" latitude="39.61539" longitude="-8.7826" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271878" name="Alpiarça" latitude="39.25712" longitude="-8.58187" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2271905" name="Almograve" latitude="37.65665" longitude="-8.79214" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2271912" name="Almodôvar" latitude="37.51279" longitude="-8.06008" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2271926" name="Almeirim" latitude="39.20837" longitude="-8.62635" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2271945" name="Almargem" latitude="38.84485" longitude="-9.27315" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271947" name="Almancil" latitude="37.08686" longitude="-8.03074" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271961" name="Almada" latitude="38.67902" longitude="-9.1569" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2271965" name="Aljustrel" latitude="37.87759" longitude="-8.16516" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2271966" name="Aljubarrota" latitude="39.56715" longitude="-8.92925" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2271968" name="Aljezur" latitude="37.31745" longitude="-8.80147" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271970" name="Alhos Vedros" latitude="38.65486" longitude="-9.02368" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2271975" name="Alhandra" latitude="38.92732" longitude="-9.00864" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271977" name="Algueirão" latitude="38.79764" longitude="-9.3437" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271978" name="Alguber" latitude="39.27727" longitude="-9.02186" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2271980" name="Algoz" latitude="37.16301" longitude="-8.30359" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2271985" name="Algés" latitude="38.70245" longitude="-9.22936" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272005" name="Alfornelos" latitude="38.76098" longitude="-9.20508" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272010" name="Alferrarede" latitude="39.48333" longitude="-8.16667" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2272013" name="Alfeizerão" latitude="39.49971" longitude="-9.10341" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2272032" name="Alfama" latitude="38.7112" longitude="-9.12772" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272036" name="Alenquer" latitude="39.05315" longitude="-9.00928" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272045" name="Alegrete" latitude="39.23983" longitude="-7.32342" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2272056" name="Aldeia Nova" latitude="37.92603" longitude="-7.40804" country.iso2="PT" feature_code="PPL" state.geoname_id="2270984" timezone="Europe/Lisbon" />
+  <City geoname_id="2272091" name="Aldeia de Paio Pires" latitude="38.61667" longitude="-9.08333" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2272130" name="Alcoutim" latitude="37.47432" longitude="-7.47228" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2272141" name="Alcoitão" latitude="38.73405" longitude="-9.39228" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272143" name="Alcoentre" latitude="39.20857" longitude="-8.95953" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272144" name="Alcochete" latitude="38.75534" longitude="-8.96086" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2272147" name="Alcobaça" latitude="39.55223" longitude="-8.97749" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2272185" name="Alcantarilha" latitude="37.13044" longitude="-8.34623" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2272187" name="Alcântara" latitude="38.70102" longitude="-9.17145" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272188" name="Alcanhões" latitude="39.29603" longitude="-8.65847" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2272189" name="Alcanena" latitude="39.459" longitude="-8.66892" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2272190" name="Alcanede" latitude="39.41501" longitude="-8.82189" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2272197" name="Alcains" latitude="39.91642" longitude="-7.45655" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2272212" name="Alcácer do Sal" latitude="38.37326" longitude="-8.51444" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="2272215" name="Alcabideche" latitude="38.73366" longitude="-9.40928" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272216" name="Alburitel" latitude="39.64887" longitude="-8.51951" country.iso2="PT" feature_code="PPL" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2272222" name="Albufeira" latitude="37.08819" longitude="-8.2503" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="2272242" name="Alandroal" latitude="38.702" longitude="-7.40309" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2268404" timezone="Europe/Lisbon" />
+  <City geoname_id="2272260" name="Alagoa" latitude="39.36125" longitude="-7.53894" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2264507" timezone="Europe/Lisbon" />
+  <City geoname_id="2272264" name="Ajuda" latitude="38.70031" longitude="-9.20805" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272341" name="Água de Pena" latitude="32.70143" longitude="-16.77874" country.iso2="PT" feature_code="PPL" state.geoname_id="2593105" timezone="Atlantic/Madeira" />
+  <City geoname_id="2272378" name="A dos Francos" latitude="39.32272" longitude="-9.04743" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="2272379" name="A dos Cunhados" latitude="39.15237" longitude="-9.2972" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272446" name="Abrigada" latitude="39.14416" longitude="-9.01853" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="2272447" name="Abrantes" latitude="39.46667" longitude="-8.2" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="2732233" name="Vouzela" latitude="40.72361" longitude="-8.11283" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2732240" name="Vizela" latitude="41.39096" longitude="-8.26389" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732241" name="Vizela" latitude="41.38242" longitude="-8.24887" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732265" name="Viseu" latitude="40.66165" longitude="-7.90905" country.iso2="PT" feature_code="PPLA" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2732286" name="Vinhais" latitude="41.83509" longitude="-7.00501" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2732289" name="Vimioso" latitude="41.58473" longitude="-6.52767" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2732312" name="Vilela" latitude="41.22511" longitude="-7.60338" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2732326" name="Vila Verde" latitude="41.64729" longitude="-8.43715" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732345" name="Vila Seca" latitude="41.50031" longitude="-8.68525" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732404" name="Vilarinho" latitude="41.35955" longitude="-8.33123" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732438" name="Vila Real" latitude="41.3001" longitude="-7.7432" country.iso2="PT" feature_code="PPLA" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2732444" name="Vilar do Paraíso" latitude="41.08974" longitude="-8.6211" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732469" name="Vilar de Figos" latitude="41.47555" longitude="-8.65382" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732475" name="Vilar de Andorinho" latitude="41.10574" longitude="-8.58622" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732513" name="Vilar" latitude="40.62731" longitude="-8.63225" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2732516" name="Vila Praia de Âncora" latitude="41.81098" longitude="-8.85255" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2732517" name="Vila Pouca de Aguiar" latitude="41.50018" longitude="-7.64383" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2732536" name="Vila Nova da Telha" latitude="41.25677" longitude="-8.66587" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732539" name="Vila Nova de Paiva" latitude="40.85291" longitude="-7.72791" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2732544" name="Vila Nova de Gaia" latitude="41.12401" longitude="-8.61241" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732546" name="Vila Nova de Foz Côa" latitude="41.08194" longitude="-7.14146" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2732547" name="Vila Nova de Famalicão" latitude="41.40797" longitude="-8.51978" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732548" name="Vila Nova de Ceira" latitude="40.18165" longitude="-8.15143" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2732551" name="Vila Nova da Telha" latitude="41.0717" longitude="-8.64146" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732555" name="Vila Nova de Cerveira" latitude="41.94118" longitude="-8.7423" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2732597" name="Vila Meã" latitude="41.25116" longitude="-8.18397" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732626" name="Vila Frescainha" latitude="41.53846" longitude="-8.63971" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732649" name="Vila do Conde" latitude="41.35326" longitude="-8.74516" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732659" name="Vila da Lixa" latitude="41.3228" longitude="-8.14735" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732669" name="Vila Cova" latitude="41.55107" longitude="-8.71645" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732671" name="Vila Cova" latitude="41.32412" longitude="-8.15709" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732705" name="Vila Chã" latitude="40.86667" longitude="-8.46667" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2732712" name="Vilaça" latitude="41.51787" longitude="-8.48357" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732748" name="Vieira do Minho" latitude="41.63292" longitude="-8.14252" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732766" name="Vide" latitude="40.29528" longitude="-7.78401" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2732768" name="Vidago" latitude="41.64013" longitude="-7.57175" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2732773" name="Viana do Castelo" latitude="41.69323" longitude="-8.83287" country.iso2="PT" feature_code="PPLA" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2732785" name="Vermoim" latitude="41.24315" longitude="-8.60651" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732916" name="Várzea" latitude="41.51512" longitude="-8.584" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2732965" name="Valpaços" latitude="41.60746" longitude="-7.31088" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2732978" name="Valongo" latitude="41.18883" longitude="-8.49857" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2732980" name="Valongo" latitude="40.61667" longitude="-8.45" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733008" name="Vales do Rio" latitude="40.20171" longitude="-7.54547" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2733018" name="Valença" latitude="42.03104" longitude="-8.64595" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2733038" name="Válega" latitude="40.83629" longitude="-8.58061" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733153" name="Vale de Cambra" latitude="40.8497" longitude="-8.39389" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733249" name="Valbom" latitude="41.12921" longitude="-8.56199" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733262" name="Valadares" latitude="41.14737" longitude="-7.9812" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733263" name="Valadares" latitude="41.09294" longitude="-8.63219" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733269" name="Vairão" latitude="41.3329" longitude="-8.66657" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733272" name="Vagos" latitude="40.556" longitude="-8.68175" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733304" name="Urgeses" latitude="41.4272" longitude="-8.29796" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2733311" name="Unhais-o-Velho" latitude="40.13115" longitude="-7.81019" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2733352" name="Trofa" latitude="41.33729" longitude="-8.5596" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733365" name="Trevões" latitude="41.08125" longitude="-7.43512" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2733372" name="Treixedo" latitude="40.43246" longitude="-8.09428" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2733422" name="Travanca" latitude="40.32357" longitude="-8.18687" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2733439" name="Trancoso" latitude="40.78329" longitude="-7.35016" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2733488" name="Torre de Moncorvo" latitude="41.17454" longitude="-7.05364" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2733533" name="Tondela" latitude="40.51682" longitude="-8.08087" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2733553" name="Tocha" latitude="40.31308" longitude="-8.75339" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2733584" name="Terras de Bouro" latitude="41.71769" longitude="-8.30888" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2733601" name="Telões" latitude="41.31054" longitude="-8.11101" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733628" name="Teixoso" latitude="40.31448" longitude="-7.45759" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2733649" name="Tebosa" latitude="41.48253" longitude="-8.48399" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2733660" name="Tavarede" latitude="40.16692" longitude="-8.84568" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2733669" name="Tarouca" latitude="41.01763" longitude="-7.77547" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2733709" name="Tadim" latitude="41.50727" longitude="-8.48964" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2733716" name="Tabuaço" latitude="41.11615" longitude="-7.56793" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2733720" name="Tábua" latitude="40.36207" longitude="-8.02936" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2733812" name="Souto" latitude="40.98496" longitude="-8.62185" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733851" name="Soure" latitude="40.05989" longitude="-8.62605" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2733867" name="Sol Posto" latitude="40.63339" longitude="-8.61794" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733888" name="Sobreposta" latitude="41.55348" longitude="-8.33604" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2733902" name="Sobreira" latitude="41.52371" longitude="-7.80234" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2733941" name="Sobrado" latitude="41.21041" longitude="-8.45488" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2733963" name="Cinfães" latitude="41.07197" longitude="-8.08999" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2733992" name="Silvalde" latitude="40.99205" longitude="-8.62567" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2733994" name="Silva Escura" latitude="41.25822" longitude="-8.58081" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734024" name="Sever do Vouga" latitude="40.73459" longitude="-8.36722" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734028" name="Serzedo" latitude="41.40502" longitude="-8.22926" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2734029" name="Serzedo" latitude="41.05105" longitude="-8.61605" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734032" name="Serzedelo" latitude="41.40128" longitude="-8.36888" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2734069" name="Seroa" latitude="41.26511" longitude="-8.42892" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734074" name="Sernancelhe" latitude="40.89871" longitude="-7.49342" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2734081" name="Sermonde" latitude="41.04712" longitude="-8.58449" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734106" name="Sequeira" latitude="40.55364" longitude="-7.22594" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2734123" name="Senhora do Porto" latitude="41.16667" longitude="-8.63333" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734140" name="Senhora da Hora" latitude="41.18641" longitude="-8.65172" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734156" name="Sendim" latitude="41.38739" longitude="-6.42625" country.iso2="PT" feature_code="PPL" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2734164" name="Semelhe" latitude="41.55437" longitude="-8.46281" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2734170" name="Selho" latitude="41.41938" longitude="-8.34599" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2734202" name="Seixezelo" latitude="41.03349" longitude="-8.54972" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734215" name="Seia" latitude="40.4151" longitude="-7.70859" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2734246" name="Sátão" latitude="40.74177" longitude="-7.73285" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2734306" name="São Tiago de Custoias" latitude="41.2" longitude="-8.63333" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734338" name="São Roque" latitude="40.87216" longitude="-8.47149" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734339" name="Coronado" latitude="41.28544" longitude="-8.5632" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734346" name="São Romão" latitude="40.40118" longitude="-7.71464" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2734351" name="São Pedro do Sul" latitude="40.75537" longitude="-8.07265" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2734359" name="São Pedro de Alva" latitude="40.30044" longitude="-8.16623" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2734363" name="São Pedro da Cova" latitude="41.14331" longitude="-8.50033" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734379" name="São Paulo de Frades" latitude="40.24678" longitude="-8.39402" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2734395" name="São Miguel do Couto" latitude="41.33167" longitude="-8.46185" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734410" name="São Martinho do Bispo" latitude="40.21021" longitude="-8.45692" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2734434" name="São Mamede de Infesta" latitude="41.19183" longitude="-8.61105" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734473" name="São João de Ver" latitude="40.95527" longitude="-8.55117" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734479" name="São João de Areias" latitude="40.38722" longitude="-8.06783" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2734483" name="São João da Pesqueira" latitude="41.14805" longitude="-7.40489" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2734484" name="São João da Madeira" latitude="40.9007" longitude="-8.4902" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734493" name="São João" latitude="40.86802" longitude="-8.60672" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734499" name="São Jacinto" latitude="40.66268" longitude="-8.72948" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734523" name="São Félix da Marinha" latitude="41.03555" longitude="-8.62259" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734570" name="Santo Tirso" latitude="41.34257" longitude="-8.47746" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734576" name="Santo Ovídio" latitude="41.11379" longitude="-8.60235" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734578" name="Santo Izidoro" latitude="41.21083" longitude="-8.14224" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734585" name="Santo António dos Olivais" latitude="40.21805" longitude="-8.40523" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2734656" name="Santa Ovaia" latitude="40.31393" longitude="-7.88545" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2734667" name="Santa Marta de Penaguião" latitude="41.20991" longitude="-7.78386" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2734688" name="Santa Maria de Avioso" latitude="41.2679" longitude="-8.60586" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734729" name="Santa Cruz do Bispo" latitude="41.21462" longitude="-8.67406" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734736" name="Santa Cruz" latitude="41.76007" longitude="-7.46834" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2734747" name="Santa Comba Dão" latitude="40.39856" longitude="-8.1316" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2734759" name="Santa Clara" latitude="40.19985" longitude="-8.44018" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2734788" name="Sangalhos" latitude="40.48678" longitude="-8.46968" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734797" name="Sanfins" latitude="40.92979" longitude="-8.52563" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734803" name="Sandim" latitude="41.03508" longitude="-8.507" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2734809" name="Sande" latitude="41.7019" longitude="-8.39246" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2734836" name="Samil" latitude="41.77632" longitude="-6.75698" country.iso2="PT" feature_code="PPL" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2734858" name="Salreu" latitude="40.73971" longitude="-8.5572" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2734925" name="Sabugal" latitude="40.35127" longitude="-7.09104" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2734928" name="Sabrosa" latitude="41.26702" longitude="-7.57601" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2734970" name="Rubiãis" latitude="41.89614" longitude="-8.6253" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2734984" name="Rua" latitude="40.94722" longitude="-7.57548" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2735012" name="Ronfe" latitude="41.44146" longitude="-8.38412" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735083" name="Rio Tinto" latitude="41.17872" longitude="-8.55953" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735088" name="Rio Meão" latitude="40.95775" longitude="-8.57818" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2735093" name="Rio Mau" latitude="41.40422" longitude="-8.67994" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735095" name="Rio Mau" latitude="41.05542" longitude="-8.36891" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735116" name="Rio de Loba" latitude="40.66596" longitude="-7.87781" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2735167" name="Ribeirão" latitude="41.36081" longitude="-8.56774" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735172" name="Ribeira de Pena" latitude="41.52147" longitude="-7.80237" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2735175" name="Ribeira de Frades" latitude="40.20503" longitude="-8.47929" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2735220" name="Riba de Ave" latitude="41.39648" longitude="-8.38685" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735243" name="Resende" latitude="41.10582" longitude="-7.9665" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2735258" name="Rendufe" latitude="41.62898" longitude="-8.40858" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735340" name="Refojos de Basto" latitude="41.51318" longitude="-7.99517" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735366" name="Recarei" latitude="41.15356" longitude="-8.41178" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735377" name="Rebordosa" latitude="41.22405" longitude="-8.40669" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735383" name="Rebordões" latitude="41.35509" longitude="-8.42355" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735418" name="Real" latitude="41.55841" longitude="-8.4433" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735475" name="Ramalde do Meio" latitude="41.17597" longitude="-8.64043" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735565" name="Sardão" latitude="41.11838" longitude="-8.58765" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735577" name="Quinta do Gato" latitude="40.62988" longitude="-8.62125" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2735752" name="Prado" latitude="41.60246" longitude="-8.46297" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735787" name="Póvoa de Varzim" latitude="41.38344" longitude="-8.76364" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2735803" name="Póvoa de Lanhoso" latitude="41.57599" longitude="-8.27008" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2735943" name="Porto" latitude="41.1485" longitude="-8.61097" country.iso2="PT" feature_code="PPLA" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736041" name="Ponte de Lima" latitude="41.76719" longitude="-8.58393" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2736057" name="Ponte da Barca" latitude="41.80451" longitude="-8.41554" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2736067" name="Ponte" latitude="41.47057" longitude="-8.3299" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2736124" name="Poiares" latitude="40.21026" longitude="-8.25746" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2736183" name="Pinhel" latitude="40.77403" longitude="-7.06675" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2736189" name="Pinheiro Manso" latitude="41.1619" longitude="-8.65188" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736223" name="Pinhão" latitude="41.19063" longitude="-7.54504" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2736316" name="Peso da Régua" latitude="41.16318" longitude="-7.78901" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2736327" name="Perozinho" latitude="41.06513" longitude="-8.58531" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736337" name="Perelhal" latitude="41.53075" longitude="-8.68982" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2736353" name="Pereiro" latitude="41.17376" longitude="-8.65476" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736391" name="Perafita" latitude="41.18252" longitude="-8.2545" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736429" name="Penela" latitude="40.03333" longitude="-8.38333" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2736434" name="Penedono" latitude="40.98875" longitude="-7.39386" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2736461" name="Penamacor" latitude="40.16895" longitude="-7.16987" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2736469" name="Penafiel" latitude="41.20835" longitude="-8.28285" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736473" name="Penacova" latitude="40.26884" longitude="-8.28237" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2736520" name="Pedrouços" latitude="41.1888" longitude="-8.58624" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736521" name="Pedroso" latitude="41.41103" longitude="-8.74897" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736559" name="Pedras Rubras" latitude="41.24356" longitude="-8.66726" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736643" name="Paredes de Coura" latitude="41.91013" longitude="-8.56094" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2736657" name="Paredes" latitude="41.20485" longitude="-8.33147" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736666" name="Pardilhó" latitude="40.79925" longitude="-8.62598" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2736680" name="Paranhos" latitude="41.17289" longitude="-8.59931" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736724" name="Paradela" latitude="41.46216" longitude="-8.68038" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2736743" name="Parada de Gonta" latitude="40.58382" longitude="-7.99408" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2736791" name="São Jorge da Beira" latitude="40.16971" longitude="-7.76302" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2736792" name="Pampilhosa" latitude="40.3358" longitude="-8.42738" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2736793" name="Pampilhosa da Serra" latitude="40.0462" longitude="-7.95182" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2736799" name="Palmeira" latitude="41.5909" longitude="-8.42754" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2736827" name="Palhaça" latitude="40.52633" longitude="-8.59985" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2736883" name="Paços de Ferreira" latitude="41.27657" longitude="-8.37617" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736884" name="Paços de Brandão" latitude="40.97541" longitude="-8.5835" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2736891" name="Paços" latitude="41.16207" longitude="-8.67053" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2736930" name="Ovar" latitude="40.85862" longitude="-8.62513" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737033" name="Oliveirinha" latitude="40.60715" longitude="-8.59198" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737037" name="Oliveira do Mondego" latitude="40.32305" longitude="-8.22367" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2737038" name="Oliveira do Hospital" latitude="40.3618" longitude="-7.86014" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2737039" name="Oliveira do Douro" latitude="41.12466" longitude="-8.58463" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737042" name="Oliveira do Bairro" latitude="40.5146" longitude="-8.49386" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737043" name="Oliveira de Frades" latitude="40.73357" longitude="-8.17481" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2737046" name="Oliveira de Azemeis" latitude="40.84101" longitude="-8.47555" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737053" name="Oliveira" latitude="41.47819" longitude="-8.46965" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737064" name="Olival" latitude="41.05024" longitude="-8.54416" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737088" name="Oiã" latitude="40.54264" longitude="-8.53856" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737137" name="Nogueira da Regedoura" latitude="41.0053" longitude="-8.59195" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737150" name="Nogueira" latitude="41.24246" longitude="-8.58685" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737162" name="Noeda" latitude="41.15" longitude="-8.58333" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737165" name="Nine" latitude="41.45883" longitude="-8.54598" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737169" name="Nevogilde" latitude="41.16515" longitude="-8.67917" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737184" name="Nelas" latitude="40.53216" longitude="-7.85152" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2737188" name="Neiral" latitude="41.15" longitude="-8.58333" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737194" name="Negrelos" latitude="41.34946" longitude="-8.40145" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737198" name="Negreiros" latitude="41.43552" longitude="-8.61398" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737221" name="Nariz" latitude="40.5392" longitude="-8.59093" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737234" name="Murtosa" latitude="40.73695" longitude="-8.6377" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737256" name="Murça" latitude="41.406" longitude="-7.45485" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2737268" name="Mozelos" latitude="41.86774" longitude="-8.39776" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2737343" name="Mosteirô" latitude="40.89843" longitude="-8.53196" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737375" name="Mortágua" latitude="40.39675" longitude="-8.23234" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2737393" name="Moreira de Conegos" latitude="41.3868" longitude="-8.3394" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737398" name="Moreira" latitude="41.24756" longitude="-8.64788" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737399" name="Moreira" latitude="41.056" longitude="-8.38939" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737437" name="Montemor-o-Velho" latitude="40.17287" longitude="-8.68616" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2737502" name="Montalegre" latitude="41.82357" longitude="-7.78971" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2737506" name="Monsanto" latitude="40.03921" longitude="-7.11477" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2737515" name="Mondim de Basto" latitude="41.41157" longitude="-7.95441" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2737517" name="Mondim da Beira" latitude="41.01946" longitude="-7.74547" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2737523" name="Monção" latitude="42.07892" longitude="-8.48076" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2737581" name="Moimenta da Beira" latitude="40.98383" longitude="-7.61765" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2737599" name="Mogadouro" latitude="41.34034" longitude="-6.71187" country.iso2="PT" feature_code="PPL" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2737634" name="Mire de Tibães" latitude="41.55602" longitude="-8.47902" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737639" name="Mirandela" latitude="41.48739" longitude="-7.18695" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2737640" name="Miranda do Douro" latitude="41.49692" longitude="-6.27308" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2737641" name="Miranda do Corvo" latitude="40.09318" longitude="-8.33261" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2737643" name="Miramar" latitude="41.06775" longitude="-8.65045" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737651" name="Mira" latitude="40.42892" longitude="-8.73746" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2737662" name="Mindelo" latitude="41.31527" longitude="-8.72124" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737669" name="Milheirós de Poiares" latitude="40.92163" longitude="-8.46788" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737671" name="Milheirós" latitude="41.21478" longitude="-8.58837" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737701" name="Mesquitela" latitude="40.58564" longitude="-7.74658" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2737711" name="Mesão Frio" latitude="41.1598" longitude="-7.88954" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2737723" name="Merelim" latitude="41.58568" longitude="-8.46555" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737737" name="Melres" latitude="41.06989" longitude="-8.40091" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737769" name="Meinedo" latitude="41.24827" longitude="-8.25807" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737798" name="Mêda" latitude="40.96635" longitude="-7.26163" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2737809" name="Mealhada" latitude="40.37806" longitude="-8.44991" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737810" name="Meadela" latitude="41.70654" longitude="-8.79628" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2737824" name="Matosinhos" latitude="41.18207" longitude="-8.68908" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737861" name="Massarelos" latitude="41.14819" longitude="-8.63271" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737897" name="Mariz" latitude="41.52823" longitude="-8.67081" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737904" name="Marinhas" latitude="41.55906" longitude="-8.78297" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2737914" name="Margaride" latitude="41.36478" longitude="-8.19999" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737921" name="Marco de Canavezes" latitude="41.18389" longitude="-8.14864" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2737922" name="Marco da Oliveirinha" latitude="40.6146" longitude="-8.61944" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2737936" name="Manteigas" latitude="40.4028" longitude="-7.53977" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2737949" name="Mangualde" latitude="40.60425" longitude="-7.76115" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2738014" name="Maia" latitude="41.23574" longitude="-8.6199" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738038" name="Madalena" latitude="41.21616" longitude="-8.33451" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738039" name="Madalena" latitude="41.10166" longitude="-8.64761" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738050" name="Macieira de Rates" latitude="41.44092" longitude="-8.63426" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738052" name="Macieira de Cambra" latitude="40.85939" longitude="-8.37338" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2738054" name="Macieira da Maia" latitude="41.34161" longitude="-8.66516" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738082" name="Macedo de Cavaleiros" latitude="41.53816" longitude="-6.9611" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2738106" name="Lustosa" latitude="41.34081" longitude="-8.31715" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738108" name="Luso" latitude="40.38429" longitude="-8.37845" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2738138" name="Lousada" latitude="41.27822" longitude="-8.27993" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738154" name="Lousã" latitude="40.11673" longitude="-8.24921" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2738159" name="Lourosa" latitude="40.9842" longitude="-8.55142" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2738208" name="Lorvão" latitude="40.25938" longitude="-8.31683" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2738210" name="Loriga" latitude="40.32513" longitude="-7.68952" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2738214" name="Lordelo do Ouro" latitude="41.15059" longitude="-8.64845" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738221" name="Lordelo" latitude="41.37411" longitude="-8.38016" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738224" name="Lordelo" latitude="41.23451" longitude="-8.40297" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738277" name="Lobão" latitude="40.98664" longitude="-8.48566" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2738314" name="Lever" latitude="41.06681" longitude="-8.47575" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738347" name="Leça do Bailio" latitude="41.21201" longitude="-8.63422" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738348" name="Leça da Palmeira" latitude="41.191" longitude="-8.70027" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738360" name="Lavra" latitude="41.25935" longitude="-8.71849" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738362" name="Lavos" latitude="40.09363" longitude="-8.82826" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2738399" name="Lapa do Lobo" latitude="40.4762" longitude="-7.91793" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2738434" name="Lamelas" latitude="41.28742" longitude="-8.47458" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738459" name="Lamego" latitude="41.09741" longitude="-7.80991" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2738476" name="Lamas" latitude="41.50265" longitude="-8.4345" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738478" name="Lamas" latitude="41.15" longitude="-8.56667" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738479" name="Lamas" latitude="40.98597" longitude="-8.56923" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2738501" name="Lalim" latitude="41.03945" longitude="-7.81605" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2738538" name="Lagoaça" latitude="41.19242" longitude="-6.72689" country.iso2="PT" feature_code="PPL" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2738551" name="Lago" latitude="41.62148" longitude="-8.41258" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738643" name="Jovim" latitude="41.11102" longitude="-8.51903" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738658" name="Joane" latitude="41.43906" longitude="-8.40846" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738707" name="Ílhavo" latitude="40.60188" longitude="-8.67021" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2738737" name="Gulpilhares" latitude="41.07634" longitude="-8.63744" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738742" name="Guisande" latitude="41.48264" longitude="-8.44564" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738744" name="Gueifães" latitude="41.21667" longitude="-8.6" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738752" name="Guimarães" latitude="41.44443" longitude="-8.29619" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738766" name="Guifões" latitude="41.19748" longitude="-8.66899" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738772" name="Gueral" latitude="41.45859" longitude="-8.62946" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738785" name="Guarda" latitude="40.53754" longitude="-7.26631" country.iso2="PT" feature_code="PPLA" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2738786" name="Gualtar" latitude="41.56502" longitude="-8.38549" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738803" name="Grijó" latitude="41.02836" longitude="-8.58017" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738845" name="Granja" latitude="41.15" longitude="-8.56667" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738925" name="Gondomar" latitude="41.14454" longitude="-8.53223" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738928" name="Gondizalves" latitude="41.54158" longitude="-8.4557" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2738974" name="Góis" latitude="40.15735" longitude="-8.11007" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2738983" name="Godim" latitude="41.17104" longitude="-7.80303" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2738984" name="Godim" latitude="41.15452" longitude="-8.58892" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2738986" name="Goães" latitude="41.65893" longitude="-8.3094" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739034" name="Gemunde" latitude="41.26766" longitude="-8.64515" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739079" name="Gandra" latitude="41.52185" longitude="-8.76185" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739080" name="Gandra" latitude="41.20116" longitude="-8.43376" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739118" name="Galegos" latitude="41.56268" longitude="-8.57204" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739152" name="Gafanha" latitude="40.63621" longitude="-8.71338" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739153" name="Gafanha da Encarnação" latitude="40.61806" longitude="-8.73303" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739187" name="Fundão" latitude="40.14025" longitude="-7.50135" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2739199" name="Frossos" latitude="41.5659" longitude="-8.45134" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739202" name="Friumes" latitude="40.27226" longitude="-8.21572" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2739221" name="Freixo de Numão" latitude="41.06707" longitude="-7.22124" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2739222" name="Freixo de Espada à Cinta" latitude="41.09033" longitude="-6.80648" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2739285" name="Freamunde" latitude="41.28835" longitude="-8.33533" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739286" name="Frazão" latitude="41.25866" longitude="-8.40014" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739290" name="Francos" latitude="41.1676" longitude="-8.63767" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739329" name="Fradelos" latitude="41.36846" longitude="-8.59887" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739333" name="Foz do Sousa" latitude="41.09668" longitude="-8.50184" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739336" name="Foz do Douro" latitude="41.15119" longitude="-8.67125" country.iso2="PT" feature_code="PPLX" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739349" name="Fornos de Algodres" latitude="40.62807" longitude="-7.54064" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2739366" name="Fornelos" latitude="41.51792" longitude="-8.67708" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739430" name="Fontelo" latitude="41.11968" longitude="-7.73009" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2739566" name="Figueiró" latitude="41.29922" longitude="-8.16779" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739589" name="Figueira de Castelo Rodrigo" latitude="40.89262" longitude="-6.9635" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2739590" name="Figueira da Foz" latitude="40.15085" longitude="-8.86179" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2739613" name="Fiães" latitude="40.99446" longitude="-8.52537" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739633" name="Ferreiros" latitude="41.631" longitude="-8.36363" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739636" name="Ferreiros" latitude="41.35" longitude="-8.55" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739656" name="Ferreira" latitude="41.26718" longitude="-8.34434" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739693" name="Felgueiras" latitude="41.36806" longitude="-8.19396" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739723" name="Feira" latitude="40.92535" longitude="-8.54277" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739736" name="Favaios" latitude="41.26876" longitude="-7.50465" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2739751" name="Faria" latitude="41.48298" longitude="-8.67152" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739755" name="Apúlia e Fão" latitude="41.51194" longitude="-8.77288" country.iso2="PT" feature_code="PPLH" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739756" name="Fânzeres" latitude="41.16754" longitude="-8.52981" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739760" name="Famalicão" latitude="40.44318" longitude="-7.37752" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2739769" name="Falcão" latitude="41.16024" longitude="-8.57627" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739788" name="Fafe" latitude="41.45083" longitude="-8.17258" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739829" name="Estela" latitude="41.44944" longitude="-8.75166" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2739837" name="Estarreja" latitude="40.75648" longitude="-8.57207" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739848" name="Esposende" latitude="41.5361" longitude="-8.78201" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739851" name="Esporões" latitude="41.51006" longitude="-8.41729" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739866" name="Espinho" latitude="41.54802" longitude="-8.36195" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2739868" name="Espinho" latitude="41.00763" longitude="-8.64125" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739905" name="Espargo" latitude="40.92462" longitude="-8.57495" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739915" name="Esmoriz" latitude="40.95773" longitude="-8.62753" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739920" name="Esgueira" latitude="40.64899" longitude="-8.62943" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2739968" name="Ervedosa do Douro" latitude="41.16626" longitude="-7.47305" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2739997" name="Ermesinde" latitude="41.21653" longitude="-8.55318" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2740031" name="Eixo" latitude="40.62758" longitude="-8.56922" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2740034" name="Eirol" latitude="40.61075" longitude="-8.53687" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2740057" name="Eiras" latitude="40.24827" longitude="-8.41549" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2740159" name="Darque" latitude="41.68192" longitude="-8.80316" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2740174" name="Custoias" latitude="41.1053" longitude="-7.32097" country.iso2="PT" feature_code="PPL" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2740212" name="Cunha" latitude="41.49061" longitude="-8.5107" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2740221" name="Cucujães" latitude="40.87413" longitude="-8.50687" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2740261" name="Cruz" latitude="41.16667" longitude="-8.58333" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2740274" name="Cristelo" latitude="41.47964" longitude="-8.69785" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2740282" name="Crestuma" latitude="41.06561" longitude="-8.50049" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2740313" name="Covilhã" latitude="40.28106" longitude="-7.50504" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2740476" name="Corujeira" latitude="41.1579" longitude="-8.58255" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2740519" name="Cortegaça" latitude="40.94883" longitude="-8.6213" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2740568" name="Contumil" latitude="41.16555" longitude="-8.57961" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2740593" name="Condeixa-a-Nova" latitude="40.11283" longitude="-8.49804" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2740637" name="Coimbra" latitude="40.20686" longitude="-8.41996" country.iso2="PT" feature_code="PPLA" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2740761" name="Chaves" latitude="41.74019" longitude="-7.46879" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2740767" name="Chavão" latitude="41.45235" longitude="-8.60194" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2740885" name="Celorico de Basto" latitude="41.38714" longitude="-8.00101" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2740886" name="Celorico da Beira" latitude="40.63723" longitude="-7.39037" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2740974" name="Castro Daire" latitude="40.8984" longitude="-7.93381" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2740984" name="Castelo Viegas" latitude="40.16313" longitude="-8.40658" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2740992" name="Castelões de Cepeda" latitude="41.20265" longitude="-8.33516" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741001" name="Castelo de Paiva" latitude="41.06301" longitude="-8.2647" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2741266" name="Carvalhosa" latitude="41.30057" longitude="-8.3608" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741405" name="Carregal do Sal" latitude="40.43333" longitude="-8" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2741431" name="Carrazeda de Anciães" latitude="41.24247" longitude="-7.30721" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2741506" name="Carapinheira" latitude="40.2062" longitude="-8.6481" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2741547" name="Cantanhede" latitude="40.34671" longitude="-8.59419" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2741551" name="Canidelo" latitude="41.12314" longitude="-8.64654" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741566" name="Canelas" latitude="41.08333" longitude="-8.6" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741583" name="Candoso" latitude="41.42768" longitude="-8.32166" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741612" name="Canas de Senhorim" latitude="40.50012" longitude="-7.89874" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2741637" name="Campo de Besteiros" latitude="40.55655" longitude="-8.13432" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2741648" name="Campo" latitude="41.18516" longitude="-8.46493" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741649" name="Campo" latitude="40.71086" longitude="-7.91445" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2741652" name="Campinas" latitude="41.16667" longitude="-8.65" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741667" name="Campanhã" latitude="41.15706" longitude="-8.57466" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2741724" name="Calendário" latitude="41.40361" longitude="-8.52967" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741728" name="Caldelas" latitude="41.67101" longitude="-8.38148" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741738" name="Caldas de Vizela" latitude="41.38212" longitude="-8.3089" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741742" name="Taipas" latitude="41.48465" longitude="-8.3485" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741789" name="Cacia" latitude="40.68435" longitude="-8.59755" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2741865" name="Cabeceiras de Basto" latitude="41.51431" longitude="-7.98942" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741897" name="Cabanas de Viriato" latitude="40.47662" longitude="-7.97445" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2741961" name="Buarcos" latitude="40.16604" longitude="-8.8768" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2741985" name="Brito" latitude="41.45821" longitude="-8.36103" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2741987" name="Britiande" latitude="41.06287" longitude="-7.79245" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2742024" name="Branca" latitude="40.76653" longitude="-8.48262" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742027" name="Bragança" latitude="41.80716" longitude="-6.75898" country.iso2="PT" feature_code="PPLA" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2742032" name="Braga" latitude="41.5514" longitude="-8.42311" country.iso2="PT" feature_code="PPLA" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742051" name="Bougado" latitude="41.33979" longitude="-8.5518" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742090" name="Boticas" latitude="41.68939" longitude="-7.66914" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2742131" name="Bonjoia" latitude="41.15" longitude="-8.58333" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742136" name="Bomfim" latitude="41.15417" longitude="-8.58688" country.iso2="PT" feature_code="PPLX" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742283" name="Belver" latitude="41.24696" longitude="-7.27594" country.iso2="PT" feature_code="PPL" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2742285" name="Belmonte" latitude="40.3593" longitude="-7.34869" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2742292" name="Belazaima do Chão" latitude="40.53215" longitude="-8.36572" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742294" name="Bela Vista" latitude="41.16045" longitude="-8.58521" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742297" name="Beiriz de Baixo" latitude="41.39727" longitude="-8.72385" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742309" name="Beduido" latitude="40.76427" longitude="-8.5611" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742330" name="Barrosas" latitude="41.35534" longitude="-8.29943" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742349" name="Barroca Grande" latitude="40.1539" longitude="-7.74897" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2742354" name="Barro" latitude="40.62458" longitude="-8.62284" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742406" name="Barqueiros" latitude="41.49111" longitude="-8.73192" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742415" name="Barco" latitude="40.1741" longitude="-7.60813" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2742416" name="Barcelos" latitude="41.53174" longitude="-8.61843" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742458" name="Baltar" latitude="41.19272" longitude="-8.38768" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742478" name="Balazar" latitude="41.40435" longitude="-8.62386" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742488" name="Bairro Silva Braga" latitude="41.17494" longitude="-8.62681" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742493" name="Bairro Novo" latitude="41.54317" longitude="-8.40725" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742494" name="Bairro do Loreto" latitude="40.23333" longitude="-8.45" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742504" name="Baião" latitude="41.16273" longitude="-8.0347" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742506" name="Baguim do Monte" latitude="41.19203" longitude="-8.54118" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742545" name="Azevedo" latitude="41.15" longitude="-8.56667" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742557" name="Azenha" latitude="41.07651" longitude="-8.62468" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742563" name="Avô" latitude="40.29273" longitude="-7.90288" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742565" name="Avintes" latitude="41.10711" longitude="-8.55131" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742577" name="Aves" latitude="41.37034" longitude="-8.4101" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742578" name="Aver-o-Mar" latitude="41.40607" longitude="-8.77958" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742595" name="Aveleda" latitude="41.52113" longitude="-8.46682" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742611" name="Aveiro" latitude="40.64575" longitude="-8.64643" country.iso2="PT" feature_code="PPLA" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742617" name="Avanca" latitude="40.80771" longitude="-8.5722" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742649" name="Assafarge" latitude="40.15895" longitude="-8.43167" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742661" name="Árvore" latitude="41.33922" longitude="-8.71806" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742681" name="Arrifana" latitude="40.91565" longitude="-8.49657" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742700" name="Arouca" latitude="40.93057" longitude="-8.24488" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742702" name="Arões" latitude="41.45553" longitude="-8.21419" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742731" name="Armamar" latitude="41.10765" longitude="-7.69139" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2742750" name="Argoncilhe" latitude="41.02541" longitude="-8.53885" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742752" name="Argivai" latitude="41.37744" longitude="-8.72987" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742757" name="Arganil" latitude="40.21826" longitude="-8.05403" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742765" name="Areosa" latitude="41.71779" longitude="-8.85707" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2742768" name="Areosa" latitude="41.18146" longitude="-8.58777" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742796" name="Arcozelo" latitude="41.06187" longitude="-8.63192" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742804" name="Arcos de Valdevez" latitude="41.84668" longitude="-8.41905" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="2742808" name="Arcos" latitude="41.52185" longitude="-8.42151" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742809" name="Arcos" latitude="41.39629" longitude="-8.66685" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742811" name="Arcos" latitude="40.44779" longitude="-8.44171" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742827" name="Arazede" latitude="40.28627" longitude="-8.64999" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742833" name="Aradas" latitude="40.62084" longitude="-8.64195" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742837" name="Apúlia" latitude="41.48512" longitude="-8.76413" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742864" name="Antanhol" latitude="40.16837" longitude="-8.46334" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742868" name="Anta" latitude="41.26634" longitude="-8.62844" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742885" name="Angeiras" latitude="41.26713" longitude="-8.71081" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742904" name="Ançã" latitude="40.27161" longitude="-8.5209" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2742908" name="Anadia" latitude="40.43841" longitude="-8.43352" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2742912" name="Amorim" latitude="41.40503" longitude="-8.75046" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742951" name="Ameal" latitude="41.16667" longitude="-8.6" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742958" name="Amares" latitude="41.63091" longitude="-8.35117" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2742965" name="Amarante" latitude="41.27271" longitude="-8.08245" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2742977" name="Alvito" latitude="41.49872" longitude="-8.00386" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2743021" name="Alto da Maia" latitude="41.2106" longitude="-8.56561" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743038" name="Alpendurada" latitude="41.08944" longitude="-8.24643" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743067" name="Alijó" latitude="41.27644" longitude="-7.47489" country.iso2="PT" feature_code="PPL" state.geoname_id="2732437" timezone="Europe/Lisbon" />
+  <City geoname_id="2743076" name="Alhadas" latitude="40.18607" longitude="-8.79057" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2743095" name="Alfena" latitude="41.23671" longitude="-8.52454" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743097" name="Alfarelos" latitude="40.15057" longitude="-8.65326" country.iso2="PT" feature_code="PPL" state.geoname_id="2740636" timezone="Europe/Lisbon" />
+  <City geoname_id="2743101" name="Alfândega da Fé" latitude="41.34315" longitude="-6.96112" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742026" timezone="Europe/Lisbon" />
+  <City geoname_id="2743131" name="Aldoar" latitude="41.1671" longitude="-8.6691" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743177" name="Aldeia de Joanes" latitude="40.13905" longitude="-7.51694" country.iso2="PT" feature_code="PPL" state.geoname_id="2269513" timezone="Europe/Lisbon" />
+  <City geoname_id="2743233" name="Albergaria-a-Velha" latitude="40.69318" longitude="-8.47994" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2743283" name="Aguiar da Beira" latitude="40.81726" longitude="-7.54431" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2738782" timezone="Europe/Lisbon" />
+  <City geoname_id="2743292" name="Águeda" latitude="40.5772" longitude="-8.44442" country.iso2="PT" feature_code="PPLA2" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2743298" name="Aguçadoura" latitude="41.43116" longitude="-8.77844" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743304" name="Águas Santas" latitude="41.21017" longitude="-8.57599" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743315" name="Água Longa" latitude="41.24972" longitude="-8.49285" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743325" name="Aguada de Cima" latitude="40.52291" longitude="-8.427" country.iso2="PT" feature_code="PPL" state.geoname_id="2742610" timezone="Europe/Lisbon" />
+  <City geoname_id="2743373" name="Afurada de Baixo" latitude="41.14389" longitude="-8.64639" country.iso2="PT" feature_code="PPL" state.geoname_id="2735941" timezone="Europe/Lisbon" />
+  <City geoname_id="2743407" name="Adaúfe" latitude="41.58732" longitude="-8.39817" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="2743428" name="Abraveses" latitude="40.68137" longitude="-7.92102" country.iso2="PT" feature_code="PPL" state.geoname_id="2732264" timezone="Europe/Lisbon" />
+  <City geoname_id="2743436" name="Aboim da Nóbrega" latitude="41.74892" longitude="-8.39208" country.iso2="PT" feature_code="PPL" state.geoname_id="2742031" timezone="Europe/Lisbon" />
+  <City geoname_id="3372472" name="Vila Franca do Campo" latitude="37.71603" longitude="-25.43225" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372485" name="Velas" latitude="38.68182" longitude="-28.20909" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372498" name="Urzelina" latitude="38.65" longitude="-28.13333" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372549" name="Sete Cidades" latitude="37.85832" longitude="-25.79435" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372562" name="Nordeste" latitude="37.83333" longitude="-25.15" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372583" name="São Vicente" latitude="37.81829" longitude="-25.66583" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372588" name="São Sebastião" latitude="38.66584" longitude="-27.08976" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372589" name="São Roque do Pico" latitude="38.51631" longitude="-28.30752" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372591" name="São Roque" latitude="37.75418" longitude="-25.64127" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372600" name="São Mateus" latitude="38.6563" longitude="-27.26935" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372621" name="São Bartolomeu" latitude="38.67491" longitude="-27.29349" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372633" name="Santo Antão" latitude="38.55" longitude="-27.8" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372643" name="Santa Cruz das Flores" latitude="39.45782" longitude="-31.12989" country.iso2="PT" feature_code="PPLA2" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372644" name="Santa Cruz da Graciosa" latitude="39.08577" longitude="-28.0058" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372653" name="Santa Bárbara" latitude="38.69608" longitude="-27.33907" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372677" name="Rosto de Cão" latitude="37.74447" longitude="-25.64049" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372678" name="Rosais" latitude="38.71667" longitude="-28.25" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372691" name="Ribeirinha" latitude="38.66203" longitude="-27.18093" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372698" name="Ribeira Seca" latitude="38.6" longitude="-27.98333" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372700" name="Ribeira Seca" latitude="37.81667" longitude="-25.53333" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372701" name="Ribeira Seca" latitude="37.722" longitude="-25.41791" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372705" name="Ribeira Quente" latitude="37.73515" longitude="-25.29891" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372707" name="Ribeira Grande" latitude="38.51667" longitude="-28.7" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372709" name="Ribeira Grande" latitude="37.82175" longitude="-25.52141" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372718" name="Ribeira das Tainhas" latitude="37.71766" longitude="-25.40551" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372730" name="Relva" latitude="37.75271" longitude="-25.71848" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372745" name="Rabo de Peixe" latitude="37.81022" longitude="-25.58263" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372760" name="Praia da Vitória" latitude="38.73333" longitude="-27.06667" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372761" name="Praia" latitude="39.05154" longitude="-27.97107" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372767" name="Povoação" latitude="37.75" longitude="-25.25" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372769" name="Porto Martins" latitude="38.68146" longitude="-27.05835" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372770" name="Porto Judeu" latitude="38.64814" longitude="-27.11944" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372781" name="Ponta Garça" latitude="37.71667" longitude="-25.36667" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372863" name="Mosteiros" latitude="37.89324" longitude="-25.82059" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372890" name="Achadinha" latitude="37.85" longitude="-25.28333" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372901" name="Maia" latitude="37.83247" longitude="-25.38976" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372908" name="Madalena" latitude="38.53642" longitude="-28.5266" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372952" name="Lajes" latitude="38.76352" longitude="-27.10336" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372953" name="Lajes" latitude="38.39529" longitude="-28.2522" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372954" name="Lajes das Flores" latitude="39.37744" longitude="-31.17847" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372965" name="Lagoa" latitude="37.74486" longitude="-25.57184" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3372988" name="Horta" latitude="38.53737" longitude="-28.62615" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373025" name="Furnas" latitude="37.77567" longitude="-25.31035" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373051" name="Fonte Bastardo" latitude="38.69201" longitude="-27.07942" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373070" name="Feteira" latitude="38.65429" longitude="-27.14995" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373078" name="Fenais da Luz" latitude="37.8249" longitude="-25.64229" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373079" name="Fenais da Ajuda" latitude="37.85128" longitude="-25.32406" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373099" name="Fajã de Baixo" latitude="37.75" longitude="-25.65" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373192" name="Cedros" latitude="38.63551" longitude="-28.69438" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373200" name="Castelo Branco" latitude="38.52198" longitude="-28.71365" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373251" name="Calheta" latitude="38.60186" longitude="-28.01792" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373260" name="Cais do Pico" latitude="38.52531" longitude="-28.32074" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373269" name="Cabouco" latitude="37.76667" longitude="-25.56667" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373270" name="Cabo da Praia" latitude="38.7073" longitude="-27.05655" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373300" name="Biscoitos" latitude="38.78333" longitude="-27.25" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373314" name="Bandeiras" latitude="38.53912" longitude="-28.46306" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373329" name="Arrifes" latitude="37.76667" longitude="-25.7" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373347" name="Angústias" latitude="38.52547" longitude="-28.63132" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373348" name="Angra do Heroísmo" latitude="38.6539" longitude="-27.21839" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373361" name="Almagreira" latitude="36.96523" longitude="-25.10815" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="3373377" name="Água de Pau" latitude="37.72142" longitude="-25.5117" country.iso2="PT" feature_code="PPL" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="6545006" name="Vilamoura" latitude="37.08728" longitude="-8.11701" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="6559436" name="Vila Nova De Cacela" latitude="37.17391" longitude="-7.53169" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="6559488" name="Quinta Do Conde" latitude="38.56528" longitude="-9.04316" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="6620263" name="Campo Pequeno" latitude="38.74299" longitude="-9.14421" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6620294" name="Prior Velho" latitude="38.79174" longitude="-9.12119" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6697257" name="Valenza" latitude="42.02418" longitude="-8.63474" country.iso2="PT" feature_code="PPL" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="6930127" name="Bairro Alto" latitude="38.7119" longitude="-9.14411" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6930153" name="Alfragide" latitude="38.73203" longitude="-9.2192" country.iso2="PT" feature_code="PPLL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6930162" name="Alvalade" latitude="38.75328" longitude="-9.14397" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6930167" name="Graça" latitude="38.71758" longitude="-9.12949" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6930175" name="Odeceixe" latitude="37.43289" longitude="-8.77065" country.iso2="PT" feature_code="PPLL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="6941014" name="Ponta Delgada" latitude="37.73952" longitude="-25.66874" country.iso2="PT" feature_code="PPLA" state.geoname_id="3411865" timezone="Atlantic/Azores" />
+  <City geoname_id="6946627" name="Anjos" latitude="38.7264" longitude="-9.13528" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946660" name="Prazeres" latitude="38.7083" longitude="-9.16833" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946666" name="Santa Maria de Belém" latitude="38.7" longitude="-9.2" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946668" name="Santos-o-Velho" latitude="38.7069" longitude="-9.15611" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946669" name="São Jorge de Arroios" latitude="38.7289" longitude="-9.13806" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946671" name="São Mamede" latitude="38.7125" longitude="-9.14306" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946672" name="São Paulo" latitude="38.7125" longitude="-9.14306" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="6946673" name="São Sebastião da Pedreira" latitude="38.7344" longitude="-9.15389" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="7114290" name="Intendente" latitude="38.72212" longitude="-9.13539" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="7116497" name="Costa da Caparica" latitude="38.64134" longitude="-9.23221" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="7117100" name="Vila" latitude="42.0304" longitude="-8.1588" country.iso2="PT" feature_code="PPLA3" state.geoname_id="2732772" timezone="Europe/Lisbon" />
+  <City geoname_id="7290230" name="Salir do Porto" latitude="39.4953" longitude="-9.15625" country.iso2="PT" feature_code="PPL" state.geoname_id="2267094" timezone="Europe/Lisbon" />
+  <City geoname_id="7576664" name="Cabanas de Tavira" latitude="37.13521" longitude="-7.60048" country.iso2="PT" feature_code="PPL" state.geoname_id="2268337" timezone="Europe/Lisbon" />
+  <City geoname_id="7909711" name="Santo Isidoro" latitude="38.99593" longitude="-9.3994" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="11808241" name="Azeitão" latitude="38.51919" longitude="-9.0139" country.iso2="PT" feature_code="PPL" state.geoname_id="2262961" timezone="Europe/Lisbon" />
+  <City geoname_id="11886963" name="Baixa" latitude="38.71139" longitude="-9.13722" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="11886964" name="Parque das Nações" latitude="38.76908" longitude="-9.09632" country.iso2="PT" feature_code="PPL" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="11887796" name="Moitas Venda" latitude="39.49274" longitude="-8.66024" country.iso2="PT" feature_code="PPLF" state.geoname_id="2263478" timezone="Europe/Lisbon" />
+  <City geoname_id="12776117" name="Cidade Universitária" latitude="38.75199" longitude="-9.15917" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="12777908" name="Campo De Ourique" latitude="38.72134" longitude="-9.16738" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="12779479" name="Principe Real" latitude="38.71837" longitude="-9.1525" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+  <City geoname_id="13405568" name="Restelo" latitude="38.69955" longitude="-9.21406" country.iso2="PT" feature_code="PPLX" state.geoname_id="2267056" timezone="Europe/Lisbon" />
+</SeedData>

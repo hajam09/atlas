@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="1547376" name="Cocos Islands" iso2="CC" iso3="CCK" numeric_code="166" currency.code="AUD" capital="West Island" continent="AS" dialling_code="61" languages="ms-CC,en" timezones="Indian/Cocos" />
+  <City geoname_id="7304591" name="West Island" latitude="-12.15681" longitude="96.82251" country.iso2="CC" feature_code="PPLC" timezone="Indian/Cocos" />
+</SeedData>

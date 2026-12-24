@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XOF" name="CFA Franc BCEAO" />
+  <Country geoname_id="2395170" name="Benin" iso2="BJ" iso3="BEN" numeric_code="204" currency.code="XOF" capital="Porto-Novo" continent="AF" dialling_code="229" languages="fr-BJ" timezones="Africa/Porto-Novo" neighbours.iso2="NE,TG,BF,NG" latitude="9.5" longitude="2.25" />
+  <State geoname_id="2390719" name="Zou" country.iso2="BJ" code="BJ.18" type="ADM1" latitude="7.25" longitude="2.16667" />
+  <State geoname_id="2392325" name="Ouémé" country.iso2="BJ" code="BJ.16" type="ADM1" latitude="6.61667" longitude="2.51667" />
+  <State geoname_id="2392716" name="Mono" country.iso2="BJ" code="BJ.15" type="ADM1" latitude="6.58333" longitude="1.83333" />
+  <State geoname_id="2394992" name="Borgou" country.iso2="BJ" code="BJ.10" type="ADM1" latitude="9.75" longitude="2.75" />
+  <State geoname_id="2395504" name="Atlantique" country.iso2="BJ" code="BJ.09" type="ADM1" latitude="6.66667" longitude="2.25" />
+  <State geoname_id="2395524" name="Atakora" country.iso2="BJ" code="BJ.08" type="ADM1" latitude="10.75" longitude="1.66667" />
+  <State geoname_id="2597271" name="Alibori" country.iso2="BJ" code="BJ.07" type="ADM1" latitude="11.33333" longitude="2.91667" />
+  <State geoname_id="2597272" name="Collines" country.iso2="BJ" code="BJ.11" type="ADM1" latitude="8" longitude="2.16667" />
+  <State geoname_id="2597273" name="Kouffo" country.iso2="BJ" code="BJ.12" type="ADM1" latitude="7.08333" longitude="1.83333" />
+  <State geoname_id="2597274" name="Donga" country.iso2="BJ" code="BJ.13" type="ADM1" latitude="9.33333" longitude="1.78333" />
+  <State geoname_id="2597275" name="Littoral" country.iso2="BJ" code="BJ.14" type="ADM1" latitude="6.36667" longitude="2.41667" />
+  <State geoname_id="2597277" name="Plateau" country.iso2="BJ" code="BJ.17" type="ADM1" latitude="7.16667" longitude="2.58333" />
+  <City geoname_id="2390701" name="Zounké" latitude="6.61621" longitude="2.52836" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2390731" name="Zinvié" latitude="6.61738" longitude="2.35776" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2390740" name="Zé" latitude="6.78333" longitude="2.3" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2390751" name="Zagnanado" latitude="7.22097" longitude="2.38335" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391034" name="Toviklin" latitude="6.88935" longitude="1.83722" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597273" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391067" name="Toukountouna" latitude="10.50279" longitude="1.37437" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391101" name="Tori-Bossito" latitude="6.50302" longitude="2.1441" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391170" name="Tobré" latitude="10.19499" longitude="2.12999" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391377" name="Tchaourou" latitude="8.88649" longitude="2.59753" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391455" name="Tanguiéta" latitude="10.62118" longitude="1.26651" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391699" name="So-Ava" latitude="6.49245" longitude="2.40193" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391739" name="Sinendé" latitude="10.34963" longitude="2.37906" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391833" name="Semi" latitude="6.36667" longitude="2.61667" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391871" name="Ségbana" latitude="10.92821" longitude="3.69429" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391880" name="Sé" latitude="6.7539" longitude="2.10365" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391881" name="Sé" latitude="6.51115" longitude="1.82831" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392716" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391893" name="Savé" latitude="8.03424" longitude="2.4866" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391895" name="Savalou" latitude="7.92807" longitude="1.97558" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2391990" name="Sam" latitude="11.03287" longitude="2.73282" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392009" name="Sakété" latitude="6.73618" longitude="2.65866" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597277" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392087" name="Porto-Novo" latitude="6.49646" longitude="2.60359" country.iso2="BJ" feature_code="PPLC" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392108" name="Pobé" latitude="6.98008" longitude="2.6649" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2597277" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392134" name="Pèrèrè" latitude="9.79721" longitude="2.98403" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392164" name="Péhonko" latitude="10.22746" longitude="2.00192" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392204" name="Parakou" latitude="9.33716" longitude="2.63031" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392229" name="Pahou" latitude="6.38774" longitude="2.21423" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392303" name="Ouinhi" latitude="7.08411" longitude="2.48343" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392308" name="Ouidah" latitude="6.36307" longitude="2.08506" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392319" name="Ouessé" latitude="8.48639" longitude="2.42872" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392505" name="Nikki" latitude="9.94009" longitude="3.21075" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392595" name="Ndali" latitude="9.8636" longitude="2.72094" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392601" name="Natitingou" latitude="10.30416" longitude="1.37962" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392746" name="Missérété" latitude="6.55872" longitude="2.59063" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392781" name="Matéri" latitude="10.69623" longitude="1.06307" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392837" name="Malanville" latitude="11.86819" longitude="3.38327" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392897" name="Lokossa" latitude="6.63869" longitude="1.71674" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2392716" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2392963" name="Lalo" latitude="6.92869" longitude="1.88994" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597273" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393287" name="Kouandé" latitude="6.4" longitude="2.06667" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393551" name="Kétou" latitude="7.36332" longitude="2.59978" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597277" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393561" name="Kérou" latitude="10.82578" longitude="2.10479" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393693" name="Kandi" latitude="11.13417" longitude="2.93861" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393722" name="Kalalé" latitude="10.29275" longitude="3.38367" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393883" name="Hinvi" latitude="6.76667" longitude="2.16667" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393887" name="Hévié" latitude="6.41667" longitude="2.25" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393917" name="Guilmaro" latitude="10.56583" longitude="1.72444" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393947" name="Grand-Popo" latitude="6.28036" longitude="1.82251" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392716" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2393994" name="Goumori" latitude="11.18131" longitude="2.29295" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394087" name="Gogounou" latitude="10.8399" longitude="2.83174" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394092" name="Godomè" latitude="6.38948" longitude="2.34581" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394111" name="Glazoué" latitude="7.97252" longitude="2.22176" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394227" name="Ganvié" latitude="6.46441" longitude="2.39288" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394427" name="Ekpé" latitude="6.39209" longitude="2.53725" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394545" name="Dogbo" latitude="6.79911" longitude="1.78073" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2597273" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394560" name="Djougou" latitude="9.70853" longitude="1.66598" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2597274" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394576" name="Djidja" latitude="7.34436" longitude="1.93447" country.iso2="BJ" feature_code="PPL" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394597" name="Djakotomé" latitude="6.8991" longitude="1.71618" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597273" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394711" name="Dassa-Zoumè" latitude="7.75" longitude="2.18333" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394814" name="Cové" latitude="7.22097" longitude="2.34017" country.iso2="BJ" feature_code="PPL" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394819" name="Cotonou" latitude="6.36536" longitude="2.41833" country.iso2="BJ" feature_code="PPLG" state.geoname_id="2597275" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394822" name="Kopargo" latitude="9.84108" longitude="1.54231" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597274" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394824" name="Comé" latitude="6.40764" longitude="1.88198" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2394914" name="Boukoumbé" latitude="10.17711" longitude="1.10621" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395049" name="Bohicon" latitude="7.17826" longitude="2.0667" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395127" name="Bétérou" latitude="9.19916" longitude="2.25855" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395182" name="Bembèrèkè" latitude="10.22827" longitude="2.66335" country.iso2="BJ" feature_code="PPL" state.geoname_id="2394992" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395261" name="Bassila" latitude="9.00814" longitude="1.6654" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597274" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395301" name="Banté" latitude="8.41221" longitude="1.88969" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597272" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395317" name="Banikoara" latitude="11.29845" longitude="2.43856" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395325" name="Banigbé" latitude="6.64756" longitude="2.70695" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2597277" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395477" name="Avrankou" latitude="6.55591" longitude="2.65123" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395488" name="Avakpa" latitude="6.66239" longitude="2.04249" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395510" name="Athiémé" latitude="6.5808" longitude="1.6696" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2392716" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395568" name="Aplahoué" latitude="6.93333" longitude="1.68333" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2597273" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395591" name="Angara-Débou" latitude="11.32454" longitude="3.05886" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2597271" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395635" name="Allada" latitude="6.66547" longitude="2.15138" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395752" name="Agoué" latitude="6.2463" longitude="1.67624" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392716" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395859" name="Adjohon" latitude="6.71853" longitude="2.47759" country.iso2="BJ" feature_code="PPLA2" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395870" name="Adjarra" latitude="6.53445" longitude="2.66833" country.iso2="BJ" feature_code="PPL" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395874" name="Adjaouèrè" latitude="7.00228" longitude="2.60591" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597277" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395914" name="Abomey-Calavi" latitude="6.44852" longitude="2.35566" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2395915" name="Abomey" latitude="7.18286" longitude="1.99119" country.iso2="BJ" feature_code="PPLA" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="2596746" name="Ouaké" latitude="9.66167" longitude="1.38472" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597274" timezone="Africa/Porto-Novo" />
+  <City geoname_id="10339095" name="Cobly" latitude="10.49222" longitude="0.99972" country.iso2="BJ" feature_code="PPL" state.geoname_id="2395524" timezone="Africa/Porto-Novo" />
+  <City geoname_id="10339148" name="Klouékanmè" latitude="6.98028" longitude="1.84222" country.iso2="BJ" feature_code="PPL" state.geoname_id="2597273" timezone="Africa/Porto-Novo" />
+  <City geoname_id="11258052" name="Houinvigue" latitude="6.8862" longitude="2.4806" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2392325" timezone="Africa/Porto-Novo" />
+  <City geoname_id="11427410" name="Kpozoun" latitude="7.22868" longitude="2.21317" country.iso2="BJ" feature_code="PPL" state.geoname_id="2390719" timezone="Africa/Porto-Novo" />
+  <City geoname_id="11837635" name="Kpomassè" latitude="6.46216" longitude="1.99362" country.iso2="BJ" feature_code="PPLA3" state.geoname_id="2395504" timezone="Africa/Porto-Novo" />
+</SeedData>

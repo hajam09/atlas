@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XAF" name="CFA Franc BEAC" />
+  <Country geoname_id="2400553" name="Gabon" iso2="GA" iso3="GAB" numeric_code="266" currency.code="XAF" capital="Libreville" continent="AF" dialling_code="241" languages="fr-GA" timezones="Africa/Libreville" neighbours.iso2="CM,GQ,CG" latitude="-1" longitude="11.75" />
+  <State geoname_id="2396076" name="Woleu-Ntem" country.iso2="GA" code="GA.09" type="ADM1" latitude="1.5" longitude="12" />
+  <State geoname_id="2396924" name="Ogooué-Maritime" country.iso2="GA" code="GA.08" type="ADM1" latitude="-1.58333" longitude="9.58333" />
+  <State geoname_id="2396925" name="Ogooué-Lolo" country.iso2="GA" code="GA.07" type="ADM1" latitude="-0.83333" longitude="12.66667" />
+  <State geoname_id="2396926" name="Ogooué-Ivindo" country.iso2="GA" code="GA.06" type="ADM1" latitude="0.66667" longitude="12.83333" />
+  <State geoname_id="2397141" name="Nyanga" country.iso2="GA" code="GA.05" type="ADM1" latitude="-3" longitude="11" />
+  <State geoname_id="2397466" name="Ngouni" country.iso2="GA" code="GA.04" type="ADM1" latitude="-1.63333" longitude="11.16667" />
+  <State geoname_id="2397842" name="Moyen-Ogooué" country.iso2="GA" code="GA.03" type="ADM1" latitude="-0.41667" longitude="10.58333" />
+  <State geoname_id="2400454" name="Haut-Ogooué" country.iso2="GA" code="GA.02" type="ADM1" latitude="-1.3" longitude="13.9" />
+  <State geoname_id="2400682" name="Estuaire" country.iso2="GA" code="GA.01" type="ADM1" latitude="0.3" longitude="10.03333" />
+  <City geoname_id="2396145" name="Tsogni" latitude="-2.80365" longitude="10.16058" country.iso2="GA" feature_code="PPL" state.geoname_id="2397141" timezone="Africa/Libreville" />
+  <City geoname_id="2396253" name="Tchibanga" latitude="-2.93323" longitude="10.98178" country.iso2="GA" feature_code="PPLA" state.geoname_id="2397141" timezone="Africa/Libreville" />
+  <City geoname_id="2396518" name="Port-Gentil" latitude="-0.71933" longitude="8.78151" country.iso2="GA" feature_code="PPLA" state.geoname_id="2396924" timezone="Africa/Libreville" />
+  <City geoname_id="2396615" name="Pana" latitude="-1.67159" longitude="12.63035" country.iso2="GA" feature_code="PPL" state.geoname_id="2396925" timezone="Africa/Libreville" />
+  <City geoname_id="2396646" name="Oyem" latitude="1.5995" longitude="11.57933" country.iso2="GA" feature_code="PPLA" state.geoname_id="2396076" timezone="Africa/Libreville" />
+  <City geoname_id="2396651" name="Oyam" latitude="-0.2" longitude="10.68333" country.iso2="GA" feature_code="PPL" state.geoname_id="2397842" timezone="Africa/Libreville" />
+  <City geoname_id="2396657" name="Owendo" latitude="0.29123" longitude="9.50465" country.iso2="GA" feature_code="PPL" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="2396679" name="Ovan" latitude="0.31105" longitude="12.18244" country.iso2="GA" feature_code="PPL" state.geoname_id="2396926" timezone="Africa/Libreville" />
+  <City geoname_id="2396853" name="Omboué" latitude="-1.57464" longitude="9.26184" country.iso2="GA" feature_code="PPL" state.geoname_id="2396924" timezone="Africa/Libreville" />
+  <City geoname_id="2396898" name="Okondja" latitude="-0.65487" longitude="13.67533" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2397169" name="Ntoum" latitude="0.39051" longitude="9.76096" country.iso2="GA" feature_code="PPL" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="2397438" name="Ngwoni" latitude="-1.50021" longitude="13.79245" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2397614" name="Ndendé" latitude="-2.40077" longitude="11.35813" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2397674" name="Ndjolé" latitude="-0.17827" longitude="10.76488" country.iso2="GA" feature_code="PPL" state.geoname_id="2397842" timezone="Africa/Libreville" />
+  <City geoname_id="2397684" name="Ndindi" latitude="-1.76098" longitude="12.02001" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2397978" name="Mounana" latitude="-1.4085" longitude="13.15857" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2398073" name="Mouila" latitude="-1.86846" longitude="11.05594" country.iso2="GA" feature_code="PPLA" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2398269" name="Moanda" latitude="-1.56652" longitude="13.1987" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2398273" name="Moabi" latitude="-2.42245" longitude="11.00068" country.iso2="GA" feature_code="PPL" state.geoname_id="2397141" timezone="Africa/Libreville" />
+  <City geoname_id="2398283" name="Mitzic" latitude="0.78205" longitude="11.54904" country.iso2="GA" feature_code="PPL" state.geoname_id="2396076" timezone="Africa/Libreville" />
+  <City geoname_id="2398363" name="Minvoul" latitude="2.15161" longitude="12.132" country.iso2="GA" feature_code="PPL" state.geoname_id="2396076" timezone="Africa/Libreville" />
+  <City geoname_id="2398430" name="Mimongo" latitude="-1.61952" longitude="11.60675" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2398764" name="Mékambo" latitude="1.00652" longitude="13.95938" country.iso2="GA" feature_code="PPL" state.geoname_id="2396926" timezone="Africa/Libreville" />
+  <City geoname_id="2398787" name="Médouneu" latitude="1.01619" longitude="10.79598" country.iso2="GA" feature_code="PPL" state.geoname_id="2396076" timezone="Africa/Libreville" />
+  <City geoname_id="2398929" name="Mbigou" latitude="-1.90046" longitude="11.906" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2399001" name="Mayumba" latitude="-3.43198" longitude="10.6554" country.iso2="GA" feature_code="PPL" state.geoname_id="2397141" timezone="Africa/Libreville" />
+  <City geoname_id="2399309" name="Malinga" latitude="-2.41815" longitude="12.22294" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2399371" name="Makokou" latitude="0.57381" longitude="12.86419" country.iso2="GA" feature_code="PPLA" state.geoname_id="2396926" timezone="Africa/Libreville" />
+  <City geoname_id="2399395" name="Makanda" latitude="-1.95428" longitude="10.9772" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2399697" name="Libreville" latitude="0.39241" longitude="9.45356" country.iso2="GA" feature_code="PPLC" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="2399831" name="Lékoni" latitude="-1.58431" longitude="14.25905" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2399857" name="Lébamba" latitude="-2.21213" longitude="11.46978" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2399870" name="Lastoursville" latitude="-0.81742" longitude="12.70818" country.iso2="GA" feature_code="PPL" state.geoname_id="2396925" timezone="Africa/Libreville" />
+  <City geoname_id="2399888" name="Lambaréné" latitude="-0.7001" longitude="10.24055" country.iso2="GA" feature_code="PPLA" state.geoname_id="2397842" timezone="Africa/Libreville" />
+  <City geoname_id="2399959" name="Koulamoutou" latitude="-1.13667" longitude="12.46399" country.iso2="GA" feature_code="PPLA" state.geoname_id="2396925" timezone="Africa/Libreville" />
+  <City geoname_id="2400132" name="Kango" latitude="0.17175" longitude="10.10905" country.iso2="GA" feature_code="PPL" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="2400421" name="Iboundji" latitude="0.86985" longitude="9.5864" country.iso2="GA" feature_code="PPL" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="2400547" name="Gamba" latitude="-2.65" longitude="10" country.iso2="GA" feature_code="PPL" state.geoname_id="2396924" timezone="Africa/Libreville" />
+  <City geoname_id="2400555" name="Franceville" latitude="-1.63333" longitude="13.58357" country.iso2="GA" feature_code="PPLA" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2400578" name="Fougamou" latitude="-1.21544" longitude="10.58378" country.iso2="GA" feature_code="PPL" state.geoname_id="2397466" timezone="Africa/Libreville" />
+  <City geoname_id="2401357" name="Cocobeach" latitude="1.00019" longitude="9.58229" country.iso2="GA" feature_code="PPL" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="2401444" name="Boumango" latitude="-2.22678" longitude="13.61429" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="2401495" name="Booué" latitude="-0.09207" longitude="11.93846" country.iso2="GA" feature_code="PPL" state.geoname_id="2396926" timezone="Africa/Libreville" />
+  <City geoname_id="2401578" name="Bitam" latitude="2.07597" longitude="11.50065" country.iso2="GA" feature_code="PPL" state.geoname_id="2396076" timezone="Africa/Libreville" />
+  <City geoname_id="2402493" name="Akiéni" latitude="-1.17454" longitude="13.87562" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="8260633" name="Bakoumba" latitude="-1.82703" longitude="13.02052" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="12640495" name="Akanda" latitude="0.60732" longitude="9.32933" country.iso2="GA" feature_code="PPL" state.geoname_id="2400682" timezone="Africa/Libreville" />
+  <City geoname_id="12640496" name="Bongoville" latitude="-1.6472" longitude="13.8633" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="12640497" name="Onga" latitude="-0.7599" longitude="14.3057" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+  <City geoname_id="12640498" name="Aboumi" latitude="-0.65522" longitude="14.13827" country.iso2="GA" feature_code="PPL" state.geoname_id="2400454" timezone="Africa/Libreville" />
+</SeedData>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MDL" name="Moldovan Leu" />
+  <Country geoname_id="617790" name="Moldova" iso2="MD" iso3="MDA" numeric_code="498" currency.code="MDL" capital="Chisinau" continent="EU" dialling_code="373" languages="ro,ru,gag,tr" timezones="Europe/Chisinau" neighbours.iso2="RO,UA" latitude="47.25" longitude="28.58333" />
+  <State geoname_id="617077" name="Raionul Edineţ" country.iso2="MD" code="MD.73" type="ADM1" latitude="48.16667" longitude="27.25" />
+  <State geoname_id="617181" name="Ungheni" country.iso2="MD" code="MD.92" type="ADM1" latitude="47.33333" longitude="27.91667" />
+  <State geoname_id="617255" name="Teleneşti" country.iso2="MD" code="MD.91" type="ADM1" latitude="47.58333" longitude="28.5" />
+  <State geoname_id="617264" name="Taraclia" country.iso2="MD" code="MD.90" type="ADM1" latitude="45.91667" longitude="28.58333" />
+  <State geoname_id="617283" name="Stefan-Voda" country.iso2="MD" code="MD.88" type="ADM1" latitude="46.5" longitude="29.66667" />
+  <State geoname_id="617301" name="Strășeni" country.iso2="MD" code="MD.89" type="ADM1" latitude="47.16667" longitude="28.58333" />
+  <State geoname_id="617366" name="Soroca District" country.iso2="MD" code="MD.87" type="ADM1" latitude="48.16667" longitude="28.25" />
+  <State geoname_id="617483" name="Rîşcani" country.iso2="MD" code="MD.84" type="ADM1" latitude="47.92778" longitude="27.53509" />
+  <State geoname_id="617501" name="Rezina" country.iso2="MD" code="MD.83" type="ADM1" latitude="47.66667" longitude="28.83333" />
+  <State geoname_id="617639" name="Orhei" country.iso2="MD" code="MD.82" type="ADM1" latitude="47.41667" longitude="28.83333" />
+  <State geoname_id="617656" name="Raionul Ocniţa" country.iso2="MD" code="MD.81" type="ADM1" latitude="48.41667" longitude="27.5" />
+  <State geoname_id="617715" name="Anenii Noi" country.iso2="MD" code="MD.59" type="ADM1" latitude="46.91667" longitude="29.25" />
+  <State geoname_id="617754" name="Nisporeni" country.iso2="MD" code="MD.80" type="ADM1" latitude="47.08333" longitude="28.16667" />
+  <State geoname_id="617903" name="Leova" country.iso2="MD" code="MD.79" type="ADM1" latitude="46.5" longitude="28.41667" />
+  <State geoname_id="617913" name="Sîngerei" country.iso2="MD" code="MD.85" type="ADM1" latitude="47.66667" longitude="28.16667" />
+  <State geoname_id="617962" name="Criuleni" country.iso2="MD" code="MD.69" type="ADM1" latitude="47.15861" longitude="29.03065" />
+  <State geoname_id="617991" name="Ialoveni" country.iso2="MD" code="MD.78" type="ADM1" latitude="46.83333" longitude="28.83333" />
+  <State geoname_id="618069" name="Chișinău Municipality" country.iso2="MD" code="MD.57" type="ADM1" latitude="47" longitude="28.83333" />
+  <State geoname_id="618119" name="Căuşeni" country.iso2="MD" code="MD.67" type="ADM1" latitude="46.61884" longitude="29.3135" />
+  <State geoname_id="618142" name="Cantemir" country.iso2="MD" code="MD.65" type="ADM1" latitude="46.25" longitude="28.33333" />
+  <State geoname_id="618162" name="Călăraşi" country.iso2="MD" code="MD.66" type="ADM1" latitude="47.29365" longitude="28.30836" />
+  <State geoname_id="618164" name="Cahul" country.iso2="MD" code="MD.64" type="ADM1" latitude="45.83333" longitude="28.33333" />
+  <State geoname_id="618260" name="Glodeni" country.iso2="MD" code="MD.76" type="ADM1" latitude="47.75" longitude="27.5" />
+  <State geoname_id="618331" name="Floreşti" country.iso2="MD" code="MD.75" type="ADM1" latitude="47.87398" longitude="28.37775" />
+  <State geoname_id="618345" name="Fălești" country.iso2="MD" code="MD.74" type="ADM1" latitude="47.58333" longitude="27.75" />
+  <State geoname_id="618363" name="Dubăsari District" country.iso2="MD" code="MD.72" type="ADM1" latitude="47.25" longitude="29.11667" />
+  <State geoname_id="618369" name="Drochia" country.iso2="MD" code="MD.71" type="ADM1" latitude="48.08333" longitude="27.83333" />
+  <State geoname_id="618381" name="Donduşeni" country.iso2="MD" code="MD.70" type="ADM1" latitude="48.2677" longitude="27.68616" />
+  <State geoname_id="618430" name="Cimişlia" country.iso2="MD" code="MD.68" type="ADM1" latitude="46.58333" longitude="28.83333" />
+  <State geoname_id="618511" name="Briceni" country.iso2="MD" code="MD.63" type="ADM1" latitude="48.25" longitude="27" />
+  <State geoname_id="618565" name="Basarabeasca" country.iso2="MD" code="MD.61" type="ADM1" latitude="46.41667" longitude="28.91667" />
+  <State geoname_id="858803" name="Hînceşti" country.iso2="MD" code="MD.77" type="ADM1" latitude="46.83333" longitude="28.41667" />
+  <State geoname_id="858808" name="Şoldăneşti" country.iso2="MD" code="MD.86" type="ADM1" latitude="47.83333" longitude="28.66667" />
+  <State geoname_id="858889" name="Transnistria" country.iso2="MD" code="MD.58" type="ADM1" latitude="47.36667" longitude="29.25" />
+  <State geoname_id="858895" name="Gagauzia" country.iso2="MD" code="MD.51" type="ADM1" latitude="46.16667" longitude="28.66667" />
+  <State geoname_id="861487" name="Bender Municipality" country.iso2="MD" code="MD.62" type="ADM1" latitude="46.83333" longitude="29.45" />
+  <State geoname_id="873909" name="Bălţi" country.iso2="MD" code="MD.60" type="ADM1" latitude="47.78333" longitude="27.91667" />
+  <City geoname_id="617037" name="Zorile" latitude="47.4592" longitude="28.74046" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617053" name="Tiraspolul Nou" latitude="46.83" longitude="29.564" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617057" name="Zahoreni" latitude="47.57673" longitude="28.72775" country.iso2="MD" feature_code="PPL" state.geoname_id="617501" timezone="Europe/Chisinau" />
+  <City geoname_id="617069" name="Elizaveta" latitude="47.78177" longitude="28.01738" country.iso2="MD" feature_code="PPL" state.geoname_id="873909" timezone="Europe/Chisinau" />
+  <City geoname_id="617076" name="Edineţ" latitude="48.17319" longitude="27.30075" country.iso2="MD" feature_code="PPLA" state.geoname_id="617077" timezone="Europe/Chisinau" />
+  <City geoname_id="617081" name="Iargara" latitude="46.4252" longitude="28.42676" country.iso2="MD" feature_code="PPL" state.geoname_id="618142" timezone="Europe/Chisinau" />
+  <City geoname_id="617087" name="Vîşcăuţi" latitude="47.43129" longitude="29.07554" country.iso2="MD" feature_code="PPL" state.geoname_id="618363" timezone="Europe/Chisinau" />
+  <City geoname_id="617096" name="Vulcăneşti" latitude="45.68492" longitude="28.40613" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="617118" name="Vişniovca" latitude="46.3326" longitude="28.44797" country.iso2="MD" feature_code="PPL" state.geoname_id="618142" timezone="Europe/Chisinau" />
+  <City geoname_id="617138" name="Vatici" latitude="47.33966" longitude="28.62379" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617149" name="Varniţa" latitude="46.86606" longitude="29.46636" country.iso2="MD" feature_code="PPL" state.geoname_id="617715" timezone="Europe/Chisinau" />
+  <City geoname_id="617164" name="Vadul lui Vodă" latitude="47.09009" longitude="29.0757" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617170" name="Ustia" latitude="47.25524" longitude="29.12406" country.iso2="MD" feature_code="PPL" state.geoname_id="618363" timezone="Europe/Chisinau" />
+  <City geoname_id="617180" name="Ungheni" latitude="47.21023" longitude="27.80013" country.iso2="MD" feature_code="PPLA" state.geoname_id="617181" timezone="Europe/Chisinau" />
+  <City geoname_id="617182" name="Ulmu" latitude="47.01842" longitude="28.54643" country.iso2="MD" feature_code="PPL" state.geoname_id="617991" timezone="Europe/Chisinau" />
+  <City geoname_id="617183" name="Ucrainca" latitude="46.43229" longitude="29.27548" country.iso2="MD" feature_code="PPL" state.geoname_id="618119" timezone="Europe/Chisinau" />
+  <City geoname_id="617187" name="Tvardița" latitude="46.14826" longitude="28.96491" country.iso2="MD" feature_code="PPL" state.geoname_id="617264" timezone="Europe/Chisinau" />
+  <City geoname_id="617188" name="Tuzara" latitude="47.24243" longitude="28.304" country.iso2="MD" feature_code="PPL" state.geoname_id="618162" timezone="Europe/Chisinau" />
+  <City geoname_id="617190" name="Tudora" latitude="46.43661" longitude="30.04492" country.iso2="MD" feature_code="PPL" state.geoname_id="617283" timezone="Europe/Chisinau" />
+  <City geoname_id="617211" name="Truşeni" latitude="47.07164" longitude="28.68081" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617221" name="Străisteni" latitude="46.90629" longitude="28.85782" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617224" name="Trebujeni" latitude="47.31336" longitude="28.97418" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617230" name="Tomai" latitude="46.18546" longitude="28.76634" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="617234" name="Tohatin" latitude="47.06203" longitude="28.94473" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617239" name="Tiraspol" latitude="46.84275" longitude="29.6284" country.iso2="MD" feature_code="PPLA" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617252" name="Teleşeu" latitude="47.26692" longitude="28.70274" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617254" name="Teleneşti" latitude="47.50179" longitude="28.36478" country.iso2="MD" feature_code="PPLA" state.geoname_id="617255" timezone="Europe/Chisinau" />
+  <City geoname_id="617262" name="Tartaul" latitude="46.20671" longitude="28.32039" country.iso2="MD" feature_code="PPL" state.geoname_id="618142" timezone="Europe/Chisinau" />
+  <City geoname_id="617270" name="Taraclia" latitude="45.90321" longitude="28.66628" country.iso2="MD" feature_code="PPLA" state.geoname_id="617264" timezone="Europe/Chisinau" />
+  <City geoname_id="617279" name="Sîngera" latitude="46.91557" longitude="28.96673" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617281" name="Svetlîi" latitude="46.01743" longitude="28.56822" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="617284" name="Ştefan Vodă" latitude="46.51294" longitude="29.66223" country.iso2="MD" feature_code="PPLA" state.geoname_id="617283" timezone="Europe/Chisinau" />
+  <City geoname_id="617287" name="Susleni" latitude="47.41239" longitude="28.99034" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617302" name="Strășeni" latitude="47.14216" longitude="28.60774" country.iso2="MD" feature_code="PPLA" state.geoname_id="617301" timezone="Europe/Chisinau" />
+  <City geoname_id="617313" name="Step-Soci" latitude="47.45256" longitude="28.79102" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617317" name="Stăuceni" latitude="47.09643" longitude="28.86791" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617345" name="Bilicenii Vechi" latitude="47.6558" longitude="28.04734" country.iso2="MD" feature_code="PPL" state.geoname_id="617913" timezone="Europe/Chisinau" />
+  <City geoname_id="617359" name="Jora de Mijloc" latitude="47.47609" longitude="29.09404" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617367" name="Soroca" latitude="48.15659" longitude="28.28489" country.iso2="MD" feature_code="PPLA" state.geoname_id="617366" timezone="Europe/Chisinau" />
+  <City geoname_id="617372" name="Şoldăneşti" latitude="47.81618" longitude="28.79841" country.iso2="MD" feature_code="PPLA" state.geoname_id="858808" timezone="Europe/Chisinau" />
+  <City geoname_id="617381" name="Slobozia" latitude="46.72927" longitude="29.70446" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617446" name="Selişte" latitude="47.33511" longitude="28.78485" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617448" name="Selemet" latitude="46.57778" longitude="28.92639" country.iso2="MD" feature_code="PPL" state.geoname_id="618430" timezone="Europe/Chisinau" />
+  <City geoname_id="617452" name="Satul-Nou" latitude="46.61527" longitude="28.90788" country.iso2="MD" feature_code="PPL" state.geoname_id="618430" timezone="Europe/Chisinau" />
+  <City geoname_id="617466" name="Sămănanca" latitude="47.26686" longitude="28.73149" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617471" name="Saharna" latitude="47.69107" longitude="28.97458" country.iso2="MD" feature_code="PPL" state.geoname_id="617501" timezone="Europe/Chisinau" />
+  <City geoname_id="617478" name="Sadovoe" latitude="47.77829" longitude="27.79613" country.iso2="MD" feature_code="PPL" state.geoname_id="618260" timezone="Europe/Chisinau" />
+  <City geoname_id="617482" name="Rîşcani" latitude="47.94829" longitude="27.56669" country.iso2="MD" feature_code="PPLA" state.geoname_id="617483" timezone="Europe/Chisinau" />
+  <City geoname_id="617486" name="Rîbniţa" latitude="47.76817" longitude="29.01" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617502" name="Rezina" latitude="47.74857" longitude="28.96769" country.iso2="MD" feature_code="PPLA" state.geoname_id="617501" timezone="Europe/Chisinau" />
+  <City geoname_id="617507" name="Revaca" latitude="46.90906" longitude="28.94214" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617539" name="Puţintei" latitude="47.37411" longitude="28.58098" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617541" name="Dolna" latitude="47.12189" longitude="28.27033" country.iso2="MD" feature_code="PPL" state.geoname_id="617301" timezone="Europe/Chisinau" />
+  <City geoname_id="617569" name="Popeştii de Sus" latitude="48.08806" longitude="28.02556" country.iso2="MD" feature_code="PPL" state.geoname_id="618369" timezone="Europe/Chisinau" />
+  <City geoname_id="617575" name="Pohrebeni" latitude="47.55629" longitude="28.90942" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617577" name="Pohorniceni" latitude="47.37292" longitude="28.88289" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617578" name="Pogăneşti" latitude="46.69249" longitude="28.23192" country.iso2="MD" feature_code="PPLL" state.geoname_id="858803" timezone="Europe/Chisinau" />
+  <City geoname_id="617582" name="Plopi" latitude="47.95977" longitude="29.16068" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617584" name="Plop" latitude="48.25422" longitude="27.70448" country.iso2="MD" feature_code="PPL" state.geoname_id="618381" timezone="Europe/Chisinau" />
+  <City geoname_id="617602" name="Pervomaisc" latitude="46.73253" longitude="29.9617" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617605" name="Pervomaisc" latitude="46.69857" longitude="29.09089" country.iso2="MD" feature_code="PPL" state.geoname_id="618119" timezone="Europe/Chisinau" />
+  <City geoname_id="617609" name="Peresecina" latitude="47.25509" longitude="28.76891" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617633" name="Palanca" latitude="46.40861" longitude="30.09611" country.iso2="MD" feature_code="PPL" state.geoname_id="617283" timezone="Europe/Chisinau" />
+  <City geoname_id="617638" name="Orhei" latitude="47.38503" longitude="28.82535" country.iso2="MD" feature_code="PPLA" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617659" name="Ocniţa" latitude="48.38231" longitude="27.43864" country.iso2="MD" feature_code="PPLA" state.geoname_id="617656" timezone="Europe/Chisinau" />
+  <City geoname_id="617660" name="Ocniţa" latitude="48.13278" longitude="28.63558" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617686" name="Goianul Nou" latitude="47.11721" longitude="28.89984" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617702" name="Anenii Noi" latitude="46.87795" longitude="29.23503" country.iso2="MD" feature_code="PPLA" state.geoname_id="617715" timezone="Europe/Chisinau" />
+  <City geoname_id="617714" name="Comisarovca Nouă" latitude="47.33056" longitude="29.34722" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617744" name="Jora de Jos" latitude="47.46641" longitude="29.10704" country.iso2="MD" feature_code="PPL" state.geoname_id="618363" timezone="Europe/Chisinau" />
+  <City geoname_id="617753" name="Nisporeni" latitude="47.08025" longitude="28.17098" country.iso2="MD" feature_code="PPLA" state.geoname_id="617754" timezone="Europe/Chisinau" />
+  <City geoname_id="617763" name="Nezavertailovca" latitude="46.59694" longitude="29.93763" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617778" name="Mîndreşti" latitude="47.50525" longitude="28.27687" country.iso2="MD" feature_code="PPL" state.geoname_id="617255" timezone="Europe/Chisinau" />
+  <City geoname_id="617788" name="Morozeni" latitude="47.37792" longitude="28.6358" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617797" name="Mitoc" latitude="47.38703" longitude="28.78442" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617823" name="Merenii Noi" latitude="46.92594" longitude="29.0624" country.iso2="MD" feature_code="PPL" state.geoname_id="617715" timezone="Europe/Chisinau" />
+  <City geoname_id="617830" name="Maiac" latitude="47.23727" longitude="29.38498" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617837" name="Mărculeşti" latitude="47.86897" longitude="28.24109" country.iso2="MD" feature_code="PPL" state.geoname_id="618331" timezone="Europe/Chisinau" />
+  <City geoname_id="617861" name="Mălăieşti" latitude="47.46224" longitude="28.66584" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617879" name="Lunga" latitude="47.24302" longitude="29.18722" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617880" name="Lucăşeuca" latitude="47.33691" longitude="28.75974" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617904" name="Leova" latitude="46.48195" longitude="28.25298" country.iso2="MD" feature_code="PPLA" state.geoname_id="617903" timezone="Europe/Chisinau" />
+  <City geoname_id="617914" name="Sîngerei" latitude="47.63694" longitude="28.1407" country.iso2="MD" feature_code="PPLA" state.geoname_id="617913" timezone="Europe/Chisinau" />
+  <City geoname_id="617916" name="Piatra" latitude="47.36315" longitude="28.89623" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="617926" name="Cîşliţa-Prut" latitude="45.53914" longitude="28.1709" country.iso2="MD" feature_code="PPL" state.geoname_id="618164" timezone="Europe/Chisinau" />
+  <City geoname_id="617965" name="Cricova" latitude="47.13835" longitude="28.86156" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="617973" name="Crasnoe" latitude="46.643" longitude="29.823" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="617993" name="Hînceşti" latitude="46.83089" longitude="28.58999" country.iso2="MD" feature_code="PPLA" state.geoname_id="858803" timezone="Europe/Chisinau" />
+  <City geoname_id="618028" name="Copceac" latitude="45.84916" longitude="28.69201" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618037" name="Congazcicul de Sus" latitude="46.33158" longitude="28.56418" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618039" name="Condriţa" latitude="47.05608" longitude="28.5676" country.iso2="MD" feature_code="PPL" state.geoname_id="617301" timezone="Europe/Chisinau" />
+  <City geoname_id="618045" name="Coloniţa" latitude="47.04238" longitude="28.95666" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618050" name="Cucuruzeni" latitude="47.48838" longitude="28.72561" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618054" name="Codru" latitude="46.97648" longitude="28.819" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618057" name="Cocieri" latitude="47.3017" longitude="29.11755" country.iso2="MD" feature_code="PPLA" state.geoname_id="618363" timezone="Europe/Chisinau" />
+  <City geoname_id="618064" name="Clişova" latitude="47.47243" longitude="28.57839" country.iso2="MD" feature_code="PPL" state.geoname_id="617255" timezone="Europe/Chisinau" />
+  <City geoname_id="618067" name="Chiţcani" latitude="46.78296" longitude="29.61682" country.iso2="MD" feature_code="PPL" state.geoname_id="618119" timezone="Europe/Chisinau" />
+  <City geoname_id="618072" name="Chirsova" latitude="46.23062" longitude="28.64755" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618079" name="Chiriet-Lunga" latitude="46.20924" longitude="28.94521" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618086" name="Chiperceni" latitude="47.52197" longitude="28.83799" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618114" name="Cazaclia" latitude="46.00729" longitude="28.66272" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618120" name="Căuşeni" latitude="46.63738" longitude="29.41087" country.iso2="MD" feature_code="PPLA" state.geoname_id="618119" timezone="Europe/Chisinau" />
+  <City geoname_id="618144" name="Cotovscoe" latitude="46.16203" longitude="28.51417" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618151" name="Camencea" latitude="47.27991" longitude="28.68746" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618175" name="Ivancea" latitude="47.28579" longitude="28.85698" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618181" name="Isacova" latitude="47.3686" longitude="28.71957" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618196" name="Ialoveni" latitude="46.94357" longitude="28.78153" country.iso2="MD" feature_code="PPLA" state.geoname_id="617991" timezone="Europe/Chisinau" />
+  <City geoname_id="618217" name="Gura Bîcului" latitude="46.92981" longitude="29.45984" country.iso2="MD" feature_code="PPL" state.geoname_id="617715" timezone="Europe/Chisinau" />
+  <City geoname_id="618219" name="Hulboaca" latitude="47.11911" longitude="28.79755" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618234" name="Hryhoriopol" latitude="47.15413" longitude="29.30008" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="618240" name="Grătieşti" latitude="47.09855" longitude="28.82478" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618261" name="Glodeni" latitude="47.77467" longitude="27.51753" country.iso2="MD" feature_code="PPLA" state.geoname_id="618260" timezone="Europe/Chisinau" />
+  <City geoname_id="618267" name="Ţarigrad" latitude="48.04647" longitude="27.76474" country.iso2="MD" feature_code="PPL" state.geoname_id="618369" timezone="Europe/Chisinau" />
+  <City geoname_id="618275" name="Ghindești" latitude="47.85482" longitude="28.37679" country.iso2="MD" feature_code="PPL" state.geoname_id="618331" timezone="Europe/Chisinau" />
+  <City geoname_id="618281" name="Ghidighici" latitude="47.09428" longitude="28.77299" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618283" name="Ghetlova" latitude="47.37543" longitude="28.53083" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618294" name="Gaidar" latitude="46.10836" longitude="28.76617" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618316" name="Furceni" latitude="47.33693" longitude="28.9255" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618329" name="Floreşti" latitude="47.89168" longitude="28.29339" country.iso2="MD" feature_code="PPLA" state.geoname_id="618331" timezone="Europe/Chisinau" />
+  <City geoname_id="618339" name="Ferapontievca" latitude="46.23235" longitude="28.77441" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618344" name="Fălești" latitude="47.57667" longitude="27.71264" country.iso2="MD" feature_code="PPLA" state.geoname_id="618345" timezone="Europe/Chisinau" />
+  <City geoname_id="618348" name="Etulia" latitude="45.53874" longitude="28.44169" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618349" name="Giurgiuleşti" latitude="45.48167" longitude="28.19722" country.iso2="MD" feature_code="PPL" state.geoname_id="618164" timezone="Europe/Chisinau" />
+  <City geoname_id="618350" name="Joltai" latitude="46.17905" longitude="28.87277" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618356" name="Durleşti" latitude="47.02156" longitude="28.76303" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618365" name="Dubăsari" latitude="47.26562" longitude="29.16667" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="618370" name="Drochia" latitude="48.03686" longitude="27.81242" country.iso2="MD" feature_code="PPLA" state.geoname_id="618369" timezone="Europe/Chisinau" />
+  <City geoname_id="618380" name="Donici" latitude="47.28634" longitude="28.66896" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618382" name="Donduşeni" latitude="48.24268" longitude="27.6101" country.iso2="MD" feature_code="PPLA" state.geoname_id="618381" timezone="Europe/Chisinau" />
+  <City geoname_id="618387" name="Dnestrovsc" latitude="46.624" longitude="29.906" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="618390" name="Dezghingea" latitude="46.42207" longitude="28.61791" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618400" name="Dancu" latitude="46.75818" longitude="28.20716" country.iso2="MD" feature_code="PPL" state.geoname_id="858803" timezone="Europe/Chisinau" />
+  <City geoname_id="618403" name="Criuleni" latitude="47.2134" longitude="29.15847" country.iso2="MD" feature_code="PPLA" state.geoname_id="617962" timezone="Europe/Chisinau" />
+  <City geoname_id="618404" name="Congaz" latitude="46.10744" longitude="28.59303" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618405" name="Comrat" latitude="46.29488" longitude="28.65713" country.iso2="MD" feature_code="PPLA" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618406" name="Cimişlia" latitude="46.52629" longitude="28.7649" country.iso2="MD" feature_code="PPLA" state.geoname_id="618430" timezone="Europe/Chisinau" />
+  <City geoname_id="618421" name="Ciocîlteni" latitude="47.49432" longitude="28.60996" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618422" name="Cioc-Maidan" latitude="46.36587" longitude="28.82059" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618426" name="Chisinau" latitude="47.00902" longitude="28.85938" country.iso2="MD" feature_code="PPLC" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618427" name="Cişmea" latitude="47.41515" longitude="28.75365" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618428" name="Cişmichioi" latitude="45.54694" longitude="28.38115" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618434" name="Cihoreni" latitude="47.50638" longitude="28.86172" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618450" name="Ceadîr-Lunga" latitude="46.06169" longitude="28.83078" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618452" name="Cantemir" latitude="46.27749" longitude="28.20052" country.iso2="MD" feature_code="PPLA" state.geoname_id="618142" timezone="Europe/Chisinau" />
+  <City geoname_id="618453" name="Camenca" latitude="48.03233" longitude="28.69899" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="618454" name="Călăraşi" latitude="47.25548" longitude="28.30953" country.iso2="MD" feature_code="PPLA" state.geoname_id="618162" timezone="Europe/Chisinau" />
+  <City geoname_id="618456" name="Cahul" latitude="45.90456" longitude="28.19516" country.iso2="MD" feature_code="PPLA" state.geoname_id="618164" timezone="Europe/Chisinau" />
+  <City geoname_id="618459" name="Bucovăţ" latitude="47.19064" longitude="28.45802" country.iso2="MD" feature_code="PPL" state.geoname_id="617301" timezone="Europe/Chisinau" />
+  <City geoname_id="618469" name="Butor" latitude="47.04225" longitude="29.40528" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="618487" name="Bulăieşti" latitude="47.47693" longitude="28.97931" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618491" name="Bugeac" latitude="46.36554" longitude="28.6625" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618496" name="Budeşti" latitude="47.06601" longitude="29.00461" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618501" name="Bubuieci" latitude="46.98658" longitude="28.93993" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618510" name="Briceni" latitude="48.36302" longitude="27.07847" country.iso2="MD" feature_code="PPLA" state.geoname_id="618511" timezone="Europe/Chisinau" />
+  <City geoname_id="618512" name="Briceni" latitude="48.35628" longitude="27.70293" country.iso2="MD" feature_code="PPL" state.geoname_id="618381" timezone="Europe/Chisinau" />
+  <City geoname_id="618517" name="Brăviceni" latitude="47.43247" longitude="28.65924" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618522" name="Brăneşti" latitude="47.30526" longitude="28.92856" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618523" name="Brăila" latitude="46.91233" longitude="28.84293" country.iso2="MD" feature_code="PPL" state.geoname_id="617991" timezone="Europe/Chisinau" />
+  <City geoname_id="618541" name="Bolohan" latitude="47.43137" longitude="28.87483" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618556" name="Blijnii Hutor" latitude="46.88754" longitude="29.64651" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="618558" name="Bieşti" latitude="47.51696" longitude="28.85717" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618571" name="Beşghioz" latitude="46.11916" longitude="28.87439" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618572" name="Beșalma" latitude="46.16913" longitude="28.64695" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618574" name="Berezlogi" latitude="47.43699" longitude="28.93388" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="618577" name="Bender" latitude="46.83158" longitude="29.47671" country.iso2="MD" feature_code="PPLA" state.geoname_id="861487" timezone="Europe/Chisinau" />
+  <City geoname_id="618589" name="Baurci" latitude="46.09623" longitude="28.67635" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618594" name="Basarabeasca" latitude="46.33352" longitude="28.96165" country.iso2="MD" feature_code="PPLA" state.geoname_id="618565" timezone="Europe/Chisinau" />
+  <City geoname_id="618605" name="Bălţi" latitude="47.76291" longitude="27.92854" country.iso2="MD" feature_code="PPLA" state.geoname_id="873909" timezone="Europe/Chisinau" />
+  <City geoname_id="618627" name="Băcioi" latitude="46.91404" longitude="28.89908" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="618629" name="Avdarma" latitude="46.25158" longitude="28.83814" country.iso2="MD" feature_code="PPL" state.geoname_id="858895" timezone="Europe/Chisinau" />
+  <City geoname_id="618631" name="Otaci" latitude="48.44" longitude="27.79" country.iso2="MD" feature_code="PPL" state.geoname_id="617656" timezone="Europe/Chisinau" />
+  <City geoname_id="824126" name="Podgoreni" latitude="47.56112" longitude="28.77868" country.iso2="MD" feature_code="PPL" state.geoname_id="617501" timezone="Europe/Chisinau" />
+  <City geoname_id="824134" name="Vatra" latitude="47.0746" longitude="28.73685" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="824140" name="Cremenciug" latitude="46.7061" longitude="29.67405" country.iso2="MD" feature_code="PPL" state.geoname_id="858889" timezone="Europe/Chisinau" />
+  <City geoname_id="824153" name="Ciorescu" latitude="47.13" longitude="28.88937" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="829654" name="Frumuşica" latitude="46.89819" longitude="28.90239" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="829656" name="Dobrogea" latitude="46.88431" longitude="28.98776" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="829664" name="Bîc" latitude="46.965" longitude="28.93727" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="829793" name="Tabăra" latitude="47.33141" longitude="28.56458" country.iso2="MD" feature_code="PPL" state.geoname_id="618162" timezone="Europe/Chisinau" />
+  <City geoname_id="829805" name="Cruzeşti" latitude="47.07969" longitude="28.97297" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="829808" name="Cheltuitori" latitude="47.06507" longitude="28.92464" country.iso2="MD" feature_code="PPL" state.geoname_id="618069" timezone="Europe/Chisinau" />
+  <City geoname_id="830975" name="Biruinţa" latitude="47.81353" longitude="28.07004" country.iso2="MD" feature_code="PPL" state.geoname_id="617913" timezone="Europe/Chisinau" />
+  <City geoname_id="831025" name="Pelivan" latitude="47.40388" longitude="28.77573" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="831039" name="Neculăieuca" latitude="47.35985" longitude="28.69271" country.iso2="MD" feature_code="PPL" state.geoname_id="617639" timezone="Europe/Chisinau" />
+  <City geoname_id="13733027" name="Dumbrava" latitude="47.04464" longitude="28.7405" country.iso2="MD" feature_code="PPL" state.geoname_id="617301" timezone="Europe/Chisinau" />
+</SeedData>

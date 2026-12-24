@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XOF" name="CFA Franc BCEAO" />
+  <Country geoname_id="2372248" name="Guinea-Bissau" iso2="GW" iso3="GNB" numeric_code="624" currency.code="XOF" capital="Bissau" continent="AF" dialling_code="245" languages="pt-GW,pov" timezones="Africa/Bissau" neighbours.iso2="SN,GN" latitude="12" longitude="-15" />
+  <State geoname_id="2368955" name="Tombali" country.iso2="GW" code="GW.07" type="ADM1" latitude="11.3" longitude="-15" />
+  <State geoname_id="2370360" name="Quinara" country.iso2="GW" code="GW.02" type="ADM1" latitude="11.66667" longitude="-15.08333" />
+  <State geoname_id="2371071" name="Oio" country.iso2="GW" code="GW.04" type="ADM1" latitude="12.25" longitude="-15.25" />
+  <State geoname_id="2372533" name="Gabú" country.iso2="GW" code="GW.10" type="ADM1" latitude="12.16667" longitude="-14.16667" />
+  <State geoname_id="2374312" name="Cacheu" country.iso2="GW" code="GW.06" type="ADM1" latitude="12" longitude="-16.16667" />
+  <State geoname_id="2374689" name="Bolama" country.iso2="GW" code="GW.05" type="ADM1" latitude="11.15484" longitude="-16.00926" />
+  <State geoname_id="2374776" name="Bissau" country.iso2="GW" code="GW.11" type="ADM1" latitude="11.85391" longitude="-15.59097" />
+  <State geoname_id="2374820" name="Biombo" country.iso2="GW" code="GW.12" type="ADM1" latitude="11.88281" longitude="-15.84332" />
+  <State geoname_id="2375255" name="Bafatá" country.iso2="GW" code="GW.01" type="ADM1" latitude="12.16667" longitude="-14.71667" />
+  <City geoname_id="2368657" name="Xitole" latitude="11.73333" longitude="-14.81667" country.iso2="GW" feature_code="PPL" state.geoname_id="2375255" timezone="Africa/Bissau" />
+  <City geoname_id="2368962" name="Tite" latitude="11.78333" longitude="-15.4" country.iso2="GW" feature_code="PPL" timezone="Africa/Bissau" />
+  <City geoname_id="2369196" name="Sonaco" latitude="12.4" longitude="-14.48333" country.iso2="GW" feature_code="PPL" state.geoname_id="2372533" timezone="Africa/Bissau" />
+  <City geoname_id="2370045" name="São Domingos" latitude="12.40194" longitude="-16.20056" country.iso2="GW" feature_code="PPL" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2370263" name="Safim" latitude="11.95" longitude="-15.65" country.iso2="GW" feature_code="PPL" state.geoname_id="2374820" timezone="Africa/Bissau" />
+  <City geoname_id="2370317" name="Reino de Bandim" latitude="11.85" longitude="-15.6" country.iso2="GW" feature_code="PPL" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="2370318" name="Reino de Antula" latitude="11.9" longitude="-15.58333" country.iso2="GW" feature_code="PPL" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="2370358" name="Quinhámel" latitude="11.88694" longitude="-15.85556" country.iso2="GW" feature_code="PPLA" state.geoname_id="2374820" timezone="Africa/Bissau" />
+  <City geoname_id="2370458" name="Quelele" latitude="11.86667" longitude="-15.63333" country.iso2="GW" feature_code="PPL" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="2370473" name="Quebo" latitude="11.33333" longitude="-14.93333" country.iso2="GW" feature_code="PPL" state.geoname_id="2368955" timezone="Africa/Bissau" />
+  <City geoname_id="2370525" name="Prábis" latitude="11.8025" longitude="-15.73889" country.iso2="GW" feature_code="PPL" state.geoname_id="2374820" timezone="Africa/Bissau" />
+  <City geoname_id="2370740" name="Plaque" latitude="11.88333" longitude="-15.61667" country.iso2="GW" feature_code="PPL" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="2370751" name="Pirada" latitude="12.66286" longitude="-14.15427" country.iso2="GW" feature_code="PPLA2" state.geoname_id="2372533" timezone="Africa/Bissau" />
+  <City geoname_id="2370776" name="Pitche" latitude="12.32344" longitude="-13.95343" country.iso2="GW" feature_code="PPLA2" state.geoname_id="2372533" timezone="Africa/Bissau" />
+  <City geoname_id="2370839" name="Pefiné" latitude="11.87244" longitude="-15.5945" country.iso2="GW" feature_code="PPL" timezone="Africa/Bissau" />
+  <City geoname_id="2371224" name="Nhacra" latitude="11.96667" longitude="-15.55" country.iso2="GW" feature_code="PPL" state.geoname_id="2371071" timezone="Africa/Bissau" />
+  <City geoname_id="2371467" name="Mansôa" latitude="12.07333" longitude="-15.31889" country.iso2="GW" feature_code="PPL" state.geoname_id="2371071" timezone="Africa/Bissau" />
+  <City geoname_id="2371491" name="Mansabá" latitude="12.29194" longitude="-15.18278" country.iso2="GW" feature_code="PPL" state.geoname_id="2371071" timezone="Africa/Bissau" />
+  <City geoname_id="2371663" name="Madina do Boé" latitude="11.74765" longitude="-14.2113" country.iso2="GW" feature_code="PPL" state.geoname_id="2372533" timezone="Africa/Bissau" />
+  <City geoname_id="2372015" name="Jabicunda" latitude="12.31667" longitude="-14.55" country.iso2="GW" feature_code="PPL" timezone="Africa/Bissau" />
+  <City geoname_id="2372095" name="Ingoré" latitude="12.40528" longitude="-15.7975" country.iso2="GW" feature_code="PPL" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2372532" name="Gabú" latitude="12.28" longitude="-14.22222" country.iso2="GW" feature_code="PPLA" state.geoname_id="2372533" timezone="Africa/Bissau" />
+  <City geoname_id="2372559" name="Fulacunda" latitude="11.77665" longitude="-15.17177" country.iso2="GW" feature_code="PPLA2" state.geoname_id="2370360" timezone="Africa/Bissau" />
+  <City geoname_id="2372647" name="Farim" latitude="12.48389" longitude="-15.22167" country.iso2="GW" feature_code="PPLA" state.geoname_id="2371071" timezone="Africa/Bissau" />
+  <City geoname_id="2372770" name="Empada" latitude="11.55" longitude="-15.23333" country.iso2="GW" feature_code="PPL" timezone="Africa/Bissau" />
+  <City geoname_id="2373116" name="Cumeré" latitude="11.9" longitude="-15.53333" country.iso2="GW" feature_code="PPL" timezone="Africa/Bissau" />
+  <City geoname_id="2373235" name="Contumo" latitude="11.85" longitude="-15.61667" country.iso2="GW" feature_code="PPL" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="2373237" name="Contuboel" latitude="12.39081" longitude="-14.57139" country.iso2="GW" feature_code="PPL" state.geoname_id="2375255" timezone="Africa/Bissau" />
+  <City geoname_id="2373526" name="Catió" latitude="11.2825" longitude="-15.25472" country.iso2="GW" feature_code="PPLA" state.geoname_id="2368955" timezone="Africa/Bissau" />
+  <City geoname_id="2373950" name="Canchungo" latitude="12.43333" longitude="-16.08333" country.iso2="GW" feature_code="PPL" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2373951" name="Canchungo" latitude="12.06722" longitude="-16.03333" country.iso2="GW" feature_code="PPL" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2374218" name="Caió" latitude="11.92858" longitude="-16.20269" country.iso2="GW" feature_code="PPL" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2374294" name="Cacine" latitude="11.11667" longitude="-15.01667" country.iso2="GW" feature_code="PPL" state.geoname_id="2368955" timezone="Africa/Bissau" />
+  <City geoname_id="2374311" name="Cacheu" latitude="12.27444" longitude="-16.16528" country.iso2="GW" feature_code="PPLA" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2374519" name="Bula" latitude="12.10389" longitude="-15.70806" country.iso2="GW" feature_code="PPL" state.geoname_id="2374312" timezone="Africa/Bissau" />
+  <City geoname_id="2374583" name="Bubaque" latitude="11.28333" longitude="-15.83333" country.iso2="GW" feature_code="PPL" state.geoname_id="2374689" timezone="Africa/Bissau" />
+  <City geoname_id="2374588" name="Buba" latitude="11.58889" longitude="-14.99583" country.iso2="GW" feature_code="PPLA" state.geoname_id="2370360" timezone="Africa/Bissau" />
+  <City geoname_id="2374688" name="Bolama" latitude="11.57694" longitude="-15.47611" country.iso2="GW" feature_code="PPLA" state.geoname_id="2374689" timezone="Africa/Bissau" />
+  <City geoname_id="2374759" name="Bissorã" latitude="12.22306" longitude="-15.4475" country.iso2="GW" feature_code="PPL" state.geoname_id="2371071" timezone="Africa/Bissau" />
+  <City geoname_id="2374760" name="Bissorã" latitude="12.04" longitude="-15.42806" country.iso2="GW" feature_code="PPL" state.geoname_id="2371071" timezone="Africa/Bissau" />
+  <City geoname_id="2374775" name="Bissau" latitude="11.86357" longitude="-15.59767" country.iso2="GW" feature_code="PPLC" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="2375003" name="Bedanda" latitude="11.35" longitude="-15.11667" country.iso2="GW" feature_code="PPL" timezone="Africa/Bissau" />
+  <City geoname_id="2375181" name="Bambadinca" latitude="12.02342" longitude="-14.86119" country.iso2="GW" feature_code="PPL" state.geoname_id="2375255" timezone="Africa/Bissau" />
+  <City geoname_id="2375254" name="Bafatá" latitude="12.16583" longitude="-14.66167" country.iso2="GW" feature_code="PPLA" state.geoname_id="2375255" timezone="Africa/Bissau" />
+  <City geoname_id="13645740" name="Ajuda" latitude="11.86035" longitude="-15.61351" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645741" name="Bairro Militar" latitude="11.8746" longitude="-15.6158" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645742" name="Belem" latitude="11.85336" longitude="-15.60297" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645743" name="CIM" latitude="11.86068" longitude="-15.57808" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645744" name="Luanda" latitude="11.8787" longitude="-15.60047" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645745" name="Missira" latitude="11.86145" longitude="-15.60679" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645746" name="Sintra-Nema" latitude="11.86236" longitude="-15.59736" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+  <City geoname_id="13645747" name="Santa-Luzia" latitude="11.88798" longitude="-15.59003" country.iso2="GW" feature_code="PPLX" state.geoname_id="2374776" timezone="Africa/Bissau" />
+</SeedData>

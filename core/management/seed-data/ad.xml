@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3041565" name="Andorra" iso2="AD" iso3="AND" numeric_code="020" currency.code="EUR" capital="Andorra la Vella" continent="EU" dialling_code="376" languages="ca" timezones="Europe/Andorra" neighbours.iso2="ES,FR" latitude="42.55" longitude="1.58333" />
+  <State geoname_id="3039162" name="Sant Julià de Loria" country.iso2="AD" code="AD.06" type="ADM1" latitude="42.46247" longitude="1.48247" />
+  <State geoname_id="3039676" name="Ordino" country.iso2="AD" code="AD.05" type="ADM1" latitude="42.59758" longitude="1.52573" />
+  <State geoname_id="3040131" name="La Massana" country.iso2="AD" code="AD.04" type="ADM1" latitude="42.55417" longitude="1.48333" />
+  <State geoname_id="3040684" name="Encamp" country.iso2="AD" code="AD.03" type="ADM1" latitude="42.53333" longitude="1.63333" />
+  <State geoname_id="3041203" name="Canillo" country.iso2="AD" code="AD.02" type="ADM1" latitude="42.58333" longitude="1.65833" />
+  <State geoname_id="3041566" name="Andorra la Vella" country.iso2="AD" code="AD.07" type="ADM1" latitude="42.5045" longitude="1.49414" />
+  <State geoname_id="3338529" name="Escaldes-Engordany" country.iso2="AD" code="AD.08" type="ADM1" latitude="42.5" longitude="1.56667" />
+  <City geoname_id="3038832" name="Vila" latitude="42.53176" longitude="1.56654" country.iso2="AD" feature_code="PPL" state.geoname_id="3040684" timezone="Europe/Andorra" />
+  <City geoname_id="3038999" name="Soldeu" latitude="42.57688" longitude="1.66769" country.iso2="AD" feature_code="PPL" state.geoname_id="3041203" timezone="Europe/Andorra" />
+  <City geoname_id="3039077" name="Sispony" latitude="42.53368" longitude="1.51613" country.iso2="AD" feature_code="PPL" state.geoname_id="3040131" timezone="Europe/Andorra" />
+  <City geoname_id="3039154" name="El Tarter" latitude="42.57952" longitude="1.65362" country.iso2="AD" feature_code="PPL" state.geoname_id="3041203" timezone="Europe/Andorra" />
+  <City geoname_id="3039163" name="Sant Julià de Lòria" latitude="42.46372" longitude="1.49129" country.iso2="AD" feature_code="PPLA" state.geoname_id="3039162" timezone="Europe/Andorra" />
+  <City geoname_id="3039181" name="Santa Coloma" latitude="42.49454" longitude="1.49897" country.iso2="AD" feature_code="PPL" state.geoname_id="3041566" timezone="Europe/Andorra" />
+  <City geoname_id="3039604" name="Pas de la Casa" latitude="42.54277" longitude="1.73361" country.iso2="AD" feature_code="PPL" state.geoname_id="3040684" timezone="Europe/Andorra" />
+  <City geoname_id="3039678" name="Ordino" latitude="42.55623" longitude="1.53319" country.iso2="AD" feature_code="PPLA" state.geoname_id="3039676" timezone="Europe/Andorra" />
+  <City geoname_id="3040051" name="les Escaldes" latitude="42.50729" longitude="1.53414" country.iso2="AD" feature_code="PPLA" state.geoname_id="3338529" timezone="Europe/Andorra" />
+  <City geoname_id="3040067" name="Les Bons" latitude="42.53873" longitude="1.58649" country.iso2="AD" feature_code="PPL" state.geoname_id="3040684" timezone="Europe/Andorra" />
+  <City geoname_id="3040132" name="la Massana" latitude="42.54499" longitude="1.51483" country.iso2="AD" feature_code="PPLA" state.geoname_id="3040131" timezone="Europe/Andorra" />
+  <City geoname_id="3040141" name="l'Aldosa" latitude="42.54391" longitude="1.52289" country.iso2="AD" feature_code="PPL" state.geoname_id="3040131" timezone="Europe/Andorra" />
+  <City geoname_id="3040154" name="La Cortinada" latitude="42.57423" longitude="1.51845" country.iso2="AD" feature_code="PPL" state.geoname_id="3039676" timezone="Europe/Andorra" />
+  <City geoname_id="3040609" name="Erts" latitude="42.56218" longitude="1.4968" country.iso2="AD" feature_code="PPL" state.geoname_id="3040131" timezone="Europe/Andorra" />
+  <City geoname_id="3040686" name="Encamp" latitude="42.53474" longitude="1.58014" country.iso2="AD" feature_code="PPLA" state.geoname_id="3040684" timezone="Europe/Andorra" />
+  <City geoname_id="3041204" name="Canillo" latitude="42.5676" longitude="1.59756" country.iso2="AD" feature_code="PPLA" state.geoname_id="3041203" timezone="Europe/Andorra" />
+  <City geoname_id="3041519" name="Arinsal" latitude="42.57205" longitude="1.48453" country.iso2="AD" feature_code="PPL" state.geoname_id="3040131" timezone="Europe/Andorra" />
+  <City geoname_id="3041543" name="Anyós" latitude="42.53465" longitude="1.5251" country.iso2="AD" feature_code="PPL" state.geoname_id="3040131" timezone="Europe/Andorra" />
+  <City geoname_id="3041563" name="Andorra la Vella" latitude="42.50779" longitude="1.52109" country.iso2="AD" feature_code="PPLC" state.geoname_id="3041566" timezone="Europe/Andorra" />
+  <City geoname_id="3041604" name="Aixirivall" latitude="42.46245" longitude="1.50209" country.iso2="AD" feature_code="PPL" state.geoname_id="3039162" timezone="Europe/Andorra" />
+</SeedData>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="3585968" name="El Salvador" iso2="SV" iso3="SLV" numeric_code="222" currency.code="USD" capital="San Salvador" continent="NA" dialling_code="503" languages="es-SV" timezones="America/El_Salvador" neighbours.iso2="GT,HN" latitude="13.83333" longitude="-88.91667" />
+  <State geoname_id="3582882" name="Usulutan" country.iso2="SV" code="SV.14" type="ADM1" latitude="13.43333" longitude="-88.53333" />
+  <State geoname_id="3583101" name="Sonsonate Department" country.iso2="SV" code="SV.13" type="ADM1" latitude="13.7" longitude="-89.7" />
+  <State geoname_id="3583176" name="San Vicente Department" country.iso2="SV" code="SV.12" type="ADM1" latitude="13.51667" longitude="-88.75" />
+  <State geoname_id="3583332" name="Santa Ana Department" country.iso2="SV" code="SV.11" type="ADM1" latitude="14.1" longitude="-89.58333" />
+  <State geoname_id="3583360" name="San Salvador Department" country.iso2="SV" code="SV.10" type="ADM1" latitude="13.78333" longitude="-89.18333" />
+  <State geoname_id="3583462" name="San Miguel Department" country.iso2="SV" code="SV.09" type="ADM1" latitude="13.53333" longitude="-88.28333" />
+  <State geoname_id="3584317" name="Morazan" country.iso2="SV" code="SV.08" type="ADM1" latitude="13.8" longitude="-88.1" />
+  <State geoname_id="3584767" name="La Union" country.iso2="SV" code="SV.07" type="ADM1" latitude="13.55" longitude="-87.9" />
+  <State geoname_id="3585087" name="La Paz Department" country.iso2="SV" code="SV.06" type="ADM1" latitude="13.46667" longitude="-88.98333" />
+  <State geoname_id="3585155" name="La Libertad Department" country.iso2="SV" code="SV.05" type="ADM1" latitude="13.75" longitude="-89.38333" />
+  <State geoname_id="3586831" name="Cuscatlan" country.iso2="SV" code="SV.04" type="ADM1" latitude="13.83333" longitude="-89.03333" />
+  <State geoname_id="3587090" name="Chalatenango Department" country.iso2="SV" code="SV.03" type="ADM1" latitude="14.13333" longitude="-89.01667" />
+  <State geoname_id="3587217" name="Cabanas" country.iso2="SV" code="SV.02" type="ADM1" latitude="13.86667" longitude="-88.75" />
+  <State geoname_id="3587425" name="Ahuachapan" country.iso2="SV" code="SV.01" type="ADM1" latitude="13.86667" longitude="-89.91667" />
+  <City geoname_id="3582790" name="Zaragoza" latitude="13.58944" longitude="-89.28889" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3582805" name="Zacatecoluca" latitude="13.50872" longitude="-88.87017" country.iso2="SV" feature_code="PPLA" state.geoname_id="3585087" timezone="America/El_Salvador" />
+  <City geoname_id="3582835" name="Victoria" latitude="13.95" longitude="-88.63333" country.iso2="SV" feature_code="PPL" state.geoname_id="3587217" timezone="America/El_Salvador" />
+  <City geoname_id="3582883" name="Usulután" latitude="13.34467" longitude="-88.43994" country.iso2="SV" feature_code="PPLA" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3582896" name="Turín" latitude="13.96639" longitude="-89.76611" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3582918" name="Tonacatepeque" latitude="13.78111" longitude="-89.11861" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3582954" name="Texistepeque" latitude="14.13333" longitude="-89.5" country.iso2="SV" feature_code="PPL" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3582987" name="Tenancingo" latitude="13.83333" longitude="-88.98333" country.iso2="SV" feature_code="PPL" state.geoname_id="3586831" timezone="America/El_Salvador" />
+  <City geoname_id="3583009" name="Tecoluca" latitude="13.78917" longitude="-89.00528" country.iso2="SV" feature_code="PPL" state.geoname_id="3586831" timezone="America/El_Salvador" />
+  <City geoname_id="3583065" name="Tacuba" latitude="13.90111" longitude="-89.92972" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3583090" name="Suchitoto" latitude="13.93806" longitude="-89.02778" country.iso2="SV" feature_code="PPL" state.geoname_id="3586831" timezone="America/El_Salvador" />
+  <City geoname_id="3583096" name="Soyapango" latitude="13.71024" longitude="-89.13989" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3583098" name="Sonzacate" latitude="13.73417" longitude="-89.71472" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3583102" name="Sonsonate" latitude="13.71726" longitude="-89.72304" country.iso2="SV" feature_code="PPLA" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3583111" name="Sociedad" latitude="13.7" longitude="-88.01667" country.iso2="SV" feature_code="PPL" state.geoname_id="3584317" timezone="America/El_Salvador" />
+  <City geoname_id="3583155" name="Sesori" latitude="13.71667" longitude="-88.36667" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3583158" name="Sensuntepeque" latitude="13.87583" longitude="-88.62727" country.iso2="SV" feature_code="PPLA" state.geoname_id="3587217" timezone="America/El_Salvador" />
+  <City geoname_id="3583178" name="San Vicente" latitude="13.64114" longitude="-88.78459" country.iso2="SV" feature_code="PPLA" state.geoname_id="3583176" timezone="America/El_Salvador" />
+  <City geoname_id="3583183" name="Santo Tomás" latitude="13.64083" longitude="-89.13333" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3583196" name="Santiago Nonualco" latitude="13.51667" longitude="-88.95" country.iso2="SV" feature_code="PPL" state.geoname_id="3585087" timezone="America/El_Salvador" />
+  <City geoname_id="3583199" name="Santiago de María" latitude="13.48333" longitude="-88.46667" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3583214" name="Santa Rosa de Lima" latitude="13.62472" longitude="-87.89361" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3583278" name="Santa Elena" latitude="13.38333" longitude="-88.41667" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3583334" name="Santa Ana" latitude="13.98827" longitude="-89.55685" country.iso2="SV" feature_code="PPLA" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3583352" name="San Sebastián" latitude="13.73333" longitude="-88.83333" country.iso2="SV" feature_code="PPL" state.geoname_id="3583176" timezone="America/El_Salvador" />
+  <City geoname_id="3583361" name="San Salvador" latitude="13.68935" longitude="-89.18718" country.iso2="SV" feature_code="PPLC" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3583379" name="San Rafael Oriente" latitude="13.38333" longitude="-88.35" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3583407" name="San Pedro Masahuat" latitude="13.54361" longitude="-89.03861" country.iso2="SV" feature_code="PPL" state.geoname_id="3585087" timezone="America/El_Salvador" />
+  <City geoname_id="3583429" name="San Pablo Tacachico" latitude="13.97556" longitude="-89.34" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3583446" name="San Miguel" latitude="13.48261" longitude="-88.18211" country.iso2="SV" feature_code="PPLA" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3583471" name="San Martín" latitude="13.78333" longitude="-88.91667" country.iso2="SV" feature_code="PPL" state.geoname_id="3586831" timezone="America/El_Salvador" />
+  <City geoname_id="3583480" name="San Marcos" latitude="13.66108" longitude="-89.18252" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3583531" name="San Juan Opico" latitude="13.87611" longitude="-89.35972" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3583714" name="San Francisco Morazán" latitude="14.18333" longitude="-89.05" country.iso2="SV" feature_code="PPL" state.geoname_id="3587090" timezone="America/El_Salvador" />
+  <City geoname_id="3583716" name="San Francisco Menéndez" latitude="13.84306" longitude="-90.01583" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3583747" name="San Francisco" latitude="13.69408" longitude="-88.10407" country.iso2="SV" feature_code="PPLA" state.geoname_id="3584317" timezone="America/El_Salvador" />
+  <City geoname_id="3583851" name="San Antonio del Monte" latitude="13.71639" longitude="-89.73833" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3583905" name="San Alejo" latitude="13.43139" longitude="-87.96306" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3583910" name="San Agustín" latitude="13.43333" longitude="-88.6" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3583937" name="Rosario de Mora" latitude="13.57528" longitude="-89.20889" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3583981" name="Quezaltepeque" latitude="13.83124" longitude="-89.27221" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3584003" name="Puerto El Triunfo" latitude="13.28333" longitude="-88.55" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3584140" name="Pasaquina" latitude="13.58444" longitude="-87.84111" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3584156" name="Panchimalco" latitude="13.61278" longitude="-89.18" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3584190" name="Ozatlán" latitude="13.38333" longitude="-88.5" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3584212" name="Olocuilta" latitude="13.56972" longitude="-89.11722" country.iso2="SV" feature_code="PPL" state.geoname_id="3585087" timezone="America/El_Salvador" />
+  <City geoname_id="3584251" name="Nuevo Cuscatlán" latitude="13.64861" longitude="-89.26528" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3584257" name="Santa Tecla" latitude="13.67741" longitude="-89.28335" country.iso2="SV" feature_code="PPLA" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3584260" name="Nueva Guadalupe" latitude="13.53333" longitude="-88.35" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3584264" name="Nueva Esparta" latitude="13.78361" longitude="-87.83861" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3584266" name="Nueva Concepción" latitude="14.13333" longitude="-89.3" country.iso2="SV" feature_code="PPL" state.geoname_id="3587090" timezone="America/El_Salvador" />
+  <City geoname_id="3584297" name="Nahuizalco" latitude="13.7775" longitude="-89.73667" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3584348" name="Moncagua" latitude="13.53333" longitude="-88.25" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3584384" name="Metapán" latitude="14.33333" longitude="-89.45" country.iso2="SV" feature_code="PPL" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3584399" name="Mejicanos" latitude="13.72397" longitude="-89.188" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3584714" name="Lolotique" latitude="13.55" longitude="-88.35" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3584772" name="La Unión" latitude="13.33915" longitude="-87.84328" country.iso2="SV" feature_code="PPLA" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3585157" name="La Libertad" latitude="13.48833" longitude="-89.32222" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3585392" name="Jujutla" latitude="13.78694" longitude="-89.85722" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3585395" name="Jucuarán" latitude="13.25389" longitude="-88.24778" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3585398" name="Jucuapa" latitude="13.51667" longitude="-88.38333" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3585401" name="Juayúa" latitude="13.84139" longitude="-89.74556" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3585427" name="Jocoro" latitude="13.61667" longitude="-88.01667" country.iso2="SV" feature_code="PPL" state.geoname_id="3584317" timezone="America/El_Salvador" />
+  <City geoname_id="3585438" name="Jiquilisco" latitude="13.31667" longitude="-88.58333" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3585473" name="Izalco" latitude="13.74472" longitude="-89.67306" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3585480" name="Intipucá" latitude="13.19694" longitude="-88.05444" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3585484" name="Ilopango" latitude="13.70167" longitude="-89.10944" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3585636" name="Guazapa" latitude="13.87694" longitude="-89.17306" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3585640" name="Guaymango" latitude="13.75028" longitude="-89.84222" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3585653" name="Guatajiagua" latitude="13.66667" longitude="-88.2" country.iso2="SV" feature_code="PPL" state.geoname_id="3584317" timezone="America/El_Salvador" />
+  <City geoname_id="3585856" name="El Tránsito" latitude="13.35" longitude="-88.35" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3586021" name="El Rosario" latitude="13.49778" longitude="-89.02972" country.iso2="SV" feature_code="PPL" state.geoname_id="3585087" timezone="America/El_Salvador" />
+  <City geoname_id="3586204" name="El Paisnal" latitude="13.97361" longitude="-89.21861" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3586550" name="El Congo" latitude="13.90889" longitude="-89.49583" country.iso2="SV" feature_code="PPL" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3586814" name="Delgado" latitude="13.72171" longitude="-89.16874" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3586833" name="Cuscatancingo" latitude="13.72702" longitude="-89.18161" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3586884" name="Corinto" latitude="13.81083" longitude="-87.97139" country.iso2="SV" feature_code="PPL" state.geoname_id="3584317" timezone="America/El_Salvador" />
+  <City geoname_id="3586917" name="Conchagua" latitude="13.30778" longitude="-87.86472" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3586926" name="Concepción de Ataco" latitude="13.87028" longitude="-89.84861" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3586930" name="Concepción Batres" latitude="13.35" longitude="-88.36667" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3586977" name="Cojutepeque" latitude="13.71971" longitude="-88.93309" country.iso2="SV" feature_code="PPLA" state.geoname_id="3586831" timezone="America/El_Salvador" />
+  <City geoname_id="3586981" name="Coatepeque" latitude="13.92861" longitude="-89.50417" country.iso2="SV" feature_code="PPL" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3586983" name="Ciudad Barrios" latitude="13.76667" longitude="-88.26667" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3586985" name="Ciudad Arce" latitude="13.84028" longitude="-89.44722" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3587018" name="Chirilagua" latitude="13.22028" longitude="-88.13861" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3587037" name="Chinameca" latitude="13.5" longitude="-88.35" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3587064" name="Chapeltique" latitude="13.63333" longitude="-88.26667" country.iso2="SV" feature_code="PPL" state.geoname_id="3583462" timezone="America/El_Salvador" />
+  <City geoname_id="3587086" name="Chalchuapa" latitude="13.98667" longitude="-89.68111" country.iso2="SV" feature_code="PPL" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3587091" name="Chalatenango" latitude="14.04138" longitude="-88.93951" country.iso2="SV" feature_code="PPLA" state.geoname_id="3587090" timezone="America/El_Salvador" />
+  <City geoname_id="3587157" name="Candelaria de La Frontera" latitude="14.11667" longitude="-89.65" country.iso2="SV" feature_code="PPL" state.geoname_id="3583332" timezone="America/El_Salvador" />
+  <City geoname_id="3587208" name="Cacaopera" latitude="13.76667" longitude="-88.08333" country.iso2="SV" feature_code="PPL" state.geoname_id="3584317" timezone="America/El_Salvador" />
+  <City geoname_id="3587266" name="Berlín" latitude="13.5" longitude="-88.53333" country.iso2="SV" feature_code="PPL" state.geoname_id="3582882" timezone="America/El_Salvador" />
+  <City geoname_id="3587308" name="Ayutuxtepeque" latitude="13.73538" longitude="-89.20221" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3587317" name="Atiquizaya" latitude="13.97694" longitude="-89.7525" country.iso2="SV" feature_code="PPL" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3587333" name="Armenia" latitude="13.74361" longitude="-89.49889" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+  <City geoname_id="3587345" name="Apopa" latitude="13.80722" longitude="-89.17917" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3587349" name="Apastepeque" latitude="13.66667" longitude="-88.78333" country.iso2="SV" feature_code="PPL" state.geoname_id="3583176" timezone="America/El_Salvador" />
+  <City geoname_id="3587362" name="Antiguo Cuscatlán" latitude="13.66492" longitude="-89.25319" country.iso2="SV" feature_code="PPL" state.geoname_id="3585155" timezone="America/El_Salvador" />
+  <City geoname_id="3587372" name="Anamorós" latitude="13.74056" longitude="-87.87361" country.iso2="SV" feature_code="PPL" state.geoname_id="3584767" timezone="America/El_Salvador" />
+  <City geoname_id="3587426" name="Ahuachapán" latitude="13.92403" longitude="-89.84344" country.iso2="SV" feature_code="PPLA" state.geoname_id="3587425" timezone="America/El_Salvador" />
+  <City geoname_id="3587428" name="Aguilares" latitude="13.95722" longitude="-89.18972" country.iso2="SV" feature_code="PPL" state.geoname_id="3583360" timezone="America/El_Salvador" />
+  <City geoname_id="3587498" name="Acajutla" latitude="13.59278" longitude="-89.8275" country.iso2="SV" feature_code="PPL" state.geoname_id="3583101" timezone="America/El_Salvador" />
+</SeedData>

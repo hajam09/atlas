@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GBP" name="Pound Sterling" />
+  <Country geoname_id="3042225" name="Isle of Man" iso2="IM" iso3="IMN" numeric_code="833" currency.code="GBP" capital="Douglas" continent="EU" dialling_code="+44-1624" languages="en,gv" timezones="Europe/Isle_of_Man" />
+  <State geoname_id="9782164" name="Andreas" country.iso2="IM" code="IM.9782164" type="ADM1" latitude="54.36742" longitude="-4.44251" />
+  <State geoname_id="9782165" name="Arbory" country.iso2="IM" code="IM.9782165" type="ADM1" latitude="54.1009" longitude="-4.67743" />
+  <State geoname_id="9782166" name="Ballaugh" country.iso2="IM" code="IM.9782166" type="ADM1" latitude="54.31278" longitude="-4.54225" />
+  <State geoname_id="9782167" name="Braddan" country.iso2="IM" code="IM.9782167" type="ADM1" latitude="54.16319" longitude="-4.5062" />
+  <State geoname_id="9782168" name="Bride" country.iso2="IM" code="IM.9782168" type="ADM1" latitude="54.38311" longitude="-4.39088" />
+  <State geoname_id="9782169" name="Castletown" country.iso2="IM" code="IM.9782169" type="ADM1" latitude="54.07463" longitude="-4.6582" />
+  <State geoname_id="9782170" name="Douglas" country.iso2="IM" code="IM.9782170" type="ADM1" latitude="54.15442" longitude="-4.48452" />
+  <State geoname_id="9782171" name="German" country.iso2="IM" code="IM.9782171" type="ADM1" latitude="54.22317" longitude="-4.6291" />
+  <State geoname_id="9782172" name="Jurby" country.iso2="IM" code="IM.9782172" type="ADM1" latitude="54.36276" longitude="-4.51838" />
+  <State geoname_id="9782173" name="Laxey" country.iso2="IM" code="IM.9782173" type="ADM1" latitude="54.2312" longitude="-4.40402" />
+  <State geoname_id="9782176" name="Lezayre" country.iso2="IM" code="IM.9782176" type="ADM1" latitude="54.31734" longitude="-4.41985" />
+  <State geoname_id="9782180" name="Lonan" country.iso2="IM" code="IM.9782180" type="ADM1" latitude="54.21491" longitude="-4.43264" />
+  <State geoname_id="9782182" name="Malew" country.iso2="IM" code="IM.9782182" type="ADM1" latitude="54.10563" longitude="-4.63125" />
+  <State geoname_id="9782183" name="Marown" country.iso2="IM" code="IM.9782183" type="ADM1" latitude="54.1739" longitude="-4.57392" />
+  <State geoname_id="9782184" name="Maughold" country.iso2="IM" code="IM.9782184" type="ADM1" latitude="54.29762" longitude="-4.31986" />
+  <State geoname_id="9782185" name="Michael" country.iso2="IM" code="IM.9782185" type="ADM1" latitude="54.28326" longitude="-4.58993" />
+  <State geoname_id="9782186" name="Onchan" country.iso2="IM" code="IM.9782186" type="ADM1" latitude="54.17478" longitude="-4.45521" />
+  <State geoname_id="9782187" name="Patrick" country.iso2="IM" code="IM.9782187" type="ADM1" latitude="54.20486" longitude="-4.69314" />
+  <State geoname_id="9782188" name="Peel" country.iso2="IM" code="IM.9782188" type="ADM1" latitude="54.22175" longitude="-4.68794" />
+  <State geoname_id="9782189" name="Port Erin" country.iso2="IM" code="IM.9782189" type="ADM1" latitude="54.08523" longitude="-4.74987" />
+  <State geoname_id="9782190" name="Port St Mary" country.iso2="IM" code="IM.9782190" type="ADM1" latitude="54.07589" longitude="-4.7397" />
+  <State geoname_id="9782191" name="Ramsey" country.iso2="IM" code="IM.9782191" type="ADM1" latitude="54.32179" longitude="-4.38878" />
+  <State geoname_id="9782192" name="Rushen" country.iso2="IM" code="IM.9782192" type="ADM1" latitude="54.06223" longitude="-4.77974" />
+  <State geoname_id="9782193" name="Santon" country.iso2="IM" code="IM.9782193" type="ADM1" latitude="54.10567" longitude="-4.55701" />
+  <City geoname_id="3042182" name="Santon" latitude="54.11667" longitude="-4.58333" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782193" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042192" name="Ramsey" latitude="54.32273" longitude="-4.38526" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782191" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042195" name="Port Saint Mary" latitude="54.07405" longitude="-4.73858" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782190" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042196" name="Port Erin" latitude="54.08487" longitude="-4.75099" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782189" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042198" name="Peel" latitude="54.22209" longitude="-4.69099" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782188" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042199" name="Patrick" latitude="54.20447" longitude="-4.69417" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782187" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042201" name="Onchan" latitude="54.17329" longitude="-4.45324" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782186" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042210" name="Maughold" latitude="54.29877" longitude="-4.31844" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782184" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042213" name="Lezayre" latitude="54.31667" longitude="-4.41667" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782176" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042217" name="Laxey" latitude="54.23017" longitude="-4.39985" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782173" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042220" name="Kirkmichael" latitude="54.28562" longitude="-4.58748" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782185" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042221" name="Kirk Braddan" latitude="54.16667" longitude="-4.51667" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782167" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042224" name="Jurby" latitude="54.35941" longitude="-4.52199" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782172" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042237" name="Douglas" latitude="54.15" longitude="-4.48333" country.iso2="IM" feature_code="PPLC" state.geoname_id="9782170" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042245" name="Crosby" latitude="54.18333" longitude="-4.56667" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782183" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042255" name="Castletown" latitude="54.07445" longitude="-4.65365" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782169" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042259" name="Bride" latitude="54.38256" longitude="-4.38921" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782168" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042264" name="Ballasalla" latitude="54.0959" longitude="-4.62962" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782182" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042267" name="Ballabeg" latitude="54.1" longitude="-4.68333" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782165" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="3042271" name="Andreas" latitude="54.36667" longitude="-4.43333" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782164" timezone="Europe/Isle_of_Man" />
+  <City geoname_id="8468983" name="Ballaugh" latitude="54.31193" longitude="-4.54456" country.iso2="IM" feature_code="PPLA" state.geoname_id="9782166" timezone="Europe/Isle_of_Man" />
+</SeedData>

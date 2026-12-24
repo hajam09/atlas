@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XOF" name="CFA Franc BCEAO" />
+  <Country geoname_id="2453866" name="Mali" iso2="ML" iso3="MLI" numeric_code="466" currency.code="XOF" capital="Bamako" continent="AF" dialling_code="223" languages="fr-ML,bm" timezones="Africa/Bamako" neighbours.iso2="SN,NE,DZ,CI,GN,MR,BF" latitude="18" longitude="-2" />
+  <State geoname_id="2449066" name="Tombouctou" country.iso2="ML" code="ML.08" type="ADM1" latitude="19.7" longitude="-3.6" />
+  <State geoname_id="2451184" name="Sikasso" country.iso2="ML" code="ML.06" type="ADM1" latitude="11.3" longitude="-6.2" />
+  <State geoname_id="2451477" name="Ségou" country.iso2="ML" code="ML.05" type="ADM1" latitude="13.6" longitude="-5.9" />
+  <State geoname_id="2453347" name="Mopti" country.iso2="ML" code="ML.04" type="ADM1" latitude="14.7" longitude="-3.4" />
+  <State geoname_id="2454532" name="Koulikoro" country.iso2="ML" code="ML.07" type="ADM1" latitude="13.8" longitude="-7.5" />
+  <State geoname_id="2455517" name="Kayes" country.iso2="ML" code="ML.03" type="ADM1" latitude="13.9" longitude="-10.1" />
+  <State geoname_id="2457161" name="Gao" country.iso2="ML" code="ML.09" type="ADM1" latitude="16.6" longitude="1.6" />
+  <State geoname_id="2460594" name="Bamako" country.iso2="ML" code="ML.01" type="ADM1" latitude="12.65" longitude="-8" />
+  <State geoname_id="2597449" name="Kidal" country.iso2="ML" code="ML.10" type="ADM1" latitude="19.4" longitude="1.2" />
+  <State geoname_id="12070575" name="Taoudénit" country.iso2="ML" code="ML.12070575" type="ADM1" latitude="22.66651" longitude="-3.98524" />
+  <State geoname_id="12070577" name="Ménaka" country.iso2="ML" code="ML.12070577" type="ADM1" latitude="15.91531" longitude="2.40203" />
+  <City geoname_id="2448322" name="Zégoua" latitude="10.48804" longitude="-5.64943" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2448428" name="Youwarou" latitude="15.3684" longitude="-4.2628" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2448442" name="Yorosso" latitude="12.35811" longitude="-4.77688" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2448489" name="Yélimané" latitude="15.11868" longitude="-10.57729" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2448518" name="Yanfolila" latitude="11.18333" longitude="-8.15" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2448955" name="Toubakoura" latitude="13.4637" longitude="-7.38278" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2449060" name="Tominian" latitude="13.28737" longitude="-4.59317" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2449067" name="Timbuktu" latitude="16.77348" longitude="-3.00742" country.iso2="ML" feature_code="PPLA" state.geoname_id="2449066" timezone="Africa/Bamako" />
+  <City geoname_id="2449893" name="Tessalit" latitude="20.20126" longitude="1.01186" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2597449" timezone="Africa/Bamako" />
+  <City geoname_id="2449938" name="Ténenkou" latitude="14.45722" longitude="-4.9169" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2450173" name="Taoudenni" latitude="22.67691" longitude="-3.97922" country.iso2="ML" feature_code="PPLA" state.geoname_id="12070575" timezone="Africa/Bamako" />
+  <City geoname_id="2450849" name="Sokolo" latitude="14.7328" longitude="-6.1219" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2450972" name="Siribala Coro" latitude="14.0432" longitude="-6.1067" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2451029" name="Sirakoro Méguétana" latitude="12.56439" longitude="-7.91551" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2451185" name="Sikasso" latitude="11.31755" longitude="-5.66654" country.iso2="ML" feature_code="PPLA" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2451241" name="Sibi" latitude="12.37627" longitude="-8.33729" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2451455" name="Sagala" latitude="14.11266" longitude="-6.72865" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2451478" name="Ségou" latitude="13.44032" longitude="-6.25947" country.iso2="ML" feature_code="PPLA" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2451778" name="San" latitude="13.29701" longitude="-4.89627" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2451935" name="Sagalo" latitude="12.2" longitude="-10.7" country.iso2="ML" feature_code="PPL" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2452510" name="Ntossoni" latitude="12.5304" longitude="-5.77003" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2452651" name="Nioro" latitude="15.23074" longitude="-9.59356" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2452655" name="Niono" latitude="14.25054" longitude="-5.98679" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2452830" name="Niafunké" latitude="15.9322" longitude="-3.9906" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2449066" timezone="Africa/Bamako" />
+  <City geoname_id="2453044" name="N'Débougou" latitude="14.37388" longitude="-5.97821" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2453079" name="Nara" latitude="15.16931" longitude="-7.28985" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2453348" name="Mopti" latitude="14.4843" longitude="-4.18296" country.iso2="ML" feature_code="PPLA" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2453383" name="Molodo" latitude="14.23719" longitude="-6.02269" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2453514" name="Ménaka" latitude="15.91985" longitude="2.39609" country.iso2="ML" feature_code="PPLA" state.geoname_id="12070577" timezone="Africa/Bamako" />
+  <City geoname_id="2453662" name="Markala" latitude="13.68427" longitude="-6.07352" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2453681" name="Moribabougou" latitude="12.68672" longitude="-7.86378" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2453776" name="Moninnpébougou" latitude="14.1508" longitude="-5.5209" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2453927" name="Mahina" latitude="13.9044" longitude="-10.0986" country.iso2="ML" feature_code="PPL" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2454268" name="Koutiala" latitude="12.38723" longitude="-5.46507" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2454285" name="Kouri" latitude="12.18396" longitude="-4.80284" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2454530" name="Koulikoro" latitude="12.86273" longitude="-7.55985" country.iso2="ML" feature_code="PPLA" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2454545" name="Koula" latitude="13.11382" longitude="-7.65231" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2454674" name="Koro" latitude="14.064" longitude="-3.07539" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2454934" name="Kolondiéba" latitude="11.08943" longitude="-6.8929" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2454955" name="Kolokani" latitude="13.57388" longitude="-8.03267" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2455055" name="Kokofata" latitude="12.88333" longitude="-9.95" country.iso2="ML" feature_code="PPL" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2455216" name="Kita" latitude="13.03885" longitude="-9.48817" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2455290" name="Kidal" latitude="18.44345" longitude="1.40921" country.iso2="ML" feature_code="PPLA" state.geoname_id="2597449" timezone="Africa/Bamako" />
+  <City geoname_id="2455438" name="Kènènkoun" latitude="13.10624" longitude="-7.24337" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2455456" name="Kinmparana" latitude="12.84217" longitude="-4.9245" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2455465" name="Ké-Macina" latitude="13.9641" longitude="-5.35791" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2455518" name="Kayes" latitude="14.44776" longitude="-11.44393" country.iso2="ML" feature_code="PPLA" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2455558" name="Kati" latitude="12.74139" longitude="-8.06754" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2455735" name="Kangaba" latitude="11.93333" longitude="-8.41667" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2455914" name="Kalaban-Koro" latitude="12.56632" longitude="-8.01769" country.iso2="ML" feature_code="PPLX" state.geoname_id="2460594" timezone="Africa/Bamako" />
+  <City geoname_id="2455974" name="Kadiolo" latitude="10.55" longitude="-5.76667" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2456018" name="Kabala" latitude="12.52589" longitude="-8.02825" country.iso2="ML" feature_code="PPLX" state.geoname_id="2460594" timezone="Africa/Bamako" />
+  <City geoname_id="2456871" name="Gourma Rharous" latitude="16.87778" longitude="-1.92306" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2449066" timezone="Africa/Bamako" />
+  <City geoname_id="2456917" name="Goundam" latitude="16.41453" longitude="-3.67075" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2449066" timezone="Africa/Bamako" />
+  <City geoname_id="2457163" name="Gao" latitude="16.27167" longitude="-0.04472" country.iso2="ML" feature_code="PPLA" state.geoname_id="2457161" timezone="Africa/Bamako" />
+  <City geoname_id="2457410" name="Pèlèngana" latitude="13.4274" longitude="-6.222" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2457430" name="Finnkolo" latitude="11.26822" longitude="-5.51054" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2457763" name="Fana" latitude="12.7787" longitude="-6.9564" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2457815" name="Faladié" latitude="13.13663" longitude="-8.33554" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2458274" name="Doumba" latitude="13.1042" longitude="-7.61121" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2458334" name="Douentza" latitude="15.00605" longitude="-2.9517" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2458359" name="Dougabougou" latitude="13.82049" longitude="-6.12057" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2458589" name="Djenné" latitude="13.90608" longitude="-4.55332" country.iso2="ML" feature_code="PPL" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2458623" name="Diré" latitude="16.25705" longitude="-3.40126" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2449066" timezone="Africa/Bamako" />
+  <City geoname_id="2458634" name="Diourou" latitude="13.68719" longitude="-5.83203" country.iso2="ML" feature_code="PPL" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2458747" name="Dioïla" latitude="12.48735" longitude="-6.80313" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2458881" name="Diéma" latitude="14.54" longitude="-9.1921" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2459657" name="Bourem" latitude="16.955" longitude="-0.34861" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2457161" timezone="Africa/Bamako" />
+  <City geoname_id="2459775" name="Bougouni" latitude="11.41769" longitude="-7.48323" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="2460013" name="Bla" latitude="12.95083" longitude="-5.75557" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2460278" name="Barouéli" latitude="13.077" longitude="-6.8312" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="2460401" name="Bankass" latitude="14.0775" longitude="-3.51594" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2460489" name="Bandiagara" latitude="14.35005" longitude="-3.61038" country.iso2="ML" feature_code="PPL" state.geoname_id="2453347" timezone="Africa/Bamako" />
+  <City geoname_id="2460546" name="Banamba" latitude="13.54773" longitude="-7.44808" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2460584" name="Bamba" latitude="10.38333" longitude="-7.15" country.iso2="ML" feature_code="PPL" state.geoname_id="2457161" timezone="Africa/Bamako" />
+  <City geoname_id="2460596" name="Bamako" latitude="12.60915" longitude="-7.97522" country.iso2="ML" feature_code="PPLC" state.geoname_id="2460594" timezone="Africa/Bamako" />
+  <City geoname_id="2460755" name="Bafoulabé" latitude="13.80843" longitude="-10.83344" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2455517" timezone="Africa/Bamako" />
+  <City geoname_id="2460954" name="Araouane" latitude="18.90476" longitude="-3.52649" country.iso2="ML" feature_code="PPL" state.geoname_id="12070575" timezone="Africa/Bamako" />
+  <City geoname_id="2461003" name="Ansongo" latitude="15.6597" longitude="0.5022" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2457161" timezone="Africa/Bamako" />
+  <City geoname_id="2461034" name="Andéranboukan" latitude="15.4275" longitude="3.0175" country.iso2="ML" feature_code="PPL" state.geoname_id="12070577" timezone="Africa/Bamako" />
+  <City geoname_id="2461247" name="Aguelhok" latitude="19.46139" longitude="0.85889" country.iso2="ML" feature_code="PPL" state.geoname_id="2597449" timezone="Africa/Bamako" />
+  <City geoname_id="2594078" name="Dialakorodji" latitude="12.70354" longitude="-7.96463" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+  <City geoname_id="2596472" name="Abeïbara" latitude="19.11667" longitude="1.75" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2597449" timezone="Africa/Bamako" />
+  <City geoname_id="2596483" name="Inékar" latitude="15.95944" longitude="3.14111" country.iso2="ML" feature_code="PPL" state.geoname_id="12070577" timezone="Africa/Bamako" />
+  <City geoname_id="2596484" name="I-n-Tillit" latitude="15.54611" longitude="-0.46056" country.iso2="ML" feature_code="PPL" state.geoname_id="2457161" timezone="Africa/Bamako" />
+  <City geoname_id="2597438" name="Abdel Begrou" latitude="15.4975" longitude="-6.95056" country.iso2="ML" feature_code="PPL" state.geoname_id="2460594" timezone="Africa/Nouakchott" />
+  <City geoname_id="8631807" name="Ti-n-Essako" latitude="18.45059" longitude="2.48795" country.iso2="ML" feature_code="PPLA2" state.geoname_id="2597449" timezone="Africa/Bamako" />
+  <City geoname_id="10343856" name="Tessit" latitude="15.21667" longitude="-0.3" country.iso2="ML" feature_code="PPL" state.geoname_id="2457161" timezone="Africa/Bamako" />
+  <City geoname_id="11280089" name="Leleni" latitude="12.38944" longitude="-5.24528" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="11477144" name="Figuira-Toma" latitude="11.91667" longitude="-8.36667" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2460594" timezone="Africa/Bamako" />
+  <City geoname_id="12225168" name="Werekela" latitude="14.33263" longitude="-5.94515" country.iso2="ML" feature_code="PPLA3" state.geoname_id="2451477" timezone="Africa/Bamako" />
+  <City geoname_id="12687605" name="Zambla" latitude="10.24245" longitude="-6.98682" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Abidjan" />
+  <City geoname_id="12718650" name="Massiogo" latitude="10.30635" longitude="-6.10972" country.iso2="ML" feature_code="PPL" state.geoname_id="2451184" timezone="Africa/Bamako" />
+  <City geoname_id="12718651" name="Sangarébougou" latitude="12.70581" longitude="-7.90268" country.iso2="ML" feature_code="PPL" state.geoname_id="2454532" timezone="Africa/Bamako" />
+</SeedData>

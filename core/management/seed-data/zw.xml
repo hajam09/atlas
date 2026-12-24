@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ZWG" name="Zimbabwe Gold" />
+  <Country geoname_id="878675" name="Zimbabwe" iso2="ZW" iso3="ZWE" numeric_code="716" currency.code="ZWG" capital="Harare" continent="AF" dialling_code="263" languages="en-ZW,sn,nr,nd" timezones="Africa/Harare" neighbours.iso2="ZA,MZ,BW,ZM" latitude="-19" longitude="29.75" />
+  <State geoname_id="886119" name="Midlands Province" country.iso2="ZW" code="ZW.02" type="ADM1" latitude="-19.2" longitude="29.8" />
+  <State geoname_id="886747" name="Matabeleland South Province" country.iso2="ZW" code="ZW.07" type="ADM1" latitude="-20.9" longitude="28.8" />
+  <State geoname_id="886748" name="Matabeleland North" country.iso2="ZW" code="ZW.06" type="ADM1" latitude="-18.83333" longitude="27.41667" />
+  <State geoname_id="886761" name="Masvingo Province" country.iso2="ZW" code="ZW.08" type="ADM1" latitude="-20.6" longitude="31.4" />
+  <State geoname_id="886841" name="Mashonaland West" country.iso2="ZW" code="ZW.05" type="ADM1" latitude="-17.16667" longitude="29.75" />
+  <State geoname_id="886842" name="Mashonaland East Province" country.iso2="ZW" code="ZW.04" type="ADM1" latitude="-17.96667" longitude="31.66667" />
+  <State geoname_id="886843" name="Mashonaland Central" country.iso2="ZW" code="ZW.03" type="ADM1" latitude="-16.7" longitude="31.2" />
+  <State geoname_id="887358" name="Manicaland" country.iso2="ZW" code="ZW.01" type="ADM1" latitude="-19" longitude="32.41667" />
+  <State geoname_id="1105843" name="Bulawayo" country.iso2="ZW" code="ZW.09" type="ADM1" latitude="-20.14167" longitude="28.55" />
+  <State geoname_id="1105844" name="Harare" country.iso2="ZW" code="ZW.10" type="ADM1" latitude="-17.85417" longitude="31.05833" />
+  <City geoname_id="878549" name="Zvishavane" latitude="-20.32674" longitude="30.06648" country.iso2="ZW" feature_code="PPL" state.geoname_id="886761" timezone="Africa/Harare" />
+  <City geoname_id="879431" name="Victoria Falls" latitude="-17.93285" longitude="25.83066" country.iso2="ZW" feature_code="PPL" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="881164" name="Shurugwi" latitude="-19.67016" longitude="30.00589" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="881331" name="Shangani" latitude="-19.78333" longitude="29.36667" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="881345" name="Shamva" latitude="-17.31159" longitude="31.57561" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="882009" name="Ruwa" latitude="-17.88972" longitude="31.24472" country.iso2="ZW" feature_code="PPL" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="882100" name="Rusape" latitude="-18.52785" longitude="32.12843" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="882599" name="Redcliff" latitude="-19.03333" longitude="29.78333" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="882722" name="Raffingora" latitude="-17.03333" longitude="30.43333" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="882859" name="Plumtree" latitude="-20.48333" longitude="27.81667" country.iso2="ZW" feature_code="PPL" state.geoname_id="886747" timezone="Africa/Harare" />
+  <City geoname_id="882955" name="Penhalonga" latitude="-18.89112" longitude="32.69781" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="883183" name="Odzi" latitude="-18.96167" longitude="32.40557" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="883258" name="Nyazura" latitude="-18.70587" longitude="32.16796" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="883481" name="Nyanga" latitude="-18.21667" longitude="32.75" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="884141" name="Norton" latitude="-17.88333" longitude="30.7" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="884798" name="Mvurwi" latitude="-17.03333" longitude="30.85" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="884814" name="Mvuma" latitude="-19.27924" longitude="30.52828" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="884927" name="Mutoko" latitude="-17.39699" longitude="32.22677" country.iso2="ZW" feature_code="PPL" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="884979" name="Mutare" latitude="-18.9707" longitude="32.67086" country.iso2="ZW" feature_code="PPLA" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="885159" name="Murewa" latitude="-17.64322" longitude="31.784" country.iso2="ZW" feature_code="PPL" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="885792" name="Mount Hampden" latitude="-17.74167" longitude="30.93889" country.iso2="ZW" feature_code="PPLX" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="885800" name="Mount Darwin" latitude="-16.77251" longitude="31.58381" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="886146" name="Mhangura" latitude="-16.89387" longitude="30.16828" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="886384" name="Mazowe" latitude="-17.50404" longitude="30.97388" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="886763" name="Masvingo" latitude="-20.06373" longitude="30.82766" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886761" timezone="Africa/Harare" />
+  <City geoname_id="886864" name="Mashava" latitude="-20.03665" longitude="30.48225" country.iso2="ZW" feature_code="PPL" state.geoname_id="886761" timezone="Africa/Harare" />
+  <City geoname_id="886990" name="Marondera" latitude="-18.18527" longitude="31.55193" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="887997" name="Madziwa" latitude="-16.91667" longitude="31.53333" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="888089" name="Macheke" latitude="-18.13901" longitude="31.84933" country.iso2="ZW" feature_code="PPL" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="888225" name="Lupane" latitude="-18.93149" longitude="27.80696" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="888667" name="Lalapanzi" latitude="-19.33225" longitude="30.17768" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="888710" name="Kwekwe" latitude="-18.92809" longitude="29.81486" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="889191" name="Karoi" latitude="-16.80993" longitude="29.69247" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="889215" name="Kariba" latitude="-16.51667" longitude="28.8" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="889390" name="Kamativi Mine" latitude="-18.31563" longitude="27.05729" country.iso2="ZW" feature_code="PPL" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="889453" name="Kadoma" latitude="-18.33328" longitude="29.91534" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="889723" name="Inyati" latitude="-19.67563" longitude="28.84687" country.iso2="ZW" feature_code="PPL" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="889795" name="Insiza" latitude="-19.78333" longitude="29.2" country.iso2="ZW" feature_code="PPL" state.geoname_id="886747" timezone="Africa/Harare" />
+  <City geoname_id="889942" name="Hwange" latitude="-18.36446" longitude="26.49877" country.iso2="ZW" feature_code="PPL" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="890242" name="Headlands" latitude="-18.27733" longitude="32.0515" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="890299" name="Harare" latitude="-17.82772" longitude="31.05337" country.iso2="ZW" feature_code="PPLC" state.geoname_id="1105844" timezone="Africa/Harare" />
+  <City geoname_id="890422" name="Gweru" latitude="-19.45" longitude="29.81667" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="890516" name="Gwanda" latitude="-20.93622" longitude="29.00698" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886747" timezone="Africa/Harare" />
+  <City geoname_id="890983" name="Gokwe" latitude="-18.20476" longitude="28.9349" country.iso2="ZW" feature_code="PPL" state.geoname_id="886119" timezone="Africa/Harare" />
+  <City geoname_id="891099" name="Glendale" latitude="-17.35514" longitude="31.06718" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="891515" name="Filabusi" latitude="-20.53333" longitude="29.28502" country.iso2="ZW" feature_code="PPL" state.geoname_id="886747" timezone="Africa/Harare" />
+  <City geoname_id="891699" name="Esigodini" latitude="-20.28979" longitude="28.92261" country.iso2="ZW" feature_code="PPL" state.geoname_id="886747" timezone="Africa/Harare" />
+  <City geoname_id="892156" name="Dorowa Mining Lease" latitude="-19.06667" longitude="31.75" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="892440" name="Dete" latitude="-18.61667" longitude="26.86667" country.iso2="ZW" feature_code="PPL" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="892876" name="Concession" latitude="-17.38333" longitude="30.95" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="893172" name="Chivhu" latitude="-19.02112" longitude="30.89218" country.iso2="ZW" feature_code="PPL" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="893397" name="Chirundu" latitude="-16.03333" longitude="28.85" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="893485" name="Chiredzi" latitude="-21.05" longitude="31.66667" country.iso2="ZW" feature_code="PPL" state.geoname_id="886761" timezone="Africa/Harare" />
+  <City geoname_id="893549" name="Chipinge" latitude="-20.18833" longitude="32.62365" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="893697" name="Chinhoyi" latitude="-17.36667" longitude="30.2" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="893813" name="Chimanimani" latitude="-19.8" longitude="32.86667" country.iso2="ZW" feature_code="PPL" state.geoname_id="887358" timezone="Africa/Harare" />
+  <City geoname_id="894239" name="Chegutu" latitude="-18.13021" longitude="30.14074" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="894413" name="Chakari" latitude="-18.06294" longitude="29.89246" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="894460" name="Centenary" latitude="-16.72289" longitude="31.11462" country.iso2="ZW" feature_code="PPL" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="894701" name="Bulawayo" latitude="-20.15" longitude="28.58333" country.iso2="ZW" feature_code="PPLA" state.geoname_id="1105843" timezone="Africa/Harare" />
+  <City geoname_id="895057" name="Binga" latitude="-17.62027" longitude="27.34139" country.iso2="ZW" feature_code="PPL" state.geoname_id="886748" timezone="Africa/Harare" />
+  <City geoname_id="895061" name="Bindura" latitude="-17.30192" longitude="31.33056" country.iso2="ZW" feature_code="PPLA" state.geoname_id="886843" timezone="Africa/Harare" />
+  <City geoname_id="895269" name="Beitbridge" latitude="-22.21667" longitude="30" country.iso2="ZW" feature_code="PPL" state.geoname_id="886747" timezone="Africa/Harare" />
+  <City geoname_id="895308" name="Beatrice" latitude="-18.25283" longitude="30.8473" country.iso2="ZW" feature_code="PPL" state.geoname_id="886842" timezone="Africa/Harare" />
+  <City geoname_id="895417" name="Banket" latitude="-17.38333" longitude="30.4" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="1085510" name="Epworth" latitude="-17.89" longitude="31.1475" country.iso2="ZW" feature_code="PPLX" state.geoname_id="1105844" timezone="Africa/Harare" />
+  <City geoname_id="1106542" name="Chitungwiza" latitude="-18.01274" longitude="31.07555" country.iso2="ZW" feature_code="PPL" state.geoname_id="1105844" timezone="Africa/Harare" />
+  <City geoname_id="13132735" name="Harare Western Suburbs" latitude="-17.8415" longitude="30.87674" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+  <City geoname_id="13132736" name="Mhangura Mine" latitude="-16.89196" longitude="30.15902" country.iso2="ZW" feature_code="PPL" state.geoname_id="886841" timezone="Africa/Harare" />
+</SeedData>

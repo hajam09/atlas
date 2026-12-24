@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BYN" name="Belarusian Ruble" />
+  <Country geoname_id="630336" name="Belarus" iso2="BY" iso3="BLR" numeric_code="112" currency.code="BYN" capital="Minsk" continent="EU" dialling_code="375" languages="be,ru" timezones="Europe/Minsk" neighbours.iso2="PL,LT,UA,RU,LV" latitude="53" longitude="28" />
+  <State geoname_id="620134" name="Vitebsk" country.iso2="BY" code="BY.07" type="ADM1" latitude="55" longitude="29.5" />
+  <State geoname_id="625073" name="Mogilev" country.iso2="BY" code="BY.06" type="ADM1" latitude="54" longitude="30.75" />
+  <State geoname_id="625142" name="Minsk" country.iso2="BY" code="BY.05" type="ADM1" latitude="54" longitude="28" />
+  <State geoname_id="625143" name="Minsk City" country.iso2="BY" code="BY.04" type="ADM1" latitude="53.9" longitude="27.56667" />
+  <State geoname_id="628035" name="Grodnenskaya" country.iso2="BY" code="BY.03" type="ADM1" latitude="53.5" longitude="24.5" />
+  <State geoname_id="628281" name="Homyel’ Voblasc’" country.iso2="BY" code="BY.02" type="ADM1" latitude="52" longitude="30" />
+  <State geoname_id="629631" name="Brest" country.iso2="BY" code="BY.01" type="ADM1" latitude="52.09976" longitude="23.7854" />
+  <City geoname_id="556386" name="Indura" latitude="53.4605" longitude="23.8823" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="611866" name="Skidel’" latitude="53.5904" longitude="24.2478" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="618723" name="Znamenka" latitude="51.88168" longitude="23.65545" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="618800" name="Horad Zhodzina" latitude="54.0985" longitude="28.3331" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="618806" name="Zhlobin" latitude="52.8926" longitude="30.024" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="618815" name="Žytkavičy" latitude="52.2168" longitude="27.8561" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="618818" name="Zhirovichi" latitude="53.0131" longitude="25.3443" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="618863" name="Zhaludok" latitude="53.5974" longitude="24.9828" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="618883" name="Zhdanovichy" latitude="53.9432" longitude="27.425" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="618913" name="Zhabinka" latitude="52.19857" longitude="24.01064" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="618927" name="Zyembin" latitude="54.3579" longitude="28.2207" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="618932" name="Zel’va" latitude="53.14931" longitude="24.81201" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="618945" name="Zyalyony Bor" latitude="54.0119" longitude="28.4843" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="619066" name="Zaslawye" latitude="54.0114" longitude="27.2695" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="619217" name="Zamostochye" latitude="53.8198" longitude="27.8685" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="619276" name="Zalyessye" latitude="54.4192" longitude="26.548" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="619462" name="Zabalotstsye" latitude="54.0052" longitude="28.0272" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="619598" name="Yel’sk" latitude="51.81363" longitude="29.1544" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="619616" name="Yalizava" latitude="53.3994" longitude="29.0048" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="619645" name="Yazno" latitude="55.42646" longitude="28.15552" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="619818" name="Vysokaye" latitude="52.37091" longitude="23.37083" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="619918" name="Vselyub" latitude="53.72136" longitude="25.79894" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="619979" name="Voronovo" latitude="54.15387" longitude="25.31226" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="620096" name="Valyevachy" latitude="53.7534" longitude="28.1555" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620127" name="Viciebsk" latitude="55.1904" longitude="30.2049" country.iso2="BY" feature_code="PPLA" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="620141" name="Vishow" latitude="53.9805" longitude="29.9925" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="620146" name="Vishnyeva" latitude="54.7102" longitude="26.5228" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="620181" name="Vileyka" latitude="54.4914" longitude="26.9111" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620191" name="Vidzy" latitude="55.39641" longitude="26.63202" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="620205" name="Veyno" latitude="53.83333" longitude="30.38333" country.iso2="BY" feature_code="PPLF" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="620214" name="Vyetka" latitude="52.55428" longitude="31.18067" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="620255" name="Verkhnedvinsk" latitude="55.77655" longitude="27.93657" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="620391" name="Vaukavysk" latitude="53.1561" longitude="24.4513" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="620425" name="Vasilyevichy" latitude="52.2512" longitude="29.8288" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="620445" name="Volozhin" latitude="54.08911" longitude="26.52731" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620453" name="Valer’yanovo" latitude="53.9698" longitude="27.6685" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620483" name="Uzda" latitude="53.4627" longitude="27.2137" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620540" name="Ushachi" latitude="55.17611" longitude="28.61949" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="620558" name="Urechcha" latitude="52.9479" longitude="27.893" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620676" name="Turaŭ" latitude="52.0683" longitude="27.735" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="620692" name="Turets" latitude="53.5263" longitude="26.3125" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="620807" name="Traby" latitude="54.1587" longitude="25.9075" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="620833" name="Tolochin" latitude="54.40988" longitude="29.69348" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="620869" name="Timkovichi" latitude="53.07097" longitude="26.99001" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="620945" name="Tsyelyakhany" latitude="52.5175" longitude="25.8429" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="620959" name="Tatarka" latitude="53.2533" longitude="28.8193" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="620966" name="Tarasovo" latitude="53.9253" longitude="27.3815" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621018" name="Syalyets" latitude="52.5872" longitude="24.868" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="621048" name="Svislach" latitude="53.03431" longitude="24.09717" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="621058" name="Svir" latitude="54.8517" longitude="26.395" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621074" name="Svetlogorsk" latitude="52.6329" longitude="29.7389" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="621128" name="Surazh" latitude="55.4092" longitude="30.7246" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="621266" name="Stowbtsy" latitude="53.47994" longitude="26.7351" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621274" name="Stolovichi" latitude="53.21409" longitude="26.03837" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="621277" name="Stolin" latitude="51.89008" longitude="26.83596" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="621286" name="Stodolichi" latitude="51.73114" longitude="28.49106" country.iso2="BY" feature_code="PPLA3" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="621396" name="Staryye Dorogi" latitude="53.0402" longitude="28.267" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621404" name="Budsław" latitude="54.7985" longitude="27.4132" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621462" name="Starobin" latitude="52.7267" longitude="27.4606" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621543" name="Stan’kava" latitude="53.6292" longitude="27.229" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621605" name="Sasnovy Bor" latitude="52.5194" longitude="29.5988" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="621634" name="Sopotskin" latitude="53.83183" longitude="23.65567" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="621641" name="Soly" latitude="54.51301" longitude="26.19381" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="621700" name="Snow" latitude="53.22076" longitude="26.40095" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621713" name="Smarhoń" latitude="54.4798" longitude="26.3957" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="621715" name="Smolyany" latitude="54.5985" longitude="30.06439" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="621729" name="Smaliavičy" latitude="54.0249" longitude="28.0894" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621732" name="Smilavičy" latitude="53.7496" longitude="28.0115" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621741" name="Slutsk" latitude="53.01522" longitude="27.54159" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621754" name="Slonim" latitude="53.08751" longitude="25.31707" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="621817" name="Slabada" latitude="54.0087" longitude="27.8866" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="621838" name="Slawharad" latitude="53.44312" longitude="31.00025" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="621882" name="Skoki" latitude="52.15519" longitude="23.6329" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="621986" name="Shumilino" latitude="55.29841" longitude="29.61279" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="622034" name="Shklov" latitude="54.21298" longitude="30.28724" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="622113" name="Shchuchyn" latitude="53.6014" longitude="24.7465" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="622117" name="Shchorsy" latitude="53.6344" longitude="26.1855" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="622158" name="Šack" latitude="53.4307" longitude="27.6953" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622179" name="Sharkovshchina" latitude="55.36807" longitude="27.46971" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="622258" name="Senno" latitude="54.81175" longitude="29.70061" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="622274" name="Syenitsa" latitude="53.8313" longitude="27.5343" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622279" name="Syomkava" latitude="54.0101" longitude="27.441" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622406" name="Sarachy" latitude="52.7867" longitude="28.0186" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622420" name="Samakhvalavichy" latitude="53.7396" longitude="27.5037" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622428" name="Soligorsk" latitude="52.78981" longitude="27.53583" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622500" name="Ruzhany" latitude="52.86586" longitude="24.89073" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="622614" name="Rudzyensk" latitude="53.5983" longitude="27.8621" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622621" name="Rudavka" latitude="53.24305" longitude="26.65294" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622690" name="Rossony" latitude="55.90603" longitude="28.81332" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="622700" name="Ross’" latitude="53.28411" longitude="24.40721" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="622739" name="Rahachow" latitude="53.09255" longitude="30.04862" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="622794" name="Rechytsa" latitude="52.3617" longitude="30.3916" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="622795" name="Rechytsa" latitude="51.85925" longitude="26.78448" country.iso2="BY" feature_code="PPLA3" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="622849" name="Rakaw" latitude="53.9674" longitude="27.0562" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622877" name="Radaškovičy" latitude="54.1554" longitude="27.2412" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622971" name="Puchavičy" latitude="53.5297" longitude="28.2467" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="622997" name="Pruzhany" latitude="52.55464" longitude="24.45483" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="623129" name="Prawdzinski" latitude="53.5248" longitude="27.8303" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623192" name="Porazava" latitude="52.9367" longitude="24.3656" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="623225" name="Paplavy" latitude="53.8066" longitude="28.8698" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623317" name="Polotsk" latitude="55.4879" longitude="28.7856" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="623333" name="Pahost" latitude="53.8482" longitude="29.1491" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623512" name="Plyeshchanitsy" latitude="54.4235" longitude="27.8301" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623549" name="Pinsk" latitude="52.12153" longitude="26.06726" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="623577" name="Pyatryshki" latitude="54.0686" longitude="27.2179" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623581" name="Petrikov" latitude="52.1299" longitude="28.49625" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="623760" name="Pastavy" latitude="55.11676" longitude="26.83263" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="623788" name="Parychy" latitude="52.8042" longitude="29.4176" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="623850" name="Azyory" latitude="53.7216" longitude="24.1836" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="623855" name="Azyartso" latitude="53.8397" longitude="27.3917" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623902" name="Asvieja" latitude="56.0147" longitude="28.11049" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="623904" name="Ostryna" latitude="53.7322" longitude="24.5305" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="623911" name="Ostrovy" latitude="53.7335" longitude="28.3857" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="623941" name="Astraviec" latitude="54.61378" longitude="25.95537" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="623956" name="Astrashytski Haradok" latitude="54.0651" longitude="27.695" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624012" name="Asnyezhytsy" latitude="52.1891" longitude="26.1299" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="624034" name="Osipovichi" latitude="53.30588" longitude="28.62872" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="624079" name="Orsha" latitude="54.51362" longitude="30.40365" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="624122" name="Opsa" latitude="55.53826" longitude="26.82652" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="624199" name="Aktsyabrski" latitude="52.64844" longitude="28.87993" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="624297" name="Novy Svyerzhan’" latitude="53.4542" longitude="26.7301" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624318" name="Kadino" latitude="53.88389" longitude="30.52028" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="624418" name="Novosel’ye" latitude="53.9162" longitude="27.2009" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624489" name="Novoye Pashkovo" latitude="53.9567" longitude="30.2496" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="624494" name="Novolukoml’" latitude="54.66192" longitude="29.15016" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="624584" name="Novaya Huta" latitude="52.1032" longitude="30.9837" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="624612" name="Nasilava" latitude="54.30441" longitude="26.78209" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624700" name="Nesvizh" latitude="53.22186" longitude="26.67679" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624753" name="Nyakhachava" latitude="52.644" longitude="25.2027" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="624758" name="Nyehorelaye" latitude="53.6104" longitude="27.0733" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624784" name="Novopolotsk" latitude="55.52618" longitude="28.59308" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="624785" name="Novogrudok" latitude="53.5942" longitude="25.8191" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="624799" name="Narovlya" latitude="51.79724" longitude="29.49784" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="624804" name="Narach" latitude="54.9102" longitude="26.708" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624805" name="Narach" latitude="54.5652" longitude="26.7314" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624842" name="Myshkavichy" latitude="53.2172" longitude="29.512" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="624861" name="Myadzyel" latitude="54.87894" longitude="26.93619" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="624889" name="Mscislau" latitude="54.0185" longitude="31.7217" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="624908" name="Motal’" latitude="52.3138" longitude="25.6072" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="624923" name="Mastok" latitude="53.9794" longitude="30.4592" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="624965" name="Mosar" latitude="55.22652" longitude="27.46476" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="625128" name="Mir" latitude="53.4544" longitude="26.467" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="625130" name="Miory" latitude="55.6222" longitude="27.6281" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="625144" name="Minsk" latitude="53.90019" longitude="27.56653" country.iso2="BY" feature_code="PPLC" state.geoname_id="625143" timezone="Europe/Minsk" />
+  <City geoname_id="625228" name="Mikashevichy" latitude="52.2173" longitude="27.476" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="625245" name="Myazhysyatki" latitude="53.7776" longitude="30.1765" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="625251" name="Myezhava" latitude="54.62595" longitude="30.3087" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="625324" name="Mazyr" latitude="52.04162" longitude="29.21631" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="625367" name="Mosty" latitude="53.4122" longitude="24.5387" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="625409" name="Mar’ina Gorka" latitude="53.509" longitude="28.147" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="625524" name="Mažejkava" latitude="53.71965" longitude="24.98556" country.iso2="BY" feature_code="PPL" timezone="Europe/Minsk" />
+  <City geoname_id="625539" name="Malorita" latitude="51.79467" longitude="24.07461" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="625625" name="Maladziečna" latitude="54.3167" longitude="26.854" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="625665" name="Mahilioŭ" latitude="53.90876" longitude="30.34044" country.iso2="BY" feature_code="PPLA" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="625671" name="Machulishchy" latitude="53.7788" longitude="27.5948" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="625712" name="Lyubcha" latitude="53.7522" longitude="26.0603" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="625721" name="Lyuban’" latitude="52.7985" longitude="28.0048" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="625737" name="Lyntupy" latitude="55.0516" longitude="26.3103" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="625743" name="Lyepyel’" latitude="54.8814" longitude="28.699" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="625772" name="Lyakhovichi" latitude="53.03931" longitude="26.26311" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="625818" name="Luninyets" latitude="52.24864" longitude="26.80061" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="625853" name="Luhavaya Slabada" latitude="53.7823" longitude="27.8434" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="625907" name="Loyev" latitude="51.94115" longitude="30.79343" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="625917" name="Lotva" latitude="54.1013" longitude="30.2639" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="625931" name="Loshnitsa" latitude="54.2796" longitude="28.7649" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="625972" name="Logoysk" latitude="54.2064" longitude="27.8512" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626064" name="Liozno" latitude="55.0199" longitude="30.7969" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="626081" name="Lida" latitude="53.88333" longitude="25.29972" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="626179" name="Lenin" latitude="52.3402" longitude="27.4878" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="626188" name="Lel’chitsy" latitude="51.78613" longitude="28.32824" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="626266" name="Lahishyn" latitude="52.339" longitude="25.9867" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="626450" name="Krychaw" latitude="53.71924" longitude="31.71356" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="626471" name="Krupki" latitude="54.3178" longitude="29.1374" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626491" name="Krugloye" latitude="54.2531" longitude="29.79567" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="626523" name="Kryvichy" latitude="54.7132" longitude="27.2886" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626548" name="Kreva" latitude="54.3118" longitude="26.2916" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="626598" name="Krasnyy Bereg" latitude="53.3291" longitude="30.1929" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="626610" name="Krasnaye" latitude="54.2438" longitude="27.0758" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626621" name="Krasnosel’skiy" latitude="53.26494" longitude="24.42398" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="626625" name="Krasnapollye" latitude="53.33578" longitude="31.40065" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="626660" name="Chyrvonaya Slabada" latitude="52.8522" longitude="27.1698" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626738" name="Kazhan-Haradok" latitude="52.2073" longitude="27.0094" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="626806" name="Kastsyukowka" latitude="52.5387" longitude="30.9173" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="626808" name="Kostyukovichi" latitude="53.35488" longitude="32.05128" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="626829" name="Kosava" latitude="52.7583" longitude="25.1554" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="626895" name="Korolëv Stan" latitude="53.9865" longitude="27.7982" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626917" name="Korma" latitude="53.1301" longitude="30.8016" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="626933" name="Karanyowka" latitude="52.3506" longitude="31.1121" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="626939" name="Korelichi" latitude="53.5648" longitude="26.1406" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="626949" name="Kopys’" latitude="54.32087" longitude="30.28847" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="626956" name="Kopyl’" latitude="53.1516" longitude="27.0913" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="626992" name="Konstantinovo" latitude="54.66036" longitude="29.2676" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="627023" name="Komsyenichy" latitude="54.1503" longitude="29.8794" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627083" name="Kalodzishchy" latitude="53.944" longitude="27.7823" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="627123" name="Kokhanovo" latitude="54.46061" longitude="29.99935" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="627145" name="Kobryn" latitude="52.21173" longitude="24.3563" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="627154" name="Knyazhytsy" latitude="53.9747" longitude="30.1513" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627202" name="Klimovichi" latitude="53.60492" longitude="31.95632" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627205" name="Kličaŭ" latitude="53.4923" longitude="29.3356" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627214" name="Kletsk" latitude="53.06379" longitude="26.63922" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="627272" name="Kirovsk" latitude="53.27003" longitude="29.47064" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627362" name="Khoyniki" latitude="51.90773" longitude="29.98258" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="627381" name="Khotimsk" latitude="53.40843" longitude="32.57949" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627424" name="Kholopenichi" latitude="54.51746" longitude="28.95645" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="627451" name="Khodosy" latitude="53.92681" longitude="31.47882" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627524" name="Khal’ch" latitude="52.5643" longitude="31.1364" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="627659" name="Kamyanyuki" latitude="52.55757" longitude="23.80525" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="627664" name="Kamyennyya Lavy" latitude="54.0898" longitude="30.2962" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627711" name="Kamenets" latitude="52.40013" longitude="23.81" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="627751" name="Kalinkovichi" latitude="52.1323" longitude="29.3257" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="627793" name="Iwye" latitude="53.93173" longitude="25.7763" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="627798" name="Ivyanyets" latitude="53.8864" longitude="26.7432" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="627800" name="Ivatsevichi" latitude="52.70793" longitude="25.33509" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="627811" name="Ivanovo" latitude="52.14724" longitude="25.53198" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="627878" name="Iĺja" latitude="54.4167" longitude="27.2958" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="627904" name="Hrodna" latitude="53.6758" longitude="23.82887" country.iso2="BY" feature_code="PPLA" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="627905" name="Horki" latitude="54.28606" longitude="30.98604" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="627907" name="Homyel'" latitude="52.4345" longitude="30.9754" country.iso2="BY" feature_code="PPLA" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="627908" name="Hlybokaye" latitude="55.13933" longitude="27.69143" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="627909" name="Hantsavichy" latitude="52.75874" longitude="26.43096" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="628112" name="Hotsk" latitude="52.5215" longitude="27.1385" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="628155" name="Gorodok" latitude="55.4624" longitude="29.98451" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="628171" name="Gorodishche" latitude="54.18966" longitude="30.6187" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="628175" name="Gorodishche" latitude="53.32462" longitude="26.00789" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="628182" name="Gorodeya" latitude="53.31195" longitude="26.53986" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="628253" name="Harbavichy" latitude="53.8183" longitude="30.7001" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="628317" name="Hal’shany" latitude="54.2585" longitude="26.0144" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="628332" name="Halowchyn" latitude="54.0601" longitude="29.9184" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="628387" name="Glusk" latitude="52.90197" longitude="28.68308" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="628397" name="Hlusha" latitude="53.0868" longitude="28.8567" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="628478" name="Hyeranyony" latitude="54.1159" longitude="25.5773" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="628511" name="Hatava" latitude="53.7829" longitude="27.6407" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="628634" name="Dzyarzhynsk" latitude="53.68477" longitude="27.13171" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="628658" name="Dyatlovo" latitude="53.46215" longitude="25.40757" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="628727" name="Dukora" latitude="53.6786" longitude="27.94" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="628758" name="Dubrowna" latitude="54.57187" longitude="30.69117" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="628865" name="Drybin" latitude="54.12063" longitude="31.09037" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="628871" name="Druja" latitude="55.7906" longitude="27.4505" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="628884" name="Drogichin" latitude="52.1874" longitude="25.1597" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="628923" name="Dowsk" latitude="53.1571" longitude="30.4601" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="628968" name="Damachava" latitude="51.74374" longitude="23.60482" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="629002" name="Dokshytsy" latitude="54.89097" longitude="27.76654" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="629018" name="Dobrush" latitude="52.41471" longitude="31.31429" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="629055" name="Dzisna" latitude="55.5676" longitude="28.21095" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="629159" name="Davyd-Haradok" latitude="52.0566" longitude="27.2161" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="629163" name="Dashkawka" latitude="53.7352" longitude="30.2625" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="629273" name="Červień" latitude="53.7059" longitude="28.4313" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="629338" name="Charnawchytsy" latitude="52.21948" longitude="23.74043" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="629347" name="Cherikov" latitude="53.56855" longitude="31.38467" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="629390" name="Chachersk" latitude="52.9164" longitude="30.9179" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="629395" name="Chausy" latitude="53.80737" longitude="30.96584" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="629400" name="Chashniki" latitude="54.85096" longitude="29.16645" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="629447" name="Bykhov" latitude="53.52131" longitude="30.23078" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="629454" name="Byaroza" latitude="52.53129" longitude="24.9782" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="629468" name="Buynovichi" latitude="51.8682" longitude="28.54247" country.iso2="BY" feature_code="PPLA3" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="629471" name="Buynichy" latitude="53.8536" longitude="30.2671" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="629564" name="Buda-Kashalyova" latitude="52.71725" longitude="30.5679" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="629634" name="Brest" latitude="52.10894" longitude="23.71749" country.iso2="BY" feature_code="PPLA" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="629640" name="Braslav" latitude="55.64387" longitude="27.05715" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="629646" name="Bragin" latitude="51.79067" longitude="30.26709" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="629663" name="Turets-Bayary" latitude="54.3785" longitude="26.6581" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="629697" name="Baruny" latitude="54.3171" longitude="26.1376" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="629829" name="Vyaliki Trastsyanets" latitude="53.851" longitude="27.7139" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="629851" name="Bol’shoye Stiklevo" latitude="53.8693" longitude="27.7005" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="629972" name="Vyalikaya Mashchanitsa" latitude="53.9541" longitude="29.6255" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="629986" name="Vyalikaya Byerastavitsa" latitude="53.19563" longitude="24.01992" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="630070" name="Bobr" latitude="54.33992" longitude="29.27288" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="630089" name="Blon’" latitude="53.5269" longitude="28.1732" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="630136" name="Beshenkovichi" latitude="55.04335" longitude="29.45738" country.iso2="BY" feature_code="PPLA2" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="630166" name="Byarozawka" latitude="53.72406" longitude="25.49709" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="630197" name="Bierazino" latitude="53.8391" longitude="28.9879" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="630245" name="Belynichi" latitude="53.9952" longitude="29.7091" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="630279" name="Byelaazyorsk" latitude="52.4731" longitude="25.1784" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="630284" name="Byelagruda" latitude="53.80128" longitude="25.16711" country.iso2="BY" feature_code="PPL" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="630343" name="Byahoml’" latitude="54.7316" longitude="28.0577" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="630376" name="Barysaw" latitude="54.2279" longitude="28.505" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="630429" name="Baranovichi" latitude="53.13255" longitude="26.00775" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="630431" name="Baran’" latitude="54.47737" longitude="30.30936" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="630468" name="Bobruysk" latitude="53.14676" longitude="29.20548" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="630515" name="Oshmyany" latitude="54.41815" longitude="25.93734" country.iso2="BY" feature_code="PPLA2" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="630543" name="Antopal’" latitude="52.2038" longitude="24.7863" country.iso2="BY" feature_code="PPL" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="793279" name="Bolbasovo" latitude="54.4168" longitude="30.28839" country.iso2="BY" feature_code="PPL" state.geoname_id="620134" timezone="Europe/Minsk" />
+  <City geoname_id="814990" name="Ryasno, Рясно, Расна" latitude="53.7115" longitude="30.6176" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="815333" name="Novosëlki" latitude="53.813" longitude="30.3769" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="815847" name="Ramanavichy" latitude="53.8653" longitude="30.5597" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="816218" name="Palykavichy Pyershyya" latitude="53.9854" longitude="30.36" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="828920" name="Horad Krychaw" latitude="53.69889" longitude="31.71417" country.iso2="BY" feature_code="PPLA2" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="6846555" name="Fanipol" latitude="53.74998" longitude="27.33338" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="7931605" name="Natal’yewsk" latitude="53.7275" longitude="28.4325" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019633" name="Gorodishche" latitude="53.9833" longitude="27.8384" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019660" name="Uschod" latitude="53.9378" longitude="27.6457" country.iso2="BY" feature_code="PPLX" state.geoname_id="625143" timezone="Europe/Minsk" />
+  <City geoname_id="8019665" name="Yukhnovka" latitude="53.9753" longitude="27.8586" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019679" name="Khatsyezhyna" latitude="53.9094" longitude="27.3069" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019799" name="Schomyslitsa" latitude="53.8211" longitude="27.4522" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019803" name="Yubilyeyny" latitude="53.8191" longitude="27.5215" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019840" name="Charkasy" latitude="53.7662" longitude="27.3347" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019846" name="Atolina" latitude="53.7817" longitude="27.4346" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019860" name="Pryvol’ny" latitude="53.7969" longitude="27.7967" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8019924" name="Enyerhyetykaw" latitude="53.5871" longitude="27.0535" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8020001" name="Svislach" latitude="53.6404" longitude="27.9199" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8020004" name="Druzhny" latitude="53.6238" longitude="27.8977" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8072166" name="Vishnyavyets" latitude="53.3474" longitude="26.6895" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8178450" name="Peramoga" latitude="52.3973" longitude="31.071" country.iso2="BY" feature_code="PPL" state.geoname_id="628281" timezone="Europe/Minsk" />
+  <City geoname_id="8247183" name="Borovlyany" latitude="54.0022" longitude="27.6754" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8247399" name="Chyst’" latitude="54.2698" longitude="27.1067" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8247406" name="Lyeskawka" latitude="54.0024" longitude="27.7108" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8247407" name="Lyasny" latitude="54.0072" longitude="27.6963" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8247409" name="Bal’shavik" latitude="54.0036" longitude="27.5669" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8256205" name="Usiazh" latitude="54.07598" longitude="28.00698" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8256207" name="Николаевка-2" latitude="53.95295" longitude="30.38278" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="8256270" name="Октябрьский" latitude="54.04059" longitude="28.19813" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8285492" name="Michanovichi" latitude="53.73937" longitude="27.69276" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="8331420" name="Posëlok Voskhod" latitude="53.7766" longitude="30.3497" country.iso2="BY" feature_code="PPL" state.geoname_id="625073" timezone="Europe/Minsk" />
+  <City geoname_id="12129719" name="Korobchicy" latitude="53.61198" longitude="23.74841" country.iso2="BY" feature_code="PPLF" state.geoname_id="628035" timezone="Europe/Minsk" />
+  <City geoname_id="13192474" name="Rahozna" latitude="52.15732" longitude="24.08434" country.iso2="BY" feature_code="PPLA2" state.geoname_id="629631" timezone="Europe/Minsk" />
+  <City geoname_id="13494161" name="Sonechny" latitude="53.97041" longitude="27.62137" country.iso2="BY" feature_code="PPL" state.geoname_id="625142" timezone="Europe/Minsk" />
+  <City geoname_id="13732802" name="Kamiennaja Horka" latitude="53.92233" longitude="27.42859" country.iso2="BY" feature_code="PPLX" state.geoname_id="625143" timezone="Europe/Minsk" />
+</SeedData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCD" name="East Caribbean Dollar" />
+  <Country geoname_id="3578097" name="Montserrat" iso2="MS" iso3="MSR" numeric_code="500" currency.code="XCD" capital="Plymouth" continent="NA" dialling_code="+1-664" languages="en-MS" timezones="America/Montserrat" />
+  <State geoname_id="3578039" name="Saint Peter" country.iso2="MS" code="MS.03" type="ADM1" latitude="16.78333" longitude="-62.205" />
+  <State geoname_id="3578044" name="Saint Georges" country.iso2="MS" code="MS.02" type="ADM1" latitude="16.74432" longitude="-62.17161" />
+  <State geoname_id="3578045" name="Saint Anthony" country.iso2="MS" code="MS.01" type="ADM1" latitude="16.7" longitude="-62.2" />
+  <City geoname_id="3578038" name="Saint Peters" latitude="16.7727" longitude="-62.21729" country.iso2="MS" feature_code="PPLA" state.geoname_id="3578039" timezone="America/Montserrat" />
+  <City geoname_id="3578069" name="Plymouth" latitude="16.70555" longitude="-62.21292" country.iso2="MS" feature_code="PPLC" state.geoname_id="3578045" timezone="America/Montserrat" />
+  <City geoname_id="7266440" name="Brades" latitude="16.79183" longitude="-62.21058" country.iso2="MS" feature_code="PPLG" state.geoname_id="3578039" timezone="America/Montserrat" />
+  <City geoname_id="13631331" name="Lookout" latitude="16.79378" longitude="-62.18364" country.iso2="MS" feature_code="PPL" state.geoname_id="3578039" timezone="America/Montserrat" />
+</SeedData>

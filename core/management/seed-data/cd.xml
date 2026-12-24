@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="CDF" name="Congolese Franc" />
+  <Country geoname_id="203312" name="Democratic Republic of the Congo" iso2="CD" iso3="COD" numeric_code="180" currency.code="CDF" capital="Kinshasa" continent="AF" dialling_code="243" languages="fr-CD,ln,ktu,kg,sw,lua" timezones="Africa/Kinshasa,Africa/Lubumbashi" neighbours.iso2="TZ,CF,SS,RW,ZM,BI,UG,CG,AO" latitude="-2.5" longitude="23.5" />
+  <State geoname_id="204697" name="Tshuapa" country.iso2="CD" code="CD.31" type="ADM1" latitude="-0.21667" longitude="20.86667" />
+  <State geoname_id="204704" name="Tshopo" country.iso2="CD" code="CD.30" type="ADM1" latitude="0.46667" longitude="25.21667" />
+  <State geoname_id="205253" name="Tanganyika" country.iso2="CD" code="CD.29" type="ADM1" latitude="-5.93333" longitude="29.2" />
+  <State geoname_id="205413" name="South Kivu" country.iso2="CD" code="CD.12" type="ADM1" latitude="-3.16667" longitude="28.25" />
+  <State geoname_id="205828" name="Sankuru" country.iso2="CD" code="CD.27" type="ADM1" latitude="-4.96667" longitude="23.45" />
+  <State geoname_id="206938" name="North Kivu" country.iso2="CD" code="CD.11" type="ADM1" latitude="-0.66667" longitude="28.75" />
+  <State geoname_id="208741" name="Mongala" country.iso2="CD" code="CD.25" type="ADM1" latitude="2.06667" longitude="21.51667" />
+  <State geoname_id="209610" name="Maniema" country.iso2="CD" code="CD.10" type="ADM1" latitude="-3" longitude="26" />
+  <State geoname_id="210596" name="Kasai-Central" country.iso2="CD" code="CD.23" type="ADM1" latitude="-6.292" longitude="22.483" />
+  <State geoname_id="214138" name="East Kasai" country.iso2="CD" code="CD.04" type="ADM1" latitude="-6.18333" longitude="23.51667" />
+  <State geoname_id="214140" name="Kasai" country.iso2="CD" code="CD.18" type="ADM1" latitude="-5.35" longitude="21.41667" />
+  <State geoname_id="215709" name="Ituri" country.iso2="CD" code="CD.17" type="ADM1" latitude="1.56667" longitude="30.25" />
+  <State geoname_id="216140" name="Haut-Uele" country.iso2="CD" code="CD.16" type="ADM1" latitude="2.76667" longitude="27.61667" />
+  <State geoname_id="216141" name="Haut-Lomami" country.iso2="CD" code="CD.15" type="ADM1" latitude="-8.73333" longitude="25" />
+  <State geoname_id="216661" name="Équateur" country.iso2="CD" code="CD.02" type="ADM1" latitude="0.2" longitude="18.93333" />
+  <State geoname_id="219402" name="Bas-Uele" country.iso2="CD" code="CD.13" type="ADM1" latitude="2.8" longitude="24.73333" />
+  <State geoname_id="922727" name="Lualaba" country.iso2="CD" code="CD.22" type="ADM1" latitude="-10.71667" longitude="25.46667" />
+  <State geoname_id="2313191" name="Mai-Ndombe" country.iso2="CD" code="CD.24" type="ADM1" latitude="-2.591" longitude="19.335" />
+  <State geoname_id="2313847" name="Kwilu" country.iso2="CD" code="CD.20" type="ADM1" latitude="-5.03333" longitude="18.81667" />
+  <State geoname_id="2313860" name="Kwango" country.iso2="CD" code="CD.19" type="ADM1" latitude="-6.542" longitude="17.832" />
+  <State geoname_id="2314300" name="Kinshasa" country.iso2="CD" code="CD.06" type="ADM1" latitude="-4.375" longitude="15.97" />
+  <State geoname_id="2317277" name="Bas-Congo" country.iso2="CD" code="CD.08" type="ADM1" latitude="-5.33333" longitude="14.33333" />
+  <State geoname_id="11288213" name="Haut-Katanga" country.iso2="CD" code="CD.14" type="ADM1" latitude="-10.46667" longitude="27.81667" />
+  <State geoname_id="11288214" name="Lomami" country.iso2="CD" code="CD.21" type="ADM1" latitude="-6.21667" longitude="24.66667" />
+  <State geoname_id="11288215" name="Nord-Ubangi" country.iso2="CD" code="CD.26" type="ADM1" latitude="3.65" longitude="21.26667" />
+  <State geoname_id="11288216" name="Sud-Ubangi" country.iso2="CD" code="CD.28" type="ADM1" latitude="3.08333" longitude="19.35" />
+  <City geoname_id="203717" name="Yangambi" latitude="0.76755" longitude="24.43973" country.iso2="CD" feature_code="PPL" state.geoname_id="204704" timezone="Africa/Lubumbashi" />
+  <City geoname_id="204283" name="Watsa" latitude="3.03716" longitude="29.53551" country.iso2="CD" feature_code="PPL" state.geoname_id="216140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="204318" name="Wamba" latitude="2.14838" longitude="27.99466" country.iso2="CD" feature_code="PPL" state.geoname_id="216140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="204405" name="Uvira" latitude="-3.39534" longitude="29.13779" country.iso2="CD" feature_code="PPL" state.geoname_id="205413" timezone="Africa/Lubumbashi" />
+  <City geoname_id="204953" name="Tshikapa" latitude="-6.41621" longitude="20.79995" country.iso2="CD" feature_code="PPLA2" state.geoname_id="214140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="205970" name="Sake" latitude="-1.57386" longitude="29.04339" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="206047" name="Rutshuru" latitude="-1.18666" longitude="29.44669" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="206113" name="Pweto" latitude="-8.46604" longitude="28.90079" country.iso2="CD" feature_code="PPL" state.geoname_id="11288213" timezone="Africa/Lubumbashi" />
+  <City geoname_id="206289" name="Pepa" latitude="-7.69811" longitude="29.7772" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="206847" name="Nyunzu" latitude="-5.95609" longitude="28.01649" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="207570" name="Mwene-Ditu" latitude="-7.00906" longitude="23.45278" country.iso2="CD" feature_code="PPL" state.geoname_id="11288214" timezone="Africa/Lubumbashi" />
+  <City geoname_id="207596" name="Mweka" latitude="-4.85187" longitude="21.5595" country.iso2="CD" feature_code="PPL" state.geoname_id="214140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="208182" name="Mulongo" latitude="-7.83486" longitude="26.99852" country.iso2="CD" feature_code="PPL" state.geoname_id="216141" timezone="Africa/Lubumbashi" />
+  <City geoname_id="208725" name="Mangbwalu" latitude="1.94468" longitude="30.03861" country.iso2="CD" feature_code="PPL" state.geoname_id="215709" timezone="Africa/Lubumbashi" />
+  <City geoname_id="209000" name="Baudhuinville" latitude="-7.08408" longitude="29.73681" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="209161" name="Miabi" latitude="-6.22149" longitude="23.39254" country.iso2="CD" feature_code="PPL" state.geoname_id="214138" timezone="Africa/Lubumbashi" />
+  <City geoname_id="209228" name="Mbuji-Mayi" latitude="-6.13603" longitude="23.58979" country.iso2="CD" feature_code="PPLA" state.geoname_id="214138" timezone="Africa/Lubumbashi" />
+  <City geoname_id="209598" name="Manono" latitude="-7.29862" longitude="27.39894" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="209856" name="Malemba-Nkulu" latitude="-8.04475" longitude="26.79625" country.iso2="CD" feature_code="PPL" state.geoname_id="216141" timezone="Africa/Lubumbashi" />
+  <City geoname_id="210379" name="Lusambo" latitude="-4.97503" longitude="23.44391" country.iso2="CD" feature_code="PPLA" state.geoname_id="205828" timezone="Africa/Lubumbashi" />
+  <City geoname_id="210399" name="Luputa" latitude="-7.16177" longitude="23.70057" country.iso2="CD" feature_code="PPL" state.geoname_id="11288214" timezone="Africa/Lubumbashi" />
+  <City geoname_id="210674" name="Lukula" latitude="-3.86881" longitude="23.88348" country.iso2="CD" feature_code="PPL" state.geoname_id="205828" timezone="Africa/Lubumbashi" />
+  <City geoname_id="210939" name="Luebo" latitude="-5.35218" longitude="21.42192" country.iso2="CD" feature_code="PPL" state.geoname_id="214140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="211069" name="Lubero" latitude="-0.15837" longitude="29.23859" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="211098" name="Lubao" latitude="-5.38771" longitude="25.74885" country.iso2="CD" feature_code="PPL" state.geoname_id="11288214" timezone="Africa/Lubumbashi" />
+  <City geoname_id="211647" name="Lodja" latitude="-3.52105" longitude="23.6005" country.iso2="CD" feature_code="PPL" state.geoname_id="205828" timezone="Africa/Lubumbashi" />
+  <City geoname_id="211734" name="Lisala" latitude="2.15127" longitude="21.51672" country.iso2="CD" feature_code="PPL" state.geoname_id="208741" timezone="Africa/Kinshasa" />
+  <City geoname_id="212360" name="Kongolo" latitude="-5.38532" longitude="27.00029" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="212730" name="Kisangani" latitude="0.51528" longitude="25.19099" country.iso2="CD" feature_code="PPLA" state.geoname_id="204704" timezone="Africa/Lubumbashi" />
+  <City geoname_id="212760" name="Kirumba" latitude="-1.09056" longitude="29.2925" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="212795" name="Kipamba" latitude="-8.20591" longitude="26.42036" country.iso2="CD" feature_code="PPL" state.geoname_id="216141" timezone="Africa/Lubumbashi" />
+  <City geoname_id="212902" name="Kindu" latitude="-2.94373" longitude="25.92237" country.iso2="CD" feature_code="PPLA" state.geoname_id="209610" timezone="Africa/Lubumbashi" />
+  <City geoname_id="213576" name="Kayna" latitude="-0.60927" longitude="29.17249" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="213666" name="Katwa" latitude="0.08928" longitude="29.30858" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="213851" name="Katanda" latitude="-0.82535" longitude="29.36451" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="213940" name="Kasongo" latitude="-4.42741" longitude="26.66656" country.iso2="CD" feature_code="PPL" state.geoname_id="209610" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214297" name="Kanyobagonga" latitude="-0.69978" longitude="29.17181" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214390" name="Kanyama" latitude="-7.51668" longitude="24.17404" country.iso2="CD" feature_code="PPL" state.geoname_id="216141" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214481" name="Kananga" latitude="-5.89624" longitude="22.41659" country.iso2="CD" feature_code="PPLA" state.geoname_id="210596" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214575" name="Kampene" latitude="-3.59678" longitude="26.66715" country.iso2="CD" feature_code="PPL" state.geoname_id="209610" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214614" name="Kamina" latitude="-8.73508" longitude="24.99798" country.iso2="CD" feature_code="PPLA" state.geoname_id="216141" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214925" name="Kalima" latitude="-5.4854" longitude="28.21601" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="214974" name="Kalemie" latitude="-5.94749" longitude="29.19471" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215527" name="Kabinda" latitude="-6.13791" longitude="24.48179" country.iso2="CD" feature_code="PPL" state.geoname_id="11288214" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215558" name="Kabeya-Kamwanga" latitude="-5.9988" longitude="23.25386" country.iso2="CD" feature_code="PPL" state.geoname_id="214138" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215605" name="Kabare" latitude="-2.49682" longitude="28.79081" country.iso2="CD" feature_code="PPL" state.geoname_id="205413" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215668" name="Kabalo" latitude="-6.05255" longitude="26.9143" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215771" name="Isiro" latitude="2.77391" longitude="27.61603" country.iso2="CD" feature_code="PPLA" state.geoname_id="216140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215814" name="Isamba" latitude="-4.03333" longitude="21.98333" country.iso2="CD" feature_code="PPL" state.geoname_id="214140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="215976" name="Ilebo" latitude="-4.33111" longitude="20.58638" country.iso2="CD" feature_code="PPL" state.geoname_id="214140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="216281" name="Goma" latitude="-1.67409" longitude="29.22845" country.iso2="CD" feature_code="PPLA" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="216404" name="Gbadolite" latitude="4.279" longitude="21.00284" country.iso2="CD" feature_code="PPLA" state.geoname_id="11288215" timezone="Africa/Kinshasa" />
+  <City geoname_id="216449" name="Gandajika" latitude="-6.74504" longitude="23.95328" country.iso2="CD" feature_code="PPL" state.geoname_id="11288214" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217100" name="Djugu" latitude="1.91932" longitude="30.50257" country.iso2="CD" feature_code="PPL" state.geoname_id="215709" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217389" name="Demba" latitude="-5.49573" longitude="22.26962" country.iso2="CD" feature_code="PPL" state.geoname_id="210596" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217562" name="Butembo" latitude="0.14164" longitude="29.29117" country.iso2="CD" feature_code="PPLA3" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217570" name="Buta" latitude="2.78582" longitude="24.72997" country.iso2="CD" feature_code="PPLA" state.geoname_id="219402" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217637" name="Businga" latitude="3.33863" longitude="20.88577" country.iso2="CD" feature_code="PPL" state.geoname_id="11288215" timezone="Africa/Kinshasa" />
+  <City geoname_id="217695" name="Bunia" latitude="1.55941" longitude="30.25224" country.iso2="CD" feature_code="PPLA" state.geoname_id="215709" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217745" name="Bumba" latitude="2.18771" longitude="22.46827" country.iso2="CD" feature_code="PPL" state.geoname_id="208741" timezone="Africa/Kinshasa" />
+  <City geoname_id="217831" name="Bukavu" latitude="-2.49077" longitude="28.84281" country.iso2="CD" feature_code="PPLA" state.geoname_id="205413" timezone="Africa/Lubumbashi" />
+  <City geoname_id="217834" name="Bukama" latitude="-9.20443" longitude="25.85475" country.iso2="CD" feature_code="PPL" state.geoname_id="216141" timezone="Africa/Lubumbashi" />
+  <City geoname_id="218229" name="Bongandanga" latitude="1.50695" longitude="21.0726" country.iso2="CD" feature_code="PPL" state.geoname_id="208741" timezone="Africa/Kinshasa" />
+  <City geoname_id="218253" name="Bondo" latitude="3.81461" longitude="23.68665" country.iso2="CD" feature_code="PPL" state.geoname_id="219402" timezone="Africa/Lubumbashi" />
+  <City geoname_id="218680" name="Boende" latitude="-0.28163" longitude="20.88053" country.iso2="CD" feature_code="PPLA" state.geoname_id="204697" timezone="Africa/Kinshasa" />
+  <City geoname_id="218855" name="Binga" latitude="2.37351" longitude="20.49769" country.iso2="CD" feature_code="PPL" state.geoname_id="208741" timezone="Africa/Kinshasa" />
+  <City geoname_id="219057" name="Beni" latitude="0.49113" longitude="29.47306" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="219414" name="Basoko" latitude="1.23909" longitude="23.61598" country.iso2="CD" feature_code="PPL" state.geoname_id="204704" timezone="Africa/Lubumbashi" />
+  <City geoname_id="220075" name="Bakwa" latitude="4.1263" longitude="27.39527" country.iso2="CD" feature_code="PPL" state.geoname_id="216140" timezone="Africa/Lubumbashi" />
+  <City geoname_id="220121" name="Babamba" latitude="0.18333" longitude="27.48333" country.iso2="CD" feature_code="PPL" state.geoname_id="204704" timezone="Africa/Lubumbashi" />
+  <City geoname_id="220223" name="Aru" latitude="2.86218" longitude="30.84138" country.iso2="CD" feature_code="PPL" state.geoname_id="215709" timezone="Africa/Lubumbashi" />
+  <City geoname_id="220448" name="Aketi" latitude="2.73877" longitude="23.78326" country.iso2="CD" feature_code="PPL" state.geoname_id="219402" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922083" name="Tshilenge" latitude="-10.96667" longitude="22.9" country.iso2="CD" feature_code="PPL" state.geoname_id="922727" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922559" name="Mokambo" latitude="-12.42765" longitude="28.34684" country.iso2="CD" feature_code="PPL" state.geoname_id="11288213" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922597" name="Malemba" latitude="-10.37812" longitude="24.54516" country.iso2="CD" feature_code="PPL" state.geoname_id="922727" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922704" name="Lubumbashi" latitude="-11.66089" longitude="27.47938" country.iso2="CD" feature_code="PPLA" state.geoname_id="11288213" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922741" name="Likasi" latitude="-10.98303" longitude="26.7384" country.iso2="CD" feature_code="PPL" state.geoname_id="11288213" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922773" name="Kolwezi" latitude="-10.71484" longitude="25.46674" country.iso2="CD" feature_code="PPLA2" state.geoname_id="922727" timezone="Africa/Lubumbashi" />
+  <City geoname_id="922806" name="Kipushi" latitude="-11.76097" longitude="27.25135" country.iso2="CD" feature_code="PPL" state.geoname_id="11288213" timezone="Africa/Lubumbashi" />
+  <City geoname_id="923058" name="Kambove" latitude="-10.87352" longitude="26.59746" country.iso2="CD" feature_code="PPL" state.geoname_id="11288213" timezone="Africa/Lubumbashi" />
+  <City geoname_id="923186" name="Fungurume" latitude="-10.61771" longitude="26.32107" country.iso2="CD" feature_code="PPL" state.geoname_id="922727" timezone="Africa/Lubumbashi" />
+  <City geoname_id="2310763" name="Zongo" latitude="4.34283" longitude="18.59447" country.iso2="CD" feature_code="PPL" state.geoname_id="11288216" timezone="Africa/Kinshasa" />
+  <City geoname_id="2311127" name="Tshela" latitude="-4.99707" longitude="12.9484" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2311550" name="Seke-Banza" latitude="-5.33844" longitude="13.28099" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2311968" name="Nioki" latitude="-2.72037" longitude="17.69001" country.iso2="CD" feature_code="PPL" state.geoname_id="2313191" timezone="Africa/Kinshasa" />
+  <City geoname_id="2312249" name="Mushie" latitude="-3.01728" longitude="16.92238" country.iso2="CD" feature_code="PPL" state.geoname_id="2313191" timezone="Africa/Kinshasa" />
+  <City geoname_id="2312393" name="Moanda" latitude="-5.92753" longitude="12.37148" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2312888" name="Mbanza-Ngungu" latitude="-5.25837" longitude="14.85838" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2312895" name="Mbandaka" latitude="0.04865" longitude="18.26034" country.iso2="CD" feature_code="PPLA" state.geoname_id="216661" timezone="Africa/Kinshasa" />
+  <City geoname_id="2313002" name="Matadi" latitude="-5.83861" longitude="13.46306" country.iso2="CD" feature_code="PPLA" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2313011" name="Masi-Manimba" latitude="-4.77549" longitude="17.89095" country.iso2="CD" feature_code="PPL" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2313084" name="Mangai" latitude="-4.02328" longitude="19.53385" country.iso2="CD" feature_code="PPL" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2313371" name="Lukolela" latitude="-1.06046" longitude="17.1821" country.iso2="CD" feature_code="PPL" state.geoname_id="216661" timezone="Africa/Kinshasa" />
+  <City geoname_id="2313762" name="Libenge" latitude="3.65332" longitude="18.63566" country.iso2="CD" feature_code="PPL" state.geoname_id="11288216" timezone="Africa/Kinshasa" />
+  <City geoname_id="2313874" name="Kutu" latitude="-2.7249" longitude="18.14756" country.iso2="CD" feature_code="PPL" state.geoname_id="2313191" timezone="Africa/Kinshasa" />
+  <City geoname_id="2314302" name="Kinshasa" latitude="-4.32758" longitude="15.31357" country.iso2="CD" feature_code="PPLC" state.geoname_id="2314300" timezone="Africa/Kinshasa" />
+  <City geoname_id="2314523" name="Kimpese" latitude="-5.5615" longitude="14.43159" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2314705" name="Kikwit" latitude="-5.04098" longitude="18.81619" country.iso2="CD" feature_code="PPL" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2314935" name="Kenge" latitude="-5.76521" longitude="13.65711" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315026" name="Kasongo-Lunda" latitude="-6.47833" longitude="16.81735" country.iso2="CD" feature_code="PPL" state.geoname_id="2313860" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315057" name="Kasangulu" latitude="-4.5833" longitude="15.16554" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315417" name="Inongo" latitude="-1.9275" longitude="18.2881" country.iso2="CD" feature_code="PPLA" state.geoname_id="2313191" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315419" name="Inkisi" latitude="-5.13122" longitude="15.0541" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315579" name="Idiofa" latitude="-4.96589" longitude="19.59151" country.iso2="CD" feature_code="PPL" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315728" name="Gemena" latitude="3.25651" longitude="19.77234" country.iso2="CD" feature_code="PPLA" state.geoname_id="11288216" timezone="Africa/Kinshasa" />
+  <City geoname_id="2315961" name="Dungu" latitude="-3.62437" longitude="18.84943" country.iso2="CD" feature_code="PPL" state.geoname_id="2313191" timezone="Africa/Kinshasa" />
+  <City geoname_id="2316091" name="Dibaya-Lubwe" latitude="-4.15869" longitude="19.8619" country.iso2="CD" feature_code="PPL" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2316259" name="Bulungu" latitude="-4.54437" longitude="18.60364" country.iso2="CD" feature_code="PPL" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2316473" name="Bosobolo" latitude="4.1898" longitude="19.8833" country.iso2="CD" feature_code="PPL" state.geoname_id="11288215" timezone="Africa/Kinshasa" />
+  <City geoname_id="2316702" name="Boma" latitude="-5.85098" longitude="13.05364" country.iso2="CD" feature_code="PPL" state.geoname_id="2317277" timezone="Africa/Kinshasa" />
+  <City geoname_id="2316748" name="Bolobo" latitude="-2.158" longitude="16.23249" country.iso2="CD" feature_code="PPL" state.geoname_id="2313191" timezone="Africa/Kinshasa" />
+  <City geoname_id="2316770" name="Bolenge" latitude="0" longitude="18.21667" country.iso2="CD" feature_code="PPL" state.geoname_id="216661" timezone="Africa/Kinshasa" />
+  <City geoname_id="2317285" name="Basankusu" latitude="1.22095" longitude="19.80205" country.iso2="CD" feature_code="PPL" state.geoname_id="216661" timezone="Africa/Kinshasa" />
+  <City geoname_id="2317397" name="Bandundu Province" latitude="-3.31687" longitude="17.38063" country.iso2="CD" feature_code="PPLA" state.geoname_id="2313847" timezone="Africa/Kinshasa" />
+  <City geoname_id="2593460" name="Masina" latitude="-4.38361" longitude="15.39139" country.iso2="CD" feature_code="PPL" state.geoname_id="2314300" timezone="Africa/Kinshasa" />
+  <City geoname_id="8329635" name="Hyosha" latitude="0.69781" longitude="29.51863" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="8461573" name="Mwene" latitude="-9.81697" longitude="22.87023" country.iso2="CD" feature_code="PPL" state.geoname_id="922727" timezone="Africa/Lubumbashi" />
+  <City geoname_id="9946557" name="Kituku" latitude="-7.58157" longitude="30.20604" country.iso2="CD" feature_code="PPL" state.geoname_id="205253" timezone="Africa/Lubumbashi" />
+  <City geoname_id="11905965" name="Mangina" latitude="0.60419" longitude="29.31004" country.iso2="CD" feature_code="PPL" state.geoname_id="206938" timezone="Africa/Lubumbashi" />
+  <City geoname_id="13733503" name="Matari (Kwango)" latitude="-6.16304" longitude="17.64365" country.iso2="CD" feature_code="PPL" state.geoname_id="2313860" timezone="Africa/Kinshasa" />
+</SeedData>

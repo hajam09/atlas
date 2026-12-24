@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCD" name="East Caribbean Dollar" />
+  <Country geoname_id="3576468" name="Saint Lucia" iso2="LC" iso3="LCA" numeric_code="662" currency.code="XCD" capital="Castries" continent="NA" dialling_code="+1-758" languages="en-LC" timezones="America/St_Lucia" latitude="13.88333" longitude="-60.96667" />
+  <State geoname_id="3576413" name="Vieux-Fort" country.iso2="LC" code="LC.10" type="ADM1" latitude="13.78407" longitude="-60.96588" />
+  <State geoname_id="3576441" name="Soufrière" country.iso2="LC" code="LC.09" type="ADM1" latitude="13.84541" longitude="-61.02493" />
+  <State geoname_id="3576567" name="Micoud" country.iso2="LC" code="LC.08" type="ADM1" latitude="13.82041" longitude="-60.94563" />
+  <State geoname_id="3576662" name="Laborie" country.iso2="LC" code="LC.07" type="ADM1" latitude="13.7867" longitude="-61.00309" />
+  <State geoname_id="3576685" name="Gros-Islet" country.iso2="LC" code="LC.06" type="ADM1" latitude="14.05366" longitude="-60.94494" />
+  <State geoname_id="3576764" name="Dennery" country.iso2="LC" code="LC.05" type="ADM1" latitude="13.92507" longitude="-60.91919" />
+  <State geoname_id="3576794" name="Choiseul" country.iso2="LC" code="LC.04" type="ADM1" latitude="13.80157" longitude="-61.02819" />
+  <State geoname_id="3576810" name="Castries" country.iso2="LC" code="LC.03" type="ADM1" latitude="13.98404" longitude="-60.97" />
+  <State geoname_id="3576891" name="Anse-la-Raye" country.iso2="LC" code="LC.01" type="ADM1" latitude="13.91207" longitude="-61.01566" />
+  <State geoname_id="11351387" name="Canaries" country.iso2="LC" code="LC.12" type="ADM1" latitude="13.90466" longitude="-61.06326" />
+  <City geoname_id="3576414" name="Vieux Fort" latitude="13.71667" longitude="-60.95" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576413" timezone="America/St_Lucia" />
+  <City geoname_id="3576442" name="Soufrière" latitude="13.85616" longitude="-61.0566" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576441" timezone="America/St_Lucia" />
+  <City geoname_id="3576508" name="Praslin" latitude="13.87545" longitude="-60.89717" country.iso2="LC" feature_code="PPLA2" state.geoname_id="3576567" timezone="America/St_Lucia" />
+  <City geoname_id="3576551" name="Morne Doudon" latitude="14.00988" longitude="-60.97241" country.iso2="LC" feature_code="PPLL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576555" name="Mon Repos" latitude="13.85977" longitude="-60.90225" country.iso2="LC" feature_code="PPL" state.geoname_id="3576567" timezone="America/St_Lucia" />
+  <City geoname_id="3576562" name="Monchy" latitude="14.05319" longitude="-60.92987" country.iso2="LC" feature_code="PPL" state.geoname_id="3576685" timezone="America/St_Lucia" />
+  <City geoname_id="3576569" name="Micoud" latitude="13.81667" longitude="-60.9" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576567" timezone="America/St_Lucia" />
+  <City geoname_id="3576637" name="La Resource" latitude="13.74461" longitude="-60.95769" country.iso2="LC" feature_code="PPL" state.geoname_id="3576413" timezone="America/St_Lucia" />
+  <City geoname_id="3576639" name="La Pointe" latitude="13.846" longitude="-60.90236" country.iso2="LC" feature_code="PPL" state.geoname_id="3576567" timezone="America/St_Lucia" />
+  <City geoname_id="3576663" name="Laborie" latitude="13.75" longitude="-60.98333" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576662" timezone="America/St_Lucia" />
+  <City geoname_id="3576664" name="L’Abbayée" latitude="13.92715" longitude="-60.97193" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576686" name="Gros Islet" latitude="14.06667" longitude="-60.95" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576685" timezone="America/St_Lucia" />
+  <City geoname_id="3576719" name="Forestière" latitude="13.95947" longitude="-60.96253" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576765" name="Dennery" latitude="13.91409" longitude="-60.89132" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576764" timezone="America/St_Lucia" />
+  <City geoname_id="3576781" name="Corinthe" latitude="14.04531" longitude="-60.9607" country.iso2="LC" feature_code="PPLL" state.geoname_id="3576685" timezone="America/St_Lucia" />
+  <City geoname_id="3576791" name="Ciceron" latitude="13.99009" longitude="-61.00806" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576795" name="Choiseul" latitude="13.77273" longitude="-61.04931" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576794" timezone="America/St_Lucia" />
+  <City geoname_id="3576812" name="Castries" latitude="13.9957" longitude="-61.00614" country.iso2="LC" feature_code="PPLC" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576818" name="Cap Estate" latitude="14.09956" longitude="-60.94346" country.iso2="LC" feature_code="PPL" state.geoname_id="3576685" timezone="America/St_Lucia" />
+  <City geoname_id="3576821" name="Cantonement" latitude="13.75263" longitude="-60.97529" country.iso2="LC" feature_code="PPLL" state.geoname_id="3576413" timezone="America/St_Lucia" />
+  <City geoname_id="3576830" name="Canaries" latitude="13.90224" longitude="-61.06459" country.iso2="LC" feature_code="PPL" state.geoname_id="3576891" timezone="America/St_Lucia" />
+  <City geoname_id="3576836" name="Cabiche" latitude="14.00402" longitude="-60.94778" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576854" name="Bisee" latitude="14.02429" longitude="-60.97445" country.iso2="LC" feature_code="PPLL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576856" name="Bexon" latitude="13.95256" longitude="-60.97782" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576885" name="Balata" latitude="14.01397" longitude="-60.95598" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="3576888" name="Augier" latitude="13.76324" longitude="-60.97893" country.iso2="LC" feature_code="PPL" state.geoname_id="3576413" timezone="America/St_Lucia" />
+  <City geoname_id="3576894" name="Anse La Raye" latitude="13.94619" longitude="-61.03879" country.iso2="LC" feature_code="PPLA" state.geoname_id="3576891" timezone="America/St_Lucia" />
+  <City geoname_id="3576895" name="Anse Ger" latitude="13.79775" longitude="-60.9164" country.iso2="LC" feature_code="PPL" state.geoname_id="3576567" timezone="America/St_Lucia" />
+  <City geoname_id="9072631" name="Bocage" latitude="13.98892" longitude="-60.97202" country.iso2="LC" feature_code="PPL" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="11954745" name="Beauséjour" latitude="14.0754" longitude="-60.94423" country.iso2="LC" feature_code="PPLL" state.geoname_id="3576685" timezone="America/St_Lucia" />
+  <City geoname_id="11954768" name="Grande Rivière" latitude="14.03252" longitude="-60.95331" country.iso2="LC" feature_code="PPL" state.geoname_id="3576685" timezone="America/St_Lucia" />
+  <City geoname_id="11954817" name="La Clery" latitude="14.01683" longitude="-60.97897" country.iso2="LC" feature_code="PPLX" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="11954822" name="Entrepôt" latitude="14.00251" longitude="-60.97616" country.iso2="LC" feature_code="PPLX" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="11954823" name="Bagatelle" latitude="14.00078" longitude="-60.98107" country.iso2="LC" feature_code="PPLX" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="11954828" name="Pavée" latitude="14.00437" longitude="-60.99139" country.iso2="LC" feature_code="PPLX" state.geoname_id="3576810" timezone="America/St_Lucia" />
+  <City geoname_id="11955884" name="Pierrot" latitude="13.77111" longitude="-60.94393" country.iso2="LC" feature_code="PPL" state.geoname_id="3576413" timezone="America/St_Lucia" />
+  <City geoname_id="11955912" name="Ti Rocher" latitude="13.81661" longitude="-60.93019" country.iso2="LC" feature_code="PPL" state.geoname_id="3576567" timezone="America/St_Lucia" />
+  <City geoname_id="11955981" name="Au Leon" latitude="13.94583" longitude="-60.9078" country.iso2="LC" feature_code="PPL" state.geoname_id="3576764" timezone="America/St_Lucia" />
+</SeedData>

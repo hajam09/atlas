@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3190538" name="Slovenia" iso2="SI" iso3="SVN" numeric_code="705" currency.code="EUR" capital="Ljubljana" continent="EU" dialling_code="386" languages="sl,sh" timezones="Europe/Ljubljana" neighbours.iso2="HU,IT,HR,AT" latitude="46.08333" longitude="15" />
+  <State geoname_id="3186843" name="Municipality of Žalec" country.iso2="SI" code="SI.N5" type="ADM1" latitude="46.25508" longitude="15.1727" />
+  <State geoname_id="3186905" name="Municipality of Zagorje ob Savi" country.iso2="SI" code="SI.E7" type="ADM1" latitude="46.12974" longitude="14.96583" />
+  <State geoname_id="3187213" name="Municipality of Vrhnika" country.iso2="SI" code="SI.E5" type="ADM1" latitude="45.9614" longitude="14.29265" />
+  <State geoname_id="3188687" name="Municipality of Tržič" country.iso2="SI" code="SI.D5" type="ADM1" latitude="46.38417" longitude="14.32361" />
+  <State geoname_id="3188885" name="Trebnje" country.iso2="SI" code="SI.D4" type="ADM1" latitude="45.91091" longitude="14.98773" />
+  <State geoname_id="3188914" name="Municipality of Trbovlje" country.iso2="SI" code="SI.D3" type="ADM1" latitude="46.14167" longitude="15.04222" />
+  <State geoname_id="3189037" name="Municipality of Tolmin" country.iso2="SI" code="SI.D2" type="ADM1" latitude="46.17947" longitude="13.71162" />
+  <State geoname_id="3189074" name="Urban Municipality of Velenje" country.iso2="SI" code="SI.D7" type="ADM1" latitude="46.36667" longitude="15.13333" />
+  <State geoname_id="3190509" name="Municipality of Šmarje pri Jelšah" country.iso2="SI" code="SI.C5" type="ADM1" latitude="46.21074" longitude="15.52499" />
+  <State geoname_id="3190529" name="Municipality of Slovenske Konjice" country.iso2="SI" code="SI.C4" type="ADM1" latitude="46.325" longitude="15.45556" />
+  <State geoname_id="3190533" name="Municipality of Slovenska Bistrica" country.iso2="SI" code="SI.L8" type="ADM1" latitude="46.42516" longitude="15.50667" />
+  <State geoname_id="3190535" name="Urban Municipality of Slovenj Gradec" country.iso2="SI" code="SI.C2" type="ADM1" latitude="46.48861" longitude="15.08361" />
+  <State geoname_id="3190716" name="Škofja Loka" country.iso2="SI" code="SI.B9" type="ADM1" latitude="46.16306" longitude="14.28167" />
+  <State geoname_id="3190944" name="Municipality of Sežana" country.iso2="SI" code="SI.B7" type="ADM1" latitude="45.73472" longitude="13.88639" />
+  <State geoname_id="3190949" name="Municipality of Sevnica" country.iso2="SI" code="SI.B6" type="ADM1" latitude="46" longitude="15.3" />
+  <State geoname_id="3191028" name="Sentjur" country.iso2="SI" code="SI.L7" type="ADM1" latitude="46.17889" longitude="15.43056" />
+  <State geoname_id="3191679" name="Municipality of Ribnica" country.iso2="SI" code="SI.L1" type="ADM1" latitude="45.73738" longitude="14.71605" />
+  <State geoname_id="3192062" name="Radovljica" country.iso2="SI" code="SI.A3" type="ADM1" latitude="46.33778" longitude="14.19417" />
+  <State geoname_id="3192120" name="Municipality of Radlje ob Dravi" country.iso2="SI" code="SI.A2" type="ADM1" latitude="46.60725" longitude="15.25093" />
+  <State geoname_id="3192240" name="Urban Municipality of Ptuj" country.iso2="SI" code="SI.K7" type="ADM1" latitude="46.43417" longitude="15.87667" />
+  <State geoname_id="3192672" name="Municipality of Postojna" country.iso2="SI" code="SI.94" type="ADM1" latitude="45.78556" longitude="14.17083" />
+  <State geoname_id="3193340" name="Municipality of Piran" country.iso2="SI" code="SI.J9" type="ADM1" latitude="45.48278" longitude="13.62694" />
+  <State geoname_id="3193964" name="Municipality of Ormož" country.iso2="SI" code="SI.87" type="ADM1" latitude="46.43632" longitude="16.14099" />
+  <State geoname_id="3194350" name="Urban Municipality of Novo Mesto" country.iso2="SI" code="SI.J7" type="ADM1" latitude="45.7851" longitude="15.19833" />
+  <State geoname_id="3194451" name="Urban Municipality of Nova Gorica" country.iso2="SI" code="SI.84" type="ADM1" latitude="45.9652" longitude="13.72805" />
+  <State geoname_id="3194647" name="Urban Municipality of Murska Sobota" country.iso2="SI" code="SI.80" type="ADM1" latitude="46.65139" longitude="16.16056" />
+  <State geoname_id="3194791" name="Municipality of Mozirje" country.iso2="SI" code="SI.79" type="ADM1" latitude="46.3612" longitude="14.95797" />
+  <State geoname_id="3195213" name="Municipality of Metlika" country.iso2="SI" code="SI.73" type="ADM1" latitude="45.65645" longitude="15.31075" />
+  <State geoname_id="3195505" name="Urban Municipality of Maribor" country.iso2="SI" code="SI.J2" type="ADM1" latitude="46.55611" longitude="15.64306" />
+  <State geoname_id="3196288" name="Logatec" country.iso2="SI" code="SI.64" type="ADM1" latitude="45.92139" longitude="14.19583" />
+  <State geoname_id="3196306" name="Ljutomer" country.iso2="SI" code="SI.I6" type="ADM1" latitude="46.51347" longitude="16.144" />
+  <State geoname_id="3196424" name="Municipality of Litija" country.iso2="SI" code="SI.I5" type="ADM1" latitude="46.07445" longitude="14.90724" />
+  <State geoname_id="3196684" name="Municipality of Lenart" country.iso2="SI" code="SI.I3" type="ADM1" latitude="46.55799" longitude="15.81383" />
+  <State geoname_id="3196759" name="Municipality of Laško" country.iso2="SI" code="SI.57" type="ADM1" latitude="46.13561" longitude="15.2529" />
+  <State geoname_id="3197146" name="Urban Municipality of Krško" country.iso2="SI" code="SI.54" type="ADM1" latitude="45.95137" longitude="15.46063" />
+  <State geoname_id="3197377" name="Urban Municipality of Kranj" country.iso2="SI" code="SI.52" type="ADM1" latitude="46.24691" longitude="14.35646" />
+  <State geoname_id="3197752" name="Urban Municipality of Koper" country.iso2="SI" code="SI.50" type="ADM1" latitude="45.51833" longitude="13.82667" />
+  <State geoname_id="3197942" name="Municipality of Kočevje" country.iso2="SI" code="SI.H7" type="ADM1" latitude="45.63028" longitude="14.90694" />
+  <State geoname_id="3198364" name="Municipality of Kamnik" country.iso2="SI" code="SI.H6" type="ADM1" latitude="46.24406" longitude="14.66721" />
+  <State geoname_id="3198646" name="Municipality of Jesenice" country.iso2="SI" code="SI.H4" type="ADM1" latitude="46.45253" longitude="14.07245" />
+  <State geoname_id="3199016" name="Municipality of Izola" country.iso2="SI" code="SI.40" type="ADM1" latitude="45.51123" longitude="13.65655" />
+  <State geoname_id="3199130" name="Municipality of Ilirska Bistrica" country.iso2="SI" code="SI.38" type="ADM1" latitude="45.5675" longitude="14.29056" />
+  <State geoname_id="3199169" name="Municipality of Idrija" country.iso2="SI" code="SI.36" type="ADM1" latitude="46" longitude="14" />
+  <State geoname_id="3199296" name="Municipality of Hrastnik" country.iso2="SI" code="SI.34" type="ADM1" latitude="46.13333" longitude="15.09972" />
+  <State geoname_id="3199522" name="Municipality of Grosuplje" country.iso2="SI" code="SI.32" type="ADM1" latitude="45.93639" longitude="14.66528" />
+  <State geoname_id="3200196" name="Municipality of Gornja Radgona" country.iso2="SI" code="SI.29" type="ADM1" latitude="46.63489" longitude="15.95943" />
+  <State geoname_id="3201252" name="Municipality of Dravograd" country.iso2="SI" code="SI.25" type="ADM1" latitude="46.58333" longitude="15.03333" />
+  <State geoname_id="3201729" name="Municipality of Domžale" country.iso2="SI" code="SI.G7" type="ADM1" latitude="46.14258" longitude="14.62277" />
+  <State geoname_id="3202332" name="Municipality of Črnomelj" country.iso2="SI" code="SI.17" type="ADM1" latitude="45.52389" longitude="15.19833" />
+  <State geoname_id="3202707" name="Municipality of Cerknica" country.iso2="SI" code="SI.13" type="ADM1" latitude="45.8" longitude="14.36667" />
+  <State geoname_id="3202780" name="Urban Municipality of Celje" country.iso2="SI" code="SI.11" type="ADM1" latitude="46.25" longitude="15.27028" />
+  <State geoname_id="3203411" name="Municipality of Brežice" country.iso2="SI" code="SI.08" type="ADM1" latitude="45.92889" longitude="15.62806" />
+  <State geoname_id="3204853" name="Municipality of Ajdovščina" country.iso2="SI" code="SI.01" type="ADM1" latitude="45.90694" longitude="13.92861" />
+  <State geoname_id="3239050" name="Municipality of Hrpelje–Kozina" country.iso2="SI" code="SI.35" type="ADM1" latitude="45.57278" longitude="14.00472" />
+  <State geoname_id="3239051" name="Municipality of Divača" country.iso2="SI" code="SI.19" type="ADM1" latitude="45.68444" longitude="14.0225" />
+  <State geoname_id="3239054" name="Pivka" country.iso2="SI" code="SI.91" type="ADM1" latitude="45.68278" longitude="14.23556" />
+  <State geoname_id="3239056" name="Municipality of Loška Dolina" country.iso2="SI" code="SI.I7" type="ADM1" latitude="45.66611" longitude="14.50417" />
+  <State geoname_id="3239059" name="Municipality of Loški Potok" country.iso2="SI" code="SI.66" type="ADM1" latitude="45.66" longitude="14.64528" />
+  <State geoname_id="3239061" name="Municipality of Osilnica" country.iso2="SI" code="SI.88" type="ADM1" latitude="45.54889" longitude="14.72833" />
+  <State geoname_id="3239062" name="Municipality of Velike Lašče" country.iso2="SI" code="SI.D8" type="ADM1" latitude="45.83917" longitude="14.58583" />
+  <State geoname_id="3239066" name="Municipality of Škofljica" country.iso2="SI" code="SI.C1" type="ADM1" latitude="45.95833" longitude="14.57722" />
+  <State geoname_id="3239069" name="Municipality of Ig" country.iso2="SI" code="SI.37" type="ADM1" latitude="45.93583" longitude="14.51444" />
+  <State geoname_id="3239071" name="Municipality of Brezovica" country.iso2="SI" code="SI.09" type="ADM1" latitude="45.94889" longitude="14.42444" />
+  <State geoname_id="3239073" name="Municipality of Borovnica" country.iso2="SI" code="SI.05" type="ADM1" latitude="45.91444" longitude="14.37944" />
+  <State geoname_id="3239075" name="Municipality of Vipava" country.iso2="SI" code="SI.E1" type="ADM1" latitude="45.82361" longitude="13.98444" />
+  <State geoname_id="3239078" name="Municipality of Komen" country.iso2="SI" code="SI.49" type="ADM1" latitude="45.81861" longitude="13.74889" />
+  <State geoname_id="3239080" name="Municipality of Miren–Kostanjevica" country.iso2="SI" code="SI.J5" type="ADM1" latitude="45.85138" longitude="13.63931" />
+  <State geoname_id="3239083" name="Municipality of Brda" country.iso2="SI" code="SI.07" type="ADM1" latitude="46.0075" longitude="13.54333" />
+  <State geoname_id="3239086" name="Municipality of Kanal ob Soči" country.iso2="SI" code="SI.44" type="ADM1" latitude="46.08972" longitude="13.64306" />
+  <State geoname_id="3239087" name="Municipality of Žiri" country.iso2="SI" code="SI.F2" type="ADM1" latitude="46.05167" longitude="14.11556" />
+  <State geoname_id="3239091" name="Municipality of Cerkno" country.iso2="SI" code="SI.14" type="ADM1" latitude="46.125" longitude="13.97306" />
+  <State geoname_id="3239093" name="Municipality of Železniki" country.iso2="SI" code="SI.F1" type="ADM1" latitude="46.2125" longitude="14.10583" />
+  <State geoname_id="3239095" name="Municipality of Gorenja Vas–Poljane" country.iso2="SI" code="SI.27" type="ADM1" latitude="46.11667" longitude="14.12556" />
+  <State geoname_id="3239096" name="Municipality of Dobrova–Polhov Gradec" country.iso2="SI" code="SI.G4" type="ADM1" latitude="46.0635" longitude="14.30884" />
+  <State geoname_id="3239098" name="Municipality of Kobarid" country.iso2="SI" code="SI.46" type="ADM1" latitude="46.22492" longitude="13.64433" />
+  <State geoname_id="3239100" name="Municipality of Bovec" country.iso2="SI" code="SI.06" type="ADM1" latitude="46.33555" longitude="13.55644" />
+  <State geoname_id="3239101" name="Municipality of Bohinj" country.iso2="SI" code="SI.04" type="ADM1" latitude="46.295" longitude="13.92389" />
+  <State geoname_id="3239103" name="Municipality of Bled" country.iso2="SI" code="SI.03" type="ADM1" latitude="46.36825" longitude="14.11005" />
+  <State geoname_id="3239104" name="Municipality of Naklo" country.iso2="SI" code="SI.82" type="ADM1" latitude="46.29361" longitude="14.28667" />
+  <State geoname_id="3239105" name="Municipality of Kranjska Gora" country.iso2="SI" code="SI.53" type="ADM1" latitude="46.46028" longitude="13.83861" />
+  <State geoname_id="3239107" name="Municipality of Preddvor" country.iso2="SI" code="SI.K5" type="ADM1" latitude="46.32698" longitude="14.46444" />
+  <State geoname_id="3239110" name="Municipality of Cerklje na Gorenjskem" country.iso2="SI" code="SI.12" type="ADM1" latitude="46.25" longitude="14.5" />
+  <State geoname_id="3239111" name="Municipality of Šenčur" country.iso2="SI" code="SI.B2" type="ADM1" latitude="46.23808" longitude="14.42326" />
+  <State geoname_id="3239112" name="Municipality of Vodice" country.iso2="SI" code="SI.E3" type="ADM1" latitude="46.17361" longitude="14.4925" />
+  <State geoname_id="3239113" name="Municipality of Medvode" country.iso2="SI" code="SI.71" type="ADM1" latitude="46.13049" longitude="14.40272" />
+  <State geoname_id="3239114" name="Municipality of Mengeš" country.iso2="SI" code="SI.72" type="ADM1" latitude="46.16146" longitude="14.56246" />
+  <State geoname_id="3239115" name="Dol pri Ljubljani" country.iso2="SI" code="SI.22" type="ADM1" latitude="46.0975" longitude="14.67361" />
+  <State geoname_id="3239132" name="Municipality of Moravče" country.iso2="SI" code="SI.77" type="ADM1" latitude="46.13361" longitude="14.755" />
+  <State geoname_id="3239133" name="Municipality of Gornji Grad" country.iso2="SI" code="SI.30" type="ADM1" latitude="46.28917" longitude="14.80083" />
+  <State geoname_id="3239134" name="Municipality of Luče" country.iso2="SI" code="SI.I9" type="ADM1" latitude="46.35119" longitude="14.73303" />
+  <State geoname_id="3239175" name="Municipality of Ravne na Koroškem" country.iso2="SI" code="SI.K8" type="ADM1" latitude="46.53179" longitude="14.97543" />
+  <State geoname_id="3239177" name="Municipality of Mežica" country.iso2="SI" code="SI.74" type="ADM1" latitude="46.52278" longitude="14.855" />
+  <State geoname_id="3239179" name="Municipality of Muta" country.iso2="SI" code="SI.81" type="ADM1" latitude="46.63056" longitude="15.13611" />
+  <State geoname_id="3239180" name="Municipality of Vuzenica" country.iso2="SI" code="SI.E6" type="ADM1" latitude="46.56889" longitude="15.15222" />
+  <State geoname_id="3239181" name="Municipality of Črna na Koroškem" country.iso2="SI" code="SI.16" type="ADM1" latitude="46.46417" longitude="14.82139" />
+  <State geoname_id="3239184" name="Municipality of Ljubno" country.iso2="SI" code="SI.62" type="ADM1" latitude="46.37389" longitude="14.83944" />
+  <State geoname_id="3239185" name="Municipality of Šoštanj" country.iso2="SI" code="SI.C7" type="ADM1" latitude="46.41306" longitude="15.00833" />
+  <State geoname_id="3239187" name="Municipality of Šmartno ob Paki" country.iso2="SI" code="SI.C6" type="ADM1" latitude="46.34306" longitude="15.03056" />
+  <State geoname_id="3239188" name="Lukovica" country.iso2="SI" code="SI.68" type="ADM1" latitude="46.18333" longitude="14.76861" />
+  <State geoname_id="3239189" name="Municipality of Radeče" country.iso2="SI" code="SI.99" type="ADM1" latitude="46.06556" longitude="15.14083" />
+  <State geoname_id="3239191" name="Municipality of Ivančna Gorica" country.iso2="SI" code="SI.39" type="ADM1" latitude="45.91222" longitude="14.80722" />
+  <State geoname_id="3239193" name="Municipality of Dobrepolje" country.iso2="SI" code="SI.20" type="ADM1" latitude="45.80444" longitude="14.74833" />
+  <State geoname_id="3239195" name="Municipality of Semič" country.iso2="SI" code="SI.B1" type="ADM1" latitude="45.65139" longitude="15.13472" />
+  <State geoname_id="3239197" name="Municipality of Šentjernej" country.iso2="SI" code="SI.B4" type="ADM1" latitude="45.82361" longitude="15.33361" />
+  <State geoname_id="3239199" name="Municipality of Škocjan" country.iso2="SI" code="SI.B8" type="ADM1" latitude="45.91972" longitude="15.30139" />
+  <State geoname_id="3239200" name="Municipality of Štore" country.iso2="SI" code="SI.C9" type="ADM1" latitude="46.20111" longitude="15.32722" />
+  <State geoname_id="3239202" name="Municipality of Vojnik" country.iso2="SI" code="SI.N3" type="ADM1" latitude="46.31713" longitude="15.31259" />
+  <State geoname_id="3239204" name="Municipality of Vitanje" country.iso2="SI" code="SI.E2" type="ADM1" latitude="46.40306" longitude="15.29472" />
+  <State geoname_id="3239205" name="Municipality of Zreče" country.iso2="SI" code="SI.F3" type="ADM1" latitude="46.39389" longitude="15.38" />
+  <State geoname_id="3239207" name="Municipality of Mislinja" country.iso2="SI" code="SI.76" type="ADM1" latitude="46.45111" longitude="15.22389" />
+  <State geoname_id="3239211" name="Municipality of Ruše" country.iso2="SI" code="SI.L3" type="ADM1" latitude="46.518" longitude="15.49044" />
+  <State geoname_id="3239213" name="Municipality of Kungota" country.iso2="SI" code="SI.55" type="ADM1" latitude="46.64944" longitude="15.60972" />
+  <State geoname_id="3239214" name="Municipality of Šentilj" country.iso2="SI" code="SI.B3" type="ADM1" latitude="46.68833" longitude="15.7175" />
+  <State geoname_id="3239215" name="Pesnica" country.iso2="SI" code="SI.89" type="ADM1" latitude="46.62583" longitude="15.71278" />
+  <State geoname_id="3239216" name="Municipality of Duplek" country.iso2="SI" code="SI.26" type="ADM1" latitude="46.51556" longitude="15.77" />
+  <State geoname_id="3239224" name="Municipality of Rače–Fram" country.iso2="SI" code="SI.98" type="ADM1" latitude="46.45172" longitude="15.63285" />
+  <State geoname_id="3239226" name="Municipality of Starše" country.iso2="SI" code="SI.C8" type="ADM1" latitude="46.4553" longitude="15.7552" />
+  <State geoname_id="3239227" name="Municipality of Kidričevo" country.iso2="SI" code="SI.45" type="ADM1" latitude="46.39889" longitude="15.75694" />
+  <State geoname_id="3239229" name="Municipality of Majšperk" country.iso2="SI" code="SI.J1" type="ADM1" latitude="46.33231" longitude="15.75815" />
+  <State geoname_id="3239231" name="Municipality of Videm" country.iso2="SI" code="SI.N2" type="ADM1" latitude="46.36414" longitude="15.88128" />
+  <State geoname_id="3239234" name="Municipality of Rogaška Slatina" country.iso2="SI" code="SI.A7" type="ADM1" latitude="46.24667" longitude="15.62944" />
+  <State geoname_id="3239237" name="Municipality of Rogatec" country.iso2="SI" code="SI.A8" type="ADM1" latitude="46.24194" longitude="15.74083" />
+  <State geoname_id="3239241" name="Municipality of Podčetrtek" country.iso2="SI" code="SI.92" type="ADM1" latitude="46.14476" longitude="15.57703" />
+  <State geoname_id="3239243" name="Municipality of Kozje" country.iso2="SI" code="SI.51" type="ADM1" latitude="46.07222" longitude="15.55694" />
+  <State geoname_id="3239245" name="Municipality of Gorišnica" country.iso2="SI" code="SI.28" type="ADM1" latitude="46.40498" longitude="16.01161" />
+  <State geoname_id="3239247" name="Municipality of Zavrč" country.iso2="SI" code="SI.E9" type="ADM1" latitude="46.35917" longitude="16.04528" />
+  <State geoname_id="3239248" name="Municipality of Dornava" country.iso2="SI" code="SI.24" type="ADM1" latitude="46.44544" longitude="15.99048" />
+  <State geoname_id="3239251" name="Municipality of Juršinci" country.iso2="SI" code="SI.42" type="ADM1" latitude="46.4875" longitude="15.97639" />
+  <State geoname_id="3239259" name="Municipality of Sveti Jurij ob Ščavnici" country.iso2="SI" code="SI.D1" type="ADM1" latitude="46.5675" longitude="16.02667" />
+  <State geoname_id="3239262" name="Municipality of Radenci" country.iso2="SI" code="SI.A1" type="ADM1" latitude="46.62722" longitude="16.04833" />
+  <State geoname_id="3239268" name="Municipality of Puconci" country.iso2="SI" code="SI.97" type="ADM1" latitude="46.74528" longitude="16.13889" />
+  <State geoname_id="3239270" name="Municipality of Rogašovci" country.iso2="SI" code="SI.A6" type="ADM1" latitude="46.8025" longitude="16.02444" />
+  <State geoname_id="3239272" name="Municipality of Kuzma" country.iso2="SI" code="SI.I2" type="ADM1" latitude="46.84111" longitude="16.09528" />
+  <State geoname_id="3239275" name="Municipality of Gornji Petrovci" country.iso2="SI" code="SI.31" type="ADM1" latitude="46.8175" longitude="16.21333" />
+  <State geoname_id="3239279" name="Municipality of Moravske Toplice" country.iso2="SI" code="SI.78" type="ADM1" latitude="46.7175" longitude="16.27361" />
+  <State geoname_id="3239280" name="Municipality of Kobilje" country.iso2="SI" code="SI.47" type="ADM1" latitude="46.68583" longitude="16.39333" />
+  <State geoname_id="3239282" name="Municipality of Beltinci" country.iso2="SI" code="SI.02" type="ADM1" latitude="46.61472" longitude="16.23222" />
+  <State geoname_id="3239283" name="Municipality of Turnišče" country.iso2="SI" code="SI.D6" type="ADM1" latitude="46.62194" longitude="16.31806" />
+  <State geoname_id="3239285" name="Municipality of Odranci" country.iso2="SI" code="SI.86" type="ADM1" latitude="46.58674" longitude="16.2731" />
+  <State geoname_id="3239286" name="Municipality of Črenšovci" country.iso2="SI" code="SI.15" type="ADM1" latitude="46.55722" longitude="16.29944" />
+  <State geoname_id="3239294" name="Municipality of Nazarje" country.iso2="SI" code="SI.83" type="ADM1" latitude="46.28167" longitude="14.90917" />
+  <State geoname_id="3239318" name="Ljubljana" country.iso2="SI" code="SI.61" type="ADM1" latitude="46.05918" longitude="14.50916" />
+  <State geoname_id="3344893" name="Municipality of Žirovnica" country.iso2="SI" code="SI.N7" type="ADM1" latitude="46.41235" longitude="14.17567" />
+  <State geoname_id="3344894" name="Municipality of Jezersko" country.iso2="SI" code="SI.H5" type="ADM1" latitude="46.38925" longitude="14.48352" />
+  <State geoname_id="3344895" name="Municipality of Solčava" country.iso2="SI" code="SI.M2" type="ADM1" latitude="46.40624" longitude="14.65911" />
+  <State geoname_id="3344896" name="Komenda" country.iso2="SI" code="SI.H8" type="ADM1" latitude="46.20241" longitude="14.54456" />
+  <State geoname_id="3344897" name="Municipality of Horjul" country.iso2="SI" code="SI.H3" type="ADM1" latitude="46.02485" longitude="14.28471" />
+  <State geoname_id="3344898" name="Municipality of Šempeter–Vrtojba" country.iso2="SI" code="SI.L6" type="ADM1" latitude="45.91194" longitude="13.65222" />
+  <State geoname_id="3344899" name="Municipality of Bloke" country.iso2="SI" code="SI.F6" type="ADM1" latitude="45.78559" longitude="14.50663" />
+  <State geoname_id="3344900" name="Municipality of Sodražica" country.iso2="SI" code="SI.M1" type="ADM1" latitude="45.75644" longitude="14.62213" />
+  <State geoname_id="3344901" name="Municipality of Trzin" country.iso2="SI" code="SI.M8" type="ADM1" latitude="46.12527" longitude="14.55256" />
+  <State geoname_id="3344902" name="Municipality of Prevalje" country.iso2="SI" code="SI.K6" type="ADM1" latitude="46.55199" longitude="14.90116" />
+  <State geoname_id="3344903" name="Municipality of Vransko" country.iso2="SI" code="SI.N4" type="ADM1" latitude="46.23508" longitude="14.94972" />
+  <State geoname_id="3344904" name="Municipality of Tabor" country.iso2="SI" code="SI.M5" type="ADM1" latitude="46.22235" longitude="15.01434" />
+  <State geoname_id="3344905" name="Municipality of Braslovče" country.iso2="SI" code="SI.F7" type="ADM1" latitude="46.27768" longitude="15.03682" />
+  <State geoname_id="3344906" name="Municipality of Polzela" country.iso2="SI" code="SI.K3" type="ADM1" latitude="46.30429" longitude="15.08452" />
+  <State geoname_id="3344907" name="Prebold" country.iso2="SI" code="SI.K4" type="ADM1" latitude="46.2173" longitude="15.09265" />
+  <State geoname_id="3344908" name="Municipality of Kostel" country.iso2="SI" code="SI.H9" type="ADM1" latitude="45.48944" longitude="14.87111" />
+  <State geoname_id="3344909" name="Municipality of Žužemberk" country.iso2="SI" code="SI.N8" type="ADM1" latitude="45.80472" longitude="14.94972" />
+  <State geoname_id="3344910" name="Dolenjske Toplice" country.iso2="SI" code="SI.G6" type="ADM1" latitude="45.715" longitude="15.04972" />
+  <State geoname_id="3344911" name="Municipality of Mirna Peč" country.iso2="SI" code="SI.J6" type="ADM1" latitude="45.85343" longitude="15.08434" />
+  <State geoname_id="3344912" name="Municipality of Bistrica ob Sotli" country.iso2="SI" code="SI.F5" type="ADM1" latitude="46.06001" longitude="15.64725" />
+  <State geoname_id="3344913" name="Municipality of Dobje" country.iso2="SI" code="SI.G2" type="ADM1" latitude="46.13321" longitude="15.40135" />
+  <State geoname_id="3344914" name="Dobrna" country.iso2="SI" code="SI.G3" type="ADM1" latitude="46.35437" longitude="15.22603" />
+  <State geoname_id="3344915" name="Municipality of Oplotnica" country.iso2="SI" code="SI.J8" type="ADM1" latitude="46.37877" longitude="15.45228" />
+  <State geoname_id="3344916" name="Municipality of Podvelka" country.iso2="SI" code="SI.K2" type="ADM1" latitude="46.60076" longitude="15.35586" />
+  <State geoname_id="3344917" name="Municipality of Ribnica na Pohorju" country.iso2="SI" code="SI.L2" type="ADM1" latitude="46.52533" longitude="15.26071" />
+  <State geoname_id="3344918" name="Municipality of Lovrenc na Pohorju" country.iso2="SI" code="SI.I8" type="ADM1" latitude="46.5227" longitude="15.38535" />
+  <State geoname_id="3344919" name="Municipality of Selnica ob Dravi" country.iso2="SI" code="SI.L5" type="ADM1" latitude="46.58168" longitude="15.49539" />
+  <State geoname_id="3344920" name="Municipality of Hoče–Slivnica" country.iso2="SI" code="SI.H1" type="ADM1" latitude="46.49114" longitude="15.62378" />
+  <State geoname_id="3344921" name="Municipality of Miklavž na Dravskem Polju" country.iso2="SI" code="SI.J4" type="ADM1" latitude="46.48627" longitude="15.70952" />
+  <State geoname_id="3344922" name="Hajdina" country.iso2="SI" code="SI.G9" type="ADM1" latitude="46.41752" longitude="15.8272" />
+  <State geoname_id="3344923" name="Municipality of Žetale" country.iso2="SI" code="SI.N6" type="ADM1" latitude="46.28224" longitude="15.8058" />
+  <State geoname_id="3344924" name="Municipality of Podlehnik" country.iso2="SI" code="SI.K1" type="ADM1" latitude="46.31611" longitude="15.86653" />
+  <State geoname_id="3344925" name="Municipality of Markovci" country.iso2="SI" code="SI.J3" type="ADM1" latitude="46.39208" longitude="15.95065" />
+  <State geoname_id="3344926" name="Destrnik" country.iso2="SI" code="SI.G1" type="ADM1" latitude="46.48102" longitude="15.88023" />
+  <State geoname_id="3344927" name="Municipality of Trnovska Vas" country.iso2="SI" code="SI.M7" type="ADM1" latitude="46.51778" longitude="15.90444" />
+  <State geoname_id="3344928" name="Municipality of Sveti Andraž v Slovenskih Goricah" country.iso2="SI" code="SI.M4" type="ADM1" latitude="46.52324" longitude="15.9528" />
+  <State geoname_id="3344929" name="Municipality of Cerkvenjak" country.iso2="SI" code="SI.F9" type="ADM1" latitude="46.56127" longitude="15.94199" />
+  <State geoname_id="3344930" name="Municipality of Benedikt" country.iso2="SI" code="SI.F4" type="ADM1" latitude="46.6174" longitude="15.88913" />
+  <State geoname_id="3344931" name="Municipality of Sveta Ana" country.iso2="SI" code="SI.M3" type="ADM1" latitude="46.64752" longitude="15.83903" />
+  <State geoname_id="3344932" name="Municipality of Križevci" country.iso2="SI" code="SI.I1" type="ADM1" latitude="46.56581" longitude="16.11784" />
+  <State geoname_id="3344933" name="Municipality of Veržej" country.iso2="SI" code="SI.N1" type="ADM1" latitude="46.58184" longitude="16.17121" />
+  <State geoname_id="3344934" name="Municipality of Velika Polana" country.iso2="SI" code="SI.M9" type="ADM1" latitude="46.57861" longitude="16.35667" />
+  <State geoname_id="3344935" name="Municipality of Lendava" country.iso2="SI" code="SI.I4" type="ADM1" latitude="46.5575" longitude="16.45694" />
+  <State geoname_id="3344936" name="Municipality of Dobrovnik" country.iso2="SI" code="SI.G5" type="ADM1" latitude="46.65056" longitude="16.35194" />
+  <State geoname_id="3344937" name="Municipality of Tišina" country.iso2="SI" code="SI.M6" type="ADM1" latitude="46.66044" longitude="16.08093" />
+  <State geoname_id="3344938" name="Municipality of Cankova" country.iso2="SI" code="SI.F8" type="ADM1" latitude="46.72889" longitude="16.03167" />
+  <State geoname_id="3344939" name="Grad" country.iso2="SI" code="SI.G8" type="ADM1" latitude="46.78694" longitude="16.09833" />
+  <State geoname_id="3344940" name="Municipality of Hodoš" country.iso2="SI" code="SI.H2" type="ADM1" latitude="46.82639" longitude="16.325" />
+  <State geoname_id="3344941" name="Municipality of Razkrižje" country.iso2="SI" code="SI.K9" type="ADM1" latitude="46.52382" longitude="16.27194" />
+  <State geoname_id="3344942" name="Municipality of Šmartno pri Litiji" country.iso2="SI" code="SI.L9" type="ADM1" latitude="46.02627" longitude="14.84264" />
+  <State geoname_id="3344943" name="Municipality of Šalovci" country.iso2="SI" code="SI.L4" type="ADM1" latitude="46.83111" longitude="16.27833" />
+  <State geoname_id="8133579" name="Municipality of Apače" country.iso2="SI" code="SI.N9" type="ADM1" latitude="46.69445" longitude="15.87383" />
+  <State geoname_id="8133580" name="Municipality of Cirkulane" country.iso2="SI" code="SI.O1" type="ADM1" latitude="46.34065" longitude="15.99602" />
+  <State geoname_id="8133581" name="Municipality of Kostanjevica na Krki" country.iso2="SI" code="SI.O3" type="ADM1" latitude="45.83399" longitude="15.41912" />
+  <State geoname_id="8133582" name="Log–Dragomer" country.iso2="SI" code="SI.O4" type="ADM1" latitude="46.01537" longitude="14.37474" />
+  <State geoname_id="8133583" name="Municipality of Makole" country.iso2="SI" code="SI.O5" type="ADM1" latitude="46.30956" longitude="15.67628" />
+  <State geoname_id="8133584" name="Municipality of Mokronog–Trebelno" country.iso2="SI" code="SI.O7" type="ADM1" latitude="45.91531" longitude="15.16111" />
+  <State geoname_id="8133585" name="Municipality of Poljčane" country.iso2="SI" code="SI.O8" type="ADM1" latitude="46.30275" longitude="15.59794" />
+  <State geoname_id="8133586" name="Municipality of Rečica ob Savinji" country.iso2="SI" code="SI.O9" type="ADM1" latitude="46.32745" longitude="14.90523" />
+  <State geoname_id="8133587" name="Municipality of Renče–Vogrsko" country.iso2="SI" code="SI.P1" type="ADM1" latitude="45.8936" longitude="13.67564" />
+  <State geoname_id="8133588" name="Municipality of Središče ob Dravi" country.iso2="SI" code="SI.P4" type="ADM1" latitude="46.39983" longitude="16.25446" />
+  <State geoname_id="8133589" name="Municipality of Straža" country.iso2="SI" code="SI.P5" type="ADM1" latitude="45.77737" longitude="15.08873" />
+  <State geoname_id="8133590" name="Municipality of Sveta Trojica v Slovenskih Goricah" country.iso2="SI" code="SI.P6" type="ADM1" latitude="46.56885" longitude="15.88916" />
+  <State geoname_id="8133591" name="Municipality of Sveti Tomaž" country.iso2="SI" code="SI.P8" type="ADM1" latitude="46.47944" longitude="16.06202" />
+  <State geoname_id="8133592" name="Municipality of Šentrupert" country.iso2="SI" code="SI.P2" type="ADM1" latitude="45.98258" longitude="15.09001" />
+  <State geoname_id="8133593" name="Municipality of Šmarješke Toplice" country.iso2="SI" code="SI.P3" type="ADM1" latitude="45.88296" longitude="15.24499" />
+  <State geoname_id="8469236" name="Municipality of Sveti Jurij v Slovenskih Goricah" country.iso2="SI" code="SI.P7" type="ADM1" latitude="46.61313" longitude="15.79251" />
+  <State geoname_id="8986279" name="Gorje" country.iso2="SI" code="SI.O2" type="ADM1" latitude="46.37924" longitude="14.06795" />
+  <State geoname_id="11288217" name="Municipality of Ankaran" country.iso2="SI" code="SI.P9" type="ADM1" latitude="45.58333" longitude="13.73333" />
+  <State geoname_id="11288255" name="Municipality of Mirna" country.iso2="SI" code="SI.O6" type="ADM1" latitude="45.95547" longitude="15.0627" />
+  <City geoname_id="3186270" name="Žužemberk" latitude="45.83376" longitude="14.92804" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344909" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186341" name="Zrkovci" latitude="46.54778" longitude="15.7075" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186395" name="Zlatoličje" latitude="46.45556" longitude="15.79111" country.iso2="SI" feature_code="PPL" state.geoname_id="3239226" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186442" name="Žirovnica" latitude="46.40472" longitude="14.14" country.iso2="SI" feature_code="PPL" state.geoname_id="3344893" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186450" name="Žiri" latitude="46.04405" longitude="14.10736" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239087" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186456" name="Zimica" latitude="46.53333" longitude="15.75" country.iso2="SI" feature_code="PPL" state.geoname_id="3239216" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186472" name="Žiče" latitude="46.315" longitude="15.47972" country.iso2="SI" feature_code="PPL" state.geoname_id="3190529" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186494" name="Zgornji Duplek" latitude="46.51361" longitude="15.72083" country.iso2="SI" feature_code="PPL" state.geoname_id="3239216" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186496" name="Zgornji Brnik" latitude="46.23896" longitude="14.48436" country.iso2="SI" feature_code="PPL" state.geoname_id="3239110" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186506" name="Zgornje Pirniče" latitude="46.14251" longitude="14.43158" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186509" name="Zgornje Jezersko" latitude="46.3941" longitude="14.50659" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344894" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186511" name="Zgornje Hoče" latitude="46.49183" longitude="15.62315" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186514" name="Zgornje Gorje" latitude="46.37962" longitude="14.06937" country.iso2="SI" feature_code="PPLA" state.geoname_id="8986279" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186517" name="Zgornje Duplje" latitude="46.30725" longitude="14.29119" country.iso2="SI" feature_code="PPL" state.geoname_id="3239104" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186520" name="Zgornje Bitnje" latitude="46.22" longitude="14.33667" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186522" name="Zgornja Voličina" latitude="46.53333" longitude="15.78333" country.iso2="SI" feature_code="PPL" state.geoname_id="3239216" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186524" name="Zgornja Velka" latitude="46.67528" longitude="15.76917" country.iso2="SI" feature_code="PPLL" state.geoname_id="3239214" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186533" name="Zgornja Polskava" latitude="46.42556" longitude="15.61222" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186538" name="Zgornja Kungota" latitude="46.63867" longitude="15.61489" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186543" name="Zgornja Hajdina" latitude="46.40609" longitude="15.83837" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344922" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186547" name="Zgornja Bistrica" latitude="46.39918" longitude="15.5424" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186548" name="Zgornja Besnica" latitude="46.26667" longitude="14.28333" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186557" name="Žetale" latitude="46.27356" longitude="15.82658" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344923" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186585" name="Željne" latitude="45.65861" longitude="14.88639" country.iso2="SI" feature_code="PPL" state.geoname_id="3197942" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186607" name="Železniki" latitude="46.22482" longitude="14.17205" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239093" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186686" name="Zbilje" latitude="46.16667" longitude="14.41667" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186705" name="Zavrč" latitude="46.39048" longitude="16.05004" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239247" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186844" name="Žalec" latitude="46.25151" longitude="15.16482" country.iso2="SI" feature_code="PPLA" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186906" name="Zagorje ob Savi" latitude="46.13179" longitude="14.99694" country.iso2="SI" feature_code="PPLA" state.geoname_id="3186905" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186959" name="Zabukovica" latitude="46.21408" longitude="15.15954" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3186962" name="Zabreznica" latitude="46.4" longitude="14.15" country.iso2="SI" feature_code="PPL" state.geoname_id="3344893" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187020" name="Vuzenica" latitude="46.59662" longitude="15.16346" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239180" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187078" name="Vuhred" latitude="46.59472" longitude="15.2375" country.iso2="SI" feature_code="PPL" state.geoname_id="3192120" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187111" name="Vrzdenec" latitude="46.02028" longitude="14.27083" country.iso2="SI" feature_code="PPL" state.geoname_id="3344897" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187125" name="Vrtojba" latitude="45.9125" longitude="13.63417" country.iso2="SI" feature_code="PPL" state.geoname_id="3344898" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187183" name="Vrhpolje pri Kamniku" latitude="46.23333" longitude="14.63333" country.iso2="SI" feature_code="PPL" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187184" name="Vrhpolje" latitude="45.86444" longitude="13.96139" country.iso2="SI" feature_code="PPL" state.geoname_id="3239075" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187214" name="Vrhnika" latitude="45.9635" longitude="14.29484" country.iso2="SI" feature_code="PPLA" state.geoname_id="3187213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187281" name="Vrbje" latitude="46.25" longitude="15.15" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187336" name="Vransko" latitude="46.24436" longitude="14.95098" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344903" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187428" name="Volčja Draga" latitude="45.90694" longitude="13.6775" country.iso2="SI" feature_code="PPL" state.geoname_id="8133587" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187429" name="Volče" latitude="46.1754" longitude="13.70785" country.iso2="SI" feature_code="PPL" state.geoname_id="3189037" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187438" name="Voklo" latitude="46.21611" longitude="14.42306" country.iso2="SI" feature_code="PPL" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187448" name="Vojnik" latitude="46.29328" longitude="15.3036" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239202" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187461" name="Vogrsko" latitude="45.90611" longitude="13.70056" country.iso2="SI" feature_code="PPL" state.geoname_id="8133587" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187465" name="Voglje" latitude="46.21556" longitude="14.43861" country.iso2="SI" feature_code="PPL" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187485" name="Vodice" latitude="46.18987" longitude="14.49492" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239112" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187505" name="Vnanje Gorice" latitude="46.00722" longitude="14.42194" country.iso2="SI" feature_code="PPL" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187571" name="Vitovlje" latitude="45.93917" longitude="13.76556" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187575" name="Vitomarci" latitude="46.5275" longitude="15.93944" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344928" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187598" name="Vitanje" latitude="46.38335" longitude="15.29715" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239204" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187606" name="Visoko" latitude="46.27111" longitude="14.41806" country.iso2="SI" feature_code="PPL" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187663" name="Višnja Gora" latitude="45.95389" longitude="14.74528" country.iso2="SI" feature_code="PPL" state.geoname_id="3239191" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187696" name="Virmaše" latitude="46.18333" longitude="14.33333" country.iso2="SI" feature_code="PPL" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187706" name="Vipava" latitude="45.84594" longitude="13.96226" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239075" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187813" name="Videm" latitude="45.84979" longitude="14.69429" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239193" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187840" name="Veržej" latitude="46.58327" longitude="16.16403" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344933" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187855" name="Verd" latitude="45.95667" longitude="14.30583" country.iso2="SI" feature_code="PPL" state.geoname_id="3187213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3187935" name="Veliko Mlačevo" latitude="45.93694" longitude="14.68167" country.iso2="SI" feature_code="PPL" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188128" name="Velike Lašče" latitude="45.83371" longitude="14.63636" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188134" name="Velike Brusnice" latitude="45.80405" longitude="15.25772" country.iso2="SI" feature_code="PPL" state.geoname_id="3194350" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188181" name="Velika Polana" latitude="46.57215" longitude="16.3472" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344934" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188413" name="Valburga" latitude="46.16667" longitude="14.43333" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188469" name="Uršna Sela" latitude="45.71888" longitude="15.12551" country.iso2="SI" feature_code="PPL" state.geoname_id="3194350" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188484" name="Unec" latitude="45.81556" longitude="14.29389" country.iso2="SI" feature_code="PPL" state.geoname_id="3202707" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188606" name="Turnišče" latitude="46.62572" longitude="16.31392" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239283" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188684" name="Trzin" latitude="46.13637" longitude="14.56167" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344901" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188688" name="Tržič" latitude="46.36357" longitude="14.31046" country.iso2="SI" feature_code="PPLA" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188748" name="Tropovci" latitude="46.65361" longitude="16.10333" country.iso2="SI" feature_code="PPL" state.geoname_id="3344937" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188767" name="Trnovska Vas" latitude="46.52019" longitude="15.88657" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344927" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188775" name="Trnovlje pri Celju" latitude="46.25667" longitude="15.29528" country.iso2="SI" feature_code="PPL" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188799" name="Trnje" latitude="46.5875" longitude="16.30833" country.iso2="SI" feature_code="PPL" state.geoname_id="3239286" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188886" name="Trebnje" latitude="45.90424" longitude="15.02238" country.iso2="SI" feature_code="PPLA" state.geoname_id="3188885" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188915" name="Trbovlje" latitude="46.1541" longitude="15.05178" country.iso2="SI" feature_code="PPLA" state.geoname_id="3188914" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188921" name="Trboje" latitude="46.2" longitude="14.41667" country.iso2="SI" feature_code="PPL" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3188971" name="Topolšica" latitude="46.40028" longitude="15.02157" country.iso2="SI" feature_code="PPL" state.geoname_id="3239185" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189014" name="Sveti Tomaž" latitude="46.48351" longitude="16.07912" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133591" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189038" name="Tolmin" latitude="46.18304" longitude="13.73321" country.iso2="SI" feature_code="PPLA" state.geoname_id="3189037" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189075" name="Velenje" latitude="46.35719" longitude="15.11277" country.iso2="SI" feature_code="PPLA" state.geoname_id="3189074" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189098" name="Tišina" latitude="46.65415" longitude="16.09363" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344937" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189154" name="Tepanje" latitude="46.34778" longitude="15.47611" country.iso2="SI" feature_code="PPL" state.geoname_id="3190529" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189227" name="Tabor" latitude="46.23464" longitude="15.01671" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344904" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189357" name="Sveti Duh" latitude="46.18333" longitude="14.33333" country.iso2="SI" feature_code="PPL" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189368" name="Sveti Anton" latitude="45.52583" longitude="13.83194" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189403" name="Sv. Ana v Slov. Goricah" latitude="46.64917" longitude="15.84417" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344931" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189567" name="Suhadole" latitude="46.18333" longitude="14.55" country.iso2="SI" feature_code="PPL" state.geoname_id="3344896" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189668" name="Strunjan" latitude="45.525" longitude="13.60556" country.iso2="SI" feature_code="PPL" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189785" name="Strahinj" latitude="46.28333" longitude="14.31667" country.iso2="SI" feature_code="PPL" state.geoname_id="3239104" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189798" name="Štore" latitude="46.22083" longitude="15.31389" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239200" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189828" name="Stojnci" latitude="46.38111" longitude="15.98278" country.iso2="SI" feature_code="PPL" state.geoname_id="3344925" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189887" name="Stična" latitude="45.96056" longitude="14.81028" country.iso2="SI" feature_code="PPL" state.geoname_id="3239191" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189917" name="Starše" latitude="46.46583" longitude="15.76722" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239226" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189940" name="Stari Trg pri Ložu" latitude="45.71484" longitude="14.47097" country.iso2="SI" feature_code="PPL" state.geoname_id="3239056" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189942" name="Stari Trg" latitude="46.5" longitude="15.06667" country.iso2="SI" feature_code="PPL" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3189989" name="Stara Vrhnika" latitude="45.97417" longitude="14.28111" country.iso2="SI" feature_code="PPL" state.geoname_id="3187213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190008" name="Stara Loka" latitude="46.17311" longitude="14.30041" country.iso2="SI" feature_code="PPL" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190050" name="Stanežiče" latitude="46.11667" longitude="14.43333" country.iso2="SI" feature_code="PPL" state.geoname_id="3239318" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190125" name="Srednje Jarše" latitude="46.15659" longitude="14.5957" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190127" name="Srednje Bitnje" latitude="46.21667" longitude="14.33333" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190131" name="Srednja Vas v Bohinju" latitude="46.295" longitude="13.92389" country.iso2="SI" feature_code="PPL" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190150" name="Središče ob Dravi" latitude="46.39417" longitude="16.26806" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133588" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190179" name="Spuhlja" latitude="46.4125" longitude="15.915" country.iso2="SI" feature_code="PPL" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190185" name="Spodnji Slemen" latitude="46.56667" longitude="15.53306" country.iso2="SI" feature_code="PPL" state.geoname_id="3344919" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190199" name="Spodnji Duplek" latitude="46.50362" longitude="15.74523" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239216" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190213" name="Spodnje Pirniče" latitude="46.13472" longitude="14.43861" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190218" name="Spodnje Jarše" latitude="46.15" longitude="14.6" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190219" name="Spodnje Hoče" latitude="46.49956" longitude="15.64886" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190222" name="Spodnje Gorje" latitude="46.41359" longitude="14.03537" country.iso2="SI" feature_code="PPL" state.geoname_id="8986279" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190224" name="Spodnje Gameljne" latitude="46.11667" longitude="14.5" country.iso2="SI" feature_code="PPL" state.geoname_id="3239318" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190225" name="Spodnje Duplje" latitude="46.3" longitude="14.3" country.iso2="SI" feature_code="PPL" state.geoname_id="3239104" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190230" name="Spodnja Voličina" latitude="46.54444" longitude="15.815" country.iso2="SI" feature_code="PPL" state.geoname_id="3196684" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190234" name="Spodnja Slivnica" latitude="45.92442" longitude="14.6575" country.iso2="SI" feature_code="PPL" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190239" name="Spodnja Polskava" latitude="46.41056" longitude="15.63889" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190247" name="Spodnja Idrija" latitude="46.03194" longitude="14.02722" country.iso2="SI" feature_code="PPL" state.geoname_id="3199169" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190253" name="Spodnja Besnica" latitude="46.25749" longitude="14.30572" country.iso2="SI" feature_code="PPL" state.geoname_id="3239104" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190311" name="Šoštanj" latitude="46.38" longitude="15.04861" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239185" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190360" name="Solčava" latitude="46.41955" longitude="14.69369" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344895" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190391" name="Sodražica" latitude="45.76133" longitude="14.63574" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344900" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190433" name="Smrjene" latitude="45.9375" longitude="14.59194" country.iso2="SI" feature_code="PPL" state.geoname_id="3239066" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190494" name="Šmartno pri Slovenj Gradcu" latitude="46.48944" longitude="15.10667" country.iso2="SI" feature_code="PPL" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190495" name="Šmartno pri Litiji" latitude="46.04399" longitude="14.84482" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344942" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190498" name="Šmartno ob Paki" latitude="46.33333" longitude="15.03333" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239187" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190506" name="Šmarjeta" latitude="45.88333" longitude="15.25" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133593" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190510" name="Šmarje pri Jelšah" latitude="46.22722" longitude="15.51917" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190509" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190512" name="Šmarje–Sap" latitude="45.97618" longitude="14.61177" country.iso2="SI" feature_code="PPL" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190515" name="Šmarje" latitude="45.50139" longitude="13.71778" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190516" name="Šmarca" latitude="46.19333" longitude="14.59667" country.iso2="SI" feature_code="PPL" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190530" name="Slovenske Konjice" latitude="46.33735" longitude="15.42329" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190529" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190534" name="Slovenska Bistrica" latitude="46.39309" longitude="15.57347" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190536" name="Slovenj Gradec" latitude="46.51088" longitude="15.08377" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190537" name="Slovenja Vas" latitude="46.45" longitude="15.8" country.iso2="SI" feature_code="PPL" state.geoname_id="3344922" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190561" name="Slivnica pri Mariboru" latitude="46.47639" longitude="15.65583" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190653" name="Sladki Vrh" latitude="46.68892" longitude="15.73719" country.iso2="SI" feature_code="PPLL" state.geoname_id="8133579" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190710" name="Skoke" latitude="46.48578" longitude="15.69427" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190712" name="Škofljica" latitude="45.98408" longitude="14.5748" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239066" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190717" name="Škofja Loka" latitude="46.16551" longitude="14.30626" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190718" name="Zgornje Škofije" latitude="45.56639" longitude="13.79944" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190722" name="Škocjan" latitude="45.90688" longitude="15.29134" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239199" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190724" name="Škocjan" latitude="45.53359" longitude="13.76363" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190747" name="Škale" latitude="46.3756" longitude="15.10466" country.iso2="SI" feature_code="PPL" state.geoname_id="3189074" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190863" name="Sinja Gorica" latitude="45.97556" longitude="14.31833" country.iso2="SI" feature_code="PPL" state.geoname_id="3187213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190945" name="Sežana" latitude="45.70924" longitude="13.87333" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190944" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190950" name="Sevnica" latitude="46.00792" longitude="15.31646" country.iso2="SI" feature_code="PPLA" state.geoname_id="3190949" timezone="Europe/Ljubljana" />
+  <City geoname_id="3190991" name="Serdica" latitude="46.81903" longitude="16.03034" country.iso2="SI" feature_code="PPL" state.geoname_id="3239270" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191019" name="Šentvid pri Stični" latitude="45.95004" longitude="14.84344" country.iso2="SI" feature_code="PPL" state.geoname_id="3239191" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191024" name="Šentrupert na Dolenjskem" latitude="45.97801" longitude="15.093" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133592" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191029" name="Šentjur" latitude="46.21722" longitude="15.3975" country.iso2="SI" feature_code="PPLA" state.geoname_id="3191028" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191033" name="Šentjernej" latitude="45.84207" longitude="15.33412" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239197" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191034" name="Šentjanž pri Dravogradu" latitude="46.56111" longitude="15.03889" country.iso2="SI" feature_code="PPL" state.geoname_id="3201252" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191039" name="Šentilj v Slov. Goricah" latitude="46.68167" longitude="15.64806" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239214" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191042" name="Senožeti" latitude="46.09139" longitude="14.73306" country.iso2="SI" feature_code="PPL" state.geoname_id="3239115" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191043" name="Senožeče" latitude="45.72111" longitude="14.04111" country.iso2="SI" feature_code="PPL" state.geoname_id="3239051" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191044" name="Senovo" latitude="46.02361" longitude="15.47694" country.iso2="SI" feature_code="PPL" state.geoname_id="3197146" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191059" name="Šenčur" latitude="46.2471" longitude="14.4203" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191062" name="Šempeter v Savinjski Dolini" latitude="46.25639" longitude="15.12194" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191063" name="Šempeter pri Gorici" latitude="45.92927" longitude="13.64125" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344898" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191064" name="Šempas" latitude="45.93028" longitude="13.74361" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191072" name="Semič" latitude="45.6465" longitude="15.18145" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239195" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191094" name="Selnica ob Muri" latitude="46.68333" longitude="15.7" country.iso2="SI" feature_code="PPLL" state.geoname_id="3239214" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191133" name="Selca" latitude="46.22444" longitude="14.20556" country.iso2="SI" feature_code="PPL" state.geoname_id="3239093" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191143" name="Sela pri Dobovi" latitude="45.91667" longitude="15.63333" country.iso2="SI" feature_code="PPL" state.geoname_id="3203411" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191184" name="Sečovlje" latitude="45.47667" longitude="13.62333" country.iso2="SI" feature_code="PPL" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191329" name="Šalovci" latitude="46.82412" longitude="16.29779" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344943" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191332" name="Šalka Vas" latitude="45.65333" longitude="14.8825" country.iso2="SI" feature_code="PPL" state.geoname_id="3197942" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191401" name="Ruše" latitude="46.54013" longitude="15.5179" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239211" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191509" name="Rovte" latitude="45.98528" longitude="14.1775" country.iso2="SI" feature_code="PPL" state.geoname_id="3196288" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191563" name="Rogoza" latitude="46.5" longitude="15.68333" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191578" name="Rogatec" latitude="46.22771" longitude="15.69861" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239237" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191579" name="Rogašovci" latitude="46.79781" longitude="16.03608" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239270" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191580" name="Rogaška Slatina" latitude="46.23733" longitude="15.63912" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239234" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191638" name="Rimske Toplice" latitude="46.1226" longitude="15.1919" country.iso2="SI" feature_code="PPL" state.geoname_id="3196759" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191671" name="Ribno" latitude="46.32742" longitude="14.11004" country.iso2="SI" feature_code="PPL" state.geoname_id="3239103" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191678" name="Ribnica na Pohorju" latitude="46.535" longitude="15.27278" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344917" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191685" name="Ribnica" latitude="45.73861" longitude="14.7275" country.iso2="SI" feature_code="PPLA" state.geoname_id="3191679" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191734" name="Renkovci" latitude="46.63667" longitude="16.30278" country.iso2="SI" feature_code="PPL" state.geoname_id="3239283" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191737" name="Renče" latitude="45.89" longitude="13.66861" country.iso2="SI" feature_code="PPL" state.geoname_id="8133587" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191756" name="Rečica ob Savinji" latitude="46.31667" longitude="14.91667" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133586" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191758" name="Spodnja Rečica" latitude="46.16417" longitude="15.21528" country.iso2="SI" feature_code="PPL" state.geoname_id="3196759" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191774" name="Razvanje" latitude="46.51444" longitude="15.63611" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191839" name="Ravne na Koroškem" latitude="46.54315" longitude="14.97053" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239175" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191844" name="Ravne" latitude="46.41413" longitude="15.06087" country.iso2="SI" feature_code="PPL" state.geoname_id="3239185" timezone="Europe/Ljubljana" />
+  <City geoname_id="3191888" name="Rateče" latitude="46.46815" longitude="13.71439" country.iso2="SI" feature_code="PPL" state.geoname_id="3239105" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192015" name="Rakitna" latitude="45.88833" longitude="14.44417" country.iso2="SI" feature_code="PPL" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192019" name="Rakičan" latitude="46.65167" longitude="16.20417" country.iso2="SI" feature_code="PPL" state.geoname_id="3194647" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192021" name="Rakek" latitude="45.81333" longitude="14.31111" country.iso2="SI" feature_code="PPL" state.geoname_id="3202707" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192063" name="Radovljica" latitude="46.34347" longitude="14.17547" country.iso2="SI" feature_code="PPLA" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192098" name="Radomlje" latitude="46.17361" longitude="14.61222" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192121" name="Radlje ob Dravi" latitude="46.61527" longitude="15.22472" country.iso2="SI" feature_code="PPLA" state.geoname_id="3192120" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192139" name="Radenci" latitude="46.64201" longitude="16.03781" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239262" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192144" name="Radeče" latitude="46.06551" longitude="15.18206" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239189" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192165" name="Rače" latitude="46.45225" longitude="15.68095" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239224" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192230" name="Puconci" latitude="46.70465" longitude="16.15726" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239268" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192241" name="Ptuj" latitude="46.42005" longitude="15.87018" country.iso2="SI" feature_code="PPLA" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192262" name="Prvačina" latitude="45.89" longitude="13.71806" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192475" name="Prevoje pri Šentvidu" latitude="46.16667" longitude="14.66667" country.iso2="SI" feature_code="PPL" state.geoname_id="3239188" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192484" name="Prevalje" latitude="46.54703" longitude="14.92023" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344902" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192488" name="Prestranek" latitude="45.73033" longitude="14.18622" country.iso2="SI" feature_code="PPL" state.geoname_id="3192672" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192502" name="Preserje pri Radomljah" latitude="46.16911" longitude="14.59698" country.iso2="SI" feature_code="PPL" state.geoname_id="3239114" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192513" name="Prepolje" latitude="46.44417" longitude="15.76389" country.iso2="SI" feature_code="PPL" state.geoname_id="3239226" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192549" name="Predoslje" latitude="46.26582" longitude="14.38608" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192560" name="Preddvor" latitude="46.30262" longitude="14.42215" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239107" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192570" name="Prebold" latitude="46.23664" longitude="15.09259" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344907" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192603" name="Pragersko" latitude="46.39667" longitude="15.66" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192647" name="Bonini" latitude="45.52861" longitude="13.78194" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192673" name="Postojna" latitude="45.77435" longitude="14.21528" country.iso2="SI" feature_code="PPLA" state.geoname_id="3192672" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192682" name="Portorož" latitude="45.51429" longitude="13.59206" country.iso2="SI" feature_code="PPL" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192753" name="Pongrac" latitude="46.21667" longitude="15.13333" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192762" name="Polzela" latitude="46.28363" longitude="15.06508" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344906" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192802" name="Poljčane" latitude="46.31428" longitude="15.57808" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133585" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192837" name="Polica" latitude="45.98197" longitude="14.70498" country.iso2="SI" feature_code="PPL" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192838" name="Polhov Gradec" latitude="46.06694" longitude="14.31611" country.iso2="SI" feature_code="PPL" state.geoname_id="3239096" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192895" name="Podvinci" latitude="46.4325" longitude="15.91667" country.iso2="SI" feature_code="PPL" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192899" name="Podvelka" latitude="46.58838" longitude="15.3279" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344916" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192929" name="Podreča" latitude="46.17278" longitude="14.41306" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192942" name="Podpeč" latitude="45.96972" longitude="14.4175" country.iso2="SI" feature_code="PPL" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192979" name="Podljubelj" latitude="46.412" longitude="14.275" country.iso2="SI" feature_code="PPL" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192986" name="Podlehnik" latitude="46.33542" longitude="15.87909" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344924" timezone="Europe/Ljubljana" />
+  <City geoname_id="3192990" name="Podkraj pri Velenju" latitude="46.3525" longitude="15.08917" country.iso2="SI" feature_code="PPL" state.geoname_id="3189074" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193027" name="Podgrad" latitude="45.52167" longitude="14.14611" country.iso2="SI" feature_code="PPL" state.geoname_id="3199130" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193033" name="Podgorje" latitude="46.47194" longitude="15.08361" country.iso2="SI" feature_code="PPL" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193034" name="Podgorje" latitude="46.21667" longitude="14.58333" country.iso2="SI" feature_code="PPL" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193047" name="Podgorci" latitude="46.42917" longitude="16.06361" country.iso2="SI" feature_code="PPL" state.geoname_id="3193964" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193075" name="Podčetrtek" latitude="46.15678" longitude="15.59692" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239241" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193077" name="Podbrezje" latitude="46.3" longitude="14.28333" country.iso2="SI" feature_code="PPL" state.geoname_id="3239104" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193081" name="Podbrdo" latitude="46.21" longitude="13.96444" country.iso2="SI" feature_code="PPL" state.geoname_id="3189037" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193110" name="Pobrežje" latitude="46.38472" longitude="15.87861" country.iso2="SI" feature_code="PPL" state.geoname_id="3239231" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193261" name="Planina" latitude="45.82903" longitude="14.24969" country.iso2="SI" feature_code="PPL" state.geoname_id="3192672" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193299" name="Pivka" latitude="45.68292" longitude="14.19588" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239054" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193341" name="Piran" latitude="45.52778" longitude="13.57056" country.iso2="SI" feature_code="PPLA" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193371" name="Pijava Gorica" latitude="45.95111" longitude="14.57194" country.iso2="SI" feature_code="PPL" state.geoname_id="3239066" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193401" name="Petrovče" latitude="46.24167" longitude="15.19" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193444" name="Petišovci" latitude="46.52722" longitude="16.46139" country.iso2="SI" feature_code="PPL" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193453" name="Petanjci" latitude="46.65333" longitude="16.06611" country.iso2="SI" feature_code="PPL" state.geoname_id="3344937" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193463" name="Pesnica" latitude="46.60694" longitude="15.67667" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239215" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193521" name="Pekre" latitude="46.54722" longitude="15.59556" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193619" name="Zgornje Partinje" latitude="46.59556" longitude="15.75861" country.iso2="SI" feature_code="PPLL" state.geoname_id="8469236" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193659" name="Pameče" latitude="46.53417" longitude="15.07917" country.iso2="SI" feature_code="PPLL" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193745" name="Ozeljan" latitude="45.94361" longitude="13.73028" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193785" name="Otočec" latitude="45.83967" longitude="15.22528" country.iso2="SI" feature_code="PPL" state.geoname_id="8133593" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193790" name="Otiški Vrh" latitude="46.57389" longitude="15.03278" country.iso2="SI" feature_code="PPL" state.geoname_id="3201252" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193930" name="Osilnica" latitude="45.52914" longitude="14.69838" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239061" timezone="Europe/Ljubljana" />
+  <City geoname_id="3193965" name="Ormož" latitude="46.4121" longitude="16.1522" country.iso2="SI" feature_code="PPLA" state.geoname_id="3193964" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194086" name="Oplotnica" latitude="46.38733" longitude="15.44583" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344915" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194213" name="Odranci" latitude="46.58637" longitude="16.27966" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239285" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194257" name="Obrež" latitude="46.39972" longitude="16.23194" country.iso2="SI" feature_code="PPL" state.geoname_id="8133588" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194351" name="Novo Mesto" latitude="45.80397" longitude="15.16886" country.iso2="SI" feature_code="PPLA" state.geoname_id="3194350" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194403" name="Nova Vas" latitude="45.77272" longitude="14.5065" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344899" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194452" name="Nova Gorica" latitude="45.95604" longitude="13.64837" country.iso2="SI" feature_code="PPLA" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194462" name="Notranje Gorice" latitude="45.9875" longitude="14.39889" country.iso2="SI" feature_code="PPL" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194476" name="Njiverce" latitude="46.40367" longitude="15.80675" country.iso2="SI" feature_code="PPL" state.geoname_id="3344922" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194560" name="Nedelica" latitude="46.61667" longitude="16.33333" country.iso2="SI" feature_code="PPL" state.geoname_id="3239283" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194595" name="Naklo" latitude="46.27348" longitude="14.3173" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239104" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194622" name="Muta" latitude="46.6116" longitude="15.16624" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239179" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194648" name="Murska Sobota" latitude="46.66264" longitude="16.16643" country.iso2="SI" feature_code="PPLA" state.geoname_id="3194647" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194792" name="Mozirje" latitude="46.33829" longitude="14.96495" country.iso2="SI" feature_code="PPLA" state.geoname_id="3194791" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194824" name="Moste" latitude="46.41667" longitude="14.13333" country.iso2="SI" feature_code="PPL" state.geoname_id="3344893" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194825" name="Moste" latitude="46.195" longitude="14.55139" country.iso2="SI" feature_code="PPL" state.geoname_id="3344896" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194850" name="Moškanjci" latitude="46.42028" longitude="15.99333" country.iso2="SI" feature_code="PPL" state.geoname_id="3239245" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194864" name="Morje" latitude="46.44444" longitude="15.62139" country.iso2="SI" feature_code="PPL" state.geoname_id="3239224" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194871" name="Moravske Toplice" latitude="46.68313" longitude="16.2208" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239279" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194873" name="Moravče" latitude="46.13694" longitude="14.745" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239132" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194904" name="Mokronog" latitude="45.93901" longitude="15.13938" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133584" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194922" name="Mojstrana" latitude="46.42383" longitude="13.8752" country.iso2="SI" feature_code="PPL" state.geoname_id="3239105" timezone="Europe/Ljubljana" />
+  <City geoname_id="3194977" name="Mlaka pri Kranju" latitude="46.28333" longitude="14.35" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195009" name="Mislinjska Dobrava" latitude="46.46528" longitude="15.12389" country.iso2="SI" feature_code="PPL" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195011" name="Mislinja" latitude="46.44141" longitude="15.20027" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239207" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195036" name="Mirna Peč" latitude="45.85944" longitude="15.08307" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344911" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195041" name="Mirna" latitude="45.95166" longitude="15.0619" country.iso2="SI" feature_code="PPLA" state.geoname_id="11288255" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195054" name="Miren" latitude="45.8954" longitude="13.60815" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239080" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195162" name="Miklavž na Dravskem Polju" latitude="46.50613" longitude="15.69704" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344921" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195191" name="Migojnice" latitude="46.23333" longitude="15.16667" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195202" name="Mežica" latitude="46.5203" longitude="14.85307" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239177" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195214" name="Metlika" latitude="45.64983" longitude="15.31333" country.iso2="SI" feature_code="PPLA" state.geoname_id="3195213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195250" name="Mengeš" latitude="46.16859" longitude="14.57442" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239114" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195262" name="Melinci" latitude="46.57361" longitude="16.23667" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195271" name="Mekinje" latitude="46.23333" longitude="14.61667" country.iso2="SI" feature_code="PPL" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195281" name="Medvode" latitude="46.1422" longitude="14.41114" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195417" name="Martjanci" latitude="46.68639" longitude="16.19778" country.iso2="SI" feature_code="PPL" state.geoname_id="3239279" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195460" name="Markovci" latitude="46.39557" longitude="15.92831" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344925" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195506" name="Maribor" latitude="46.55583" longitude="15.64593" country.iso2="SI" feature_code="PPLA" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195883" name="Makole" latitude="46.31638" longitude="15.66632" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133583" timezone="Europe/Ljubljana" />
+  <City geoname_id="3195898" name="Majšperk" latitude="46.35034" longitude="15.73412" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239229" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196049" name="Lukovica pri Domžalah" latitude="46.16988" longitude="14.69179" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239188" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196074" name="Lukavci" latitude="46.54333" longitude="16.15278" country.iso2="SI" feature_code="PPL" state.geoname_id="3344932" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196133" name="Luče" latitude="46.35496" longitude="14.7476" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239134" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196163" name="Lož" latitude="45.72417" longitude="14.46889" country.iso2="SI" feature_code="PPL" state.geoname_id="3239056" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196165" name="Lovrenc na Pohorju" latitude="46.54134" longitude="15.39166" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344918" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196166" name="Lovrenc na Dravskem Polju" latitude="46.37361" longitude="15.77917" country.iso2="SI" feature_code="PPL" state.geoname_id="3239227" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196250" name="Lokve" latitude="45.60167" longitude="15.17389" country.iso2="SI" feature_code="PPL" state.geoname_id="3202332" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196257" name="Lokovica" latitude="46.35944" longitude="15.05194" country.iso2="SI" feature_code="PPLL" state.geoname_id="3239185" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196261" name="Lokev" latitude="45.66111" longitude="13.92806" country.iso2="SI" feature_code="PPL" state.geoname_id="3190944" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196268" name="Lokavec" latitude="45.90167" longitude="13.87972" country.iso2="SI" feature_code="PPL" state.geoname_id="3204853" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196271" name="Loka pri Mengšu" latitude="46.15" longitude="14.56528" country.iso2="SI" feature_code="PPL" state.geoname_id="3239114" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196281" name="Log pri Brezovici" latitude="46.01667" longitude="14.36667" country.iso2="SI" feature_code="PPL" state.geoname_id="8133582" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196298" name="Loče" latitude="46.29972" longitude="15.5" country.iso2="SI" feature_code="PPL" state.geoname_id="3190529" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196307" name="Ljutomer" latitude="46.51765" longitude="16.19817" country.iso2="SI" feature_code="PPLA" state.geoname_id="3196306" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196338" name="Ljubno ob Savinji" latitude="46.34358" longitude="14.83377" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239184" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196359" name="Ljubljana" latitude="46.05108" longitude="14.50513" country.iso2="SI" feature_code="PPLC" state.geoname_id="3239318" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196377" name="Ljubečna" latitude="46.25567" longitude="15.3243" country.iso2="SI" feature_code="PPL" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196425" name="Litija" latitude="46.06038" longitude="14.8218" country.iso2="SI" feature_code="PPLA" state.geoname_id="3196424" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196496" name="Lipovci" latitude="46.62833" longitude="16.22806" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196544" name="Lipa" latitude="46.60694" longitude="16.2875" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196560" name="Limbuš" latitude="46.55361" longitude="15.58361" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196608" name="Liboje" latitude="46.21111" longitude="15.195" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196623" name="Letuš" latitude="46.31583" longitude="15.025" country.iso2="SI" feature_code="PPL" state.geoname_id="3344905" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196642" name="Leskovec pri Krškem" latitude="45.93566" longitude="15.47184" country.iso2="SI" feature_code="PPL" state.geoname_id="3197146" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196643" name="Leskovec" latitude="46.38333" longitude="15.63333" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196652" name="Lesce" latitude="46.36111" longitude="14.15778" country.iso2="SI" feature_code="PPL" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196681" name="Lendava" latitude="46.56494" longitude="16.45091" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196682" name="Lenart v Slovenskih Goricah" latitude="46.57676" longitude="15.83172" country.iso2="SI" feature_code="PPLA" state.geoname_id="3196684" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196760" name="Laško" latitude="46.15463" longitude="15.23555" country.iso2="SI" feature_code="PPLA" state.geoname_id="3196759" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196781" name="Lancova Vas" latitude="46.37111" longitude="15.85639" country.iso2="SI" feature_code="PPL" state.geoname_id="3239231" timezone="Europe/Ljubljana" />
+  <City geoname_id="3196842" name="Kuzma" latitude="46.83509" longitude="16.08072" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239272" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197131" name="Krtina" latitude="46.14834" longitude="14.65228" country.iso2="SI" feature_code="PPL" state.geoname_id="3239188" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197147" name="Krško" latitude="45.95915" longitude="15.49167" country.iso2="SI" feature_code="PPLA" state.geoname_id="3197146" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197148" name="Krška Vas" latitude="45.9" longitude="15.56667" country.iso2="SI" feature_code="PPL" state.geoname_id="3203411" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197162" name="Kropa" latitude="46.3" longitude="14.2" country.iso2="SI" feature_code="PPL" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197163" name="Kromberk" latitude="45.96083" longitude="13.66556" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197164" name="Krog" latitude="46.63806" longitude="16.14139" country.iso2="SI" feature_code="PPL" state.geoname_id="3194647" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197192" name="Krmelj" latitude="45.98472" longitude="15.18944" country.iso2="SI" feature_code="PPL" state.geoname_id="3190949" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197226" name="Križevci pri Ljutomeru" latitude="46.56833" longitude="16.13861" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344932" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197232" name="Križe" latitude="46.34278" longitude="14.30139" country.iso2="SI" feature_code="PPL" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197241" name="Križ" latitude="45.74472" longitude="13.86583" country.iso2="SI" feature_code="PPL" state.geoname_id="3190944" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197295" name="Kresnice" latitude="46.10204" longitude="14.78575" country.iso2="SI" feature_code="PPL" state.geoname_id="3239132" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197322" name="Krčevina pri Vurbergu" latitude="46.47528" longitude="15.81083" country.iso2="SI" feature_code="PPLL" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197373" name="Kranjska Gora" latitude="46.45689" longitude="13.77824" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239105" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197378" name="Kranj" latitude="46.23887" longitude="14.35561" country.iso2="SI" feature_code="PPLA" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197442" name="Kozje" latitude="46.07333" longitude="15.55989" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239243" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197446" name="Kozjak nad Pesnico" latitude="46.61" longitude="15.63444" country.iso2="SI" feature_code="PPLL" state.geoname_id="3239213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197462" name="Kozina" latitude="45.61" longitude="13.93556" country.iso2="SI" feature_code="PPL" state.geoname_id="3239050" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197499" name="Kovor" latitude="46.35" longitude="14.28333" country.iso2="SI" feature_code="PPL" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197539" name="Kotlje" latitude="46.52139" longitude="14.98694" country.iso2="SI" feature_code="PPL" state.geoname_id="3239175" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197581" name="Kostanjevica na Krki" latitude="45.8456" longitude="15.42036" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133581" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197606" name="Košnica pri Celju" latitude="46.21667" longitude="15.23333" country.iso2="SI" feature_code="PPL" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197753" name="Koper" latitude="45.5482" longitude="13.72963" country.iso2="SI" feature_code="PPLA" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197842" name="Komen" latitude="45.81559" longitude="13.74827" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239078" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197904" name="Kokrica" latitude="46.27028" longitude="14.36111" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197943" name="Kočevje" latitude="45.64323" longitude="14.86036" country.iso2="SI" feature_code="PPLA" state.geoname_id="3197942" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197959" name="Kobilje" latitude="46.68519" longitude="16.39371" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239280" timezone="Europe/Ljubljana" />
+  <City geoname_id="3197983" name="Kobarid" latitude="46.24761" longitude="13.57907" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239098" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198165" name="Kidričevo" latitude="46.40315" longitude="15.79869" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239227" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198244" name="Kasaze" latitude="46.23333" longitude="15.2" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198342" name="Kanižarica" latitude="45.55" longitude="15.16667" country.iso2="SI" feature_code="PPL" state.geoname_id="3202332" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198354" name="Kanal" latitude="46.08741" longitude="13.63488" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239086" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198363" name="Kamnik pod Krimom" latitude="45.94659" longitude="14.40642" country.iso2="SI" feature_code="PPL" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198365" name="Kamnik" latitude="46.22587" longitude="14.61207" country.iso2="SI" feature_code="PPLA" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198366" name="Kamnica" latitude="46.57444" longitude="15.61417" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198368" name="Kamna Gorica" latitude="46.31667" longitude="14.2" country.iso2="SI" feature_code="PPL" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198468" name="Kalce" latitude="45.89556" longitude="14.19361" country.iso2="SI" feature_code="PPL" state.geoname_id="3196288" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198531" name="Juršinci" latitude="46.48594" longitude="15.96818" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239251" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198533" name="Jurovski Dol" latitude="46.60667" longitude="15.78464" country.iso2="SI" feature_code="PPLA" state.geoname_id="8469236" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198549" name="Sveti Jurij" latitude="46.5695" longitude="16.02347" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239259" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198620" name="Jezero" latitude="45.97" longitude="14.43306" country.iso2="SI" feature_code="PPL" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3198647" name="Jesenice" latitude="46.4324" longitude="14.06232" country.iso2="SI" feature_code="PPLA" state.geoname_id="3198646" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199017" name="Izola" latitude="45.53661" longitude="13.66015" country.iso2="SI" feature_code="PPLA" state.geoname_id="3199016" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199020" name="Izlake" latitude="46.15" longitude="14.95" country.iso2="SI" feature_code="PPL" state.geoname_id="3186905" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199026" name="Ižakovci" latitude="46.58889" longitude="16.22111" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199078" name="Ivančna Gorica" latitude="45.93695" longitude="14.80529" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239191" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199131" name="Ilirska Bistrica" latitude="45.56757" longitude="14.24571" country.iso2="SI" feature_code="PPLA" state.geoname_id="3199130" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199150" name="Ihan" latitude="46.12083" longitude="14.62" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199162" name="Ig" latitude="45.95891" longitude="14.52811" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239069" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199171" name="Idrija" latitude="46.00295" longitude="14.02787" country.iso2="SI" feature_code="PPLA" state.geoname_id="3199169" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199232" name="Hrvatini" latitude="45.58278" longitude="13.75667" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199243" name="Hrušica" latitude="46.445" longitude="14.01778" country.iso2="SI" feature_code="PPL" state.geoname_id="3198646" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199256" name="Hrpelje" latitude="45.60722" longitude="13.94278" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239050" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199268" name="Hrib-Loški Potok" latitude="45.70688" longitude="14.61674" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239059" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199297" name="Hrastnik" latitude="46.14655" longitude="15.08456" country.iso2="SI" feature_code="PPLA" state.geoname_id="3199296" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199303" name="Hrastje" latitude="46.21667" longitude="14.4" country.iso2="SI" feature_code="PPL" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199332" name="Hotiza" latitude="46.54944" longitude="16.36028" country.iso2="SI" feature_code="PPL" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199333" name="Hotinja Vas" latitude="46.46667" longitude="15.66667" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199337" name="Hotemaže" latitude="46.28109" longitude="14.42091" country.iso2="SI" feature_code="PPL" state.geoname_id="3239111" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199338" name="Hotedršica" latitude="45.93028" longitude="14.14222" country.iso2="SI" feature_code="PPL" state.geoname_id="3196288" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199347" name="Horjul" latitude="46.02268" longitude="14.29743" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344897" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199352" name="Homec" latitude="46.18333" longitude="14.6" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199361" name="Hodoš" latitude="46.82178" longitude="16.32592" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344940" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199523" name="Grosuplje" latitude="45.95579" longitude="14.65891" country.iso2="SI" feature_code="PPLA" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199558" name="Griže" latitude="46.22944" longitude="15.15056" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199580" name="Grgar" latitude="45.99861" longitude="13.67389" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199661" name="Grajenščak" latitude="46.48333" longitude="15.81667" country.iso2="SI" feature_code="PPL" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199685" name="Sv. Trojica v Slov. Goricah" latitude="46.57667" longitude="15.87694" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133590" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199765" name="Grad" latitude="46.79762" longitude="16.09837" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344939" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199847" name="Gozd–Martuljek" latitude="46.47517" longitude="13.86368" country.iso2="SI" feature_code="PPL" state.geoname_id="3239105" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199856" name="Gotovlje" latitude="46.27418" longitude="15.15186" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199881" name="Gortina" latitude="46.60583" longitude="15.12639" country.iso2="SI" feature_code="PPL" state.geoname_id="3239179" timezone="Europe/Ljubljana" />
+  <City geoname_id="3199948" name="Gornji Petrovci" latitude="46.80362" longitude="16.21898" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239275" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200016" name="Gornji Grad" latitude="46.29541" longitude="14.8079" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239133" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200197" name="Gornja Radgona" latitude="46.67263" longitude="15.99219" country.iso2="SI" feature_code="PPLA" state.geoname_id="3200196" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200285" name="Gornja Bistrica" latitude="46.56667" longitude="16.26667" country.iso2="SI" feature_code="PPL" state.geoname_id="3239286" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200307" name="Gorišnica" latitude="46.41475" longitude="16.0135" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239245" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200325" name="Gorica pri Šmartnem" latitude="46.27444" longitude="15.23083" country.iso2="SI" feature_code="PPL" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200327" name="Goričane" latitude="46.13936" longitude="14.3936" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200379" name="Gorenja Vas" latitude="46.1074" longitude="14.14769" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239095" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200385" name="Straža" latitude="45.78115" longitude="15.07571" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133589" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200419" name="Gomilica" latitude="46.60333" longitude="16.31194" country.iso2="SI" feature_code="PPL" state.geoname_id="3239283" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200450" name="Golnik" latitude="46.33333" longitude="14.33333" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200519" name="Godovič" latitude="45.95778" longitude="14.09361" country.iso2="SI" feature_code="PPL" state.geoname_id="3199169" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200526" name="Godič" latitude="46.25684" longitude="14.60969" country.iso2="SI" feature_code="PPL" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200528" name="Godešič" latitude="46.16667" longitude="14.35444" country.iso2="SI" feature_code="PPL" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200675" name="Gerečja Vas" latitude="46.43333" longitude="15.81667" country.iso2="SI" feature_code="PPL" state.geoname_id="3344922" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200683" name="Gažon" latitude="45.51889" longitude="13.70139" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200721" name="Gančani" latitude="46.6325" longitude="16.25111" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200767" name="Gačnik" latitude="46.61667" longitude="15.7" country.iso2="SI" feature_code="PPL" state.geoname_id="3239215" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200783" name="Gabrje" latitude="45.7825" longitude="15.27556" country.iso2="SI" feature_code="PPL" state.geoname_id="3194350" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200791" name="Gaberke" latitude="46.39715" longitude="15.07903" country.iso2="SI" feature_code="PPL" state.geoname_id="3239185" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200793" name="Gaberje" latitude="46.55472" longitude="16.4" country.iso2="SI" feature_code="PPL" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200819" name="Fram" latitude="46.456" longitude="15.63007" country.iso2="SI" feature_code="PPL" state.geoname_id="3239224" timezone="Europe/Ljubljana" />
+  <City geoname_id="3200933" name="Dutovlje" latitude="45.75806" longitude="13.83222" country.iso2="SI" feature_code="PPL" state.geoname_id="3190944" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201204" name="Drenov Grič" latitude="45.99778" longitude="14.33278" country.iso2="SI" feature_code="PPL" state.geoname_id="3187213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201247" name="Draženci" latitude="46.38333" longitude="15.85" country.iso2="SI" feature_code="PPL" state.geoname_id="3239231" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201249" name="Draža Vas" latitude="46.33333" longitude="15.48333" country.iso2="SI" feature_code="PPL" state.geoname_id="3190529" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201253" name="Dravograd" latitude="46.58846" longitude="15.01874" country.iso2="SI" feature_code="PPLA" state.geoname_id="3201252" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201294" name="Dragomer" latitude="46.01609" longitude="14.3843" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133582" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201295" name="Dragomelj" latitude="46.11027" longitude="14.58729" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201349" name="Dovje" latitude="46.46863" longitude="13.97202" country.iso2="SI" feature_code="PPL" state.geoname_id="3239105" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201354" name="Dornberk" latitude="45.88972" longitude="13.73694" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201355" name="Dornava" latitude="46.43565" longitude="15.95293" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239248" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201730" name="Domžale" latitude="46.13774" longitude="14.59371" country.iso2="SI" feature_code="PPLA" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201747" name="Dolsko" latitude="46.09194" longitude="14.67722" country.iso2="SI" feature_code="PPL" state.geoname_id="3239115" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201748" name="Dol pri Ljubljani" latitude="46.08859" longitude="14.60068" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239115" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201750" name="Dol pri Hrastniku" latitude="46.14194" longitude="15.11278" country.iso2="SI" feature_code="PPL" state.geoname_id="3199296" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201762" name="Dolnji Zemon" latitude="45.54806" longitude="14.26611" country.iso2="SI" feature_code="PPL" state.geoname_id="3199130" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201808" name="Dolga Vas" latitude="46.58778" longitude="16.44167" country.iso2="SI" feature_code="PPL" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201809" name="Dolga Vas" latitude="45.61694" longitude="14.88472" country.iso2="SI" feature_code="PPL" state.geoname_id="3197942" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201817" name="Dolenjske Toplice" latitude="45.75657" longitude="15.05917" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344910" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201849" name="Dolenja Vas" latitude="45.70611" longitude="14.75444" country.iso2="SI" feature_code="PPL" state.geoname_id="3191679" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201880" name="Dokležovje" latitude="46.60333" longitude="16.17806" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201882" name="Dogoše" latitude="46.52306" longitude="15.70667" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201896" name="Dobrovo" latitude="45.99743" longitude="13.52711" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239083" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201897" name="Dobrovnik" latitude="46.65139" longitude="16.3525" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344936" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201899" name="Dobrovce" latitude="46.48028" longitude="15.70278" country.iso2="SI" feature_code="PPL" state.geoname_id="3344921" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201901" name="Dobrova" latitude="46.0458" longitude="14.39186" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239096" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201927" name="Dobrna" latitude="46.33708" longitude="15.22615" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344914" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201979" name="Dobova" latitude="45.89716" longitude="15.66371" country.iso2="SI" feature_code="PPL" state.geoname_id="3203411" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201988" name="Dobje pri Planini" latitude="46.13747" longitude="15.39412" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344913" timezone="Europe/Ljubljana" />
+  <City geoname_id="3201994" name="Dob" latitude="46.15194" longitude="14.62861" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202019" name="Divača" latitude="45.6848" longitude="13.9705" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239051" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202058" name="Destrnik" latitude="46.49254" longitude="15.87893" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344926" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202070" name="Deskle" latitude="46.05307" longitude="13.61382" country.iso2="SI" feature_code="PPL" state.geoname_id="3239086" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202094" name="Depala Vas" latitude="46.13333" longitude="14.58333" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202111" name="Dekani" latitude="45.54972" longitude="13.81361" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202260" name="Cven" latitude="46.54722" longitude="16.21917" country.iso2="SI" feature_code="PPL" state.geoname_id="3196306" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202333" name="Črnomelj" latitude="45.57262" longitude="15.1919" country.iso2="SI" feature_code="PPLA" state.geoname_id="3202332" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202352" name="Črni Vrh" latitude="45.92417" longitude="14.04361" country.iso2="SI" feature_code="PPL" state.geoname_id="3199169" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202442" name="Črneče" latitude="46.58848" longitude="15.00093" country.iso2="SI" feature_code="PPL" state.geoname_id="3201252" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202452" name="Črna Vas" latitude="45.99694" longitude="14.47056" country.iso2="SI" feature_code="PPL" state.geoname_id="3239318" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202459" name="Črna na Koroškem" latitude="46.47045" longitude="14.85009" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239181" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202517" name="Črešnjevec" latitude="46.37583" longitude="15.61639" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202518" name="Črešnjevci" latitude="46.65472" longitude="15.99583" country.iso2="SI" feature_code="PPL" state.geoname_id="3200196" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202524" name="Črenšovci" latitude="46.55794" longitude="16.3041" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239286" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202633" name="Čežarji" latitude="45.53917" longitude="13.80528" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202674" name="Ceršak" latitude="46.69917" longitude="15.66917" country.iso2="SI" feature_code="PPL" state.geoname_id="3239214" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202700" name="Černelavci" latitude="46.66667" longitude="16.13333" country.iso2="SI" feature_code="PPL" state.geoname_id="3194647" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202704" name="Cerkvenjak" latitude="46.56796" longitude="15.94374" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344929" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202709" name="Cerknica" latitude="45.79703" longitude="14.36263" country.iso2="SI" feature_code="PPLA" state.geoname_id="3202707" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202711" name="Cerklje na Gorenjskem" latitude="46.25007" longitude="14.4862" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239110" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202752" name="Čentiba" latitude="46.55556" longitude="16.4975" country.iso2="SI" feature_code="PPL" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202781" name="Celje" latitude="46.23092" longitude="15.26044" country.iso2="SI" feature_code="PPLA" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="3202877" name="Cankova" latitude="46.72028" longitude="16.02245" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344938" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203057" name="Bukovica" latitude="45.90083" longitude="13.66722" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133587" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203065" name="Bukovci" latitude="46.38722" longitude="15.965" country.iso2="SI" feature_code="PPL" state.geoname_id="3344925" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203140" name="Budanje" latitude="45.87471" longitude="13.948" country.iso2="SI" feature_code="PPL" state.geoname_id="3204853" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203168" name="Buč" latitude="46.21918" longitude="14.71953" country.iso2="SI" feature_code="PPL" state.geoname_id="3198364" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203286" name="Britof" latitude="46.26024" longitude="14.39037" country.iso2="SI" feature_code="PPL" state.geoname_id="3197377" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203338" name="Brezovica pri Ljubljani" latitude="46.0233" longitude="14.41499" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239071" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203377" name="Breznica" latitude="46.39385" longitude="14.15409" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344893" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203390" name="Brezje pri Grosupljem" latitude="45.95028" longitude="14.64222" country.iso2="SI" feature_code="PPL" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203396" name="Brezje" latitude="46.32897" longitude="14.23229" country.iso2="SI" feature_code="PPL" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203412" name="Brežice" latitude="45.90726" longitude="15.59319" country.iso2="SI" feature_code="PPLA" state.geoname_id="3203411" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203443" name="Bresternica" latitude="46.56972" longitude="15.575" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203445" name="Brestanica" latitude="45.99529" longitude="15.4775" country.iso2="SI" feature_code="PPL" state.geoname_id="3197146" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203479" name="Breg" latitude="46.4" longitude="14.13333" country.iso2="SI" feature_code="PPL" state.geoname_id="3344893" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203492" name="Brdinje" latitude="46.53333" longitude="15" country.iso2="SI" feature_code="PPL" state.geoname_id="3239175" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203538" name="Bratonci" latitude="46.61806" longitude="16.21917" country.iso2="SI" feature_code="PPL" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203550" name="Braslovče" latitude="46.28805" longitude="15.03983" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344905" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203563" name="Branik" latitude="45.85722" longitude="13.78417" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203611" name="Bovec" latitude="46.33808" longitude="13.55245" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239100" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203677" name="Borovnica" latitude="45.91752" longitude="14.36444" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239073" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203808" name="Bohinjska Bistrica" latitude="46.27216" longitude="13.9535" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239101" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203809" name="Bohinjska Bela" latitude="46.34889" longitude="14.06389" country.iso2="SI" feature_code="PPL" state.geoname_id="3239103" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203819" name="Bogojina" latitude="46.67611" longitude="16.28389" country.iso2="SI" feature_code="PPL" state.geoname_id="3239279" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203859" name="Bočna" latitude="46.28944" longitude="14.855" country.iso2="SI" feature_code="PPL" state.geoname_id="3239133" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203919" name="Blejska Dobrava" latitude="46.4" longitude="14.1" country.iso2="SI" feature_code="PPL" state.geoname_id="3239103" timezone="Europe/Ljubljana" />
+  <City geoname_id="3203925" name="Bled" latitude="46.36859" longitude="14.11652" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239103" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204025" name="Bizeljsko" latitude="46.01494" longitude="15.69285" country.iso2="SI" feature_code="PPL" state.geoname_id="3203411" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204040" name="Bistrica pri Tržiču" latitude="46.35472" longitude="14.29167" country.iso2="SI" feature_code="PPL" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204044" name="Bistrica ob Sotli" latitude="46.05755" longitude="15.66326" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344912" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204144" name="Bilje" latitude="45.89444" longitude="13.63222" country.iso2="SI" feature_code="PPL" state.geoname_id="3239080" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204247" name="Bezina" latitude="46.36025" longitude="15.42661" country.iso2="SI" feature_code="PPL" state.geoname_id="3190529" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204250" name="Bevke" latitude="45.98389" longitude="14.35583" country.iso2="SI" feature_code="PPL" state.geoname_id="3187213" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204267" name="Bertoki" latitude="45.54556" longitude="13.76778" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204296" name="Benedikt" latitude="46.60653" longitude="15.89102" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344930" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204303" name="Beltinci" latitude="46.60541" longitude="16.24123" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239282" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204362" name="Begunje pri Cerknici" latitude="45.81806" longitude="14.38222" country.iso2="SI" feature_code="PPL" state.geoname_id="3202707" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204363" name="Begunje na Gorenjskem" latitude="46.38333" longitude="14.21667" country.iso2="SI" feature_code="PPL" state.geoname_id="3192062" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204598" name="Bakovci" latitude="46.61889" longitude="16.15028" country.iso2="SI" feature_code="PPL" state.geoname_id="3194647" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204796" name="Apače" latitude="46.69779" longitude="15.90932" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133579" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204797" name="Apače" latitude="46.37694" longitude="15.8025" country.iso2="SI" feature_code="PPL" state.geoname_id="3239227" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204821" name="Andraž nad Polzelo" latitude="46.325" longitude="15.0925" country.iso2="SI" feature_code="PPLL" state.geoname_id="3344906" timezone="Europe/Ljubljana" />
+  <City geoname_id="3204854" name="Ajdovščina" latitude="45.88601" longitude="13.90946" country.iso2="SI" feature_code="PPLA" state.geoname_id="3204853" timezone="Europe/Ljubljana" />
+  <City geoname_id="3215453" name="Razkrižje" latitude="46.52183" longitude="16.27877" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344941" timezone="Europe/Ljubljana" />
+  <City geoname_id="3216098" name="Korte" latitude="45.49056" longitude="13.67056" country.iso2="SI" feature_code="PPL" state.geoname_id="3199016" timezone="Europe/Ljubljana" />
+  <City geoname_id="3216100" name="Šared" latitude="45.51122" longitude="13.65377" country.iso2="SI" feature_code="PPL" state.geoname_id="3199016" timezone="Europe/Ljubljana" />
+  <City geoname_id="3216508" name="Solkan" latitude="45.97139" longitude="13.64944" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3216563" name="Gradišče nad Prvačino" latitude="45.88889" longitude="13.70167" country.iso2="SI" feature_code="PPL" state.geoname_id="3194451" timezone="Europe/Ljubljana" />
+  <City geoname_id="3216870" name="Dravski Dvor" latitude="46.46722" longitude="15.71639" country.iso2="SI" feature_code="PPL" state.geoname_id="3344921" timezone="Europe/Ljubljana" />
+  <City geoname_id="3217860" name="Slovenski Javornik" latitude="46.42611" longitude="14.08722" country.iso2="SI" feature_code="PPL" state.geoname_id="3198646" timezone="Europe/Ljubljana" />
+  <City geoname_id="3217862" name="Koroška Bela" latitude="46.44913" longitude="14.11135" country.iso2="SI" feature_code="PPL" state.geoname_id="3198646" timezone="Europe/Ljubljana" />
+  <City geoname_id="3218364" name="Cerkno" latitude="46.12533" longitude="13.98266" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239091" timezone="Europe/Ljubljana" />
+  <City geoname_id="3218730" name="Ponova Vas" latitude="45.93833" longitude="14.63278" country.iso2="SI" feature_code="PPLL" state.geoname_id="3199522" timezone="Europe/Ljubljana" />
+  <City geoname_id="3218745" name="Leskova Dolina" latitude="45.62139" longitude="14.46056" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239056" timezone="Europe/Ljubljana" />
+  <City geoname_id="3218907" name="Logatec" latitude="45.9168" longitude="14.22652" country.iso2="SI" feature_code="PPLA" state.geoname_id="3196288" timezone="Europe/Ljubljana" />
+  <City geoname_id="3219941" name="Dolnja Bistrica" latitude="46.54" longitude="16.28861" country.iso2="SI" feature_code="PPL" state.geoname_id="3239286" timezone="Europe/Ljubljana" />
+  <City geoname_id="3220262" name="Ankaran" latitude="45.57902" longitude="13.73616" country.iso2="SI" feature_code="PPLA" state.geoname_id="11288217" timezone="Europe/Ljubljana" />
+  <City geoname_id="3338866" name="Gorica pri Slivnici" latitude="46.18722" longitude="15.4325" country.iso2="SI" feature_code="PPL" state.geoname_id="3191028" timezone="Europe/Ljubljana" />
+  <City geoname_id="3338874" name="Latkova Vas" latitude="46.25389" longitude="15.09333" country.iso2="SI" feature_code="PPL" state.geoname_id="3344907" timezone="Europe/Ljubljana" />
+  <City geoname_id="3338875" name="Galicija" latitude="46.29917" longitude="15.19556" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339030" name="Zgornje Poljčane" latitude="46.3025" longitude="15.58222" country.iso2="SI" feature_code="PPL" state.geoname_id="8133585" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339111" name="Videm pri Ptuju" latitude="46.36867" longitude="15.90628" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239231" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339116" name="Gornji Dolič" latitude="46.42333" longitude="15.18444" country.iso2="SI" feature_code="PPL" state.geoname_id="3239207" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339118" name="Legen" latitude="46.50651" longitude="15.14424" country.iso2="SI" feature_code="PPL" state.geoname_id="3190535" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339120" name="Zreče" latitude="46.38222" longitude="15.37917" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239205" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339124" name="Radizel" latitude="46.47444" longitude="15.65583" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339125" name="Dvorjane" latitude="46.49116" longitude="15.76336" country.iso2="SI" feature_code="PPL" state.geoname_id="3239216" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339126" name="Mestni Vrh" latitude="46.44333" longitude="15.86528" country.iso2="SI" feature_code="PPLL" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339127" name="Kicar" latitude="46.45194" longitude="15.91222" country.iso2="SI" feature_code="PPLL" state.geoname_id="3192240" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339128" name="Selnica ob Dravi" latitude="46.55176" longitude="15.49289" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344919" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339143" name="Malečnik" latitude="46.55417" longitude="15.70278" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339144" name="Zgornja Ščavnica" latitude="46.65722" longitude="15.84139" country.iso2="SI" feature_code="PPLL" state.geoname_id="3344931" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339170" name="Hrastovec v Slovenskih Goricah" latitude="46.56472" longitude="15.78861" country.iso2="SI" feature_code="PPLL" state.geoname_id="3196684" timezone="Europe/Ljubljana" />
+  <City geoname_id="3339274" name="Dolenji Boštanj" latitude="46.00944" longitude="15.29083" country.iso2="SI" feature_code="PPL" state.geoname_id="3190949" timezone="Europe/Ljubljana" />
+  <City geoname_id="3343512" name="Lucija" latitude="45.50526" longitude="13.6024" country.iso2="SI" feature_code="PPL" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="3343518" name="Jagodje" latitude="45.52845" longitude="13.64721" country.iso2="SI" feature_code="PPL" state.geoname_id="3199016" timezone="Europe/Ljubljana" />
+  <City geoname_id="3343525" name="Vanganel" latitude="45.51722" longitude="13.77583" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3343527" name="Pobegi" latitude="45.53944" longitude="13.79611" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3343529" name="Spodnje Škofije" latitude="45.57167" longitude="13.7925" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="3343551" name="Rožna Dolina" latitude="45.94194" longitude="13.66779" country.iso2="SI" feature_code="PPL" state.geoname_id="3344898" timezone="Europe/Ljubljana" />
+  <City geoname_id="6956379" name="Šmarješke Toplice" latitude="45.86242" longitude="15.22188" country.iso2="SI" feature_code="PPL" state.geoname_id="8133593" timezone="Europe/Ljubljana" />
+  <City geoname_id="6956383" name="Kisovec" latitude="46.13911" longitude="14.96295" country.iso2="SI" feature_code="PPL" state.geoname_id="3186905" timezone="Europe/Ljubljana" />
+  <City geoname_id="6956384" name="Cirkulane" latitude="46.34408" longitude="15.99472" country.iso2="SI" feature_code="PPLA" state.geoname_id="8133580" timezone="Europe/Ljubljana" />
+  <City geoname_id="6956393" name="Komenda" latitude="46.20484" longitude="14.53839" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344896" timezone="Europe/Ljubljana" />
+  <City geoname_id="8358612" name="Nazarje" latitude="46.319" longitude="14.95012" country.iso2="SI" feature_code="PPLA" state.geoname_id="3239294" timezone="Europe/Ljubljana" />
+  <City geoname_id="8358613" name="Kostel" latitude="45.5084" longitude="14.9092" country.iso2="SI" feature_code="PPLA" state.geoname_id="3344908" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986856" name="Vir" latitude="46.15325" longitude="14.60741" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986857" name="Lavrica" latitude="46.00002" longitude="14.5573" country.iso2="SI" feature_code="PPL" state.geoname_id="3239066" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986862" name="Seča" latitude="45.49584" longitude="13.61466" country.iso2="SI" feature_code="PPL" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986863" name="Prade" latitude="45.54003" longitude="13.77607" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986864" name="Zasip" latitude="46.39284" longitude="14.10869" country.iso2="SI" feature_code="PPL" state.geoname_id="3239103" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986865" name="Parecag" latitude="45.48202" longitude="13.61305" country.iso2="SI" feature_code="PPL" state.geoname_id="3193340" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986866" name="Breg pri Polzeli" latitude="46.26958" longitude="15.08763" country.iso2="SI" feature_code="PPL" state.geoname_id="3344906" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986867" name="Gradiška" latitude="46.61728" longitude="15.64797" country.iso2="SI" feature_code="PPL" state.geoname_id="3239213" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986868" name="Pristava" latitude="46.34898" longitude="14.30026" country.iso2="SI" feature_code="PPL" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986869" name="Zadobrova" latitude="46.26581" longitude="15.30435" country.iso2="SI" feature_code="PPL" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986870" name="Rodica" latitude="46.14748" longitude="14.59211" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986871" name="Florjan" latitude="46.3932" longitude="15.00912" country.iso2="SI" feature_code="PPL" state.geoname_id="3239185" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986872" name="Ločica ob Savinji" latitude="46.26362" longitude="15.09713" country.iso2="SI" feature_code="PPL" state.geoname_id="3344906" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986873" name="Zaboršt" latitude="46.13539" longitude="14.61294" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986874" name="Gradišče" latitude="45.92215" longitude="14.5874" country.iso2="SI" feature_code="PPL" state.geoname_id="3239066" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986875" name="Videm" latitude="46.08338" longitude="14.63632" country.iso2="SI" feature_code="PPL" state.geoname_id="3239115" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986876" name="Trčova" latitude="46.54225" longitude="15.71924" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986877" name="Parižlje" latitude="46.27973" longitude="15.05669" country.iso2="SI" feature_code="PPL" state.geoname_id="3344905" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986878" name="Dobja Vas" latitude="46.54326" longitude="14.94261" country.iso2="SI" feature_code="PPL" state.geoname_id="3239175" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986879" name="Kampel" latitude="45.51372" longitude="13.74571" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986880" name="Pivola" latitude="46.50247" longitude="15.62126" country.iso2="SI" feature_code="PPL" state.geoname_id="3344920" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986881" name="Plintovec" latitude="46.63756" longitude="15.61895" country.iso2="SI" feature_code="PPL" state.geoname_id="3239213" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986882" name="Prelog" latitude="46.12665" longitude="14.61231" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986883" name="Gaj" latitude="46.40538" longitude="15.67255" country.iso2="SI" feature_code="PPL" state.geoname_id="3239227" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986884" name="Lendavske Gorice" latitude="46.56209" longitude="16.4673" country.iso2="SI" feature_code="PPL" state.geoname_id="3344935" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986885" name="Nova Štifta" latitude="46.27469" longitude="14.74917" country.iso2="SI" feature_code="PPL" state.geoname_id="3239133" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986886" name="Puštal" latitude="46.15064" longitude="14.31186" country.iso2="SI" feature_code="PPL" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986887" name="Reteče" latitude="46.15981" longitude="14.36662" country.iso2="SI" feature_code="PPL" state.geoname_id="3190716" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986888" name="Hajdoše" latitude="46.43289" longitude="15.82614" country.iso2="SI" feature_code="PPL" state.geoname_id="3344922" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986889" name="Lopata" latitude="46.26031" longitude="15.22936" country.iso2="SI" feature_code="PPL" state.geoname_id="3202780" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986890" name="Studence" latitude="46.30874" longitude="15.16275" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986891" name="Stara Fužina" latitude="46.288" longitude="13.893" country.iso2="SI" feature_code="PPL" state.geoname_id="3239101" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986892" name="Žižki" latitude="46.56721" longitude="16.31499" country.iso2="SI" feature_code="PPL" state.geoname_id="3239286" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986893" name="Leše" latitude="46.52846" longitude="14.89385" country.iso2="SI" feature_code="PPL" state.geoname_id="3344902" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986894" name="Dolenja Vas" latitude="46.24093" longitude="15.09494" country.iso2="SI" feature_code="PPL" state.geoname_id="3344907" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986895" name="Nožice" latitude="46.18466" longitude="14.59525" country.iso2="SI" feature_code="PPL" state.geoname_id="3201729" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986896" name="Gabernik" latitude="46.42609" longitude="15.59364" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986897" name="Mihovci pri Vel. Nedelji" latitude="46.40584" longitude="16.11121" country.iso2="SI" feature_code="PPL" state.geoname_id="3193964" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986898" name="Hrastje" latitude="46.5317" longitude="15.57351" country.iso2="SI" feature_code="PPL" state.geoname_id="3195505" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986899" name="Kovača Vas" latitude="46.41073" longitude="15.5595" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986900" name="Šalara" latitude="45.51849" longitude="13.71757" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986901" name="Slovenska Vas" latitude="45.95534" longitude="15.09164" country.iso2="SI" feature_code="PPL" state.geoname_id="8133592" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986902" name="Bošamarin" latitude="45.52028" longitude="13.73584" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986903" name="Pušča" latitude="46.65573" longitude="16.13903" country.iso2="SI" feature_code="PPL" state.geoname_id="3194647" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986904" name="Visole" latitude="46.40353" longitude="15.52757" country.iso2="SI" feature_code="PPL" state.geoname_id="3190533" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986905" name="Cesta" latitude="45.88794" longitude="13.86961" country.iso2="SI" feature_code="PPL" state.geoname_id="3204853" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986906" name="Žlebe" latitude="46.11541" longitude="14.39582" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986907" name="Vaše" latitude="46.13435" longitude="14.39542" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986908" name="Ročevnica" latitude="46.35351" longitude="14.28515" country.iso2="SI" feature_code="PPL" state.geoname_id="3188687" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986909" name="Smokuč" latitude="46.38555" longitude="14.16466" country.iso2="SI" feature_code="PPL" state.geoname_id="3344893" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986910" name="Kolomban" latitude="45.59036" longitude="13.74749" country.iso2="SI" feature_code="PPL" state.geoname_id="3197752" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986911" name="Zamušani" latitude="46.42204" longitude="16.02938" country.iso2="SI" feature_code="PPL" state.geoname_id="3239245" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986912" name="Verje" latitude="46.14699" longitude="14.41887" country.iso2="SI" feature_code="PPL" state.geoname_id="3239113" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986913" name="Arja Vas" latitude="46.25866" longitude="15.18911" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986914" name="Bezena" latitude="46.54798" longitude="15.53334" country.iso2="SI" feature_code="PPL" state.geoname_id="3239211" timezone="Europe/Ljubljana" />
+  <City geoname_id="8986915" name="Pernovo" latitude="46.29065" longitude="15.18618" country.iso2="SI" feature_code="PPL" state.geoname_id="3186843" timezone="Europe/Ljubljana" />
+  <City geoname_id="8989727" name="Bistrica ob Dravi" latitude="46.55419" longitude="15.54855" country.iso2="SI" feature_code="PPL" state.geoname_id="3239211" timezone="Europe/Ljubljana" />
+  <City geoname_id="8989728" name="Srednje Gameljne" latitude="46.12953" longitude="14.50472" country.iso2="SI" feature_code="PPL" state.geoname_id="3239318" timezone="Europe/Ljubljana" />
+  <City geoname_id="8989729" name="Spodnje Poljčane" latitude="46.31455" longitude="15.58973" country.iso2="SI" feature_code="PPL" state.geoname_id="8133585" timezone="Europe/Ljubljana" />
+  <City geoname_id="8989730" name="Lukovica pri Brezovici" latitude="46.01536" longitude="14.39386" country.iso2="SI" feature_code="PPL" state.geoname_id="8133582" timezone="Europe/Ljubljana" />
+</SeedData>

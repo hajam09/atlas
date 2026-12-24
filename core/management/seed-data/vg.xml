@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="3577718" name="British Virgin Islands" iso2="VG" iso3="VGB" numeric_code="092" currency.code="USD" capital="Road Town" continent="NA" dialling_code="+1-284" languages="en-VG" timezones="America/Tortola" />
+  <City geoname_id="3577369" name="Spanish Town" latitude="18.4481" longitude="-64.43474" country.iso2="VG" feature_code="PPL" timezone="America/Tortola" />
+  <City geoname_id="3577430" name="Road Town" latitude="18.42693" longitude="-64.62079" country.iso2="VG" feature_code="PPLC" timezone="America/Tortola" />
+</SeedData>

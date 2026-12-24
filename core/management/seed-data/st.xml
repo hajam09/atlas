@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="STN" name="Dobra" />
+  <Country geoname_id="2410758" name="Sao Tome and Principe" iso2="ST" iso3="STP" numeric_code="678" currency.code="STN" capital="Sao Tome" continent="AF" dialling_code="239" languages="pt-ST" timezones="Africa/Sao_Tome" latitude="1" longitude="7" />
+  <State geoname_id="2410764" name="São Tomé Island" country.iso2="ST" code="ST.02" type="ADM1" latitude="0.25" longitude="6.6" />
+  <State geoname_id="2410878" name="Príncipe" country.iso2="ST" code="ST.01" type="ADM1" latitude="1.62198" longitude="7.39886" />
+  <City geoname_id="2410737" name="Trindade" latitude="0.29667" longitude="6.68139" country.iso2="ST" feature_code="PPLA2" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410763" name="São Tomé" latitude="0.33756" longitude="6.7299" country.iso2="ST" feature_code="PPLC" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410788" name="São João dos Angolares" latitude="0.13417" longitude="6.64944" country.iso2="ST" feature_code="PPLA2" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410805" name="Santo António" latitude="1.63943" longitude="7.41951" country.iso2="ST" feature_code="PPLA" state.geoname_id="2410878" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410809" name="Santo Amaro" latitude="0.36574" longitude="6.68855" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410849" name="Rosema" latitude="0.3509" longitude="6.56948" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410853" name="Agostinho Neto" latitude="0.36769" longitude="6.64396" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410860" name="Ribeira Afonso" latitude="0.196" longitude="6.701" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410892" name="Porto Alegre" latitude="0.03449" longitude="6.53404" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410900" name="Ponta Figo" latitude="0.34551" longitude="6.54377" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410972" name="Neves" latitude="0.35671" longitude="6.54897" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2410998" name="Monte Café" latitude="0.30036" longitude="6.63977" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411049" name="Lemos" latitude="0.29922" longitude="6.69847" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411102" name="Guadalupe" latitude="0.37917" longitude="6.6375" country.iso2="ST" feature_code="PPLA2" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411155" name="Dona Eugénia" latitude="0.13982" longitude="6.61121" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411160" name="Diogo Vaz" latitude="0.3171" longitude="6.49846" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411244" name="Bombom" latitude="0.31075" longitude="6.72816" country.iso2="ST" feature_code="PPL" state.geoname_id="2410878" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411250" name="Boa Entrada" latitude="0.35166" longitude="6.66321" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411263" name="Bela Vista" latitude="0.35927" longitude="6.68933" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411305" name="Água Izé" latitude="0.21953" longitude="6.72782" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="2411306" name="Água-Côco" latitude="0.04738" longitude="6.51923" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204006" name="Folha Fede" latitude="0.284" longitude="6.684" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204020" name="Almeirim" latitude="0.31666" longitude="6.71666" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204105" name="São Marçal" latitude="0.31917" longitude="6.72608" country.iso2="ST" feature_code="PPLX" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204142" name="Agua Porca" latitude="0.33086" longitude="6.71058" country.iso2="ST" feature_code="PPLX" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204197" name="Riboque" latitude="0.33525" longitude="6.72318" country.iso2="ST" feature_code="PPLL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204288" name="Micolo" latitude="0.40314" longitude="6.68857" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="11204596" name="Riboque Santana" latitude="0.24745" longitude="6.7369" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718718" name="Almas" latitude="0.29907" longitude="6.74467" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718719" name="Batepá" latitude="0.30061" longitude="6.66031" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718720" name="Belém" latitude="0.30154" longitude="6.67423" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718721" name="Capela" latitude="0.30663" longitude="6.67997" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718722" name="Changra" latitude="0.34985" longitude="6.68657" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718723" name="Cova Barro" latitude="0.31499" longitude="6.7383" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718724" name="Desejada" latitude="0.35619" longitude="6.67086" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718725" name="Diogo Simão" latitude="0.31467" longitude="6.69432" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718726" name="Maianço" latitude="0.34916" longitude="6.6742" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718727" name="Malanza" latitude="0.04851" longitude="6.53774" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718728" name="Margarida Manuel" latitude="0.30252" longitude="6.71658" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718729" name="Micondo" latitude="0.17121" longitude="6.67729" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718730" name="Monta Alegre" latitude="0.30285" longitude="6.72292" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718731" name="Obo Izaquente" latitude="0.32022" longitude="6.68935" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718732" name="Obolongo" latitude="0.28999" longitude="6.69322" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718733" name="Ototó" latitude="0.31782" longitude="6.66321" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718734" name="Pantufo" latitude="0.31503" longitude="6.74348" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718735" name="Pété-Pété" latitude="0.30093" longitude="6.73957" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718736" name="Praia Morro Peixe" latitude="0.40553" longitude="6.63847" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718737" name="Ribeira Peixe" latitude="0.09038" longitude="6.61557" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="12718738" name="Torres Dias" latitude="0.30728" longitude="6.69628" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="13151801" name="Melhorada" latitude="0.30645" longitude="6.71216" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+  <City geoname_id="13151892" name="Piedade" latitude="0.29581" longitude="6.66424" country.iso2="ST" feature_code="PPL" state.geoname_id="2410764" timezone="Africa/Sao_Tome" />
+</SeedData>

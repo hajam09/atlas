@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="RSD" name="Serbian Dinar" />
+  <Country geoname_id="8505033" name="Serbia and Montenegro" iso2="CS" iso3="SCG" numeric_code="891" currency.code="RSD" capital="Belgrade" continent="EU" dialling_code="381" languages="cu,hu,sq,sr" neighbours.iso2="AL,HU,MK,RO,HR,BA,BG" />
+</SeedData>

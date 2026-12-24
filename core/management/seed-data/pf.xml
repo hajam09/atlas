@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XPF" name="CFP Franc" />
+  <Country geoname_id="4030656" name="French Polynesia" iso2="PF" iso3="PYF" numeric_code="258" currency.code="XPF" capital="Papeete" continent="OC" dialling_code="689" languages="fr-PF,ty" timezones="Pacific/Gambier,Pacific/Marquesas,Pacific/Tahiti" />
+  <State geoname_id="4019991" name="Marquesas Islands" country.iso2="PF" code="PF.04" type="ADM1" latitude="-9.75" longitude="-139" />
+  <State geoname_id="4030621" name="Tuamotu-Gambier Islands" country.iso2="PF" code="PF.03" type="ADM1" latitude="-18.14006" longitude="-140.88632" />
+  <State geoname_id="4034364" name="Leeward Islands" country.iso2="PF" code="PF.02" type="ADM1" latitude="-16.66667" longitude="-151.5" />
+  <State geoname_id="4034365" name="Îles du Vent" country.iso2="PF" code="PF.01" type="ADM1" latitude="-17.63739" longitude="-149.51715" />
+  <State geoname_id="4034366" name="Austral Islands" country.iso2="PF" code="PF.05" type="ADM1" latitude="-23.37156" longitude="-149.46617" />
+  <City geoname_id="4020109" name="Atuona" latitude="-9.80342" longitude="-139.04202" country.iso2="PF" feature_code="PPL" state.geoname_id="4019991" timezone="Pacific/Marquesas" />
+  <City geoname_id="4030556" name="Rikitea" latitude="-23.12322" longitude="-134.96858" country.iso2="PF" feature_code="PPL" state.geoname_id="4030621" timezone="Pacific/Gambier" />
+  <City geoname_id="4033062" name="Vaitoare" latitude="-16.67618" longitude="-151.45743" country.iso2="PF" feature_code="PPL" state.geoname_id="4034366" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033077" name="Vaitape" latitude="-16.50741" longitude="-151.74913" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033094" name="Vairao" latitude="-17.78333" longitude="-149.28333" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033205" name="Uturoa" latitude="-16.73022" longitude="-151.44256" country.iso2="PF" feature_code="PPLA" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033243" name="Tukuhora" latitude="-17.34619" longitude="-145.51729" country.iso2="PF" feature_code="PPL" state.geoname_id="4030621" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033295" name="Tohautu" latitude="-17.76099" longitude="-149.31676" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033356" name="Tiarei" latitude="-17.53333" longitude="-149.33333" country.iso2="PF" feature_code="PPL" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033375" name="Tevaitoa" latitude="-16.79139" longitude="-151.48893" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033514" name="Teavaro" latitude="-17.5" longitude="-149.76667" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033543" name="Teahupoo" latitude="-17.84645" longitude="-149.26682" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033557" name="Tautira" latitude="-17.74744" longitude="-149.16123" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033566" name="Taunoa" latitude="-17.75139" longitude="-149.35602" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033779" name="Punaauia" latitude="-17.63333" longitude="-149.6" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033792" name="Pueu" latitude="-17.73831" longitude="-149.22376" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033838" name="Pirae" latitude="-17.52985" longitude="-149.55119" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033910" name="Papetoai" latitude="-17.49538" longitude="-149.87437" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033936" name="Papeete" latitude="-17.5347" longitude="-149.56843" country.iso2="PF" feature_code="PPLC" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033951" name="Papao" latitude="-17.75" longitude="-149.55" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4033958" name="Paopao" latitude="-17.51863" longitude="-149.82193" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034005" name="Paea" latitude="-17.68333" longitude="-149.58333" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034022" name="Otutara" latitude="-17.77207" longitude="-149.41341" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034036" name="Otepa" latitude="-18.10616" longitude="-140.9059" country.iso2="PF" feature_code="PPL" state.geoname_id="4030621" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034188" name="Moerai" latitude="-22.45133" longitude="-151.34191" country.iso2="PF" feature_code="PPL" state.geoname_id="4034366" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034228" name="Mataura" latitude="-23.34722" longitude="-149.48487" country.iso2="PF" feature_code="PPL" state.geoname_id="4034366" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034307" name="Mahina" latitude="-17.50648" longitude="-149.48899" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034320" name="Mahaena" latitude="-17.56667" longitude="-149.31667" country.iso2="PF" feature_code="PPL" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034402" name="Hitiaa" latitude="-17.6" longitude="-149.3" country.iso2="PF" feature_code="PPL" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034434" name="Haapu" latitude="-16.79217" longitude="-151.01091" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034438" name="Haapiti" latitude="-17.56352" longitude="-149.86905" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034451" name="Fitii" latitude="-16.73535" longitude="-151.0327" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034496" name="Fare" latitude="-16.7123" longitude="-151.03493" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034548" name="Faone" latitude="-17.66917" longitude="-149.30919" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034551" name="Faanui" latitude="-16.48679" longitude="-151.74102" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034561" name="Faaa" latitude="-17.55933" longitude="-149.60352" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034588" name="Avera" latitude="-22.47814" longitude="-151.35126" country.iso2="PF" feature_code="PPL" state.geoname_id="4034366" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034590" name="Avatoru" latitude="-14.94172" longitude="-147.702" country.iso2="PF" feature_code="PPL" state.geoname_id="4030621" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034636" name="Arue" latitude="-17.52764" longitude="-149.53437" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034688" name="Anau" latitude="-16.50148" longitude="-151.72135" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034741" name="Afareaitu" latitude="-17.55" longitude="-149.78333" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="4034745" name="Afaahiti" latitude="-17.74395" longitude="-149.32444" country.iso2="PF" feature_code="PPL" state.geoname_id="4034365" timezone="Pacific/Tahiti" />
+  <City geoname_id="8063344" name="Taiohae" latitude="-8.91093" longitude="-140.09972" country.iso2="PF" feature_code="PPLA" state.geoname_id="4019991" timezone="Pacific/Marquesas" />
+  <City geoname_id="8554431" name="Vaiaau" latitude="-16.85964" longitude="-151.48018" country.iso2="PF" feature_code="PPL" state.geoname_id="4034364" timezone="Pacific/Tahiti" />
+  <City geoname_id="11427336" name="Tapuarava" latitude="-18.46647" longitude="-136.46328" country.iso2="PF" feature_code="PPLA2" state.geoname_id="4030621" timezone="Pacific/Tahiti" />
+</SeedData>

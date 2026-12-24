@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BND" name="Brunei Dollar" />
+  <Country geoname_id="1820814" name="Brunei" iso2="BN" iso3="BRN" numeric_code="096" currency.code="BND" capital="Bandar Seri Begawan" continent="AS" dialling_code="673" languages="ms-BN,en-BN" timezones="Asia/Brunei" neighbours.iso2="MY" latitude="4.5" longitude="114.66667" />
+  <State geoname_id="1820068" name="Tutong" country.iso2="BN" code="BN.04" type="ADM1" latitude="4.63333" longitude="114.71667" />
+  <State geoname_id="1820106" name="Temburong" country.iso2="BN" code="BN.03" type="ADM1" latitude="4.58333" longitude="115.16667" />
+  <State geoname_id="1820818" name="Brunei-Muara District" country.iso2="BN" code="BN.02" type="ADM1" latitude="4.91667" longitude="114.91667" />
+  <State geoname_id="1820869" name="Belait" country.iso2="BN" code="BN.01" type="ADM1" latitude="4.31667" longitude="114.58333" />
+  <City geoname_id="1820071" name="Tutong" latitude="4.80278" longitude="114.64917" country.iso2="BN" feature_code="PPLA" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820187" name="Seria" latitude="4.60637" longitude="114.32476" country.iso2="BN" feature_code="PPL" state.geoname_id="1820869" timezone="Asia/Brunei" />
+  <City geoname_id="1820328" name="Kampung Panaga" latitude="4.6082" longitude="114.29574" country.iso2="BN" feature_code="PPL" state.geoname_id="1820869" timezone="Asia/Brunei" />
+  <City geoname_id="1820363" name="Muara" latitude="5.02699" longitude="115.06913" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820474" name="Kampung Labi" latitude="4.38947" longitude="114.4603" country.iso2="BN" feature_code="PPL" state.geoname_id="1820869" timezone="Asia/Brunei" />
+  <City geoname_id="1820491" name="Kuala Belait" latitude="4.58361" longitude="114.2312" country.iso2="BN" feature_code="PPLA" state.geoname_id="1820869" timezone="Asia/Brunei" />
+  <City geoname_id="1820540" name="Kampung Tanah Jambu" latitude="4.99222" longitude="114.99795" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820545" name="Telisai" latitude="4.73558" longitude="114.56324" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820546" name="Telamba" latitude="4.72964" longitude="114.56675" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820549" name="Kampung Tanjong Nangka" latitude="4.87558" longitude="114.82816" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820557" name="Liang" latitude="4.67747" longitude="114.49587" country.iso2="BN" feature_code="PPL" state.geoname_id="1820869" timezone="Asia/Brunei" />
+  <City geoname_id="1820560" name="Sungai Hanching" latitude="4.96806" longitude="114.97753" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820566" name="Subok" latitude="4.89311" longitude="114.96588" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820568" name="Kampong Sinaut" latitude="4.81541" longitude="114.74784" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820569" name="Sinarubai" latitude="4.83797" longitude="114.87473" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820574" name="Serasa" latitude="5.01761" longitude="115.05798" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820575" name="Sengkurong" latitude="4.88333" longitude="114.83333" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820577" name="Kampung Selayun" latitude="4.9024" longitude="114.84999" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820580" name="Sengkarai" latitude="4.80476" longitude="114.64558" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820582" name="Salambigar" latitude="4.97877" longitude="114.9878" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820586" name="Kampung Rimba" latitude="4.94106" longitude="114.90611" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820590" name="Rambai" latitude="4.63882" longitude="114.65148" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820593" name="Kampong Meragang" latitude="4.93333" longitude="114.91667" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820604" name="Kampung Peninjau" latitude="4.93727" longitude="114.84248" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820606" name="Penanjong" latitude="4.83793" longitude="114.68014" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820610" name="Pengkalan Batu" latitude="4.78333" longitude="114.83333" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820621" name="Kampong Pangkalan Mau" latitude="4.75834" longitude="114.74018" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820622" name="Perumahan Negara Panchor" latitude="4.96667" longitude="115.01667" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820627" name="Pad Nunok" latitude="4.71749" longitude="114.72825" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820632" name="Kampong Mulaut" latitude="4.86667" longitude="114.83333" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820635" name="Mentiri" latitude="4.97058" longitude="115.02078" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820638" name="Kampung Mata-Mata" latitude="4.90343" longitude="114.89618" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820639" name="Madewa" latitude="4.85583" longitude="114.89512" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820641" name="Lumapas" latitude="4.85" longitude="114.91667" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820642" name="Kampung Lugu" latitude="4.87492" longitude="114.80494" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820645" name="Kampong Luagan Dudok" latitude="4.81734" longitude="114.72979" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820652" name="Lamunin" latitude="4.6816" longitude="114.71537" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820653" name="Kampong Lambak A" latitude="4.96611" longitude="114.94296" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820655" name="Kupang" latitude="4.84309" longitude="114.79445" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820659" name="Kota Batu" latitude="4.88333" longitude="114.95" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820662" name="Kiudang" latitude="4.75" longitude="114.73333" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820664" name="Kampong Kiajong" latitude="4.88896" longitude="114.91912" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820665" name="Keriam" latitude="4.81603" longitude="114.6941" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820671" name="Kampong Kebia" latitude="4.77086" longitude="114.74524" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820673" name="Katok" latitude="4.91619" longitude="114.89353" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820676" name="Kapok" latitude="5.02447" longitude="115.04664" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820679" name="Junjongan" latitude="4.81032" longitude="114.85343" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820680" name="Kampung Jerudong" latitude="4.92947" longitude="114.83476" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820684" name="Kampung Pangkalan Gadong" latitude="4.9125" longitude="114.91317" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820688" name="Kampong Burong Pingai Berakas" latitude="4.9292" longitude="114.92886" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820694" name="Bukit Panggal" latitude="4.82774" longitude="114.72628" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820702" name="Kampong Birau" latitude="4.78212" longitude="114.75462" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="1820703" name="Kampong Bintauran" latitude="4.8808" longitude="114.73698" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820707" name="Kampung Beribi" latitude="4.88345" longitude="114.89485" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="1820716" name="Batu Marang" latitude="4.98203" longitude="115.03506" country.iso2="BN" feature_code="PPL" timezone="Asia/Brunei" />
+  <City geoname_id="1820903" name="Bangar" latitude="4.70861" longitude="115.07167" country.iso2="BN" feature_code="PPLA" state.geoname_id="1820106" timezone="Asia/Brunei" />
+  <City geoname_id="1820906" name="Bandar Seri Begawan" latitude="4.89035" longitude="114.94006" country.iso2="BN" feature_code="PPLC" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="11807073" name="Kulapis" latitude="4.85045" longitude="114.82322" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="12547935" name="Kampung Sungai Teraban" latitude="4.58445" longitude="114.18117" country.iso2="BN" feature_code="PPL" state.geoname_id="1820869" timezone="Asia/Brunei" />
+  <City geoname_id="13535832" name="Kampong Ayer" latitude="4.88265" longitude="114.94487" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Pontianak" />
+  <City geoname_id="13562464" name="Kampung Sungai Kelugos" latitude="4.80764" longitude="114.76379" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+  <City geoname_id="13606573" name="Bukit Bendera" latitude="4.81393" longitude="114.66288" country.iso2="BN" feature_code="PPL" state.geoname_id="1820068" timezone="Asia/Brunei" />
+  <City geoname_id="13631423" name="Kampung Batang Mitus" latitude="4.7542" longitude="114.76042" country.iso2="BN" feature_code="PPL" state.geoname_id="1820818" timezone="Asia/Brunei" />
+</SeedData>

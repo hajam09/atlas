@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="RWF" name="Rwanda Franc" />
+  <Country geoname_id="49518" name="Rwanda" iso2="RW" iso3="RWA" numeric_code="646" currency.code="RWF" capital="Kigali" continent="AF" dialling_code="250" languages="rw,en-RW,fr-RW,sw" timezones="Africa/Kigali" neighbours.iso2="TZ,CD,BI,UG" latitude="-2" longitude="30" />
+  <State geoname_id="6413337" name="Eastern Province" country.iso2="RW" code="RW.11" type="ADM1" latitude="-1.75" longitude="30.5" />
+  <State geoname_id="6413338" name="Kigali" country.iso2="RW" code="RW.12" type="ADM1" latitude="-1.91667" longitude="30.08333" />
+  <State geoname_id="6413339" name="Northern Province" country.iso2="RW" code="RW.13" type="ADM1" latitude="-1.58333" longitude="29.91667" />
+  <State geoname_id="6413340" name="Western Province" country.iso2="RW" code="RW.14" type="ADM1" latitude="-2.16667" longitude="29.33333" />
+  <State geoname_id="6413341" name="Southern Province" country.iso2="RW" code="RW.15" type="ADM1" latitude="-2.33333" longitude="29.66667" />
+  <City geoname_id="201463" name="Rwamagana" latitude="-1.9487" longitude="30.4347" country.iso2="RW" feature_code="PPLA" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="201521" name="Musanze" latitude="-1.49984" longitude="29.63497" country.iso2="RW" feature_code="PPL" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="201524" name="Ruhango" latitude="-2.2246" longitude="29.79088" country.iso2="RW" feature_code="PPLL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="201650" name="Nyagatare" latitude="-1.2952" longitude="30.3226" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="201830" name="Muhanga" latitude="-2.02269" longitude="29.70691" country.iso2="RW" feature_code="PPLL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="201841" name="Mugina" latitude="-2.1057" longitude="29.9417" country.iso2="RW" feature_code="PPL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="201865" name="Nzega" latitude="-2.479" longitude="29.5564" country.iso2="RW" feature_code="PPL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="201954" name="Mabanza" latitude="-2.0524" longitude="29.4092" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202039" name="Kinigi" latitude="-1.4426" longitude="29.5902" country.iso2="RW" feature_code="PPL" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="202048" name="Kirimbi" latitude="-2.26469" longitude="29.19644" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202061" name="Kigali" latitude="-1.94995" longitude="30.05885" country.iso2="RW" feature_code="PPLC" state.geoname_id="6413338" timezone="Africa/Kigali" />
+  <City geoname_id="202065" name="Kibuye" latitude="-2.06028" longitude="29.34778" country.iso2="RW" feature_code="PPLA" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202068" name="Kibungo" latitude="-2.1597" longitude="30.5427" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="202217" name="Gitarama" latitude="-2.07444" longitude="29.75667" country.iso2="RW" feature_code="PPLA2" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="202239" name="Gikongoro" latitude="-2.46397" longitude="29.57389" country.iso2="RW" feature_code="PPLA2" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="202300" name="Gahini" latitude="-1.8406" longitude="30.4816" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="202326" name="Cyangugu" latitude="-2.4846" longitude="28.9075" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202345" name="Shyorongi" latitude="-1.85439" longitude="29.96238" country.iso2="RW" feature_code="PPL" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="202352" name="Shangi" latitude="-2.4036" longitude="29.0059" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202557" name="Ngororero" latitude="-1.8628" longitude="29.62541" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202572" name="Ndera" latitude="-1.9495" longitude="30.1697" country.iso2="RW" feature_code="PPL" state.geoname_id="6413338" timezone="Africa/Kigali" />
+  <City geoname_id="202769" name="Kirambo" latitude="-2.3155" longitude="29.1415" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202865" name="Karengera" latitude="-2.5169" longitude="29.0326" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="202905" name="Gisenyi" latitude="-1.70278" longitude="29.25639" country.iso2="RW" feature_code="PPLA2" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="203046" name="Bushekeri" latitude="-2.4195" longitude="29.0908" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="203104" name="Byumba" latitude="-1.5763" longitude="30.0675" country.iso2="RW" feature_code="PPLA" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="203112" name="Butare" latitude="-2.59667" longitude="29.73944" country.iso2="RW" feature_code="PPL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="203119" name="Busogo" latitude="-1.5584" longitude="29.5434" country.iso2="RW" feature_code="PPL" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="203141" name="Bugarama" latitude="-2.6924" longitude="29.0077" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="384104" name="Rangiro" latitude="-2.4045" longitude="29.1606" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="384181" name="Gitesi" latitude="-2.1139" longitude="29.4022" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="384266" name="Kora" latitude="-1.6101" longitude="29.445" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="384311" name="Mukamira" latitude="-1.61112" longitude="29.49687" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="384320" name="Mukingo" latitude="-1.5394" longitude="29.5558" country.iso2="RW" feature_code="PPL" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="384437" name="Tare" latitude="-1.7152" longitude="29.9033" country.iso2="RW" feature_code="PPL" state.geoname_id="6413339" timezone="Africa/Kigali" />
+  <City geoname_id="384488" name="Ruhuha" latitude="-2.30403" longitude="30.05134" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="384535" name="Kayonza" latitude="-1.9509" longitude="30.5205" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="7021270" name="Macuba" latitude="-2.2933" longitude="29.1877" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7021332" name="Karambi" latitude="-2.31695" longitude="29.24413" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7021400" name="Kagano" latitude="-2.3429" longitude="29.0912" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7021426" name="Nyabitekeli" latitude="-2.3541" longitude="29.0298" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7021499" name="Cyato" latitude="-2.3871" longitude="29.1929" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7032689" name="Bushenge" latitude="-2.4421" longitude="28.9824" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7062967" name="Nyanza" latitude="-2.35187" longitude="29.75089" country.iso2="RW" feature_code="PPLA" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="7656357" name="Nyamata" latitude="-2.20419" longitude="30.14494" country.iso2="RW" feature_code="PPLL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="7662752" name="Gihombo" latitude="-2.21896" longitude="29.2343" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="7662813" name="Mahembe" latitude="-2.2386" longitude="29.2929" country.iso2="RW" feature_code="PPL" state.geoname_id="6413340" timezone="Africa/Kigali" />
+  <City geoname_id="11610338" name="Eglise Catholique, Centrale GIKO" latitude="-1.93653" longitude="29.8061" country.iso2="RW" feature_code="PPLL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="12718708" name="Bugaragara" latitude="-1.29289" longitude="30.40766" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+  <City geoname_id="12718709" name="Kamuhanda / Ruyenzi" latitude="-1.96571" longitude="29.98462" country.iso2="RW" feature_code="PPL" state.geoname_id="6413341" timezone="Africa/Kigali" />
+  <City geoname_id="12718710" name="Umutara" latitude="-1.29547" longitude="30.32297" country.iso2="RW" feature_code="PPL" state.geoname_id="6413337" timezone="Africa/Kigali" />
+</SeedData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCG" name="Caribbean Guilder" />
+  <Country geoname_id="7609695" name="Sint Maarten" iso2="SX" iso3="SXM" numeric_code="534" currency.code="XCG" capital="Philipsburg" continent="NA" dialling_code="599" languages="nl,en" timezones="America/Lower_Princes" neighbours.iso2="MF" />
+  <City geoname_id="3513144" name="Upper Prince’s Quarter" latitude="18.03277" longitude="-63.03075" country.iso2="SX" feature_code="PPLL" timezone="America/Lower_Princes" />
+  <City geoname_id="3513236" name="Simson Bay Village" latitude="18.03783" longitude="-63.11852" country.iso2="SX" feature_code="PPL" timezone="America/Lower_Princes" />
+  <City geoname_id="3513392" name="Philipsburg" latitude="18.026" longitude="-63.04582" country.iso2="SX" feature_code="PPLC" timezone="America/Lower_Princes" />
+  <City geoname_id="3513522" name="Lower Prince’s Quarter" latitude="18.04987" longitude="-63.03789" country.iso2="SX" feature_code="PPL" timezone="America/Lower_Princes" />
+  <City geoname_id="3513794" name="Cul de Sac" latitude="18.04852" longitude="-63.06513" country.iso2="SX" feature_code="PPLL" timezone="America/Lower_Princes" />
+  <City geoname_id="6985411" name="Koolbaai" latitude="18.04048" longitude="-63.08397" country.iso2="SX" feature_code="PPL" timezone="America/Lower_Princes" />
+  <City geoname_id="10793920" name="Little Bay" latitude="18.0264" longitude="-63.06461" country.iso2="SX" feature_code="PPL" timezone="America/Lower_Princes" />
+</SeedData>

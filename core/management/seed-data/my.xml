@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MYR" name="Malaysian Ringgit" />
+  <Country geoname_id="1733045" name="Malaysia" iso2="MY" iso3="MYS" numeric_code="458" currency.code="MYR" capital="Kuala Lumpur" continent="AS" dialling_code="60" languages="ms-MY,en,zh,ta,te,ml,pa,th" timezones="Asia/Kuala_Lumpur,Asia/Kuching" neighbours.iso2="BN,TH,ID" latitude="2.5" longitude="112.5" />
+  <State geoname_id="1733035" name="Melaka" country.iso2="MY" code="MY.04" type="ADM1" latitude="2.25" longitude="102.25" />
+  <State geoname_id="1733036" name="Terengganu" country.iso2="MY" code="MY.13" type="ADM1" latitude="5" longitude="103" />
+  <State geoname_id="1733037" name="Selangor" country.iso2="MY" code="MY.12" type="ADM1" latitude="3.16667" longitude="101.5" />
+  <State geoname_id="1733038" name="Sarawak" country.iso2="MY" code="MY.11" type="ADM1" latitude="2.5" longitude="113.5" />
+  <State geoname_id="1733039" name="Sabah" country.iso2="MY" code="MY.16" type="ADM1" latitude="5.5" longitude="117" />
+  <State geoname_id="1733040" name="Perlis" country.iso2="MY" code="MY.08" type="ADM1" latitude="6.5" longitude="100.25" />
+  <State geoname_id="1733041" name="Perak" country.iso2="MY" code="MY.07" type="ADM1" latitude="5" longitude="101" />
+  <State geoname_id="1733042" name="Pahang" country.iso2="MY" code="MY.06" type="ADM1" latitude="3.5" longitude="102.75" />
+  <State geoname_id="1733043" name="Negeri Sembilan" country.iso2="MY" code="MY.05" type="ADM1" latitude="2.75" longitude="102.16667" />
+  <State geoname_id="1733044" name="Kelantan" country.iso2="MY" code="MY.03" type="ADM1" latitude="5.33333" longitude="102" />
+  <State geoname_id="1733046" name="Kuala Lumpur" country.iso2="MY" code="MY.14" type="ADM1" latitude="3.14309" longitude="101.68653" />
+  <State geoname_id="1733047" name="Penang" country.iso2="MY" code="MY.09" type="ADM1" latitude="5.37677" longitude="100.25848" />
+  <State geoname_id="1733048" name="Kedah" country.iso2="MY" code="MY.02" type="ADM1" latitude="6" longitude="100.66667" />
+  <State geoname_id="1733049" name="Johor" country.iso2="MY" code="MY.01" type="ADM1" latitude="2" longitude="103.5" />
+  <State geoname_id="1734240" name="Labuan" country.iso2="MY" code="MY.15" type="ADM1" latitude="5.33333" longitude="115.2" />
+  <State geoname_id="1996552" name="Putrajaya" country.iso2="MY" code="MY.17" type="ADM1" latitude="2.91667" longitude="101.7" />
+  <City geoname_id="1222387" name="Padang Mat Sirat" latitude="6.35423" longitude="99.73404" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1222391" name="Ayer Hangat" latitude="6.42062" longitude="99.82199" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1222396" name="Kuah" latitude="6.32649" longitude="99.8432" country.iso2="MY" feature_code="PPLA2" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732602" name="Jerantut" latitude="3.936" longitude="102.3626" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732637" name="Maran" latitude="3.586" longitude="102.773" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732656" name="Ceruh" latitude="3.9042" longitude="101.8132" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732661" name="Kampung Dong" latitude="3.8959" longitude="101.8947" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732663" name="Raub" latitude="3.7899" longitude="101.857" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732664" name="Teras" latitude="3.742" longitude="101.8112" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732667" name="Bentung" latitude="3.5316" longitude="101.9038" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732671" name="Bukit Fraser" latitude="3.7126" longitude="101.7412" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732672" name="Tanjong Malim" latitude="3.681" longitude="101.5198" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732675" name="Kerling" latitude="3.5908" longitude="101.6024" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732676" name="Kuala Kubu Baharu" latitude="3.5638" longitude="101.6581" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732680" name="Parit Sulung" latitude="1.976" longitude="102.8835" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732681" name="Parit Jawa" latitude="1.9577" longitude="102.6401" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732682" name="Tongkang Pechah" latitude="1.9203" longitude="102.9561" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732687" name="Batu Pahat" latitude="1.8548" longitude="102.9325" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732689" name="Semerah" latitude="1.8845" longitude="102.7832" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732696" name="Ayer Hitam" latitude="1.915" longitude="103.1808" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732698" name="Parit Raja" latitude="1.8681" longitude="103.1124" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732699" name="Layang Layang" latitude="1.8154" longitude="103.4784" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732700" name="Simpang Renggam" latitude="1.825" longitude="103.3107" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732702" name="Senggarang" latitude="1.7511" longitude="103.0494" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732704" name="Rengit" latitude="1.6807" longitude="103.1478" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732706" name="Pekan Nenas" latitude="1.51" longitude="103.5141" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732709" name="Ayer Baloi" latitude="1.5915" longitude="103.3327" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732710" name="Pontian Besar" latitude="1.5059" longitude="103.3816" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732711" name="Pontian Kechil" latitude="1.4866" longitude="103.3896" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732715" name="Kukup" latitude="1.3233" longitude="103.4426" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732721" name="Kampung Pasir Gudang Baru" latitude="1.4726" longitude="103.878" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732722" name="Pasir Gudang" latitude="1.462" longitude="103.9053" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732724" name="Kampung Larkin Lama" latitude="1.5024" longitude="103.744" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732730" name="Mawai" latitude="1.8685" longitude="103.9568" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732734" name="Kampung Sedenak" latitude="1.7114" longitude="103.5276" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732738" name="Kota Tinggi" latitude="1.7381" longitude="103.8999" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732740" name="Kampung Seelong" latitude="1.63" longitude="103.6957" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732741" name="Taman Senai" latitude="1.6006" longitude="103.6419" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732742" name="Kulai" latitude="1.6561" longitude="103.6032" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732744" name="Kampung Kangkar Pulai" latitude="1.5591" longitude="103.5863" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732745" name="Skudai" latitude="1.53741" longitude="103.65779" country.iso2="MY" feature_code="PPLX" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732746" name="Kempas" latitude="1.5489" longitude="103.6965" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732747" name="Pelentong" latitude="1.5243" longitude="103.824" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732750" name="Masai" latitude="1.4907" longitude="103.8788" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732752" name="Johor Bahru" latitude="1.4655" longitude="103.7578" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732753" name="Tampoi" latitude="1.498" longitude="103.704" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732755" name="Gelang Patah" latitude="1.4484" longitude="103.5873" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732770" name="Kangkar Sedili Kecil" latitude="1.75" longitude="104.15" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732785" name="Pengerang" latitude="1.3651" longitude="104.1118" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732805" name="Paloh" latitude="2.1904" longitude="103.1963" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732811" name="Kluang" latitude="2.03046" longitude="103.31689" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732812" name="Niyor" latitude="2.0945" longitude="103.2807" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732814" name="Yong Peng" latitude="2.0136" longitude="103.0659" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732826" name="Mersing" latitude="2.4312" longitude="103.8405" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732846" name="Segamat" latitude="2.5148" longitude="102.8158" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732857" name="Tangkak" latitude="2.2673" longitude="102.5453" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732858" name="Gerisek" latitude="2.2097" longitude="102.7095" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732859" name="Pagoh" latitude="2.1495" longitude="102.7704" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732863" name="Bandar Sungai Mati" latitude="2.1467" longitude="102.5655" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732869" name="Muar" latitude="2.0442" longitude="102.5689" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732871" name="Bakri" latitude="2.0441" longitude="102.6527" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732877" name="Labis" latitude="2.385" longitude="103.021" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732883" name="Bekok" latitude="2.2972" longitude="103.1302" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732884" name="Chaah" latitude="2.249" longitude="103.048" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732891" name="Kuala Selangor" latitude="3.35" longitude="101.25" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732892" name="Batang Berjuntai" latitude="3.38333" longitude="101.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732893" name="Batu Arang" latitude="3.31667" longitude="101.46667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732901" name="Kapar" latitude="3.13333" longitude="101.38333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732902" name="Meru" latitude="3.13622" longitude="101.4394" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732903" name="Shah Alam" latitude="3.08507" longitude="101.53281" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732905" name="Klang" latitude="3.03667" longitude="101.44333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732910" name="Gedangsa" latitude="3.73333" longitude="101.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732915" name="Cangkat Jong" latitude="3.9851" longitude="101.1237" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732927" name="Sungkai" latitude="4" longitude="101.31667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732931" name="Slim River" latitude="3.83333" longitude="101.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732938" name="Sekinchan" latitude="3.5074" longitude="101.1041" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732945" name="Cukai" latitude="4.25" longitude="103.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1732955" name="Kemasik" latitude="4.4256" longitude="103.4538" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1733023" name="Kuala Lipis" latitude="4.1842" longitude="102.0468" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1733331" name="Val Dor" latitude="5.25198" longitude="100.49046" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1733353" name="Papar" latitude="5.73333" longitude="115.93333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733366" name="Bongawan" latitude="5.53333" longitude="115.85" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733376" name="Kuala Penyu" latitude="5.5714" longitude="115.5984" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733432" name="Kota Kinabalu" latitude="5.9749" longitude="116.0724" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733438" name="Donggongon" latitude="5.90702" longitude="116.10146" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733440" name="Putatan" latitude="5.9258" longitude="116.06094" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733449" name="Kinarut" latitude="5.8231" longitude="116.0466" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733468" name="Tambunan" latitude="5.71667" longitude="116.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733502" name="Ranau" latitude="5.9538" longitude="116.6641" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733635" name="Kampung Kunak" latitude="4.68577" longitude="118.24908" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733697" name="Semporna" latitude="4.48178" longitude="118.61119" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733734" name="Kampong Indarasabak" latitude="4.2995" longitude="118.16725" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733782" name="Labuan" latitude="5.28028" longitude="115.2475" country.iso2="MY" feature_code="PPLA" state.geoname_id="1734240" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1733868" name="Sipitang" latitude="5.07903" longitude="115.54964" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733874" name="Beaufort" latitude="5.3473" longitude="115.7455" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733885" name="Tenom" latitude="5.11922" longitude="115.93719" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1733953" name="Lahad Datu" latitude="5.02298" longitude="118.32897" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734020" name="Beluran" latitude="5.8956" longitude="117.5557" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734052" name="Sandakan" latitude="5.8402" longitude="118.1179" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734098" name="Keningau" latitude="5.3378" longitude="116.1602" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734114" name="Bandar Nabawan" latitude="5.0393" longitude="116.4274" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734116" name="Eburu" latitude="4.6" longitude="115.71667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734188" name="Wallace Bay" latitude="4.2555" longitude="117.6678" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734199" name="Tawau" latitude="4.24482" longitude="117.89115" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1734308" name="Dungun" latitude="4.775" longitude="103.4162" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734313" name="Paka" latitude="4.6374" longitude="103.4368" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734316" name="Kertih" latitude="4.5141" longitude="103.4483" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734346" name="Kampung Kuala Balah" latitude="5.41667" longitude="101.91667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734372" name="Gerik" latitude="5.41667" longitude="101.13333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734389" name="Lunas" latitude="5.43058" longitude="100.53012" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734393" name="Kulim" latitude="5.36499" longitude="100.56177" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734395" name="Mahang" latitude="5.32511" longitude="100.74866" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734399" name="Selama" latitude="5.2236" longitude="100.69262" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734402" name="Redang Panjang" latitude="5.11667" longitude="100.78333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734407" name="Bandar Baharu" latitude="5.13428" longitude="100.49549" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734408" name="Alur Pongsu" latitude="5.03333" longitude="100.58333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734409" name="Bagan Serai" latitude="5.0108" longitude="100.54101" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734418" name="Padang Serai" latitude="5.51307" longitude="100.55356" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734439" name="Bedong" latitude="5.72743" longitude="100.50876" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734444" name="Kampung Kupang" latitude="5.63638" longitude="100.84517" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734445" name="Pulai" latitude="5.65489" longitude="100.89541" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734460" name="Kampung Air Lanas" latitude="5.77613" longitude="101.88504" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734464" name="Kampung Jeli" latitude="5.7" longitude="101.83333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734506" name="Siburan" latitude="1.36667" longitude="110.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1734537" name="Tebedu" latitude="1.02656" longitude="110.36331" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1734539" name="Bau" latitude="1.41667" longitude="110.15" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1734559" name="Sebuyau" latitude="1.51667" longitude="110.93333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1734575" name="Kampung Cangkat Jering" latitude="4.78333" longitude="100.71667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734576" name="Simpang Empat" latitude="4.95" longitude="100.63333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734577" name="Kamunting" latitude="4.88333" longitude="100.73333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734579" name="Batu Kurau" latitude="4.96667" longitude="100.8" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734582" name="Kampung Enggor" latitude="4.82577" longitude="100.97038" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734586" name="Taiping" latitude="4.85" longitude="100.73333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734594" name="Padang Rengas" latitude="4.76667" longitude="100.85" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734595" name="Terung" latitude="4.71667" longitude="100.73333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734599" name="Kuala Kangsar" latitude="4.76667" longitude="100.93333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734607" name="Beruas" latitude="4.5" longitude="100.78333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734615" name="Berincang" latitude="4.49112" longitude="101.38694" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734626" name="Chemor" latitude="4.7211" longitude="101.1189" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734629" name="Tanjung Rambutan" latitude="4.6706" longitude="101.1546" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734634" name="Ipoh" latitude="4.5841" longitude="101.0829" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734637" name="Lahat" latitude="4.5388" longitude="101.0365" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734639" name="Menglembu" latitude="4.5594" longitude="101.0484" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734651" name="Gua Musang" latitude="4.88441" longitude="101.96857" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734705" name="Kuala Terengganu" latitude="5.3302" longitude="103.1408" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734715" name="Marang" latitude="5.2056" longitude="103.2059" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734718" name="Ajil" latitude="5.0829" longitude="103.0857" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734721" name="Kampung Teluk Kemang" latitude="2.46146" longitude="101.85951" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734727" name="Pasir Panjang" latitude="2.4322" longitude="101.9352" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734728" name="Kampung Kuala Linggi" latitude="2.38527" longitude="101.97311" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734736" name="Lubok China" latitude="2.4536" longitude="102.0695" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734738" name="Tampin" latitude="2.4701" longitude="102.2302" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734739" name="Kampung Tebong" latitude="2.4382" longitude="102.3269" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734741" name="Nyalas" latitude="2.4338" longitude="102.4714" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734745" name="Alor Gajah" latitude="2.3804" longitude="102.2089" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734748" name="Durian Tunggal" latitude="2.3125" longitude="102.2805" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734749" name="Rembia" latitude="2.328" longitude="102.2101" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734753" name="Kampung Ayer Keroh" latitude="2.2654" longitude="102.2801" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734755" name="Ayer Molek" latitude="2.2028" longitude="102.3172" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734757" name="Sungai Udang" latitude="2.269" longitude="102.1427" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734759" name="Malacca" latitude="2.196" longitude="102.2405" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734760" name="Teluk Mas" latitude="2.1654" longitude="102.322" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734761" name="Kampung Umbai" latitude="2.1586" longitude="102.3475" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734762" name="Merlimau" latitude="2.1449" longitude="102.4251" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734768" name="Teluk Panglima Garang" latitude="2.90796" longitude="101.46877" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734769" name="Pelabuhan Klang" latitude="2.99959" longitude="101.39287" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734781" name="Banting" latitude="2.8136" longitude="101.50185" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734783" name="Morib" latitude="2.7518" longitude="101.44433" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734793" name="Jenjarum" latitude="2.8724" longitude="101.49484" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734797" name="Bangi" latitude="2.9" longitude="101.78333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734798" name="Semenyih" latitude="2.9516" longitude="101.843" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734800" name="Kuala Klawang" latitude="2.9395" longitude="102.0704" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734803" name="Lenggeng" latitude="2.8558" longitude="101.9424" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734804" name="Mantin" latitude="2.8243" longitude="101.8949" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734810" name="Seremban" latitude="2.7297" longitude="101.9381" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734814" name="Rantau" latitude="2.5902" longitude="101.9629" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734815" name="Port Dickson" latitude="2.52462" longitude="101.79651" country.iso2="MY" feature_code="PPLA2" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734821" name="Sepang" latitude="2.6931" longitude="101.7498" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734826" name="Taman Senawang Indah" latitude="2.691" longitude="101.989" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734830" name="Simpang Pertang" latitude="2.9434" longitude="102.2589" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734833" name="Titi" latitude="2.9983" longitude="102.0765" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734839" name="Bahau" latitude="2.8079" longitude="102.4049" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734841" name="Kuala Pilah" latitude="2.7389" longitude="102.2487" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734854" name="Rembau" latitude="2.5897" longitude="102.0913" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734860" name="Gemencheh" latitude="2.5331" longitude="102.3989" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734879" name="Buloh Kasap" latitude="2.5536" longitude="102.764" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734881" name="Batu Anam" latitude="2.5825" longitude="102.711" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734883" name="Rompin" latitude="2.7083" longitude="102.5047" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734885" name="Gemas" latitude="2.5832" longitude="102.6117" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734897" name="Padang Endau" latitude="2.65568" longitude="103.61504" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734914" name="Kuala Rompin" latitude="2.81667" longitude="103.48333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734949" name="Kampung Tekek" latitude="2.8147" longitude="104.1592" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734971" name="Pekan" latitude="3.4836" longitude="103.3996" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1734978" name="Nenasi" latitude="3.1373" longitude="103.4444" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735004" name="Bukit Ibam" latitude="3.1637" longitude="102.9777" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735011" name="Karak" latitude="3.4" longitude="102.03333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735018" name="Mentakab" latitude="3.4854" longitude="102.3484" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735022" name="Temerluh" latitude="3.4506" longitude="102.4176" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735069" name="Kampung Teluk Air Tawar" latitude="5.48333" longitude="100.38333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735074" name="Batu Feringgi" latitude="5.4709" longitude="100.24529" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735076" name="Butterworth" latitude="5.3991" longitude="100.36382" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735077" name="Perai" latitude="5.38333" longitude="100.38333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735079" name="Bukit Mertajam" latitude="5.36301" longitude="100.4667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735082" name="Simpang Empat" latitude="5.2818" longitude="100.47768" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735084" name="Sungai Bakap" latitude="5.22231" longitude="100.49541" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735086" name="Nibong Tebal" latitude="5.16586" longitude="100.47793" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735088" name="Kampung Sungai Acheh" latitude="5.15172" longitude="100.42482" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735089" name="Parit Buntar" latitude="5.12671" longitude="100.49316" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735090" name="Bagan Tiang" latitude="5.11667" longitude="100.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735091" name="Tanjung Piandang" latitude="5.07236" longitude="100.38105" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735092" name="Kuala Kurau" latitude="5.01821" longitude="100.42824" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735093" name="Tasek Glugor" latitude="5.48032" longitude="100.49849" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735095" name="Kampung Pantai Aceh" latitude="5.41569" longitude="100.19585" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735096" name="Balik Pulau" latitude="5.34916" longitude="100.23938" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735102" name="Bayan Lepas" latitude="5.29992" longitude="100.26052" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735106" name="George Town" latitude="5.41123" longitude="100.33543" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735118" name="Kuala Geris" latitude="5.38333" longitude="102.06667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735121" name="Dabong" latitude="5.37676" longitude="102.00968" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735133" name="Kampung Bukit Tinggi, Bentong" latitude="3.34944" longitude="101.82631" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735144" name="Rasa" latitude="3.4955" longitude="101.6294" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735147" name="Hulu Yam Lama" latitude="3.4537" longitude="101.6413" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735148" name="Serendah" latitude="3.3646" longitude="101.6041" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735150" name="Rawang" latitude="3.3213" longitude="101.5767" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735153" name="Sungai Buloh" latitude="3.21" longitude="101.561" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735154" name="Batu Tiga" latitude="3.078" longitude="101.547" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735158" name="Petaling Jaya" latitude="3.10726" longitude="101.60671" country.iso2="MY" feature_code="PPLA2" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735161" name="Kuala Lumpur" latitude="3.1412" longitude="101.68653" country.iso2="MY" feature_code="PPLC" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735162" name="Setapak" latitude="3.207" longitude="101.727" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735166" name="Batu Caves" latitude="3.238" longitude="101.682" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735168" name="Ampang" latitude="3.15" longitude="101.76667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735172" name="Hulu Langat" latitude="3.1137" longitude="101.8142" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735179" name="Bagan Datuk" latitude="3.9899" longitude="100.7819" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735188" name="Hutan Melintang" latitude="3.8766" longitude="100.9328" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735195" name="Sabak Bernam" latitude="3.7698" longitude="100.9879" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735199" name="Sungai Besar" latitude="3.6746" longitude="100.9867" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735222" name="Sungai Lembing" latitude="3.9178" longitude="103.0361" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735227" name="Kuantan" latitude="3.8077" longitude="103.326" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735244" name="Kuala Pahang" latitude="3.5321" longitude="103.4619" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735254" name="Gambang" latitude="3.7068" longitude="103.1002" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735258" name="Mambang Di Awan" latitude="4.26667" longitude="101.15" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735262" name="Tanah Rata" latitude="4.46361" longitude="101.3763" country.iso2="MY" feature_code="PPLA2" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735263" name="Ringlet" latitude="4.4155" longitude="101.3836" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735265" name="Sungai Siput" latitude="4.3945" longitude="101.1947" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735267" name="Gopeng" latitude="4.4715" longitude="101.1663" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735268" name="Batu Gajah" latitude="4.46916" longitude="101.04107" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735272" name="Malim Nawar" latitude="4.3506" longitude="101.1188" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735274" name="Kampar" latitude="4.3" longitude="101.15" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735276" name="Cenderiang" latitude="4.26667" longitude="101.23333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735282" name="Tapah Road" latitude="4.16667" longitude="101.2" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735287" name="Bidur" latitude="4.11667" longitude="101.28333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735339" name="Mukah" latitude="2.89435" longitude="112.09145" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735404" name="Tatau" latitude="2.88333" longitude="112.85" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735406" name="Balingian" latitude="2.93057" longitude="112.54135" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735421" name="Kampung Gula" latitude="4.93333" longitude="100.46667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735433" name="Parit" latitude="4.48333" longitude="100.91667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735434" name="Pusing" latitude="4.4941" longitude="101.0079" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735439" name="Kampung Lambor Kanan" latitude="4.2664" longitude="100.9044" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735447" name="Pangkor" latitude="4.2134" longitude="100.5747" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735450" name="Lumut" latitude="4.2323" longitude="100.6298" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735453" name="Sitiawan" latitude="4.2168" longitude="100.6996" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735459" name="Teluk Intan" latitude="4.02219" longitude="101.02083" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735476" name="Kampung Kuala Muda" latitude="5.5744" longitude="100.33984" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735477" name="Taman Kota Sarang Semut" latitude="5.97907" longitude="100.39993" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735479" name="Kampung Kobah" latitude="5.96667" longitude="100.43333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735485" name="Gurun" latitude="5.81717" longitude="100.47381" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735489" name="Yan Besar" latitude="5.7989" longitude="100.37264" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735498" name="Sungai Petani" latitude="5.647" longitude="100.48772" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735506" name="Kepala Batas" latitude="5.51707" longitude="100.4265" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735518" name="Keruh" latitude="5.71667" longitude="101" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735533" name="Melor" latitude="5.96561" longitude="102.29422" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735535" name="Ketereh" latitude="5.95701" longitude="102.24817" country.iso2="MY" feature_code="PPLA3" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735543" name="Pulai Chondong" latitude="5.87133" longitude="102.23177" country.iso2="MY" feature_code="PPLA3" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735545" name="Pasir Puteh" latitude="5.83333" longitude="102.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735546" name="Cherang Ruku" latitude="5.87062" longitude="102.49479" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735553" name="Tanah Merah" latitude="5.8" longitude="102.15" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735572" name="Kuala Krai" latitude="5.5313" longitude="102.19925" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1735634" name="Kuching" latitude="1.55" longitude="110.33333" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735681" name="Simunjan" latitude="1.38333" longitude="110.75" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735753" name="Pantu" latitude="1.13968" longitude="111.11771" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735756" name="Lingga" latitude="1.35" longitude="111.16667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735799" name="Sri Aman" latitude="1.24722" longitude="111.45278" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735828" name="Belawai" latitude="2.23333" longitude="111.21667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735837" name="Sarikei" latitude="2.11667" longitude="111.51667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735851" name="Maradong" latitude="2.08333" longitude="111.61667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735881" name="Binatang" latitude="2.16667" longitude="111.63333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735889" name="Julau" latitude="2.01667" longitude="111.91667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735902" name="Sibu" latitude="2.3" longitude="111.81667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1735963" name="Pakan" latitude="1.88333" longitude="111.68333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736097" name="Kampung Oran" latitude="6.46529" longitude="100.24558" country.iso2="MY" feature_code="PPL" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736108" name="Kampung Titi Tinggi" latitude="6.63726" longitude="100.26271" country.iso2="MY" feature_code="PPL" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736123" name="Kampung Chuping" latitude="6.5013" longitude="100.25576" country.iso2="MY" feature_code="PPL" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736268" name="Alor Janggus" latitude="6.17386" longitude="100.31156" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736269" name="Kampung Asun" latitude="6.33333" longitude="100.33333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736278" name="Kangar" latitude="6.4414" longitude="100.19862" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736283" name="Bukit Kayu Hitam" latitude="6.51668" longitude="100.41893" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736284" name="Changloon" latitude="6.43422" longitude="100.43133" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736287" name="Kodiang" latitude="6.39638" longitude="100.30755" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736292" name="Kuala Perlis" latitude="6.4" longitude="100.13333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736294" name="Padang Sira" latitude="6.36211" longitude="100.33954" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736299" name="Kuala Sanglang" latitude="6.26116" longitude="100.19644" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736302" name="Jitra" latitude="6.26812" longitude="100.42167" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736303" name="Kepala Batas" latitude="6.20411" longitude="100.40754" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736305" name="Kuala Kedah" latitude="6.1" longitude="100.3" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736308" name="Langgar" latitude="6.14762" longitude="100.43238" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736309" name="Alor Setar" latitude="6.12104" longitude="100.36014" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736314" name="Tokai" latitude="6.02867" longitude="100.40691" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736316" name="Kangkong" latitude="6.0005" longitude="100.34463" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736326" name="Sintok" latitude="6.44233" longitude="100.5235" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736331" name="Kuala Nerang" latitude="6.25844" longitude="100.61264" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736338" name="Pokok Sena" latitude="6.17055" longitude="100.51885" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736356" name="Tumpat" latitude="6.19775" longitude="102.17098" country.iso2="MY" feature_code="PPLA2" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736363" name="Pengkalan Chepa" latitude="6.17471" longitude="102.28802" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736366" name="Wakaf Baharu" latitude="6.11667" longitude="102.2" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736370" name="Rantau Panjang" latitude="6.0219" longitude="101.9767" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736372" name="Pasir Mas" latitude="6.04934" longitude="102.13987" country.iso2="MY" feature_code="PPLA2" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736376" name="Kota Bharu" latitude="6.12361" longitude="102.24333" country.iso2="MY" feature_code="PPLA" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736400" name="Kuala Besut" latitude="5.83303" longitude="102.55514" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736405" name="Jertih" latitude="5.7336" longitude="102.4897" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1736458" name="Kudat" latitude="6.88732" longitude="116.82364" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1736509" name="Bandau" latitude="6.5205" longitude="116.7534" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1736633" name="Kampung Kundassang" latitude="5.9824" longitude="116.5712" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1736660" name="Kota Belud" latitude="6.351" longitude="116.4305" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1736716" name="Spaoh" latitude="1.5" longitude="111.5" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736718" name="Roban" latitude="1.91667" longitude="111.33333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736722" name="Pusa" latitude="1.58333" longitude="111.25" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736734" name="Debak" latitude="1.56667" longitude="111.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736748" name="Budu" latitude="1.76667" longitude="111.5" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736754" name="Maludam" latitude="1.65" longitude="111.03333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736760" name="Saratok" latitude="1.73333" longitude="111.33333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736773" name="Kampung Kuala Matu" latitude="2.71667" longitude="111.46667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736781" name="Daro" latitude="2.51688" longitude="111.43002" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736827" name="Oya" latitude="2.86667" longitude="111.88333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736831" name="Igan" latitude="2.82281" longitude="111.70794" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736834" name="Matu" latitude="2.68333" longitude="111.53333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736868" name="Lubok Antu" latitude="1.04186" longitude="111.83398" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736870" name="Engkilili" latitude="1.13864" longitude="111.66665" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736902" name="Betong" latitude="1.4" longitude="111.51667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736929" name="Dalat" latitude="2.66667" longitude="112.08333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1736973" name="Kanowit" latitude="2.1" longitude="112.15" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737012" name="Lundu" latitude="1.67439" longitude="109.85171" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737015" name="Sematan" latitude="1.8" longitude="109.76667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737184" name="Song" latitude="2.01667" longitude="112.55" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737185" name="Kapit" latitude="1.99546" longitude="112.93254" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737224" name="Batu Niah" latitude="3.8" longitude="113.75" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737247" name="Niah" latitude="3.86203" longitude="113.71521" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737314" name="Belaga" latitude="2.7" longitude="113.78333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737486" name="Bintulu" latitude="3.16667" longitude="113.03333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737489" name="Sebauh" latitude="3.11667" longitude="113.26667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737585" name="Trusan" latitude="4.78486" longitude="115.27463" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737589" name="Lawas" latitude="4.8604" longitude="115.409" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737628" name="Sundar" latitude="4.88953" longitude="115.20752" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737694" name="Nanga Medamit" latitude="4.46667" longitude="114.91667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737714" name="Limbang" latitude="4.75477" longitude="115.01011" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737761" name="Long Bedian" latitude="3.8" longitude="114.73333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737919" name="Marudi" latitude="4.18333" longitude="114.31667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737936" name="Beluru" latitude="3.98333" longitude="114.1" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1737957" name="Long Lama" latitude="3.76667" longitude="114.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1738030" name="Bekenu" latitude="4.05392" longitude="113.84407" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1738050" name="Miri" latitude="4.39928" longitude="113.99163" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1738060" name="Kuala Baram" latitude="4.5855" longitude="113.98974" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1738294" name="Ulu Tiram" latitude="1.6" longitude="103.81667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1738403" name="Ulu Kinta" latitude="4.66667" longitude="101.21667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1738412" name="Ulu Kelang" latitude="3.18" longitude="101.773" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1740736" name="Teluk Bahang" latitude="5.45834" longitude="100.21541" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1740836" name="Telaga Batu" latitude="5.46667" longitude="100.23333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1741550" name="Tanjung Tokong" latitude="5.46061" longitude="100.30742" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1741562" name="Tanjung Sepat" latitude="2.6579" longitude="101.5629" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1742667" name="Sungai Pelek New Village" latitude="2.65" longitude="101.7" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1742731" name="Sungai Lalang" latitude="5.6998" longitude="100.51449" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1742741" name="Sungai Kob" latitude="5.42998" longitude="100.64484" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1742800" name="Sungai Durian" latitude="4.31667" longitude="101.05" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1742815" name="Sungai Dua" latitude="5.44266" longitude="100.42972" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1742906" name="Sungai Sumun" latitude="3.8915" longitude="100.8532" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1743587" name="Simpang" latitude="4.81667" longitude="100.7" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1744246" name="Seri Kembangan" latitude="3.03333" longitude="101.71667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1744288" name="Serian" latitude="1.16667" longitude="110.56667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1744366" name="Serdang" latitude="5.20372" longitude="100.62476" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1744508" name="Seputeh" latitude="3.11667" longitude="101.68333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1744763" name="Sentul" latitude="3.18333" longitude="101.68333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1747706" name="Mulu" latitude="1.68333" longitude="111.38333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1748731" name="Relau" latitude="5.33096" longitude="100.28296" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1749659" name="Pulau Sebang" latitude="2.455" longitude="102.2329" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1749805" name="Pudu" latitude="3.13333" longitude="101.71667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1749822" name="Puchong" latitude="3" longitude="101.61667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1750491" name="Permatang Pasir" latitude="5.41628" longitude="100.43864" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1750500" name="Permatang Kuching" latitude="5.46339" longitude="100.38144" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1750582" name="Peringat" latitude="6.03333" longitude="102.28333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1750974" name="Ladang Seri Kundang" latitude="3.2856" longitude="101.519" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1752256" name="Pantai Remis" latitude="4.4557" longitude="100.6288" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1753004" name="Padang Besar" latitude="6.38333" longitude="100.3" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1753109" name="Kampung On Lok" latitude="2.4723" longitude="102.3829" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1753885" name="Nanga Merit" latitude="2.28333" longitude="113.13333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1756720" name="Lukut" latitude="2.5703" longitude="101.833" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1756831" name="Lubok Buntar" latitude="5.14216" longitude="100.58971" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1759378" name="Kubang Semang" latitude="5.40375" longitude="100.45745" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1759486" name="Kuang" latitude="3.2594" longitude="101.5541" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1759513" name="Kuala Sungai Baru" latitude="2.3594" longitude="102.0353" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1759537" name="Kuala Pegang" latitude="5.63623" longitude="100.80913" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1759564" name="Kuala Ketil" latitude="5.6" longitude="100.65" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1760605" name="Kepong" latitude="3.21398" longitude="101.64018" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1761242" name="Klebang Besar" latitude="2.2186" longitude="102.1995" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1761293" name="Kelapa Sawit" latitude="1.6698" longitude="103.5327" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1762110" name="Kampung Kangkar Teberau" latitude="1.532" longitude="103.7549" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1762238" name="Kampong Wang Tepus" latitude="6.25" longitude="100.48333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1762286" name="Kampung Ulu Tris" latitude="2.6677" longitude="101.6684" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1762598" name="Kampong Tok Bali" latitude="5.89174" longitude="102.48356" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1762628" name="Titi Gajah" latitude="6.20189" longitude="100.39326" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763152" name="Kampung Telaga Papan" latitude="5.76319" longitude="102.63893" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763158" name="Telaga Mas" latitude="6.16667" longitude="100.46667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763240" name="Tebengau" latitude="6.04603" longitude="100.33137" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763251" name="Kampung Tawar Besar" latitude="5.55658" longitude="100.81204" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763378" name="Kampung Tanjung Minyak" latitude="2.2666" longitude="102.2004" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763410" name="Kampung Tanjung Keling" latitude="2.2267" longitude="102.1716" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763412" name="Kampung Tanjung Karang" latitude="3.4242" longitude="101.1849" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763436" name="Kampong Tanjong Chat" latitude="6.15" longitude="102.25" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763649" name="Kampong Tajar" latitude="6.1" longitude="100.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763732" name="Kampung Sungai Udang Besar" latitude="5.16129" longitude="100.42677" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763755" name="Kampung Sungai Terap" latitude="5.29352" longitude="100.6283" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763820" name="Kampong Sungai Rusa" latitude="5.38333" longitude="100.21667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763883" name="Kampung Sungai Penchala" latitude="3.16236" longitude="101.62696" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763994" name="Kampong Sungai Kechil Ulu" latitude="5.10962" longitude="100.5438" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1763999" name="Kampung Sungai Kajang" latitude="3.4161" longitude="101.173" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764027" name="Kampung Sungai Glugur" latitude="5.36966" longitude="100.31353" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764125" name="Kampong Sungai Batu" latitude="5.31764" longitude="100.70043" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764145" name="Sungai Baharu" latitude="6.16399" longitude="100.33392" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764160" name="Kampung Sungai Ara" latitude="5.32699" longitude="100.27348" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764258" name="Kampung Sirusa" latitude="2.4957" longitude="101.8415" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764281" name="Kampung Siong" latitude="5.78863" longitude="100.90862" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764318" name="Kampung Simpang Renggam" latitude="1.8278" longitude="103.3" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764319" name="Kampung Simpang Pulai" latitude="5.71057" longitude="100.99651" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764366" name="Kampong Sijangkang" latitude="2.94048" longitude="101.46367" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764375" name="Kampong Sidam" latitude="5.53333" longitude="100.56667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764685" name="Kampung Selang" latitude="2.35" longitude="102.876" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1764913" name="Sala Kechik" latitude="5.98425" longitude="100.34923" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765022" name="Kampung Relau" latitude="5.23126" longitude="100.55593" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765106" name="Kampung Ramuan China Kechil" latitude="2.4301" longitude="102.075" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765323" name="Kampung Pulai" latitude="5.65838" longitude="100.89172" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765357" name="Kampung Pondok Upih" latitude="5.33733" longitude="100.23247" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765376" name="Lepai" latitude="6.08333" longitude="100.36667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765534" name="Kampung Permatang Pasir" latitude="5.37237" longitude="100.21089" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765613" name="Kampung Pering" latitude="6.37598" longitude="100.33644" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765718" name="Pengkalan Kundor" latitude="6.07794" longitude="100.36038" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765725" name="Kampung Pengkalan Gelong" latitude="6.19346" longitude="100.38304" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1765769" name="Pendang" latitude="5.99516" longitude="100.47885" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766120" name="Kampung Parit Panjang" latitude="5.70566" longitude="100.74618" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766249" name="Kampong Pangkal Kalong" latitude="5.91667" longitude="102.21667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766484" name="Kampung Padang Lalang" latitude="6.16368" longitude="100.3099" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766526" name="Padang Hang" latitude="6.20635" longitude="100.30177" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766541" name="Kampung Padang Cina" latitude="5.43809" longitude="100.57905" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766686" name="Kampung Naga Lilit" latitude="5.47646" longitude="100.55087" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766795" name="Kampung Minyak Beku" latitude="1.7954" longitude="102.8971" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766841" name="Kampong Merbok" latitude="5.71667" longitude="100.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1766876" name="Kampong Menumbok" latitude="5.30316" longitude="115.36997" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1767021" name="Kampong Masjid Tanah" latitude="2.35" longitude="102.11667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767194" name="Kampung Machap Baru" latitude="2.3829" longitude="102.3311" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767276" name="Kampung Lubok Merbau" latitude="6.01961" longitude="100.72932" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767431" name="Limbong" latitude="6.13333" longitude="100.41667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767492" name="Lenggong" latitude="5.10633" longitude="100.96792" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767651" name="Kampung Lalang" latitude="5.79179" longitude="100.89719" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767716" name="Kampung Labohan Dagang" latitude="2.80209" longitude="101.61963" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1767967" name="Kampung Kuala Selama" latitude="5.23816" longitude="100.68297" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1768201" name="Kobang" latitude="4.44188" longitude="118.69287" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1768286" name="Kampung Kerubong" latitude="2.2958" longitude="102.2537" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1768334" name="Kampong Datuk Keramat" latitude="3.16667" longitude="101.73333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1768664" name="Kampong Kadok" latitude="6" longitude="102.25" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1768739" name="Kampung Jerlun" latitude="6.21392" longitude="100.26581" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769014" name="Ijok" latitude="3.31667" longitude="101.4" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769120" name="Kampong Gunong" latitude="5.71667" longitude="101.75" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769612" name="Kampong Dungun" latitude="3.21667" longitude="101.31667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769646" name="Derga" latitude="6.12092" longitude="100.3893" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769741" name="Kampung Chui Chak" latitude="4.0453" longitude="101.1715" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769798" name="Kampong Cherang Hangus" latitude="6.03333" longitude="102.35" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769827" name="Kampung Cheng" latitude="2.2635" longitude="102.2179" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769833" name="Kampong Chenderong Balai" latitude="4.13333" longitude="101.08333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769924" name="Kampong Chap" latitude="6.05" longitude="102.35" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1769948" name="Kampung Cangkat Keruing" latitude="4.3775" longitude="100.6891" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770086" name="Kampong Bukit Tinggi" latitude="6.2" longitude="100.43333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770137" name="Bukit Pinang" latitude="5.93333" longitude="100.45" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770256" name="Kampung Bukit Jering" latitude="5.47746" longitude="101.90779" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770315" name="Kampung Bukit Bunga" latitude="5.83369" longitude="101.90033" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770325" name="Kampung Bukit Beruang" latitude="2.2414" longitude="102.2792" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770351" name="Kampung Bukit Baharu" latitude="2.2152" longitude="102.2851" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1770925" name="Kampung Batu Feringgi" latitude="5.46948" longitude="100.24449" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771005" name="Kampung Batang Melaka Ulu" latitude="2.4591" longitude="102.4139" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771023" name="Kampung Baru Subang" latitude="3.15" longitude="101.53333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771266" name="Kampong Bakai" latitude="5.53333" longitude="100.73333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771283" name="Kampung Baharu Paroi" latitude="2.7241" longitude="102.0007" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771287" name="Kampung Baharu Nilai" latitude="2.8033" longitude="101.7972" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771298" name="Kampong Baharu Cheras Batu Sebelas" latitude="3.05" longitude="101.76667" country.iso2="MY" feature_code="PPLX" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771304" name="Kampung Baru Balakong" latitude="3.02938" longitude="101.74714" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771419" name="Kampung Bagan" latitude="1.8481" longitude="102.8588" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771469" name="Kampung Ayer Puteh" latitude="5.18223" longitude="100.60191" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771485" name="Kampung Ayer Molek" latitude="2.2139" longitude="102.3278" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771606" name="Anak Bukit" latitude="6.184" longitude="100.37752" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1771665" name="Alor Merah" latitude="6.16667" longitude="100.38333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1772148" name="Juru" latitude="5.31201" longitude="100.44229" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1772389" name="Jinjang" latitude="3.20881" longitude="101.65623" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1772808" name="Jelutong" latitude="5.38998" longitude="100.31885" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1772983" name="Jawi" latitude="5.21525" longitude="100.49211" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1773536" name="Inanam" latitude="5.9922" longitude="116.1321" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="1774217" name="Guar Chempedak" latitude="5.85846" longitude="100.45928" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1774382" name="Glenmarie Estate" latitude="3.08333" longitude="101.58333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1775722" name="Empaong" latitude="1.41667" longitude="111.53333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="1777077" name="Cheras" latitude="3.108" longitude="101.726" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1777206" name="Chenderong" latitude="4.4091" longitude="101.0495" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1778252" name="Bukit Tengah" latitude="5.34605" longitude="100.43917" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1778262" name="Bukit Tambun" latitude="5.27179" longitude="100.4601" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1778290" name="Bukit Rambai" latitude="2.2594" longitude="102.1838" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1778385" name="Bukit Gambir" latitude="2.211" longitude="102.6546" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1778409" name="Machap" latitude="2.3862" longitude="102.2907" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1779395" name="Kampung Bertam Ulu" latitude="2.2898" longitude="102.1928" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1779790" name="Bentong Town" latitude="3.52229" longitude="101.90866" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1779926" name="Bemban" latitude="2.2684" longitude="102.3746" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1780034" name="Pantai Belimbing" latitude="2.3436" longitude="102.2567" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1780777" name="Batu Kawan" latitude="5.25822" longitude="100.42876" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1780841" name="Kampung Batu Empat" latitude="1.776" longitude="103.8736" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1780890" name="Batu Berendam" latitude="2.2487" longitude="102.246" country.iso2="MY" feature_code="PPL" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1781114" name="Batang Kali" latitude="3.4684" longitude="101.6389" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1781972" name="Bagan Pulau Ketam" latitude="3.01667" longitude="101.26667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1781996" name="Bagan Datoh" latitude="3.98333" longitude="100.78333" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1782227" name="Ayer Tawar" latitude="4.3055" longitude="100.7618" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1782366" name="Ayer Itam" latitude="5.40158" longitude="100.27815" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1782571" name="Au Long" latitude="4.85" longitude="100.71667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1887974" name="Penaga" latitude="5.52719" longitude="100.3841" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="1887985" name="Kampung Teluk Kumbar" latitude="5.289" longitude="100.247" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6619487" name="Kg Ramayah" latitude="5.88434" longitude="116.09319" country.iso2="MY" feature_code="PPLS" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="6695755" name="Templer Bestari" latitude="3.29111" longitude="101.63802" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6697380" name="Putrajaya" latitude="2.93527" longitude="101.69112" country.iso2="MY" feature_code="PPLG" state.geoname_id="1996552" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6804784" name="Kampung Kilim" latitude="6.4055" longitude="99.8502" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6804846" name="Kampung Bukit Hantu" latitude="6.36257" longitude="99.7832" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6804851" name="Kampung Baru Ulu Melaka" latitude="6.35196" longitude="99.78791" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6804974" name="Kampung Kok" latitude="6.36759" longitude="99.68252" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6804979" name="Kuala Teriang" latitude="6.36377" longitude="99.71532" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6805029" name="Kampung Batu Lima" latitude="5.79345" longitude="100.68937" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6805036" name="Kampung Bongor" latitude="5.70397" longitude="100.91426" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6805124" name="Sik" latitude="5.83333" longitude="100.75" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6805130" name="Kampung Sok" latitude="5.77361" longitude="100.73051" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6807190" name="Lengkuas" latitude="6.02782" longitude="100.38185" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6807244" name="Kampung Alor Mengkudu" latitude="6.08838" longitude="100.39167" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6807283" name="Gunong" latitude="6.19011" longitude="100.34135" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6807291" name="Simpang Empat" latitude="6.02674" longitude="100.39603" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6812544" name="Kampung Pasir Panjang" latitude="5.29823" longitude="100.18454" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6819209" name="Kampung Hutan Arau" latitude="6.42942" longitude="100.28174" country.iso2="MY" feature_code="PPL" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6823181" name="Kampung Sungai Rusa" latitude="5.38193" longitude="100.21729" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6823210" name="Batu Hitam" latitude="5.38961" longitude="100.23262" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6826913" name="Tanjung Bungah" latitude="5.46491" longitude="100.28165" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6833189" name="Glugor" latitude="5.37215" longitude="100.30708" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6847278" name="Teloi Kanan" latitude="5.71681" longitude="100.65819" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6847549" name="Tikam Batu" latitude="5.58718" longitude="100.44018" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6847550" name="Kota Kuala Muda" latitude="5.58822" longitude="100.37085" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6854630" name="Selama Kedah" latitude="5.23242" longitude="100.68284" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6862363" name="Bandar Permaisuri" latitude="5.52241" longitude="102.74854" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6875842" name="Bagan Samak" latitude="5.0895" longitude="100.56191" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6893768" name="Kampung Kuala Besut" latitude="5.83297" longitude="102.55061" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="6930887" name="Cyberjaya" latitude="2.92281" longitude="101.65718" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7068135" name="Kampung Lemal" latitude="6.03021" longitude="102.14126" country.iso2="MY" feature_code="PPLA3" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7302815" name="Bandar Labuan" latitude="5.28319" longitude="115.25371" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="7473418" name="Bercham" latitude="4.6411" longitude="101.1393" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7473443" name="Kampung Manjoi" latitude="4.6192" longitude="101.0685" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7566098" name="Kampung Perak" latitude="3.8682" longitude="102.5862" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7614200" name="Bandar Tenggara" latitude="1.87" longitude="103.6158" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7614203" name="Kemajuan Tanah Inas Utara dan Selatan" latitude="1.7734" longitude="103.6098" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7619698" name="Taman Mount Austin" latitude="1.5609" longitude="103.782" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7619704" name="Johor Jaya" latitude="1.5392" longitude="103.8092" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7619709" name="Taman Permas Jaya" latitude="1.511" longitude="103.8198" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620418" name="Kampung Parit Belahan Tampok" latitude="1.661" longitude="103.1936" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620438" name="Kawasan Penempatan Ulu Sungai Benut" latitude="1.7541" longitude="103.2798" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620439" name="Kawasan Penempatan Ulu Benut Tiga" latitude="1.7497" longitude="103.277" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620470" name="Kawasan Penempatan Ulu Benut Lima" latitude="1.7439" longitude="103.3207" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620531" name="Kemajuan Tanah Bukit Besar" latitude="1.7698" longitude="103.7064" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620532" name="Kemajuan Tanah Pasir Raja" latitude="1.7578" longitude="103.6742" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620534" name="Kemajuan Tanah Bukit Ramon" latitude="1.7532" longitude="103.7261" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7620592" name="Kemajuan Tanah Ulu Tebrau" latitude="1.6358" longitude="103.756" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7622196" name="Bandar Al-Muktafi Billah Shah" latitude="4.6111" longitude="103.2092" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7632907" name="Kampung Batu Sembilan Luar" latitude="4.3493" longitude="103.394" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7638949" name="Kampung Sri Jaya" latitude="3.8299" longitude="101.9277" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7650953" name="Neram Satu" latitude="4.0129" longitude="103.2766" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7650956" name="Kemajuan Tanah Bukit Goh" latitude="3.9128" longitude="103.2572" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7650969" name="Kemajuan Tanah Sungai Pancing Timur" latitude="3.8177" longitude="103.1993" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7656074" name="FELDA Bukit Damar" latitude="3.5397" longitude="102.1189" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7662105" name="Kemajuan Tanah Sungai Pancing Selatan" latitude="3.7866" longitude="103.1683" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7691751" name="Kampung Simpang Durian" latitude="3.1014" longitude="102.2222" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7697107" name="Kemajuan Tanah Tembangau" latitude="3.0321" longitude="102.5228" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7697167" name="Muadzam Shah" latitude="3.0627" longitude="103.0892" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7697699" name="Dengkil" latitude="2.86" longitude="101.6806" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7697762" name="Bandar Tun Razak" latitude="2.9029" longitude="102.8877" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7698020" name="Taman Sepang Putra" latitude="2.623" longitude="101.7027" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7698858" name="Bandar Penawar" latitude="1.5513" longitude="104.226" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7779082" name="Sri Petaling" latitude="3.06881" longitude="101.68971" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7791657" name="Kampung Kuala Sepetang" latitude="4.5429" longitude="100.6597" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7792200" name="Seri Manjung" latitude="4.1987" longitude="100.67" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7793958" name="Kampung Teh" latitude="3.9607" longitude="102.347" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7795508" name="Lurah Bilut" latitude="3.6648" longitude="101.8888" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7795548" name="Kampung Gedung Siam" latitude="3.6942" longitude="102.9635" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7795583" name="Kampung Ladang Sawit Lepar" latitude="3.5827" longitude="103.0962" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7795834" name="Selayang Baru Utara" latitude="3.2549" longitude="101.6668" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7796112" name="Kemajuan Tanah Bukit Kepayang" latitude="3.3229" longitude="102.5794" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7796214" name="Kemajuan Tanah Sebertak" latitude="3.2562" longitude="102.5975" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7796278" name="Kemajuan Tanah Tementi" latitude="3.2707" longitude="102.6076" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7796279" name="Kemajuan Tanah Rentam" latitude="3.2679" longitude="102.6228" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7796593" name="Taman Dusun Setia" latitude="2.7141" longitude="101.9644" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7797211" name="Taman Seremban Jaya" latitude="2.6831" longitude="101.97" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7797910" name="Kawasan Perindustrian Cheng" latitude="2.2618" longitude="102.2317" country.iso2="MY" feature_code="PPLX" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7798288" name="Taman Pelangi" latitude="2.428" longitude="102.6801" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7854731" name="Kemajuan Tanah Chemplak" latitude="2.38" longitude="102.944" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7854732" name="Kemajuan Tanah Chemplak Barat" latitude="2.388" longitude="102.934" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857021" name="Kangkar Baru" latitude="1.9891" longitude="103.0826" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857539" name="Kemajuan Tanah Bukit Aping Barat" latitude="1.8294" longitude="103.9901" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857567" name="Kemajuan Tanah Bukit Aping Timur" latitude="1.8348" longitude="104.0212" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857577" name="Kemajuan Tanah Simpang Waha" latitude="1.7615" longitude="104.074" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857579" name="Kemajuan Tanah Bukit Easter" latitude="1.7486" longitude="104.0777" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857580" name="Kemajuan Tanah Lok Heng Barat" latitude="1.7225" longitude="104.0913" country.iso2="MY" feature_code="PPLL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7857897" name="Pekan Serkat" latitude="1.3033" longitude="103.4894" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7858022" name="Taman Universiti" latitude="1.5331" longitude="103.6155" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="7858028" name="Kampung Jelutong Tengah" latitude="1.4714" longitude="103.5675" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="8306753" name="Kemayan" latitude="3.1364" longitude="102.362" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="8356577" name="Linggi" latitude="2.4857" longitude="102.0096" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="8379299" name="Data Kakus" latitude="2.65465" longitude="113.62249" country.iso2="MY" feature_code="PPLL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="8504423" name="Subang Jaya" latitude="3.04384" longitude="101.58062" country.iso2="MY" feature_code="PPLX" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="8535334" name="Kemajuan Tanah Sungai Pancing Utara" latitude="3.8382" longitude="103.1598" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="8714611" name="Taman Rajawali" latitude="5.89477" longitude="118.04576" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="10063567" name="Iskandar Puteri" latitude="1.39324" longitude="103.62322" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="10103859" name="Lidung Jelo" latitude="2.64848" longitude="114.78653" country.iso2="MY" feature_code="PPLH" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="10103860" name="Long Ampan Aing or Abanang" latitude="2.65671" longitude="114.73675" country.iso2="MY" feature_code="PPLH" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="10792382" name="Putra Heights" latitude="2.99361" longitude="101.57255" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="10941913" name="Kajang" latitude="2.99424" longitude="101.78875" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="11002069" name="Pantai Cenang" latitude="6.29369" longitude="99.72786" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="11054399" name="Bukit Bintang" latitude="3.14657" longitude="101.71023" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="11054411" name="Bandar Sunway" latitude="3.0693" longitude="101.6074" country.iso2="MY" feature_code="PPLX" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="11102807" name="Tanjung Rhu" latitude="6.45212" longitude="99.82032" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="11184859" name="Seri Iskandar" latitude="4.35993" longitude="100.98491" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="11429145" name="Bandar Puncak Alam" latitude="3.2389" longitude="101.42793" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12514556" name="Kota Damansara" latitude="3.15454" longitude="101.58022" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12514620" name="Damansara Damai" latitude="3.19893" longitude="101.59184" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12523943" name="Kampung Haji Kudong" latitude="5.58314" longitude="100.36238" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12524224" name="Bandar 16 Sierra" latitude="2.97135" longitude="101.65464" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12534340" name="Kuala Nerus" latitude="5.37293" longitude="103.02053" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12535033" name="Bandar Sri Damansara" latitude="3.1903" longitude="101.61061" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12547009" name="Selangau" latitude="2.52477" longitude="112.32543" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="12557764" name="Taman Petaling" latitude="3.19916" longitude="101.64983" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12622018" name="Elmina" latitude="3.18523" longitude="101.52461" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12625525" name="Denai Alam" latitude="3.16027" longitude="101.51501" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12625526" name="Tropicana Indah" latitude="3.14165" longitude="101.59089" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12640280" name="Laman Permai" latitude="3.17374" longitude="101.54204" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12648574" name="Taman Greenwood" latitude="3.23208" longitude="101.70484" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12680194" name="Taman Melati" latitude="3.22124" longitude="101.72324" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12746668" name="Ara Damansara" latitude="3.11898" longitude="101.58656" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12746672" name="Desa Parkcity" latitude="3.18611" longitude="101.62875" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12746683" name="Kampung Setia" latitude="3.24177" longitude="101.53296" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12746838" name="Assam Jawa" latitude="3.30126" longitude="101.28754" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750559" name="Kota Sarang Samut" latitude="5.94554" longitude="100.36453" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750571" name="Mont Kiara" latitude="3.16866" longitude="101.65076" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750572" name="Taman OUG" latitude="3.07292" longitude="101.6763" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750573" name="Taman Ikan Emas" latitude="3.11619" longitude="101.7202" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750574" name="Taman Tun Dr Ismail" latitude="3.14506" longitude="101.62617" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750575" name="Bangsar" latitude="3.12945" longitude="101.67004" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750576" name="Bukit Damansara" latitude="3.15045" longitude="101.65483" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750582" name="Seremban 2" latitude="2.68982" longitude="101.90766" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750583" name="Bukit Indah" latitude="1.47999" longitude="103.65959" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750602" name="Eco Sanctuary" latitude="2.93703" longitude="101.53527" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750605" name="Batu Itam" latitude="5.39513" longitude="100.21659" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750606" name="Wangsa Maju" latitude="3.20056" longitude="101.73972" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750607" name="Seminyih" latitude="2.94761" longitude="101.84695" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750614" name="Kuchai Lama" latitude="3.08469" longitude="101.69086" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750616" name="Taman Naga Emas" latitude="3.07775" longitude="101.69758" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750617" name="Bukit Gemuroh" latitude="5.29775" longitude="100.21147" country.iso2="MY" feature_code="PPLL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750643" name="Forest City" latitude="1.33884" longitude="103.58876" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750644" name="Taman Melawati" latitude="3.21083" longitude="101.74825" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750652" name="Perling" latitude="1.48061" longitude="103.68381" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750653" name="Chaah Bahru" latitude="2.09934" longitude="103.02219" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750654" name="Mukim Pulai" latitude="1.53333" longitude="103.66667" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12750655" name="Penyabong" latitude="1.63109" longitude="104.1469" country.iso2="MY" feature_code="PPLS" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12808700" name="Seremban 3" latitude="2.67361" longitude="101.93111" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="12808701" name="Hendrop" latitude="4.719" longitude="101.5521" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13061022" name="Bandar Mahkota Cheras" latitude="3.0542" longitude="101.79844" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13100287" name="Mukim Tioman" latitude="2.7825" longitude="104.17" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13100478" name="Paya Terubong" latitude="5.37278" longitude="100.27972" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13100479" name="Bukit Jambul" latitude="5.3337" longitude="100.28996" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13100480" name="Kampung Wakaf Sku" latitude="6.11625" longitude="102.24229" country.iso2="MY" feature_code="PPL" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13100481" name="Kampung Wakaf Stan" latitude="6.07985" longitude="102.28969" country.iso2="MY" feature_code="PPLS" state.geoname_id="1733044" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13100642" name="Ujong Pasir" latitude="2.18914" longitude="102.27262" country.iso2="MY" feature_code="PPLX" state.geoname_id="1733035" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13117826" name="Behrang Stesen" latitude="3.74438" longitude="101.45125" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13117827" name="Bandar Tun Hussein Onn" latitude="3.05469" longitude="101.75939" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13117828" name="FELDA Kemansul" latitude="3.28562" longitude="102.22616" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13117900" name="Bandar Baru Enstek" latitude="2.75106" longitude="101.76544" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13117901" name="Bandar Baru Ayer Itam" latitude="5.38907" longitude="100.28177" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13117902" name="Sungai Chenaam" latitude="5.14609" longitude="100.4092" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118053" name="Gelung Pepuyu" latitude="4.36792" longitude="100.8201" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118054" name="Kota Samarahan" latitude="1.46031" longitude="110.48821" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="13118055" name="Bukit Beruntung" latitude="3.41558" longitude="101.55709" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118084" name="Felda Gugusan Adela" latitude="1.47877" longitude="104.17744" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118085" name="Sibu Jaya" latitude="2.24026" longitude="111.97135" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="13118086" name="Petagas" latitude="5.91161" longitude="116.04991" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="13118087" name="Kinabatangan" latitude="5.58602" longitude="117.85083" country.iso2="MY" feature_code="PPL" state.geoname_id="1733039" timezone="Asia/Kuching" />
+  <City geoname_id="13118089" name="Kampung Olak Lempit" latitude="2.83558" longitude="101.59472" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118091" name="Setia Alam" latitude="3.10155" longitude="101.45565" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118092" name="Brinchang" latitude="4.4911" longitude="101.38843" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118093" name="Blue Valley" latitude="4.58293" longitude="101.41418" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118094" name="Ketengah Jaya" latitude="4.57218" longitude="103.31879" country.iso2="MY" feature_code="PPL" state.geoname_id="1733036" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118095" name="Taman Sri Sinar" latitude="3.1868" longitude="101.65085" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118096" name="Bandar Kinrara" latitude="3.04926" longitude="101.64153" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118145" name="Bandar Bukit Raja" latitude="3.08737" longitude="101.43339" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118146" name="Pandamaran" latitude="3.01083" longitude="101.42081" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118147" name="Bandar Parklands" latitude="2.97457" longitude="101.45721" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118148" name="Bandar Botanic" latitude="2.98794" longitude="101.43966" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118149" name="Bandar Sri Sendayan" latitude="2.67375" longitude="101.8721" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118150" name="Bandar Springhill" latitude="2.60127" longitude="101.86408" country.iso2="MY" feature_code="PPL" state.geoname_id="1733043" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118193" name="Bandar Country Homes" latitude="3.32752" longitude="101.53106" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118194" name="Proton City" latitude="3.74287" longitude="101.5352" country.iso2="MY" feature_code="PPL" state.geoname_id="1733041" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118195" name="FELDA Soeharto" latitude="3.67963" longitude="101.39261" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118196" name="FELCRA Lubek Sireh" latitude="6.65007" longitude="100.22412" country.iso2="MY" feature_code="PPL" state.geoname_id="1733040" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118197" name="Alam Damai" latitude="3.06028" longitude="101.7408" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118198" name="SS2" latitude="3.12036" longitude="101.62246" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118220" name="Sungai Koyan" latitude="4.21864" longitude="101.8015" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118221" name="Padang Tengku" latitude="4.23238" longitude="101.98986" country.iso2="MY" feature_code="PPLL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118223" name="Sungai Jawi" latitude="5.19779" longitude="100.49244" country.iso2="MY" feature_code="PPL" state.geoname_id="1733047" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118224" name="Bandar Saujana Utama" latitude="3.20663" longitude="101.47729" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118225" name="Bukit Rahman Putra" latitude="3.21727" longitude="101.5608" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118227" name="FELDA Maokil" latitude="2.29562" longitude="102.96786" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118228" name="Setia Tropika" latitude="1.54631" longitude="103.71829" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118229" name="Bandar Tasik Puteri" latitude="3.28531" longitude="101.4741" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118230" name="Desa Petaling" latitude="3.08385" longitude="101.70895" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118231" name="Bukit Kerinchi" latitude="3.10628" longitude="101.66761" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118232" name="Kampung Baru" latitude="3.16544" longitude="101.70394" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118233" name="Titiwangsa" latitude="3.17822" longitude="101.70312" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118234" name="Metro City New Township" latitude="1.56798" longitude="110.30588" country.iso2="MY" feature_code="PPL" state.geoname_id="1733038" timezone="Asia/Kuching" />
+  <City geoname_id="13118253" name="Bandar Laguna Merbok" latitude="5.68919" longitude="100.49622" country.iso2="MY" feature_code="PPL" state.geoname_id="1733048" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118269" name="Horizon Hills" latitude="1.45768" longitude="103.64554" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118270" name="Bandar Putra Kulai" latitude="1.64958" longitude="103.62661" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118271" name="Taman Scientex" latitude="1.51219" longitude="103.9166" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118272" name="Bandar Seri Alam" latitude="1.50434" longitude="103.87525" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118273" name="FELDA Semenchu" latitude="1.56929" longitude="104.09993" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118274" name="FELDA Chini" latitude="3.37457" longitude="102.94343" country.iso2="MY" feature_code="PPL" state.geoname_id="1733042" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118275" name="Kota Warisan" latitude="2.82388" longitude="101.69365" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118276" name="Bandar Baru Salak Tinggi" latitude="2.81232" longitude="101.73562" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118277" name="Bandar Utama" latitude="3.14818" longitude="101.61407" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118278" name="Brickfields" latitude="3.12966" longitude="101.68424" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118362" name="Bukit Jalil" latitude="3.04913" longitude="101.68036" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118370" name="Mutiara Damansara" latitude="3.15724" longitude="101.60822" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118381" name="Taman Desa" latitude="3.10591" longitude="101.68683" country.iso2="MY" feature_code="PPL" state.geoname_id="1733046" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13118391" name="FELDA Taib Andak" latitude="1.7336" longitude="103.64521" country.iso2="MY" feature_code="PPL" state.geoname_id="1733049" timezone="Asia/Kuala_Lumpur" />
+  <City geoname_id="13733575" name="Taman Desa Kemandol" latitude="2.93992" longitude="101.56613" country.iso2="MY" feature_code="PPL" state.geoname_id="1733037" timezone="Asia/Kuala_Lumpur" />
+</SeedData>

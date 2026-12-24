@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ZMW" name="Zambian Kwacha" />
+  <Country geoname_id="895949" name="Zambia" iso2="ZM" iso3="ZMB" numeric_code="894" currency.code="ZMW" capital="Lusaka" continent="AF" dialling_code="260" languages="en-ZM,bem,loz,lun,lue,ny,toi" timezones="Africa/Lusaka" neighbours.iso2="ZW,TZ,MZ,CD,NA,MW,AO" latitude="-14.33333" longitude="28.5" />
+  <State geoname_id="896140" name="Western Province" country.iso2="ZM" code="ZM.01" type="ADM1" latitude="-15" longitude="24" />
+  <State geoname_id="896972" name="Southern Province" country.iso2="ZM" code="ZM.07" type="ADM1" latitude="-16.5" longitude="27" />
+  <State geoname_id="900594" name="North-Western" country.iso2="ZM" code="ZM.06" type="ADM1" latitude="-13" longitude="25" />
+  <State geoname_id="900601" name="Northern Province" country.iso2="ZM" code="ZM.05" type="ADM1" latitude="-9.75" longitude="30.75" />
+  <State geoname_id="909129" name="Lusaka Province" country.iso2="ZM" code="ZM.09" type="ADM1" latitude="-15.41667" longitude="29" />
+  <State geoname_id="909845" name="Luapula Province" country.iso2="ZM" code="ZM.04" type="ADM1" latitude="-11" longitude="29" />
+  <State geoname_id="917388" name="Eastern Province" country.iso2="ZM" code="ZM.03" type="ADM1" latitude="-13.66667" longitude="32" />
+  <State geoname_id="917524" name="Copperbelt" country.iso2="ZM" code="ZM.08" type="ADM1" latitude="-13" longitude="28" />
+  <State geoname_id="921064" name="Central Province" country.iso2="ZM" code="ZM.02" type="ADM1" latitude="-14" longitude="29" />
+  <State geoname_id="11154503" name="Muchinga" country.iso2="ZM" code="ZM.10" type="ADM1" latitude="-10.54393" longitude="32.07725" />
+  <City geoname_id="175499" name="Nchelenge" latitude="-9.34506" longitude="28.73396" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="175555" name="Nakonde" latitude="-9.34213" longitude="32.745" country.iso2="ZM" feature_code="PPL" state.geoname_id="11154503" timezone="Africa/Lusaka" />
+  <City geoname_id="175808" name="Mununga" latitude="-9.04865" longitude="29.04265" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="175961" name="Mpulungu" latitude="-8.76234" longitude="31.11405" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="175967" name="Mporokoso" latitude="-9.37273" longitude="30.12501" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="176146" name="Mbala" latitude="-8.84024" longitude="31.36587" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="176555" name="Kawambwa" latitude="-9.7915" longitude="29.07913" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="176758" name="Kaputa" latitude="-8.46887" longitude="29.66193" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="177748" name="Chiengi" latitude="-8.66043" longitude="29.16142" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="895953" name="Zambezi" latitude="-13.54323" longitude="23.10467" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="897045" name="Solwezi" latitude="-12.1688" longitude="26.38938" country.iso2="ZM" feature_code="PPLA" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="897454" name="Sinda" latitude="-14.21004" longitude="31.7629" country.iso2="ZM" feature_code="PPL" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="897456" name="Sinazongwe" latitude="-17.2614" longitude="27.46179" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="898188" name="Siavonga" latitude="-16.53818" longitude="28.70876" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="898905" name="Sesheke" latitude="-17.47593" longitude="24.29684" country.iso2="ZM" feature_code="PPL" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="898912" name="Serenje" latitude="-13.23251" longitude="30.23522" country.iso2="ZM" feature_code="PPL" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="898947" name="Senanga" latitude="-16.11667" longitude="23.26667" country.iso2="ZM" feature_code="PPL" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="899274" name="Samfya" latitude="-11.36491" longitude="29.55652" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="899825" name="Petauke" latitude="-14.24117" longitude="31.31975" country.iso2="ZM" feature_code="PPL" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="900056" name="Nyimba" latitude="-14.55656" longitude="30.8149" country.iso2="ZM" feature_code="PPL" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="901344" name="Ndola" latitude="-12.95867" longitude="28.63659" country.iso2="ZM" feature_code="PPLA" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="901766" name="Namwala" latitude="-15.75042" longitude="26.43839" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="902344" name="Nakambala" latitude="-15.83244" longitude="27.77994" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="902620" name="Mwinilunga" latitude="-11.73584" longitude="24.42926" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="902721" name="Mwense" latitude="-10.38447" longitude="28.698" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="904241" name="Mungwi" latitude="-10.1732" longitude="31.36942" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="904422" name="Mumbwa" latitude="-14.98293" longitude="27.0619" country.iso2="ZM" feature_code="PPL" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="905382" name="Mufumbwe" latitude="-13.68333" longitude="24.8" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="905395" name="Mufulira" latitude="-12.54982" longitude="28.24071" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="905789" name="Mpongwe" latitude="-13.50914" longitude="28.15504" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="905846" name="Mpika" latitude="-11.83431" longitude="31.45287" country.iso2="ZM" feature_code="PPL" state.geoname_id="11154503" timezone="Africa/Lusaka" />
+  <City geoname_id="906043" name="Monze" latitude="-16.27149" longitude="27.47724" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="906054" name="Mongu" latitude="-15.24835" longitude="23.12741" country.iso2="ZM" feature_code="PPLA" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="906221" name="Mkushi" latitude="-13.62015" longitude="29.3939" country.iso2="ZM" feature_code="PPL" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="907111" name="Mazabuka" latitude="-15.85601" longitude="27.748" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="907705" name="Manyinga" latitude="-13.41646" longitude="24.33532" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="907770" name="Mansa" latitude="-11.19976" longitude="28.89431" country.iso2="ZM" feature_code="PPLA" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="908718" name="Maamba" latitude="-17.36667" longitude="27.15" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="908913" name="Luwingu" latitude="-10.2621" longitude="29.92712" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="909137" name="Lusaka" latitude="-15.40669" longitude="28.28713" country.iso2="ZM" feature_code="PPLC" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="909299" name="Lundazi" latitude="-12.29292" longitude="33.1782" country.iso2="ZM" feature_code="PPL" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="909488" name="Lukulu" latitude="-14.37067" longitude="23.24196" country.iso2="ZM" feature_code="PPL" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="909722" name="Lubwe" latitude="-11.11654" longitude="29.64619" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="909752" name="Lubombo" latitude="-15.86698" longitude="27.87632" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="909863" name="Luanshya" latitude="-13.13667" longitude="28.41661" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="909887" name="Luangwa" latitude="-15.61667" longitude="30.41667" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="910111" name="Livingstone" latitude="-17.84194" longitude="25.85425" country.iso2="ZM" feature_code="PPLA2" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="910361" name="Limulunga" latitude="-15.09691" longitude="23.13757" country.iso2="ZM" feature_code="PPL" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="911148" name="Kitwe" latitude="-12.80243" longitude="28.21323" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="911300" name="Kazungula" latitude="-17.79356" longitude="25.27473" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="912072" name="Katete" latitude="-14.05" longitude="32.08333" country.iso2="ZM" feature_code="PPL" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="912226" name="Kataba" latitude="-11.88333" longitude="29.78333" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="912628" name="Kasempa" latitude="-13.45836" longitude="25.8338" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="912764" name="Kasama" latitude="-10.21289" longitude="31.18084" country.iso2="ZM" feature_code="PPLA" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="913029" name="Kapiri Mposhi" latitude="-13.97147" longitude="28.66985" country.iso2="ZM" feature_code="PPL" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="913323" name="Kaoma" latitude="-14.78333" longitude="24.8" country.iso2="ZM" feature_code="PPL" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="913613" name="Kansanshi" latitude="-12.09514" longitude="26.42727" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="914959" name="Kalulushi" latitude="-12.84151" longitude="28.09479" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="915086" name="Kalomo" latitude="-17.02581" longitude="26.48369" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="915285" name="Kalengwa" latitude="-13.46586" longitude="25.00271" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="915471" name="Kalabo" latitude="-14.99307" longitude="22.67926" country.iso2="ZM" feature_code="PPL" state.geoname_id="896140" timezone="Africa/Lusaka" />
+  <City geoname_id="915883" name="Kafue" latitude="-15.76911" longitude="28.18136" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="916095" name="Kabwe" latitude="-14.4469" longitude="28.44644" country.iso2="ZM" feature_code="PPLA" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="916246" name="Kabompo" latitude="-13.59268" longitude="24.20081" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="916668" name="Isoka" latitude="-10.16062" longitude="32.63353" country.iso2="ZM" feature_code="PPL" state.geoname_id="11154503" timezone="Africa/Lusaka" />
+  <City geoname_id="916938" name="Ibenga" latitude="-13.36667" longitude="28.43333" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="917011" name="Gwembe" latitude="-16.49755" longitude="27.60691" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="917688" name="Chongwe" latitude="-15.32916" longitude="28.68204" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="917748" name="Choma" latitude="-16.80889" longitude="26.9875" country.iso2="ZM" feature_code="PPLA" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="918398" name="Chisasa" latitude="-12.10932" longitude="25.49613" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="918488" name="Chirundu" latitude="-16.03577" longitude="28.84311" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="918702" name="Chipata" latitude="-13.63333" longitude="32.65" country.iso2="ZM" feature_code="PPLA" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="918905" name="Chinsali" latitude="-10.54142" longitude="32.08162" country.iso2="ZM" feature_code="PPLA" state.geoname_id="11154503" timezone="Africa/Lusaka" />
+  <City geoname_id="919009" name="Chingola" latitude="-12.52897" longitude="27.88382" country.iso2="ZM" feature_code="PPLA2" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="919544" name="Chililabombwe" latitude="-12.36475" longitude="27.82286" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="920233" name="Chibombo" latitude="-14.65685" longitude="28.07057" country.iso2="ZM" feature_code="PPL" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="920470" name="Chavuma" latitude="-13.06667" longitude="22.68333" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="920820" name="Chambishi" latitude="-12.63247" longitude="28.05367" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="920901" name="Chama" latitude="-11.21303" longitude="33.1521" country.iso2="ZM" feature_code="PPL" state.geoname_id="11154503" timezone="Africa/Lusaka" />
+  <City geoname_id="921028" name="Chadiza" latitude="-14.06779" longitude="32.43917" country.iso2="ZM" feature_code="PPL" state.geoname_id="917388" timezone="Africa/Lusaka" />
+  <City geoname_id="6695527" name="Itezhi-Tezhi" latitude="-15.73691" longitude="26.04155" country.iso2="ZM" feature_code="PPL" state.geoname_id="896972" timezone="Africa/Lusaka" />
+  <City geoname_id="7932530" name="Chilanga Township" latitude="-15.57079" longitude="28.2701" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="8298600" name="Nampundwe" latitude="-15.50819" longitude="27.92441" country.iso2="ZM" feature_code="PPL" state.geoname_id="921064" timezone="Africa/Lusaka" />
+  <City geoname_id="13132720" name="Chalimbana" latitude="-15.38546" longitude="28.70085" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132721" name="Chilongolo" latitude="-15.49236" longitude="28.16456" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132722" name="Chilubi" latitude="-11.11459" longitude="29.94634" country.iso2="ZM" feature_code="PPL" state.geoname_id="900601" timezone="Africa/Lusaka" />
+  <City geoname_id="13132723" name="Chinkuli" latitude="-15.29973" longitude="28.41596" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132724" name="Chisankane" latitude="-15.48211" longitude="28.35099" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132725" name="Chunga" latitude="-15.31737" longitude="28.26868" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132726" name="Lusaka West" latitude="-15.31864" longitude="28.11026" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132727" name="Madido" latitude="-15.35454" longitude="28.37416" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132728" name="Manyama" latitude="-12.31477" longitude="25.84862" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="13132729" name="Mapalo" latitude="-12.93688" longitude="28.67206" country.iso2="ZM" feature_code="PPL" state.geoname_id="917524" timezone="Africa/Lusaka" />
+  <City geoname_id="13132730" name="Mufumbwe" latitude="-13.13701" longitude="25.00653" country.iso2="ZM" feature_code="PPL" state.geoname_id="900594" timezone="Africa/Lusaka" />
+  <City geoname_id="13132731" name="Mwansabombwe" latitude="-9.82202" longitude="28.76038" country.iso2="ZM" feature_code="PPL" state.geoname_id="909845" timezone="Africa/Lusaka" />
+  <City geoname_id="13132732" name="Namalombwe" latitude="-15.39053" longitude="28.18986" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132733" name="Ntandabale" latitude="-15.38958" longitude="28.42201" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+  <City geoname_id="13132734" name="Palabana" latitude="-15.44623" longitude="28.53436" country.iso2="ZM" feature_code="PPL" state.geoname_id="909129" timezone="Africa/Lusaka" />
+</SeedData>

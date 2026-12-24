@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCD" name="East Caribbean Dollar" />
+  <Country geoname_id="3577815" name="Saint Vincent and the Grenadines" iso2="VC" iso3="VCT" numeric_code="670" currency.code="XCD" capital="Kingstown" continent="NA" dialling_code="+1-784" languages="en-VC,fr" timezones="America/St_Vincent" latitude="13.08333" longitude="-61.2" />
+  <State geoname_id="3577818" name="Saint Patrick Parish" country.iso2="VC" code="VC.05" type="ADM1" latitude="13.2399" longitude="-61.23449" />
+  <State geoname_id="3577819" name="Saint George Parish" country.iso2="VC" code="VC.04" type="ADM1" latitude="13.16524" longitude="-61.19282" />
+  <State geoname_id="3577821" name="Saint David Parish" country.iso2="VC" code="VC.03" type="ADM1" latitude="13.3" longitude="-61.2" />
+  <State geoname_id="3577822" name="Saint Andrew Parish" country.iso2="VC" code="VC.02" type="ADM1" latitude="13.20393" longitude="-61.23015" />
+  <State geoname_id="3577892" name="Grenadines Parish" country.iso2="VC" code="VC.06" type="ADM1" latitude="12.8781" longitude="-61.18283" />
+  <State geoname_id="3577934" name="Charlotte Parish" country.iso2="VC" code="VC.01" type="ADM1" latitude="13.25064" longitude="-61.15196" />
+  <City geoname_id="3577792" name="Vermont" latitude="13.20423" longitude="-61.22466" country.iso2="VC" feature_code="PPL" state.geoname_id="3577822" timezone="America/St_Vincent" />
+  <City geoname_id="3577826" name="Rosehall" latitude="13.27255" longitude="-61.24228" country.iso2="VC" feature_code="PPL" state.geoname_id="3577821" timezone="America/St_Vincent" />
+  <City geoname_id="3577839" name="Questelles" latitude="13.17619" longitude="-61.24893" country.iso2="VC" feature_code="PPL" state.geoname_id="3577822" timezone="America/St_Vincent" />
+  <City geoname_id="3577844" name="Port Elizabeth" latitude="13.01102" longitude="-61.23548" country.iso2="VC" feature_code="PPLA" state.geoname_id="3577892" timezone="America/St_Vincent" />
+  <City geoname_id="3577855" name="Peruvian Vale" latitude="13.17711" longitude="-61.14356" country.iso2="VC" feature_code="PPL" state.geoname_id="3577934" timezone="America/St_Vincent" />
+  <City geoname_id="3577869" name="New Montrose" latitude="13.16344" longitude="-61.23144" country.iso2="VC" feature_code="PPL" state.geoname_id="3577822" timezone="America/St_Vincent" />
+  <City geoname_id="3577879" name="Layou" latitude="13.20175" longitude="-61.27014" country.iso2="VC" feature_code="PPLA" state.geoname_id="3577822" timezone="America/St_Vincent" />
+  <City geoname_id="3577887" name="Kingstown" latitude="13.15527" longitude="-61.22742" country.iso2="VC" feature_code="PPLC" state.geoname_id="3577819" timezone="America/St_Vincent" />
+  <City geoname_id="3577893" name="Greiggs" latitude="13.21128" longitude="-61.16284" country.iso2="VC" feature_code="PPL" state.geoname_id="3577934" timezone="America/St_Vincent" />
+  <City geoname_id="3577900" name="Georgetown" latitude="13.28054" longitude="-61.1185" country.iso2="VC" feature_code="PPLA" state.geoname_id="3577934" timezone="America/St_Vincent" />
+  <City geoname_id="3577911" name="Dovers" latitude="12.89186" longitude="-61.18521" country.iso2="VC" feature_code="PPL" state.geoname_id="3577892" timezone="America/St_Vincent" />
+  <City geoname_id="3577933" name="Chateaubelair" latitude="13.29069" longitude="-61.24043" country.iso2="VC" feature_code="PPLA" state.geoname_id="3577821" timezone="America/St_Vincent" />
+  <City geoname_id="3577944" name="Byera Village" latitude="13.25636" longitude="-61.11954" country.iso2="VC" feature_code="PPL" state.geoname_id="3577934" timezone="America/St_Vincent" />
+  <City geoname_id="3577955" name="Biabou" latitude="13.1943" longitude="-61.13904" country.iso2="VC" feature_code="PPL" state.geoname_id="3577934" timezone="America/St_Vincent" />
+  <City geoname_id="3577962" name="Barrouallie" latitude="13.23676" longitude="-61.27275" country.iso2="VC" feature_code="PPLA" state.geoname_id="3577818" timezone="America/St_Vincent" />
+  <City geoname_id="3748719" name="Edinboro" latitude="13.15981" longitude="-61.23644" country.iso2="VC" feature_code="PPL" state.geoname_id="3577822" timezone="America/St_Vincent" />
+  <City geoname_id="3748724" name="Redemption" latitude="13.16444" longitude="-61.22944" country.iso2="VC" feature_code="PPL" state.geoname_id="3577822" timezone="America/St_Vincent" />
+  <City geoname_id="3748746" name="Calliaqua" latitude="13.12867" longitude="-61.19178" country.iso2="VC" feature_code="PPL" state.geoname_id="3577819" timezone="America/St_Vincent" />
+  <City geoname_id="12535728" name="Petit Bordel" latitude="13.28711" longitude="-61.24458" country.iso2="VC" feature_code="PPL" state.geoname_id="3577821" timezone="America/St_Vincent" />
+  <City geoname_id="13526715" name="Sion Hill" latitude="13.15202" longitude="-61.21901" country.iso2="VC" feature_code="PPLX" state.geoname_id="3577819" timezone="America/St_Vincent" />
+  <City geoname_id="13526716" name="Old Montrose" latitude="13.16679" longitude="-61.22891" country.iso2="VC" feature_code="PPLX" state.geoname_id="3577819" timezone="America/St_Vincent" />
+  <City geoname_id="13526718" name="Gomea" latitude="13.16721" longitude="-61.19525" country.iso2="VC" feature_code="PPLX" state.geoname_id="3577819" timezone="America/St_Vincent" />
+  <City geoname_id="13526719" name="Diamond" latitude="13.14077" longitude="-61.16803" country.iso2="VC" feature_code="PPL" state.geoname_id="3577819" timezone="America/St_Vincent" />
+  <City geoname_id="13526721" name="Friendly Village" latitude="13.22821" longitude="-61.12819" country.iso2="VC" feature_code="PPL" state.geoname_id="3577934" timezone="America/St_Vincent" />
+  <City geoname_id="13526724" name="Bottle and Glass" latitude="13.24031" longitude="-61.2742" country.iso2="VC" feature_code="PPLX" state.geoname_id="3577818" timezone="America/St_Vincent" />
+</SeedData>

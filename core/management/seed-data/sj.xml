@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NOK" name="Norwegian Krone" />
+  <Country geoname_id="607072" name="Svalbard and Jan Mayen" iso2="SJ" iso3="SJM" numeric_code="744" currency.code="NOK" capital="Longyearbyen" continent="EU" dialling_code="47" languages="no,ru" timezones="Arctic/Longyearbyen" />
+  <State geoname_id="3041964" name="Jan Mayen" country.iso2="SJ" code="SJ.22" type="ADM1" latitude="70.98333" longitude="-8.5" />
+  <State geoname_id="7521757" name="Svalbard" country.iso2="SJ" code="SJ.21" type="ADM1" latitude="78.15706" longitude="15.86426" />
+  <City geoname_id="2729907" name="Longyearbyen" latitude="78.22334" longitude="15.64689" country.iso2="SJ" feature_code="PPLC" state.geoname_id="7521757" timezone="Arctic/Longyearbyen" />
+  <City geoname_id="7535941" name="Olonkinbyen" latitude="70.9221" longitude="-8.7187" country.iso2="SJ" feature_code="PPLA" state.geoname_id="3041964" timezone="Arctic/Longyearbyen" />
+</SeedData>

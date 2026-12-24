@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3168068" name="San Marino" iso2="SM" iso3="SMR" numeric_code="674" currency.code="EUR" capital="San Marino" continent="EU" dialling_code="378" languages="it-SM" timezones="Europe/San_Marino" neighbours.iso2="IT" latitude="43.9367" longitude="12.4463" />
+  <State geoname_id="3166650" name="Serravalle" country.iso2="SM" code="SM.09" type="ADM1" latitude="43.96667" longitude="12.46667" />
+  <State geoname_id="3178807" name="Chiesanuova" country.iso2="SM" code="SM.02" type="ADM1" latitude="43.91667" longitude="12.41667" />
+  <State geoname_id="3345302" name="San Marino" country.iso2="SM" code="SM.07" type="ADM1" latitude="43.93333" longitude="12.45" />
+  <State geoname_id="3345303" name="Acquaviva" country.iso2="SM" code="SM.01" type="ADM1" latitude="43.95" longitude="12.41667" />
+  <State geoname_id="3345304" name="Borgo Maggiore" country.iso2="SM" code="SM.06" type="ADM1" latitude="43.94092" longitude="12.44562" />
+  <State geoname_id="3345305" name="Domagnano" country.iso2="SM" code="SM.03" type="ADM1" latitude="43.95417" longitude="12.48333" />
+  <State geoname_id="3345306" name="Faetano" country.iso2="SM" code="SM.04" type="ADM1" latitude="43.9251" longitude="12.49849" />
+  <State geoname_id="3345307" name="Fiorentino" country.iso2="SM" code="SM.05" type="ADM1" latitude="43.91144" longitude="12.45652" />
+  <State geoname_id="3345308" name="Montegiardino" country.iso2="SM" code="SM.08" type="ADM1" latitude="43.91131" longitude="12.48442" />
+  <City geoname_id="3166645" name="Serravalle" latitude="43.96897" longitude="12.48167" country.iso2="SM" feature_code="PPLA" state.geoname_id="3166650" timezone="Europe/San_Marino" />
+  <City geoname_id="3168070" name="San Marino" latitude="43.93667" longitude="12.44639" country.iso2="SM" feature_code="PPLC" state.geoname_id="3345302" timezone="Europe/San_Marino" />
+  <City geoname_id="3170472" name="Poggio di Chiesanuova" latitude="43.90451" longitude="12.42142" country.iso2="SM" feature_code="PPLA" state.geoname_id="3178807" timezone="Europe/San_Marino" />
+  <City geoname_id="3172906" name="Monte Giardino" latitude="43.90878" longitude="12.48201" country.iso2="SM" feature_code="PPLA" state.geoname_id="3345308" timezone="Europe/San_Marino" />
+  <City geoname_id="3176966" name="Fiorentino" latitude="43.91001" longitude="12.45738" country.iso2="SM" feature_code="PPLA" state.geoname_id="3345307" timezone="Europe/San_Marino" />
+  <City geoname_id="3177260" name="Falciano" latitude="43.98333" longitude="12.5" country.iso2="SM" feature_code="PPL" state.geoname_id="3166650" timezone="Europe/San_Marino" />
+  <City geoname_id="3177299" name="Faetano" latitude="43.92831" longitude="12.49798" country.iso2="SM" feature_code="PPLA" state.geoname_id="3345306" timezone="Europe/San_Marino" />
+  <City geoname_id="3177542" name="Domagnano" latitude="43.94961" longitude="12.46828" country.iso2="SM" feature_code="PPLA" state.geoname_id="3345305" timezone="Europe/San_Marino" />
+  <City geoname_id="3177564" name="Dogana" latitude="43.98034" longitude="12.49051" country.iso2="SM" feature_code="PPL" state.geoname_id="3166650" timezone="Europe/San_Marino" />
+  <City geoname_id="3181793" name="Borgo Maggiore" latitude="43.94193" longitude="12.44738" country.iso2="SM" feature_code="PPLA" state.geoname_id="3345304" timezone="Europe/San_Marino" />
+  <City geoname_id="3183500" name="Acquaviva" latitude="43.94593" longitude="12.4185" country.iso2="SM" feature_code="PPLA" state.geoname_id="3345303" timezone="Europe/San_Marino" />
+  <City geoname_id="6941147" name="Fiorina" latitude="43.95798" longitude="12.47686" country.iso2="SM" feature_code="PPL" state.geoname_id="3166650" timezone="Europe/San_Marino" />
+  <City geoname_id="7302190" name="Murata" latitude="43.92015" longitude="12.45146" country.iso2="SM" feature_code="PPL" state.geoname_id="3345302" timezone="Europe/San_Marino" />
+  <City geoname_id="8199067" name="Cailungo" latitude="43.95186" longitude="12.4536" country.iso2="SM" feature_code="PPL" state.geoname_id="3345304" timezone="Europe/San_Marino" />
+  <City geoname_id="8199071" name="Valdragone" latitude="43.94021" longitude="12.45622" country.iso2="SM" feature_code="PPL" state.geoname_id="3345304" timezone="Europe/San_Marino" />
+</SeedData>

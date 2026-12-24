@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="2562770" name="Malta" iso2="MT" iso3="MLT" numeric_code="470" currency.code="EUR" capital="Valletta" continent="EU" dialling_code="356" languages="mt,en-MT" timezones="Europe/Malta" latitude="35.91667" longitude="14.43333" />
+  <State geoname_id="13733670" name="Gozo" country.iso2="MT" code="MT.GOZ" type="ADM1" latitude="36.0456" longitude="14.25595" />
+  <State geoname_id="13733671" name="Northern" country.iso2="MT" code="MT.NOR" type="ADM1" latitude="35.93357" longitude="14.39359" />
+  <State geoname_id="13733672" name="Port" country.iso2="MT" code="MT.PRT" type="ADM1" latitude="35.88025" longitude="14.52817" />
+  <State geoname_id="13733673" name="Southern" country.iso2="MT" code="MT.STH" type="ADM1" latitude="35.85318" longitude="14.51693" />
+  <State geoname_id="13733674" name="Eastern" country.iso2="MT" code="MT.EST" type="ADM1" latitude="35.91355" longitude="14.47446" />
+  <State geoname_id="13733675" name="Western" country.iso2="MT" code="MT.WST" type="ADM1" latitude="35.8619" longitude="14.42052" />
+  <City geoname_id="2562247" name="Marsaxlokk" latitude="35.84214" longitude="14.54296" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562250" name="Żurrieq" latitude="35.8296" longitude="14.47588" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562258" name="Żejtun" latitude="35.85547" longitude="14.53341" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562260" name="Żebbuġ" latitude="36.07187" longitude="14.23705" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562261" name="Haz-Zebbug" latitude="35.87194" longitude="14.44111" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562266" name="Żabbar" latitude="35.87687" longitude="14.53592" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562273" name="Xgħajra" latitude="35.88556" longitude="14.5475" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562274" name="Xewkija" latitude="36.03413" longitude="14.25591" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562280" name="Xagħra" latitude="36.05003" longitude="14.26421" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562305" name="Valletta" latitude="35.89968" longitude="14.5148" country.iso2="MT" feature_code="PPLC" timezone="Europe/Malta" />
+  <City geoname_id="2562320" name="Ta’ Xbiex" latitude="35.89907" longitude="14.49456" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562349" name="Tarxien" latitude="35.8656" longitude="14.51506" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562501" name="Sliema" latitude="35.91247" longitude="14.50175" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562504" name="Siġġiewi" latitude="35.85547" longitude="14.43611" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562518" name="Santa Venera" latitude="35.88998" longitude="14.47291" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562529" name="Santa Luċija" latitude="35.86278" longitude="14.5075" country.iso2="MT" feature_code="PPLX" timezone="Europe/Malta" />
+  <City geoname_id="2562541" name="San Pawl il-Baħar" latitude="35.95064" longitude="14.41561" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562545" name="Sannat" latitude="36.02451" longitude="14.24283" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562552" name="San Lawrenz" latitude="36.05538" longitude="14.20388" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562557" name="San Ġiljan" latitude="35.91839" longitude="14.48977" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562598" name="Safi" latitude="35.83306" longitude="14.48486" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562617" name="Paola" latitude="35.87297" longitude="14.49897" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562619" name="Victoria" latitude="36.04473" longitude="14.24118" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562620" name="Rabat" latitude="35.88152" longitude="14.39872" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2562622" name="Qrendi" latitude="35.83446" longitude="14.45783" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562629" name="Qormi" latitude="35.87601" longitude="14.472" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562655" name="Qala" latitude="36.03611" longitude="14.30944" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2562664" name="Pietà" latitude="35.89297" longitude="14.49362" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562683" name="Naxxar" latitude="35.91368" longitude="14.44382" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562687" name="Nadur" latitude="36.0379" longitude="14.29382" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562693" name="Munxar" latitude="36.03048" longitude="14.23469" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562694" name="Imtarfa" latitude="35.89243" longitude="14.39819" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562698" name="Imsida" latitude="35.8925" longitude="14.48278" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562701" name="Mqabba" latitude="35.84763" longitude="14.46824" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562704" name="Mosta" latitude="35.90942" longitude="14.42566" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562734" name="Mġarr" latitude="36.02528" longitude="14.295" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2562735" name="Imġarr" latitude="35.92148" longitude="14.365" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562744" name="Mellieħa" latitude="35.95663" longitude="14.36259" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562746" name="Imdina" latitude="35.88636" longitude="14.40312" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562750" name="Marsaskala" latitude="35.8622" longitude="14.56701" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562755" name="Marsa" latitude="35.87925" longitude="14.49462" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562766" name="Manikata" latitude="35.94" longitude="14.35333" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2562788" name="Luqa" latitude="35.85985" longitude="14.48895" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562792" name="Senglea" latitude="35.88777" longitude="14.51588" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562800" name="L-Iklin" latitude="35.90414" longitude="14.45415" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562801" name="Lija" latitude="35.90048" longitude="14.44628" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562815" name="Kirkop" latitude="35.84233" longitude="14.48557" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562816" name="Kerċem" latitude="36.04162" longitude="14.22694" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562830" name="Kalkara" latitude="35.88917" longitude="14.53278" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562850" name="Swieqi" latitude="35.92154" longitude="14.47998" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562946" name="Gżira" latitude="35.90583" longitude="14.48806" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562955" name="Floriana" latitude="35.89583" longitude="14.50833" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562966" name="Vittoriosa" latitude="35.89157" longitude="14.51765" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2562998" name="Ħamrun" latitude="35.88452" longitude="14.48498" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563020" name="Gudja" latitude="35.85055" longitude="14.50593" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563046" name="Għaxaq" latitude="35.84931" longitude="14.51695" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563052" name="Għasri" latitude="36.05778" longitude="14.22639" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2563062" name="Hal Gharghur" latitude="35.92409" longitude="14.45118" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563063" name="Għarb" latitude="36.05966" longitude="14.20917" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563081" name="Għajnsielem" latitude="36.02572" longitude="14.2864" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563115" name="Fgura" latitude="35.87028" longitude="14.51333" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2563140" name="Dingli" latitude="35.8615" longitude="14.38213" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563181" name="Cospicua" latitude="35.88556" longitude="14.5275" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563189" name="Birżebbuġa" latitude="35.82546" longitude="14.52685" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563191" name="Birkirkara" latitude="35.89706" longitude="14.46115" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563217" name="Balzan" latitude="35.90215" longitude="14.45213" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2563230" name="Baħar iċ-Ċagħaq" latitude="35.93861" longitude="14.45417" country.iso2="MT" feature_code="PPL" timezone="Europe/Malta" />
+  <City geoname_id="2563232" name="Attard" latitude="35.88967" longitude="14.4425" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="2567539" name="San Ġwann" latitude="35.90556" longitude="14.47611" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="8337342" name="Fontana" latitude="36.03804" longitude="14.23595" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+  <City geoname_id="8337353" name="Pembroke" latitude="35.93024" longitude="14.47793" country.iso2="MT" feature_code="PPLA" timezone="Europe/Malta" />
+</SeedData>

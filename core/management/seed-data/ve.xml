@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="VES" name="Bolívar Soberano" />
+  <Country geoname_id="3625428" name="Venezuela" iso2="VE" iso3="VEN" numeric_code="862" currency.code="VES" capital="Caracas" continent="SA" dialling_code="58" languages="es-VE" timezones="America/Caracas" neighbours.iso2="GY,BR,CO" latitude="8" longitude="-66" />
+  <State geoname_id="3625035" name="Zulia" country.iso2="VE" code="VE.23" type="ADM1" latitude="10" longitude="-72.16667" />
+  <State geoname_id="3625210" name="Yaracuy" country.iso2="VE" code="VE.22" type="ADM1" latitude="10.33974" longitude="-68.73734" />
+  <State geoname_id="3625974" name="Trujillo" country.iso2="VE" code="VE.21" type="ADM1" latitude="9.43856" longitude="-70.50888" />
+  <State geoname_id="3626553" name="Táchira" country.iso2="VE" code="VE.20" type="ADM1" latitude="7.83333" longitude="-72.08333" />
+  <State geoname_id="3626655" name="Sucre" country.iso2="VE" code="VE.19" type="ADM1" latitude="10.41667" longitude="-63.5" />
+  <State geoname_id="3629941" name="Portuguesa" country.iso2="VE" code="VE.18" type="ADM1" latitude="9.16667" longitude="-69.25" />
+  <State geoname_id="3631462" name="Nueva Esparta" country.iso2="VE" code="VE.17" type="ADM1" latitude="11" longitude="-64" />
+  <State geoname_id="3632100" name="Monagas" country.iso2="VE" code="VE.16" type="ADM1" latitude="9.33333" longitude="-63" />
+  <State geoname_id="3632191" name="Miranda" country.iso2="VE" code="VE.15" type="ADM1" latitude="10.25" longitude="-66.41667" />
+  <State geoname_id="3632306" name="Mérida" country.iso2="VE" code="VE.14" type="ADM1" latitude="8.5" longitude="-71.16667" />
+  <State geoname_id="3636539" name="Lara" country.iso2="VE" code="VE.13" type="ADM1" latitude="10.16667" longitude="-69.83333" />
+  <State geoname_id="3640017" name="Guárico" country.iso2="VE" code="VE.12" type="ADM1" latitude="8.66667" longitude="-66.58333" />
+  <State geoname_id="3640846" name="Dependencias Federales" country.iso2="VE" code="VE.24" type="ADM1" latitude="10.92346" longitude="-65.30889" />
+  <State geoname_id="3640847" name="Distrito Federal" country.iso2="VE" code="VE.25" type="ADM1" latitude="10.47639" longitude="-66.98333" />
+  <State geoname_id="3640873" name="Falcón" country.iso2="VE" code="VE.11" type="ADM1" latitude="11" longitude="-69.83333" />
+  <State geoname_id="3644541" name="Delta Amacuro" country.iso2="VE" code="VE.09" type="ADM1" latitude="8.75" longitude="-61.33333" />
+  <State geoname_id="3645386" name="Cojedes" country.iso2="VE" code="VE.08" type="ADM1" latitude="9.33333" longitude="-68.33333" />
+  <State geoname_id="3646751" name="Carabobo" country.iso2="VE" code="VE.07" type="ADM1" latitude="10.16667" longitude="-68.08333" />
+  <State geoname_id="3648106" name="Bolívar" country.iso2="VE" code="VE.06" type="ADM1" latitude="6.33333" longitude="-63.5" />
+  <State geoname_id="3648544" name="Barinas" country.iso2="VE" code="VE.05" type="ADM1" latitude="8.16667" longitude="-69.83333" />
+  <State geoname_id="3649110" name="Aragua" country.iso2="VE" code="VE.04" type="ADM1" latitude="10" longitude="-67.16667" />
+  <State geoname_id="3649151" name="Apure" country.iso2="VE" code="VE.03" type="ADM1" latitude="7.16667" longitude="-68.83333" />
+  <State geoname_id="3649198" name="Anzoátegui" country.iso2="VE" code="VE.02" type="ADM1" latitude="9" longitude="-64.33333" />
+  <State geoname_id="3649302" name="Amazonas" country.iso2="VE" code="VE.01" type="ADM1" latitude="3.5" longitude="-66" />
+  <State geoname_id="3830309" name="Vargas" country.iso2="VE" code="VE.26" type="ADM1" latitude="10.56667" longitude="-66.9" />
+  <City geoname_id="3480899" name="La Guardia" latitude="10.99742" longitude="-64.0181" country.iso2="VE" feature_code="PPL" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3480908" name="La Asunción" latitude="11.03333" longitude="-63.86278" country.iso2="VE" feature_code="PPLA" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3481364" name="Caricuao" latitude="10.43337" longitude="-66.98313" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3640847" timezone="America/Caracas" />
+  <City geoname_id="3481456" name="Tocuyito" latitude="10.11347" longitude="-68.06783" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3485791" name="El Chaparro" latitude="9.15204" longitude="-65.01732" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3486246" name="Aragüita" latitude="9.91252" longitude="-65.19197" country.iso2="VE" feature_code="PPL" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3486270" name="Anaco" latitude="9.42958" longitude="-64.46428" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3486577" name="Santa Cruz de Guacas" latitude="7.44329" longitude="-71.30139" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3486692" name="El Real" latitude="8.43525" longitude="-69.99633" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3486718" name="Puerto Vivas" latitude="7.50005" longitude="-71.84446" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3486930" name="La Mula" latitude="8.57084" longitude="-70.37524" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3487261" name="Los Guasimitos" latitude="8.66435" longitude="-70.23216" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3487903" name="Alto Barinas" latitude="8.5931" longitude="-70.2261" country.iso2="VE" feature_code="PPL" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3625051" name="Zea" latitude="8.37706" longitude="-71.78398" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3625066" name="Zaraza" latitude="9.35029" longitude="-65.32452" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3625155" name="Yumare" latitude="10.59703" longitude="-68.67328" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3625207" name="Yaritagua" latitude="10.08081" longitude="-69.1242" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3625214" name="Yaracal" latitude="10.96985" longitude="-68.54648" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3625239" name="Yaguaraparo" latitude="10.56839" longitude="-62.82628" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3625341" name="Villa de Cura" latitude="10.03863" longitude="-67.48938" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3625346" name="Villa Bruzual" latitude="9.33186" longitude="-69.11968" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3625469" name="Las Casitas del Vegon de Nutrias" latitude="8.23704" longitude="-69.4183" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3625515" name="Valle de La Pascua" latitude="9.21554" longitude="-66.00734" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3625519" name="Valle de Guanape" latitude="9.90999" longitude="-65.67405" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3625542" name="Valera" latitude="9.31778" longitude="-70.60361" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3625549" name="Valencia" latitude="10.16153" longitude="-68.00044" country.iso2="VE" feature_code="PPLA" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3625613" name="Urumaco" latitude="11.19996" longitude="-70.25543" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3625644" name="Urica" latitude="9.71404" longitude="-64.00759" country.iso2="VE" feature_code="PPL" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3625655" name="Ureña" latitude="7.92162" longitude="-72.44396" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3625693" name="Uracoa" latitude="8.99432" longitude="-62.35202" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3625696" name="Urachiche" latitude="10.15847" longitude="-69.00782" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3625710" name="Upata" latitude="8.0162" longitude="-62.40561" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3625732" name="Umuquena" latitude="8.26648" longitude="-72.06432" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3625829" name="Turmero" latitude="10.22856" longitude="-67.47421" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3625878" name="Tunapuy" latitude="10.5748" longitude="-63.10751" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3625892" name="Tumeremo" latitude="7.29861" longitude="-61.50497" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3625929" name="Tucupita" latitude="9.06263" longitude="-62.05208" country.iso2="VE" feature_code="PPLA" state.geoname_id="3644541" timezone="America/Caracas" />
+  <City geoname_id="3625944" name="Tucupido" latitude="9.27304" longitude="-65.77153" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3625963" name="Tucaní" latitude="8.97003" longitude="-71.27277" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3625965" name="Tucacas" latitude="10.79006" longitude="-68.32564" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3625979" name="Trujillo" latitude="9.36587" longitude="-70.43659" country.iso2="VE" feature_code="PPLA" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3626047" name="Tovar" latitude="8.33015" longitude="-71.75277" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3626074" name="Torunos" latitude="8.50015" longitude="-70.08056" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3626094" name="Torondoy" latitude="9.03457" longitude="-71.01412" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3626150" name="Tocuyo de La Costa" latitude="11.0357" longitude="-68.37448" country.iso2="VE" feature_code="PPL" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3626168" name="Tocópero" latitude="11.49946" longitude="-69.259" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3626219" name="Tinaquillo" latitude="9.91861" longitude="-68.30472" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3626235" name="Tinaco" latitude="9.69894" longitude="-68.43273" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3626237" name="Timotes" latitude="8.98224" longitude="-70.73926" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3626302" name="Tía Juana" latitude="10.25927" longitude="-71.36343" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3626352" name="Temblador" latitude="9.00525" longitude="-62.64493" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3626402" name="Táriba" latitude="7.82117" longitude="-72.22329" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3626595" name="Tabay" latitude="8.6317" longitude="-71.07833" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3626741" name="Soledad" latitude="8.16206" longitude="-63.5654" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3626764" name="Socopó" latitude="8.23062" longitude="-70.82198" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3626785" name="Siquisique" latitude="10.57112" longitude="-69.70172" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3626809" name="Sinamaica" latitude="11.08656" longitude="-71.85595" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3626921" name="Seboruco" latitude="8.14514" longitude="-72.07332" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3626960" name="Sarare" latitude="9.78129" longitude="-69.1633" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3627021" name="Santo Domingo" latitude="8.86052" longitude="-70.6948" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3627034" name="San Timoteo" latitude="9.7901" longitude="-71.07084" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3627047" name="Santa Teresa del Tuy" latitude="10.23291" longitude="-66.66474" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3627148" name="Santa Rosa" latitude="8.44033" longitude="-69.70105" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627186" name="Santa Rita" latitude="10.53642" longitude="-71.51104" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3627237" name="Santa María de Ipire" latitude="8.81556" longitude="-65.3225" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3627240" name="Santa María de Caparo" latitude="7.71412" longitude="-71.46466" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3627296" name="Santa Lucía" latitude="10.30494" longitude="-66.65998" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3627304" name="Santa Lucía" latitude="8.10155" longitude="-69.77752" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627334" name="Santa Isabel" latitude="9.63163" longitude="-70.80837" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3627360" name="Santa Inés" latitude="8.26241" longitude="-69.89795" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627382" name="Santa Elena de Uairén" latitude="4.60226" longitude="-61.11025" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3627384" name="Santa Elena de Arenales" latitude="8.82062" longitude="-71.46572" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3627418" name="Santa Cruz de Mora" latitude="8.39925" longitude="-71.64082" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3627420" name="Santa Cruz de Mara" latitude="10.79269" longitude="-71.68505" country.iso2="VE" feature_code="PPL" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3627423" name="Santa Cruz de Bucaral" latitude="10.81919" longitude="-69.27679" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3627457" name="Santa Cruz" latitude="10.18" longitude="-67.51184" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3627510" name="Santa Catalina" latitude="7.92408" longitude="-68.91745" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627549" name="Santa Bárbara" latitude="9.60745" longitude="-63.60938" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3627561" name="Santa Bárbara" latitude="7.81348" longitude="-71.17788" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627576" name="Santa Apolonia" latitude="9.47135" longitude="-71.01213" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3627593" name="Santa Ana" latitude="11.06831" longitude="-63.92256" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3627609" name="Santa Ana" latitude="9.3056" longitude="-64.65478" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3627611" name="Santa Ana" latitude="8.11697" longitude="-72.02174" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3627614" name="Santa Ana" latitude="7.6429" longitude="-72.27636" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3627633" name="San Simón" latitude="8.35018" longitude="-71.85114" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3627635" name="San Silvestre" latitude="8.27585" longitude="-70.11027" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627680" name="San Rafael de Onoto" latitude="9.67813" longitude="-68.97278" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3627683" name="Carvajal" latitude="9.3067" longitude="-70.59042" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3627685" name="San Rafael de Canaguá" latitude="8.02667" longitude="-70.00861" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3627713" name="San Rafael" latitude="10.96205" longitude="-71.73034" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3627798" name="San Pedro de Coche" latitude="10.78153" longitude="-63.99636" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3627874" name="San Pablo" latitude="10.24929" longitude="-68.84427" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3627968" name="San Mateo" latitude="10.21302" longitude="-67.42365" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3627969" name="San Mateo" latitude="9.74004" longitude="-64.54937" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3627997" name="San Luis" latitude="11.12034" longitude="-69.68397" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3628025" name="San Lorenzo" latitude="10.22301" longitude="-63.92452" country.iso2="VE" feature_code="PPL" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3628052" name="San Juan de Manapiare" latitude="5.32665" longitude="-66.05402" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3628053" name="San Juan de los Morros" latitude="9.91246" longitude="-67.35398" country.iso2="VE" feature_code="PPLA" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3628055" name="San Juan de los Cayos" latitude="11.17203" longitude="-68.4128" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3628060" name="Colón" latitude="8.03125" longitude="-72.26053" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3628066" name="San Juan Bautista" latitude="11.01243" longitude="-63.94412" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3628129" name="San José de Barlovento" latitude="10.30125" longitude="-65.99053" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3628142" name="San José de Guanipa" latitude="8.88724" longitude="-64.16512" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3628148" name="San José de Aerocuar" latitude="10.59973" longitude="-63.32852" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3628267" name="San Joaquín" latitude="10.26061" longitude="-67.79348" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3628350" name="San Francisco de Yare" latitude="10.17793" longitude="-66.74649" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3628374" name="San Francisco" latitude="10.55363" longitude="-71.70364" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3628394" name="San Fernando de Atabapo" latitude="4.04564" longitude="-67.69934" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3628423" name="San Felipe" latitude="10.3401" longitude="-68.74297" country.iso2="VE" feature_code="PPLA" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3628462" name="San Diego" latitude="10.26057" longitude="-67.95363" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3628473" name="San Cristóbal" latitude="7.76593" longitude="-72.23576" country.iso2="VE" feature_code="PPLA" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3628487" name="San Casimiro" latitude="10.00169" longitude="-67.01464" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3628488" name="San Carlos de Río Negro" latitude="1.92027" longitude="-67.06089" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3628489" name="San Carlos del Zulia" latitude="9.00098" longitude="-71.92683" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3628503" name="San Carlos" latitude="9.66415" longitude="-68.58659" country.iso2="VE" feature_code="PPLA" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3628545" name="Sanare" latitude="9.75209" longitude="-69.6524" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3628549" name="San Antonio del Táchira" latitude="7.8112" longitude="-72.44437" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3628550" name="San Antonio de Los Altos" latitude="10.38853" longitude="-66.95179" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3628552" name="San Antonio del Golfo" latitude="10.44198" longitude="-63.78874" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3628619" name="San Antonio" latitude="10.11914" longitude="-63.72535" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3628657" name="San Antonio" latitude="7.96378" longitude="-68.43384" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3628853" name="Sabaneta" latitude="8.75234" longitude="-69.93351" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3628904" name="Sabana Grande" latitude="9.4018" longitude="-70.79812" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3628918" name="Sabana de Parra" latitude="10.12111" longitude="-69.03639" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3628921" name="Sabana de Mendoza" latitude="9.43494" longitude="-70.77495" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3628952" name="Rubio" latitude="7.70156" longitude="-72.35551" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3628966" name="La Villa del Rosario" latitude="10.3258" longitude="-72.31343" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3629102" name="Río Chico" latitude="10.31899" longitude="-65.97751" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3629107" name="Río Caribe" latitude="10.6977" longitude="-63.10871" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3629385" name="Quiriquire" latitude="9.9795" longitude="-63.21991" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3629419" name="Quíbor" latitude="9.92866" longitude="-69.6201" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3629459" name="Queniquea" latitude="7.91849" longitude="-72.01612" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3629490" name="Quebrada Seca" latitude="8.70015" longitude="-70.31941" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3629576" name="Punto Fijo" latitude="11.69152" longitude="-70.19918" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3629593" name="Punta Gorda" latitude="10.33407" longitude="-71.41352" country.iso2="VE" feature_code="PPL" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3629601" name="Punta de Piedras" latitude="10.90123" longitude="-64.0969" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3629604" name="Punta de Piedra" latitude="7.61759" longitude="-71.49164" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3629606" name="Punta de Mata" latitude="9.69131" longitude="-63.60921" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3629614" name="Punta Cardón" latitude="11.65806" longitude="-70.215" country.iso2="VE" feature_code="PPL" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3629653" name="Puerto Píritu" latitude="10.05896" longitude="-65.03698" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3629672" name="Puerto La Cruz" latitude="10.21382" longitude="-64.6328" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3629693" name="Puerto de Nutrias" latitude="8.07281" longitude="-69.30246" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3629696" name="Puerto Cumarebo" latitude="11.48614" longitude="-69.35319" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3629706" name="Puerto Cabello" latitude="10.47306" longitude="-68.0125" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3629710" name="Puerto Ayacucho" latitude="5.66049" longitude="-67.58343" country.iso2="VE" feature_code="PPLA" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3629768" name="Pueblo Nuevo" latitude="11.94788" longitude="-69.92306" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3629790" name="Pueblo Nuevo El Chivo" latitude="8.96249" longitude="-71.60754" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3629800" name="Pueblo Llano" latitude="8.9152" longitude="-70.65919" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3629844" name="Pregonero" latitude="8.01909" longitude="-71.76595" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3629965" name="Porlamar" latitude="10.95771" longitude="-63.86971" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3630086" name="Píritu" latitude="11.36648" longitude="-69.13807" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3630087" name="Píritu" latitude="10.0395" longitude="-65.03037" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3630089" name="Píritu" latitude="9.37083" longitude="-69.21028" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3630297" name="Petare" latitude="10.47679" longitude="-66.80786" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3630473" name="Pedregal" latitude="11.02142" longitude="-70.12106" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3630480" name="Pedraza La Vieja" latitude="7.9168" longitude="-71.05934" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3630490" name="Pedernales" latitude="9.971" longitude="-62.252" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3644541" timezone="America/Caracas" />
+  <City geoname_id="3630687" name="Pariaguán" latitude="8.84357" longitude="-64.71053" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3630761" name="Paraíso de Chabasquén" latitude="9.43326" longitude="-69.94728" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3630778" name="La Plaza Paraguachi" latitude="11.10783" longitude="-63.85537" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3630826" name="Papelón" latitude="8.94109" longitude="-69.46021" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3630893" name="Pampatar" latitude="11.00085" longitude="-63.79298" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3630894" name="Pampanito" latitude="9.41037" longitude="-70.50116" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3630896" name="Pampán" latitude="9.44519" longitude="-70.47556" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3630932" name="Palo Negro" latitude="10.17389" longitude="-67.54194" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3630982" name="Palmira" latitude="7.8375" longitude="-72.22794" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3630999" name="Palmasola" latitude="9.23333" longitude="-66.71667" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3631208" name="Ospino" latitude="9.29572" longitude="-69.45434" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3631247" name="Ortiz" latitude="9.62168" longitude="-67.29047" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3631333" name="Onoto" latitude="9.59714" longitude="-65.1935" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3631412" name="Ocumare del Tuy" latitude="10.1182" longitude="-66.77513" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3631413" name="Ocumare de la Costa" latitude="10.46127" longitude="-67.76872" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3631431" name="Obispos" latitude="8.60701" longitude="-70.10489" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3631465" name="Nueva Bolivia" latitude="9.14007" longitude="-71.09143" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3631507" name="Nirgua" latitude="10.15039" longitude="-68.56478" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3631612" name="Naiguatá" latitude="10.62026" longitude="-66.73833" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3631614" name="Naguanagua" latitude="10.25604" longitude="-68.01649" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3631752" name="Mucuchíes" latitude="8.74921" longitude="-70.91978" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3631791" name="Motatán" latitude="9.39182" longitude="-70.59061" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3631878" name="Morón" latitude="10.48715" longitude="-68.20078" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3632051" name="Monte Carmelo" latitude="9.18821" longitude="-70.81229" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3632072" name="Montalbán" latitude="10.21313" longitude="-68.32669" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3632186" name="Mirimire" latitude="11.1602" longitude="-68.72604" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3632198" name="Miranda" latitude="10.15077" longitude="-68.39325" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3632260" name="Michelena" latitude="7.95642" longitude="-72.24235" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3632308" name="Mérida" latitude="8.57899" longitude="-71.16922" country.iso2="VE" feature_code="PPLA" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3632399" name="Mene Grande" latitude="9.84639" longitude="-70.92655" country.iso2="VE" feature_code="PPL" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3632401" name="Mene de Mauroa" latitude="10.68091" longitude="-71.03609" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3632836" name="Masparrito" latitude="9.00194" longitude="-70.30139" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3632867" name="Maroa" latitude="2.7188" longitude="-67.56046" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3632890" name="Maripa" latitude="7.41584" longitude="-65.19034" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3632910" name="Marigüitar" latitude="10.44789" longitude="-63.90161" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3632929" name="Mariara" latitude="10.29532" longitude="-67.7177" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3632998" name="Maracay" latitude="10.24972" longitude="-67.59475" country.iso2="VE" feature_code="PPLA" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3633009" name="Maracaibo" latitude="10.64232" longitude="-71.61089" country.iso2="VE" feature_code="PPLA" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3633063" name="Maporal" latitude="7.645" longitude="-70.41985" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3633075" name="Mapire" latitude="7.74085" longitude="-64.71047" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3633248" name="Mamporal" latitude="10.36556" longitude="-66.13391" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3633341" name="Maiquetía" latitude="10.5945" longitude="-66.95624" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3633412" name="Macuto" latitude="10.60508" longitude="-66.89745" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3633444" name="Machiques" latitude="10.06077" longitude="-72.55212" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3633622" name="Los Teques" latitude="10.34954" longitude="-67.04266" country.iso2="VE" feature_code="PPLA" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3633677" name="Los Rastrojos" latitude="10.02588" longitude="-69.24166" country.iso2="VE" feature_code="PPL" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3634116" name="Los Guayos" latitude="10.18932" longitude="-67.93828" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3634184" name="Los Dos Caminos" latitude="10.49389" longitude="-66.82863" country.iso2="VE" feature_code="PPL" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3634696" name="Lobatera" latitude="7.93005" longitude="-72.24679" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3634760" name="Libertad" latitude="9.35654" longitude="-68.69221" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3634761" name="Libertad" latitude="8.32709" longitude="-69.63093" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3634762" name="Canaguá" latitude="8.12489" longitude="-71.46041" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3634763" name="Capacho Viejo" latitude="7.82893" longitude="-72.31942" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3634816" name="La Yuca" latitude="8.73109" longitude="-70.18072" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3634922" name="La Victoria" latitude="10.22677" longitude="-67.33122" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3634965" name="La Vela de Coro" latitude="11.46077" longitude="-69.5657" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3634973" name="Veguitas" latitude="8.82391" longitude="-69.99581" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3635064" name="La Unión" latitude="8.21573" longitude="-67.76653" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3635260" name="Las Vegas" latitude="9.53724" longitude="-68.63022" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3635325" name="Las Tejerías" latitude="10.25416" longitude="-67.17333" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3635714" name="Las Mercedes" latitude="9.11037" longitude="-66.39607" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3636372" name="La Sabana" latitude="10.61867" longitude="-66.38194" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3636565" name="La Quebrada" latitude="9.15522" longitude="-70.57702" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3636682" name="La Plata" latitude="10.32025" longitude="-71.2721" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3636861" name="La Paragua" latitude="6.83333" longitude="-63.33333" country.iso2="VE" feature_code="PPL" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3637012" name="Lander" latitude="10.18333" longitude="-66.7" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3637311" name="La Luz" latitude="8.39419" longitude="-69.82358" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3637623" name="Lagunillas" latitude="10.13008" longitude="-71.25946" country.iso2="VE" feature_code="PPL" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3637624" name="Lagunillas" latitude="8.50457" longitude="-71.3894" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3637721" name="La Guaira" latitude="10.60156" longitude="-66.93293" country.iso2="VE" feature_code="PPLA" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3638075" name="La Esmeralda" latitude="3.17453" longitude="-65.54517" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3638264" name="La Cruz de Taratara" latitude="11.06302" longitude="-69.71287" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3638371" name="La Concepción" latitude="10.61919" longitude="-71.83814" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3638374" name="Concepción" latitude="10.4119" longitude="-71.68919" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3638497" name="Chameta" latitude="8.10023" longitude="-70.90671" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3638655" name="Caramuca" latitude="8.59708" longitude="-70.32056" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3638904" name="La Azulita" latitude="8.71364" longitude="-71.44421" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3639049" name="Kanavayén" latitude="5.63333" longitude="-61.8" country.iso2="VE" feature_code="PPL" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3639086" name="Judibana" latitude="11.75908" longitude="-70.18418" country.iso2="VE" feature_code="PPL" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3639107" name="Juan Griego" latitude="11.08172" longitude="-63.96549" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3639282" name="Jacura" latitude="11.07446" longitude="-68.85583" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3639350" name="Irapa" latitude="10.57006" longitude="-62.58204" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3639526" name="Higuerote" latitude="10.48287" longitude="-66.10096" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3639725" name="Güiria" latitude="10.57721" longitude="-62.29841" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3639747" name="Güigüe" latitude="10.08344" longitude="-67.77799" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3639880" name="Guayabal" latitude="8.00077" longitude="-67.39732" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3639898" name="Guatire" latitude="10.474" longitude="-66.54241" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3639922" name="Guasipati" latitude="7.47702" longitude="-61.89666" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3640049" name="Guarenas" latitude="10.47027" longitude="-66.61934" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3640100" name="Guaraque" latitude="8.15405" longitude="-71.73562" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3640179" name="Guanta" latitude="10.23453" longitude="-64.59708" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3640215" name="Guanarito" latitude="8.69625" longitude="-69.20832" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3640226" name="Guanare" latitude="9.03934" longitude="-69.73364" country.iso2="VE" feature_code="PPLA" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3640324" name="Guama" latitude="10.26638" longitude="-68.81986" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3640407" name="Guadarrama" latitude="8.53508" longitude="-68.04923" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3640465" name="Guacara" latitude="10.22609" longitude="-67.877" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3640853" name="Farriar" latitude="10.47016" longitude="-68.55885" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3640956" name="Escuque" latitude="9.29687" longitude="-70.67189" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3641008" name="Encontrados" latitude="9.05983" longitude="-72.2346" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3641099" name="El Vigía" latitude="8.6135" longitude="-71.65702" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3641154" name="El Valle del Espíritu Santo" latitude="10.98325" longitude="-63.88346" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3641251" name="El Toro" latitude="10.95423" longitude="-71.64843" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3641275" name="El Tocuyo" latitude="9.78709" longitude="-69.79294" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3641351" name="El Tigre" latitude="8.88902" longitude="-64.2527" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3641440" name="El Sombrero" latitude="9.3863" longitude="-67.05818" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3641460" name="El Socorro" latitude="8.99352" longitude="-65.74247" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3641622" name="Los Roques" latitude="11.94836" longitude="-66.67835" country.iso2="VE" feature_code="PPL" state.geoname_id="3640846" timezone="America/Caracas" />
+  <City geoname_id="3641775" name="El Regalo" latitude="8.43455" longitude="-69.1767" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3642031" name="San Rafael del Piñal" latitude="7.52987" longitude="-71.95922" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3642042" name="El Pilar" latitude="10.54782" longitude="-63.15424" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3642243" name="El Paradero" latitude="9.77278" longitude="-70.61541" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3642260" name="El Pao" latitude="9.63926" longitude="-68.12917" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3642292" name="El Palmer" latitude="8.03333" longitude="-61.88333" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3642332" name="El Palmar" latitude="8.01082" longitude="-61.90713" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3642390" name="Elorza" latitude="7.06088" longitude="-69.49765" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3642497" name="Lecherías" latitude="10.19167" longitude="-64.69207" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3642833" name="El Limón" latitude="10.30589" longitude="-67.63212" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3643031" name="El Hatillo" latitude="10.42411" longitude="-66.82581" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3643353" name="El Dorado" latitude="6.71581" longitude="-61.63738" country.iso2="VE" feature_code="PPL" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3643361" name="El Dividive" latitude="9.4751" longitude="-70.73493" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3643516" name="El Corozo" latitude="10.12061" longitude="-71.04422" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3643531" name="El Corozo" latitude="8.5675" longitude="-70.35778" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3643568" name="El Consejo" latitude="10.23777" longitude="-67.27008" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3643620" name="El Cobre" latitude="8.03431" longitude="-72.05777" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3643962" name="El Cantón" latitude="7.47801" longitude="-71.29693" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3644022" name="El Callao" latitude="7.34706" longitude="-61.82684" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3644163" name="El Baúl" latitude="8.96225" longitude="-68.29511" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3644417" name="Ejido" latitude="8.54665" longitude="-71.24087" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3644440" name="Duaca" latitude="10.28554" longitude="-69.16244" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3644478" name="Dolores" latitude="8.28623" longitude="-69.56633" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3644571" name="Dabajuro" latitude="11.02273" longitude="-70.67769" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3644646" name="Curiapo" latitude="8.58057" longitude="-60.99778" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3644541" timezone="America/Caracas" />
+  <City geoname_id="3644656" name="Curbatí" latitude="8.45443" longitude="-70.55441" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3644701" name="Cúpira" latitude="10.16128" longitude="-65.70013" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3644767" name="Cumanacoa" latitude="10.25056" longitude="-63.91938" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3644768" name="Cumaná" latitude="10.4639" longitude="-64.17859" country.iso2="VE" feature_code="PPLA" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3644918" name="Cúa" latitude="10.16245" longitude="-66.88248" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3645213" name="Coro" latitude="11.40769" longitude="-69.67822" country.iso2="VE" feature_code="PPLA" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3645304" name="Concepción" latitude="10.8" longitude="-71.76667" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3645360" name="Coloncito" latitude="8.32611" longitude="-72.08742" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3645387" name="Cojedes" latitude="9.62232" longitude="-68.91805" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3645469" name="Cocorote" latitude="10.31954" longitude="-68.78298" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3645522" name="Clarines" latitude="9.93991" longitude="-65.16517" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3645525" name="Ciudad Piar" latitude="7.45209" longitude="-63.31992" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3645527" name="Ciudad Ojeda" latitude="10.20161" longitude="-71.3148" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3645528" name="Ciudad Guayana" latitude="8.35122" longitude="-62.64102" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3645529" name="Ciudad De Nutrias" latitude="8.09535" longitude="-69.30798" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3645531" name="Ciudad Bolivia" latitude="8.35304" longitude="-70.57121" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3645532" name="Ciudad Bolívar" latitude="8.12366" longitude="-63.54694" country.iso2="VE" feature_code="PPLA" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3645586" name="Churuguara" latitude="10.81231" longitude="-69.53734" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3645671" name="Chivacoa" latitude="10.15951" longitude="-68.89453" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3645727" name="Chiquinquirá" latitude="10.44333" longitude="-71.64722" country.iso2="VE" feature_code="PPL" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3645806" name="Chichiriviche" latitude="10.92872" longitude="-68.27283" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3645827" name="Chejendé" latitude="9.6186" longitude="-70.35682" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3645854" name="Charallave" latitude="10.24247" longitude="-66.85723" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3645944" name="Chaguaramas" latitude="9.33754" longitude="-66.25282" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3645981" name="Chacao" latitude="10.49581" longitude="-66.85367" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3646062" name="Tacarigua" latitude="10.08621" longitude="-67.91982" country.iso2="VE" feature_code="PPL" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3646169" name="Caucagüito" latitude="10.48666" longitude="-66.73799" country.iso2="VE" feature_code="PPL" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3646175" name="Caucagua" latitude="10.2831" longitude="-66.37591" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3646190" name="Catia La Mar" latitude="10.60545" longitude="-67.03238" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3646296" name="Casigua El Cubo" latitude="8.74602" longitude="-72.51889" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3646316" name="Casanay" latitude="10.5042" longitude="-63.41729" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3646382" name="Carúpano" latitude="10.66516" longitude="-63.25387" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3646451" name="Carrizal" latitude="10.34985" longitude="-66.98632" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3646487" name="Carora" latitude="10.17283" longitude="-70.081" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3646534" name="Caripito" latitude="10.11135" longitude="-63.09985" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3646537" name="Caripe" latitude="10.17335" longitude="-63.50048" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3646581" name="Cariaco" latitude="10.49682" longitude="-63.55286" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3646731" name="Carache" latitude="9.62857" longitude="-70.22864" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3646738" name="Caracas" latitude="10.48801" longitude="-66.87919" country.iso2="VE" feature_code="PPLC" state.geoname_id="3640847" timezone="America/Caracas" />
+  <City geoname_id="3646767" name="Caraballeda" latitude="10.61216" longitude="-66.85192" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="3646796" name="Capitanejo" latitude="8.01171" longitude="-71.00458" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3646829" name="Canape Capatárida" latitude="11.1755" longitude="-70.62072" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3646869" name="Cantaura" latitude="9.30571" longitude="-64.35841" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3647197" name="Campo Elías" latitude="9.39458" longitude="-70.05872" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3647382" name="Camatagua" latitude="9.78762" longitude="-66.90619" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3647400" name="Camaguán" latitude="8.10732" longitude="-67.60738" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3647435" name="Calderas" latitude="8.91426" longitude="-70.44745" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3647444" name="Calabozo" latitude="8.92416" longitude="-67.42929" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3647462" name="Caja Seca" latitude="9.14151" longitude="-71.06741" country.iso2="VE" feature_code="PPL" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3647535" name="Caicara" latitude="9.81755" longitude="-63.61331" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3647537" name="Caicara del Orinoco" latitude="7.63501" longitude="-66.16815" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648106" timezone="America/Caracas" />
+  <City geoname_id="3647549" name="Cagua" latitude="10.18634" longitude="-67.45935" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3647636" name="Cabure" latitude="11.1453" longitude="-69.61191" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3647637" name="Cabudare" latitude="10.02658" longitude="-69.26203" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3647651" name="Cabimas" latitude="10.39907" longitude="-71.45206" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3647729" name="Bum Bum" latitude="8.27664" longitude="-70.76664" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3647931" name="Bruzual" latitude="8.05052" longitude="-69.33257" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3648042" name="Boraure" latitude="10.24752" longitude="-68.76966" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3648127" name="Boconoito" latitude="8.84659" longitude="-69.98032" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3648132" name="Boconó" latitude="9.25385" longitude="-70.25105" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3648163" name="Boca de Uchire" latitude="10.13191" longitude="-65.42236" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3648187" name="Boca de Río" latitude="10.96712" longitude="-64.17951" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3631462" timezone="America/Caracas" />
+  <City geoname_id="3648215" name="Boca de Aroa" latitude="10.68229" longitude="-68.29829" country.iso2="VE" feature_code="PPL" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3648231" name="Bobures" latitude="9.24173" longitude="-71.17506" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3648274" name="Biscucuy" latitude="9.36" longitude="-69.98302" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3648279" name="Biruaca" latitude="7.84483" longitude="-67.51679" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3648290" name="Betijoque" latitude="9.38121" longitude="-70.73283" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625974" timezone="America/Caracas" />
+  <City geoname_id="3648386" name="Bejuma" latitude="10.17383" longitude="-68.25892" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3646751" timezone="America/Caracas" />
+  <City geoname_id="3648439" name="Baruta" latitude="10.43424" longitude="-66.87558" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3648506" name="Barrancas" latitude="8.76962" longitude="-70.11086" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3648507" name="Barrancas" latitude="8.6989" longitude="-62.19656" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3648522" name="Barquisimeto" latitude="10.0647" longitude="-69.35703" country.iso2="VE" feature_code="PPLA" state.geoname_id="3636539" timezone="America/Caracas" />
+  <City geoname_id="3648540" name="Barinitas" latitude="8.76171" longitude="-70.41199" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3648546" name="Barinas" latitude="8.62064" longitude="-70.23105" country.iso2="VE" feature_code="PPLA" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3648559" name="Barcelona" latitude="10.1384" longitude="-64.68769" country.iso2="VE" feature_code="PPLA" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3648580" name="Barbacoas" latitude="9.47855" longitude="-66.97458" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3648685" name="Bailadores" latitude="8.25347" longitude="-71.82818" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3648698" name="Bachaquero" latitude="9.96209" longitude="-71.12377" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3648873" name="Aroa" latitude="10.43949" longitude="-68.89496" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="3648885" name="Arismendi" latitude="8.47974" longitude="-68.36996" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3648915" name="Aricagua" latitude="10.23861" longitude="-63.89761" country.iso2="VE" feature_code="PPL" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3648916" name="Aricagua" latitude="8.22432" longitude="-71.13721" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3648972" name="Arenas" latitude="10.27931" longitude="-63.93725" country.iso2="VE" feature_code="PPL" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3649005" name="Araya" latitude="10.57998" longitude="-64.25548" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626655" timezone="America/Caracas" />
+  <City geoname_id="3649017" name="Araure" latitude="9.58144" longitude="-69.23851" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3649018" name="Arauquita" latitude="8.70833" longitude="-69.65722" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3649099" name="Aragua" latitude="9.97026" longitude="-63.48727" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3649100" name="Aragua de Barcelona" latitude="9.45588" longitude="-64.82928" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649198" timezone="America/Caracas" />
+  <City geoname_id="3649403" name="Altamira" latitude="8.82359" longitude="-70.50244" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3648544" timezone="America/Caracas" />
+  <City geoname_id="3649408" name="Altagracia de Orituco" latitude="9.86005" longitude="-66.38139" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3649417" name="Los Puertos de Altagracia" latitude="10.71492" longitude="-71.52168" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625035" timezone="America/Caracas" />
+  <City geoname_id="3649576" name="Aguasay" latitude="9.42489" longitude="-63.73077" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3649810" name="Achaguas" latitude="7.77917" longitude="-68.22373" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3649833" name="Acarigua" latitude="9.55451" longitude="-69.19564" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3649859" name="Abejales" latitude="7.6233" longitude="-71.51031" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3738787" name="Las Mesas" latitude="8.17123" longitude="-72.15948" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3739076" name="San José de Bolívar" latitude="7.91242" longitude="-71.97251" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3753107" name="Santa Rita" latitude="10.2054" longitude="-67.55948" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="3755947" name="Isla Ratón" latitude="5.06862" longitude="-67.81295" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649302" timezone="America/Caracas" />
+  <City geoname_id="3758764" name="San Josecito" latitude="7.66106" longitude="-72.22009" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3759212" name="Cordero" latitude="7.85665" longitude="-72.18146" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3762895" name="Sierra Imataca" latitude="8.39352" longitude="-62.45439" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3644541" timezone="America/Caracas" />
+  <City geoname_id="3774127" name="San José de Guaribe" latitude="9.86025" longitude="-65.81306" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640017" timezone="America/Caracas" />
+  <City geoname_id="3778045" name="Maturín" latitude="9.74569" longitude="-63.18323" country.iso2="VE" feature_code="PPLA" state.geoname_id="3632100" timezone="America/Caracas" />
+  <City geoname_id="3784154" name="Palmasola" latitude="10.59363" longitude="-68.54422" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3785489" name="La Aguada" latitude="11.27667" longitude="-67.46444" country.iso2="VE" feature_code="PPL" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="3795119" name="Delicias" latitude="7.56552" longitude="-72.4479" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3795152" name="La Fría" latitude="8.21523" longitude="-72.24888" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3795170" name="La Grita" latitude="8.13316" longitude="-71.9839" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3795218" name="Capacho Nuevo" latitude="7.82472" longitude="-72.3084" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3795620" name="La Tendida" latitude="8.50734" longitude="-71.83201" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+  <City geoname_id="3797773" name="Agua Blanca" latitude="9.66205" longitude="-69.10677" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3798450" name="El Playón" latitude="9.10049" longitude="-69.04564" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3629941" timezone="America/Caracas" />
+  <City geoname_id="3798818" name="Arapuey" latitude="9.25934" longitude="-70.95248" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3632306" timezone="America/Caracas" />
+  <City geoname_id="3799319" name="Macapo" latitude="9.82533" longitude="-68.43866" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3645386" timezone="America/Caracas" />
+  <City geoname_id="3803449" name="El Cafetal" latitude="10.46541" longitude="-66.82951" country.iso2="VE" feature_code="PPLX" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3803651" name="La Dolorita" latitude="10.4883" longitude="-66.78608" country.iso2="VE" feature_code="PPLX" state.geoname_id="3632191" timezone="America/Caracas" />
+  <City geoname_id="3804949" name="Guasdualito" latitude="7.24241" longitude="-70.73235" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3805673" name="San Fernando de Apure" latitude="7.88963" longitude="-67.47181" country.iso2="VE" feature_code="PPLA" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3805700" name="San Juan de Payara" latitude="7.64636" longitude="-67.6072" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649151" timezone="America/Caracas" />
+  <City geoname_id="3806799" name="San Sebastián" latitude="9.94108" longitude="-67.17183" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3649110" timezone="America/Caracas" />
+  <City geoname_id="7909705" name="Santa Cruz de los Taques" latitude="11.8235" longitude="-70.25637" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3640873" timezone="America/Caracas" />
+  <City geoname_id="8131509" name="Independencia" latitude="10.33432" longitude="-68.75512" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3625210" timezone="America/Caracas" />
+  <City geoname_id="11915291" name="El Junko" latitude="10.47249" longitude="-67.08361" country.iso2="VE" feature_code="PPLA3" state.geoname_id="3830309" timezone="America/Caracas" />
+  <City geoname_id="13156290" name="Garcia de Hevia Municipality" latitude="8.3172" longitude="-72.2517" country.iso2="VE" feature_code="PPLA2" state.geoname_id="3626553" timezone="America/Caracas" />
+</SeedData>

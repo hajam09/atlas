@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MAD" name="Moroccan Dirham" />
+  <Country geoname_id="2542007" name="Morocco" iso2="MA" iso3="MAR" numeric_code="504" currency.code="MAD" capital="Rabat" continent="AF" dialling_code="212" languages="ar-MA,ber,fr" timezones="Africa/Casablanca" neighbours.iso2="DZ,EH,ES" latitude="28.5" longitude="-10" />
+  <State geoname_id="11281874" name="Tanger-Tetouan-Al Hoceima" country.iso2="MA" code="MA.01" type="ADM1" latitude="35.72626" longitude="-5.774" />
+  <State geoname_id="11281875" name="Oriental" country.iso2="MA" code="MA.02" type="ADM1" latitude="34.82696" longitude="-2.12585" />
+  <State geoname_id="11281876" name="Fes-Meknes" country.iso2="MA" code="MA.03" type="ADM1" latitude="34.02831" longitude="-5.00565" />
+  <State geoname_id="11281877" name="Rabat-Salé-Kénitra" country.iso2="MA" code="MA.04" type="ADM1" latitude="34.00106" longitude="-6.78028" />
+  <State geoname_id="11281878" name="Beni Mellal-Khenifra" country.iso2="MA" code="MA.05" type="ADM1" latitude="32.3264" longitude="-6.3089" />
+  <State geoname_id="11281879" name="Casablanca-Settat" country.iso2="MA" code="MA.06" type="ADM1" latitude="33.47804" longitude="-7.43225" />
+  <State geoname_id="11281880" name="Marrakesh-Safi" country.iso2="MA" code="MA.07" type="ADM1" latitude="31.63488" longitude="-7.98569" />
+  <State geoname_id="11281881" name="Drâa-Tafilalet" country.iso2="MA" code="MA.08" type="ADM1" latitude="31.69156" longitude="-4.41925" />
+  <State geoname_id="11281882" name="Souss-Massa" country.iso2="MA" code="MA.09" type="ADM1" latitude="30.42539" longitude="-9.56566" />
+  <State geoname_id="11281884" name="Guelmim-Oued Noun" country.iso2="MA" code="MA.10" type="ADM1" latitude="29.00173" longitude="-10.0391" />
+  <State geoname_id="11281885" name="Laayoune-Sakia El Hamra" country.iso2="MA" code="MA.11" type="ADM1" latitude="27.8583" longitude="-12.20787" />
+  <State geoname_id="11281886" name="Dakhla-Oued Ed-Dahab" country.iso2="MA" code="MA.12" type="ADM1" latitude="23.75128" longitude="-15.91782" />
+  <City geoname_id="2461874" name="Smara" latitude="26.73841" longitude="-11.67194" country.iso2="MA" feature_code="PPL" state.geoname_id="11281885" timezone="Africa/Casablanca" />
+  <City geoname_id="2463161" name="Aousserd" latitude="22.554" longitude="-14.33" country.iso2="MA" feature_code="PPL" state.geoname_id="11281886" timezone="Africa/Casablanca" />
+  <City geoname_id="2525874" name="Zoumi" latitude="34.80321" longitude="-5.34458" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2525973" name="Zinat" latitude="35.43" longitude="-5.4" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2526092" name="Boubker" latitude="34.47369" longitude="-1.7295" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2526104" name="Zayda" latitude="32.81921" longitude="-4.96099" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2526159" name="Saddina" latitude="35.6141" longitude="-5.45191" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2526230" name="Talmest" latitude="31.81224" longitude="-9.3379" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2526239" name="Setti Fatma" latitude="31.22508" longitude="-7.67751" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2526359" name="Zawyat ech Cheïkh" latitude="32.64445" longitude="-5.91826" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2526371" name="Za Bougrine" latitude="33.85524" longitude="-4.48813" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2526389" name="Zaouïa Aït Ishak" latitude="32.76181" longitude="-5.72535" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2526435" name="Zaïo" latitude="34.94282" longitude="-2.7329" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2526452" name="Zagora" latitude="30.33241" longitude="-5.8384" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2526459" name="Zag" latitude="28.0221" longitude="-9.29397" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2526488" name="Youssoufia" latitude="32.24634" longitude="-8.52941" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2526710" name="Tounfit" latitude="32.46945" longitude="-5.24512" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2526780" name="Touissite" latitude="34.47857" longitude="-1.7685" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2526924" name="Touama" latitude="31.53501" longitude="-7.49291" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2526968" name="Tnine Sidi Lyamani" latitude="35.36929" longitude="-5.97242" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2526981" name="Tmourghout" latitude="33.9065" longitude="-4.02696" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2526999" name="Tlet Sidi Bouguedra" latitude="32.25507" longitude="-8.98067" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2527002" name="Tlet Ighoud" latitude="31.86011" longitude="-8.88214" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2527055" name="Tiztoutine" latitude="34.97159" longitude="-3.15273" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2527089" name="Tiznit" latitude="29.69742" longitude="-9.73162" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2527100" name="Tizi Ouzli" latitude="34.76214" longitude="-3.79582" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2527184" name="Tizguine" latitude="31.22836" longitude="-8.31611" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2527271" name="Tit Mellil" latitude="33.55808" longitude="-7.48647" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2527366" name="Tissa" latitude="34.28791" longitude="-4.66372" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2527641" name="Tirhassaline" latitude="32.7822" longitude="-5.65282" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2527645" name="Tirhanimîne" latitude="35.23619" longitude="-3.95453" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2527695" name="Tiout" latitude="30.3887" longitude="-8.69572" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2527749" name="Tiouli" latitude="34.36679" longitude="-1.83705" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2527915" name="Tinghir" latitude="31.51472" longitude="-5.53278" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2527925" name="Tinajdad" latitude="31.50764" longitude="-5.03293" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2528013" name="Timoulilt" latitude="32.20368" longitude="-6.4666" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2528103" name="Timahdit" latitude="33.23654" longitude="-5.05954" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2528129" name="Timezgana" latitude="34.58" longitude="-4.73" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2528130" name="Timezgadiouine" latitude="30.88366" longitude="-9.04548" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2528258" name="Tilmi" latitude="31.81794" longitude="-5.76812" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2528650" name="Tifni" latitude="31.62777" longitude="-6.94093" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2528659" name="Tiflet" latitude="33.89469" longitude="-6.30649" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2528910" name="Tétouan" latitude="35.57845" longitude="-5.36837" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2528981" name="Tendrara" latitude="33.04964" longitude="-2.00018" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2529013" name="Temara" latitude="33.92866" longitude="-6.90656" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2529019" name="Telouet" latitude="31.28925" longitude="-7.23789" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2529069" name="Tiddas" latitude="33.56955" longitude="-6.26594" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2529133" name="Tazouta" latitude="33.66991" longitude="-4.63392" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2529245" name="Taznakht" latitude="30.57836" longitude="-7.20341" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2529251" name="Tazemmourt" latitude="30.40854" longitude="-8.829" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2529286" name="Tazarine" latitude="33.88307" longitude="-4.1862" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2529317" name="Taza" latitude="34.21" longitude="-4.01" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2529362" name="Tata" latitude="29.74409" longitude="-7.973" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2529411" name="Tassila" latitude="29.97134" longitude="-9.64195" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2529621" name="Tarsouat" latitude="29.58153" longitude="-9.02664" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2529649" name="Taroudant" latitude="30.47028" longitude="-8.87695" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2529656" name="Teroual" latitude="34.67452" longitude="-5.27331" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2529777" name="Tarhjicht" latitude="29.05827" longitude="-9.42877" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2529872" name="Targuist" latitude="34.93769" longitude="-4.31856" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2529923" name="Tarfaya" latitude="27.9392" longitude="-12.92604" country.iso2="MA" feature_code="PPL" state.geoname_id="11281885" timezone="Africa/Casablanca" />
+  <City geoname_id="2530048" name="Taourirt" latitude="34.40731" longitude="-2.89732" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2530148" name="Taounza" latitude="32.09368" longitude="-6.60607" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2530155" name="Taounate" latitude="34.53661" longitude="-4.64009" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2530160" name="Taouloukoult" latitude="31.22218" longitude="-9.07943" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2530188" name="Taouima" latitude="35.1299" longitude="-2.9279" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2530241" name="Tan-Tan" latitude="28.43799" longitude="-11.10321" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2530335" name="Tangier" latitude="35.76727" longitude="-5.79975" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2530395" name="Tanalt" latitude="29.77548" longitude="-9.16796" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2530516" name="Tamorot" latitude="34.93632" longitude="-4.7794" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2530641" name="Tameslouht" latitude="31.49472" longitude="-8.09772" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2530704" name="Tamallalt" latitude="31.81897" longitude="-7.51446" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2530814" name="Tamassint" latitude="35.07203" longitude="-3.96118" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2530843" name="Tamanar" latitude="31.00087" longitude="-9.67802" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2530906" name="Talzemt" latitude="33.59" longitude="-4.19" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2530923" name="Talsint" latitude="32.53599" longitude="-3.44143" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2531014" name="Taliouine" latitude="30.52917" longitude="-7.91262" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2531171" name="Talat-n-Ya’qoub" latitude="30.98893" longitude="-8.18927" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2531366" name="Taïneste" latitude="34.55415" longitude="-4.13582" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2531432" name="Tahannout" latitude="31.35236" longitude="-7.95012" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2531453" name="Dhar Souk" latitude="34.65197" longitude="-4.27921" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2531480" name="Tahla" latitude="34.04965" longitude="-4.42162" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2531877" name="Tafraout" latitude="29.72449" longitude="-8.9747" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2531927" name="Tafersit" latitude="35.00857" longitude="-3.54088" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2531994" name="Tadrart" latitude="30.77477" longitude="-9.45951" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2532171" name="Tabount" latitude="30.90321" longitude="-6.91579" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2532195" name="Tabouda" latitude="34.71923" longitude="-5.1403" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2532214" name="Tabia" latitude="32.03009" longitude="-6.79985" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2532230" name="Tabia" latitude="30.03462" longitude="-8.87688" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2532270" name="Tabant" latitude="31.65255" longitude="-6.41049" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2532394" name="Souq Larb’a al Gharb" latitude="34.68664" longitude="-6.00272" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2532405" name="Souq at Tlata des Loulad" latitude="32.99471" longitude="-7.11982" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2532410" name="Tafetachte" latitude="31.58341" longitude="-9.2561" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2532412" name="Souq Sebt Oulad Nemma" latitude="32.2973" longitude="-6.70301" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2532420" name="Jem’at Oulad ’Abbou" latitude="33.1148" longitude="-7.9336" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2532421" name="Souk et Tnine Jorf el Mellah" latitude="34.49162" longitude="-5.50846" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2532434" name="Souq Al Had Bradya" latitude="32.44928" longitude="-6.5366" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2532440" name="Foum Jam’a" latitude="31.96166" longitude="-6.98354" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2532542" name="Senada" latitude="35.07452" longitude="-4.21583" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2532626" name="Skoura" latitude="33.51935" longitude="-4.54351" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2532628" name="Skoura" latitude="31.06262" longitude="-6.5525" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2532646" name="Skhour Rehamna" latitude="32.48244" longitude="-7.91533" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2532707" name="Sidi Zouine" latitude="31.66914" longitude="-8.34541" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2532797" name="Sidi Yahya Ou Saad" latitude="32.68011" longitude="-5.57738" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2532821" name="Sidi Yahya Zaer" latitude="33.82977" longitude="-6.91262" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2532822" name="Sidi Yahia El Gharb" latitude="34.30494" longitude="-6.30404" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2532918" name="Sidi Smai’il" latitude="32.82461" longitude="-8.51122" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2532945" name="Sidi Slimane" latitude="34.26479" longitude="-5.92598" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2533158" name="Sidi Redouane" latitude="34.68692" longitude="-5.44538" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2533178" name="Sidi Rahhal" latitude="31.65031" longitude="-7.47288" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2533182" name="Sidi Rahal" latitude="33.47739" longitude="-7.93641" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2533191" name="Sidi Kacem" latitude="34.22149" longitude="-5.70775" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2533339" name="Sidi Moussa" latitude="32.27209" longitude="-7.20095" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2533481" name="Sidi Lmokhtar" latitude="31.57739" longitude="-9.01575" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2534315" name="Sidi Lamine" latitude="32.90783" longitude="-6.05069" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2534496" name="Sidi Jaber" latitude="32.38952" longitude="-6.42095" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2534515" name="Sidi Ifni" latitude="29.37975" longitude="-10.17299" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2534572" name="Sidi Harazem" latitude="34.02733" longitude="-4.88343" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2535477" name="Sidi Bousber" latitude="34.56283" longitude="-5.36208" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2535530" name="Bouknadel" latitude="34.11849" longitude="-6.7389" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2535534" name="Sidi Bou Othmane" latitude="31.90226" longitude="-7.94169" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2535619" name="Sidi Bou Lanouar" latitude="32.86" longitude="-6.88" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2536047" name="Sidi Bibi" latitude="30.23784" longitude="-9.52877" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2536074" name="Sidi Bennour" latitude="32.65236" longitude="-8.42769" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2536370" name="Sidi Amar" latitude="32.94987" longitude="-5.83225" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2536383" name="Sidi Allal Tazi" latitude="34.52257" longitude="-6.32197" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2536392" name="Sidi Allal El Bahraoui" latitude="34.0077" longitude="-6.53082" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2537320" name="Sidi Abdallah" latitude="32.53544" longitude="-7.83243" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2537368" name="Gueznaia" latitude="35.70211" longitude="-5.89044" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2537406" name="Settat" latitude="33.00103" longitude="-7.61662" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2537469" name="Selouane" latitude="35.07313" longitude="-2.9423" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2537538" name="Zeghanghane" latitude="35.15561" longitude="-3.00236" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2537545" name="Sefrou" latitude="33.83186" longitude="-4.828" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2537610" name="Sebt Gzoula" latitude="32.10779" longitude="-9.08366" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2537611" name="Sebt Bni Garfett" latitude="35.25796" longitude="-5.83334" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2537763" name="Salé" latitude="34.0531" longitude="-6.79846" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2537802" name="Saidia" latitude="35.08195" longitude="-2.22897" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2537824" name="Aç-çahrij" latitude="31.80489" longitude="-7.14638" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2537881" name="Safi" latitude="32.29939" longitude="-9.23718" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2537965" name="Rouadi" latitude="35.14119" longitude="-4.13631" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2538027" name="Reçani" latitude="31.28318" longitude="-4.26565" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2538028" name="Rislane" latitude="34.76987" longitude="-2.46034" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2538059" name="Rich" latitude="32.25644" longitude="-4.50152" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2538099" name="Ghouazi" latitude="34.47737" longitude="-5.30235" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2538332" name="Reggada" latitude="29.58016" longitude="-9.70086" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2538385" name="Ratba" latitude="34.77772" longitude="-4.93989" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2538392" name="Ras Kebdana" latitude="35.14069" longitude="-2.42455" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2538401" name="Ras el Ma" latitude="33.97399" longitude="-5.09613" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2538475" name="Rabat" latitude="34.01325" longitude="-6.83255" country.iso2="MA" feature_code="PPLC" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2538573" name="Outat Oulad Al Haj" latitude="33.34499" longitude="-3.70387" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2538652" name="Ourtzagh" latitude="34.53477" longitude="-4.96878" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2538755" name="Ounagha" latitude="31.53203" longitude="-9.54944" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2538898" name="Oulmes" latitude="33.42585" longitude="-6.00137" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2539114" name="Oulad Yaïch" latitude="32.43498" longitude="-6.3245" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2539134" name="Oulad Teïma" latitude="30.39467" longitude="-9.20897" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2539139" name="Oulad Tayeb" latitude="33.94633" longitude="-4.99509" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2539320" name="Oulad Saïd" latitude="32.96789" longitude="-7.81277" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2539829" name="Oulad Embarek" latitude="32.27162" longitude="-6.44967" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2539936" name="Oulad Daoud" latitude="34.40438" longitude="-4.69342" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2540180" name="Oulad Barhil" latitude="30.64042" longitude="-8.46875" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2540207" name="Oulad Ayad" latitude="32.2" longitude="-6.8" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2540468" name="Oukaïmedene" latitude="31.20603" longitude="-7.86089" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2540483" name="Oujda" latitude="34.68139" longitude="-1.90858" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2540554" name="Ouijjane" latitude="29.62777" longitude="-9.53959" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2540689" name="Oued Zem" latitude="32.8627" longitude="-6.57359" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2540698" name="Oued Laou" latitude="35.4484" longitude="-5.09627" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2540704" name="Oued el Himer" latitude="34.44897" longitude="-1.9006" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2540716" name="Oued Amlil" latitude="34.2" longitude="-4.28" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2540810" name="Ouezzane" latitude="34.79584" longitude="-5.57849" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2540850" name="Ouarzazate" latitude="30.91894" longitude="-6.89341" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2540953" name="Aït Ouaoumana" latitude="32.71029" longitude="-5.8063" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2541068" name="Oualidia" latitude="32.73372" longitude="-9.03059" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2541210" name="Zawyat an Nwaçer" latitude="33.37981" longitude="-7.61932" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2541460" name="Naima" latitude="34.60277" longitude="-2.21764" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2541479" name="Nador" latitude="35.16813" longitude="-2.93352" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2541779" name="Moulay Yacoub" latitude="34.08793" longitude="-5.18171" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2541805" name="Moulay Driss Zerhoun" latitude="34.05555" longitude="-5.52132" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2541830" name="Moulay Brahim" latitude="31.28785" longitude="-7.9683" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2541833" name="Moulay Bousselham" latitude="34.88158" longitude="-6.29455" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2541840" name="Moulay Bouchta" latitude="34.48922" longitude="-5.13023" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2541843" name="Moulay Bou ’azza" latitude="33.22576" longitude="-6.19807" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2541906" name="Moulay Abdallah" latitude="33.19664" longitude="-8.58811" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2542013" name="Al Aaroui" latitude="35.0109" longitude="-3.00938" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2542024" name="Mokrisset" latitude="34.92997" longitude="-5.35293" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2542051" name="Mohammedia" latitude="33.68607" longitude="-7.38298" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2542147" name="Missour" latitude="33.04893" longitude="-3.98947" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2542167" name="Mirleft" latitude="29.57829" longitude="-10.03245" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2542227" name="Midelt" latitude="32.6852" longitude="-4.74512" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2542230" name="Midar" latitude="34.94025" longitude="-3.53311" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2542380" name="Messeïed" latitude="28.01506" longitude="-10.81399" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2542616" name="Melqa el Ouidane" latitude="34.55964" longitude="-3.02321" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2542715" name="Meknes" latitude="33.89352" longitude="-5.54727" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2542768" name="Mehdya" latitude="34.25596" longitude="-6.67345" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2542826" name="Mediouna" latitude="33.45161" longitude="-7.51995" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2542866" name="Mechraa Bel Ksiri" latitude="34.57373" longitude="-5.95585" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2542898" name="Mdiq" latitude="35.68313" longitude="-5.32871" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2542957" name="Matmata" latitude="34.09914" longitude="-4.55219" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2542987" name="Martil" latitude="35.61662" longitude="-5.27522" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2542997" name="Marrakesh" latitude="31.63416" longitude="-7.99994" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2543231" name="Madagh" latitude="35.01032" longitude="-2.33701" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2543394" name="Ifrane" latitude="31.70217" longitude="-6.3494" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2543549" name="Larache" latitude="35.19321" longitude="-6.15572" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2543602" name="Lake Lalla Takerkoust" latitude="31.36179" longitude="-8.1336" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2543667" name="Lalla Mimouna" latitude="34.84606" longitude="-6.06645" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2544001" name="Ksar El Kebir" latitude="35.00044" longitude="-5.90378" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2544248" name="Khouribga" latitude="32.88108" longitude="-6.9063" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2544333" name="Khenifra" latitude="32.93492" longitude="-5.66167" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2544334" name="Khenichet-sur Ouerrha" latitude="34.44041" longitude="-5.67879" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2544367" name="Khemis Sahel" latitude="35.25344" longitude="-6.0796" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2544510" name="Kerrouchen" latitude="32.79639" longitude="-5.3188" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2544571" name="Kenitra" latitude="34.26101" longitude="-6.5802" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2544656" name="Dar Kebdani" latitude="35.12237" longitude="-3.33148" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2544720" name="Kasba Tadla" latitude="32.5977" longitude="-6.26844" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2544815" name="Kariat Arkmane" latitude="35.1071" longitude="-2.74693" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2544821" name="Karia Ba Mohamed" latitude="34.37094" longitude="-5.2138" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2544968" name="Jorf" latitude="31.49442" longitude="-4.40598" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2545017" name="Jerada" latitude="34.31" longitude="-2.16" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2545051" name="Jamaat Shaim" latitude="32.34694" longitude="-8.84249" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2545069" name="Mrirt" latitude="33.16427" longitude="-5.56722" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2545346" name="Itzer" latitude="32.8783" longitude="-5.0515" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2545436" name="Isseksi" latitude="32.22981" longitude="-6.27661" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2545797" name="Ighram" latitude="30.08928" longitude="-8.46023" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2545957" name="Inezgane" latitude="30.35535" longitude="-9.53639" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2546028" name="Imouzzer Kandar" latitude="33.72871" longitude="-5.01092" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2546029" name="Imouzzer des Marmoucha" latitude="33.47024" longitude="-4.29571" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2546081" name="Imider" latitude="31.37324" longitude="-5.79384" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2546128" name="Imi-n-Tanout" latitude="31.17213" longitude="-8.84728" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2546187" name="Imilchil" latitude="32.15309" longitude="-5.62453" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2546627" name="Iguidi" latitude="30.83826" longitude="-7.90294" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2546917" name="Ifrane" latitude="33.52666" longitude="-5.11019" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2547782" name="Hassi Berkane" latitude="34.83898" longitude="-2.86699" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2548196" name="Haj Kaddour" latitude="33.82507" longitude="-5.42501" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2548313" name="Zerkten" latitude="31.4447" longitude="-7.39224" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2548320" name="Had Kourt" latitude="34.61588" longitude="-5.7404" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2548343" name="Oulad Frej" latitude="32.95956" longitude="-8.2274" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2548363" name="Had Abdallah Rhiat" latitude="31.51914" longitude="-7.83691" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2548420" name="Guisser" latitude="32.76645" longitude="-7.49818" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2548489" name="Guercif" latitude="34.22568" longitude="-3.35361" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2548503" name="Guenfouda" latitude="34.48361" longitude="-2.04562" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2548526" name="Guelmim" latitude="28.98696" longitude="-10.05738" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2548601" name="Gourrama" latitude="32.34016" longitude="-4.07349" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2548623" name="Goulmima" latitude="31.69227" longitude="-4.95256" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2548676" name="Ghafsaï" latitude="34.62799" longitude="-4.91266" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2548713" name="Galaz" latitude="34.54424" longitude="-4.80355" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2548769" name="Foum Zguid" latitude="30.08792" longitude="-6.87119" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2548818" name="Fnidek" latitude="35.84906" longitude="-5.35747" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2548830" name="Al Fqih Ben Çalah" latitude="32.50213" longitude="-6.68771" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2548851" name="Figuig" latitude="32.10891" longitude="-1.22855" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2548855" name="Fifi" latitude="34.94873" longitude="-5.24798" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2548869" name="Fezna" latitude="31.52921" longitude="-4.45562" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2548878" name="New Fes" latitude="34.05466" longitude="-5.00725" country.iso2="MA" feature_code="PPLX" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2548880" name="Fès al Bali" latitude="34.0701" longitude="-4.95473" country.iso2="MA" feature_code="PPLX" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2548885" name="Fes" latitude="34.03313" longitude="-5.00028" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2549076" name="Ezzhiliga" latitude="33.3" longitude="-6.53" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2549102" name="Bni Hadifa" latitude="35.02251" longitude="-4.14009" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2549150" name="Tlet El Hanchane" latitude="31.52207" longitude="-9.43594" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2549224" name="Essekhinat" latitude="34.03394" longitude="-4.86151" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2549263" name="Essaouira" latitude="31.5125" longitude="-9.77" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2549356" name="Arfoud" latitude="31.4353" longitude="-4.23258" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2549623" name="El Menzel" latitude="33.83758" longitude="-4.54472" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2549750" name="El Ksiba" latitude="32.57286" longitude="-6.01947" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2549888" name="Zemamra" latitude="32.62287" longitude="-8.70227" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2549979" name="El Kelaa des Srarhna" latitude="32.05121" longitude="-7.41079" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2549981" name="Kelaat Mgouna" latitude="31.24573" longitude="-6.1326" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2550016" name="Al Qbab" latitude="32.74121" longitude="-5.51994" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2550078" name="El Jadida" latitude="33.25682" longitude="-8.50882" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2550079" name="Jebha" latitude="35.20549" longitude="-4.66524" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2550162" name="El Harhoura" latitude="33.94483" longitude="-6.93106" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2550252" name="El Hajeb" latitude="33.68786" longitude="-5.371" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2550278" name="Had Hrara" latitude="32.44072" longitude="-9.13344" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2550419" name="El Gara" latitude="33.27732" longitude="-7.23236" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2550547" name="Al Brouj" latitude="32.50467" longitude="-7.19238" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2550681" name="Arbaa Laaounate" latitude="32.7434" longitude="-8.19501" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2550684" name="Ouaoula" latitude="31.87" longitude="-6.75" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2550749" name="Laouamra" latitude="35.06938" longitude="-6.08835" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2550800" name="El Akarta" latitude="32.67372" longitude="-9.09502" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2550806" name="El Aïoun" latitude="34.58319" longitude="-2.50612" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2550898" name="Imzouren" latitude="35.14637" longitude="-3.85063" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2550985" name="Driouch" latitude="34.97705" longitude="-3.37902" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2551147" name="Douar Toulal" latitude="33.88483" longitude="-5.59664" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2551836" name="Douar el Caïd el Gueddari" latitude="34.42121" longitude="-6.09099" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2552292" name="Ad Darwa" latitude="33.37487" longitude="-7.5356" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2552306" name="Derdara" latitude="35.11041" longitude="-5.29015" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2552317" name="Demnate" latitude="31.73443" longitude="-7.00505" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2552407" name="Debdou" latitude="33.98228" longitude="-3.04263" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2552531" name="Riah" latitude="33.15122" longitude="-7.37504" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2552545" name="Dar Ould Zidouh" latitude="32.31247" longitude="-6.90494" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2552615" name="Dar Bouazza" latitude="33.51535" longitude="-7.81677" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2552886" name="Dar Chaoui" latitude="35.5377" longitude="-5.71742" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2552975" name="Ben Qarrich" latitude="35.5109" longitude="-5.42047" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2553303" name="Chichaoua" latitude="31.54351" longitude="-8.76275" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2553382" name="Echemmaia Est" latitude="32.08102" longitude="-8.62458" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2553455" name="Chefchaouen" latitude="35.16878" longitude="-5.2636" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2553604" name="Casablanca" latitude="33.58831" longitude="-7.61138" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2553654" name="Bzou" latitude="32.09171" longitude="-7.04786" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2553694" name="Brikcha" latitude="34.96732" longitude="-5.57295" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2553751" name="Bouznika" latitude="33.78942" longitude="-7.15968" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2554006" name="Bouskoura" latitude="33.44976" longitude="-7.65239" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2554130" name="Boureït" latitude="34.99827" longitude="-4.89297" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2554281" name="Boumia" latitude="32.7236" longitude="-5.1025" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2554322" name="Boumalne Dades" latitude="31.37986" longitude="-5.98819" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2554389" name="Boulemane" latitude="33.36376" longitude="-4.72896" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2554409" name="Boulaouane" latitude="32.85995" longitude="-8.05555" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2554594" name="Bou Izakarn" latitude="29.17705" longitude="-9.71181" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2554943" name="Bou Fekrane" latitude="33.76097" longitude="-5.48748" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2554997" name="Boudinar" latitude="35.15601" longitude="-3.62358" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555009" name="Boudenib" latitude="31.95229" longitude="-3.60604" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2555157" name="Bouarfa" latitude="32.53379" longitude="-1.96209" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555182" name="Bou’nane" latitude="32.03738" longitude="-3.04978" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555262" name="Bouabout" latitude="31.26554" longitude="-9.17865" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2555342" name="Bir Jdid" latitude="33.37362" longitude="-7.99462" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2555372" name="Bigoudine" latitude="30.72376" longitude="-9.21097" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2555395" name="Bhalil" latitude="33.85194" longitude="-4.87228" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2555467" name="Berkane" latitude="34.92" longitude="-2.32" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555504" name="Ben Taieb" latitude="35.04427" longitude="-3.45418" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555519" name="Benslimane" latitude="33.61601" longitude="-7.12153" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2555567" name="Ben Jerrar" latitude="30.26224" longitude="-9.50377" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2555610" name="Bni Tajjit" latitude="32.28928" longitude="-3.46616" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555745" name="Beni Mellal" latitude="32.33725" longitude="-6.34983" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2555882" name="Beni Enzar" latitude="35.26" longitude="-2.93" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2555885" name="Bni Drar" latitude="34.86005" longitude="-1.98979" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2556018" name="Ben Guerir" latitude="32.24088" longitude="-7.95397" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2556076" name="Ben Ahmed" latitude="33.06635" longitude="-7.24161" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2556272" name="Berrechid" latitude="33.26553" longitude="-7.58754" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2556377" name="Bab Taza" latitude="35.06166" longitude="-5.19828" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2556464" name="Azrou" latitude="33.43443" longitude="-5.22126" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2556570" name="Azilal" latitude="31.96156" longitude="-6.57109" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2556629" name="Azgour" latitude="31.13753" longitude="-8.31488" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2556657" name="Azemmour" latitude="33.28952" longitude="-8.3425" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2556835" name="Assoul" latitude="31.95286" longitude="-5.20812" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2556991" name="Assads" latitude="30.23" longitude="-8.86" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2556996" name="Assa" latitude="28.60986" longitude="-9.42986" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="2557019" name="Asni" latitude="31.24653" longitude="-7.9789" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2557055" name="Asilah" latitude="35.46522" longitude="-6.03415" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2557134" name="Ar Rommani" latitude="33.52838" longitude="-6.60348" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2557290" name="Aghbalou N Sardane" latitude="32.67953" longitude="-5.29854" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2557310" name="Aghbala" latitude="32.48076" longitude="-5.64295" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2557347" name="Argana" latitude="30.7825" longitude="-9.11968" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2557391" name="Arbaoua" latitude="34.90239" longitude="-5.94871" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2557415" name="Arazane" latitude="30.50346" longitude="-8.60637" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2557500" name="Aourir" latitude="30.49238" longitude="-9.6355" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2557533" name="Aoulouz" latitude="30.67307" longitude="-8.18087" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2557595" name="Aoufous" latitude="31.68" longitude="-4.17" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2557995" name="Amouguer" latitude="32.27491" longitude="-4.93535" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2558052" name="Amizmiz" latitude="31.21673" longitude="-8.23184" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2558118" name="Amerzgane" latitude="31.0437" longitude="-7.21037" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2558122" name="Amersid" latitude="32.74983" longitude="-4.47063" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2558337" name="Amalou" latitude="30.19153" longitude="-8.74873" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2558398" name="Alnif" latitude="31.11411" longitude="-5.17154" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2558414" name="Almis du Guigou" latitude="33.38738" longitude="-4.82927" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2558415" name="Almis Marmoucha" latitude="33.32" longitude="-4.18" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2558424" name="Al M’aziz" latitude="33.67073" longitude="-6.31613" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2558428" name="El Mansouria" latitude="33.74643" longitude="-7.30194" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2558436" name="Beni Yakhlef" latitude="33.68407" longitude="-7.33924" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2558470" name="Khemisset" latitude="33.82404" longitude="-6.06627" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2558545" name="Al Hoceïma" latitude="35.25165" longitude="-3.93723" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2558633" name="Aknoul" latitude="34.65371" longitude="-3.86754" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2558667" name="Akka" latitude="29.38914" longitude="-8.2549" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2558766" name="Ajdir" latitude="35.19537" longitude="-3.91166" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2558768" name="Ajdir" latitude="34.74347" longitude="-3.97582" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2558844" name="Ait Yazza" latitude="30.50188" longitude="-8.79917" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2559217" name="Ait Ourir" latitude="31.56517" longitude="-7.66163" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2559366" name="Anergui" latitude="32.06914" longitude="-5.93961" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2560774" name="Aïn Taoujdat" latitude="33.93575" longitude="-5.21328" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2560792" name="Ain Erreggada" latitude="34.93348" longitude="-2.22995" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2560813" name="Aïn Leuh" latitude="33.28984" longitude="-5.33863" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2560841" name="Aïn Harrouda" latitude="33.63737" longitude="-7.44971" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2560891" name="Aïn Jemaa" latitude="34.0259" longitude="-5.79355" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2560894" name="Ain Dourij" latitude="34.61427" longitude="-5.28733" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2560905" name="Aïn Cheggag" latitude="33.89286" longitude="-5.03699" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2560922" name="Aïn Beni Mathar" latitude="34.0097" longitude="-2.03238" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2560939" name="Ain El Aouda" latitude="33.80333" longitude="-6.79461" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2560940" name="Ain Aicha" latitude="34.46103" longitude="-4.69026" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2561124" name="Ahfir" latitude="34.95368" longitude="-2.10027" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2561290" name="Aguelmous" latitude="33.16139" longitude="-5.84626" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2561358" name="Agouraï" latitude="33.63" longitude="-5.58" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2561539" name="Agdz" latitude="30.69356" longitude="-6.44628" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2561614" name="Agadir Melloul" latitude="30.22492" longitude="-7.79601" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2561668" name="Agadir" latitude="30.42018" longitude="-9.59815" country.iso2="MA" feature_code="PPLA" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2561737" name="Afourer" latitude="32.20721" longitude="-6.53824" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="2561957" name="Adassil" latitude="31.10783" longitude="-8.49083" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2561978" name="Adar" latitude="30.14111" longitude="-8.37221" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2562055" name="Skhirate" latitude="33.8527" longitude="-7.03171" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="2562202" name="Abadou" latitude="31.57917" longitude="-7.31308" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2563695" name="Had Beni Chiker" latitude="35.27652" longitude="-3.01452" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2564788" name="Aklim" latitude="34.92" longitude="-2.43" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="2565241" name="Mellila" latitude="33.38" longitude="-7.14" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="2565258" name="Tidili Mesfioua" latitude="31.46586" longitude="-7.61199" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2565267" name="Mhamid" latitude="29.82" longitude="-5.72" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2568012" name="Taghazout" latitude="30.544" longitude="-9.707" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2568400" name="Tamri" latitude="30.69602" longitude="-9.82972" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="2569052" name="Smimou" latitude="31.21014" longitude="-9.70863" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="2571059" name="Tizgane" latitude="35.41211" longitude="-5.06836" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2571909" name="Bouarouss" latitude="34.36" longitude="-4.81" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2571932" name="Azla" latitude="35.55303" longitude="-5.24472" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2572146" name="Boukhalef" latitude="35.7328" longitude="-5.89954" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="2596325" name="Jebel Tiskaouine" latitude="31.02722" longitude="-5.11643" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="2596457" name="Zerarda" latitude="33.97" longitude="-4.38" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="2596460" name="Ribat Al Khayr" latitude="33.81518" longitude="-4.40717" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="6546693" name="Boujniba" latitude="32.90046" longitude="-6.77464" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="7280528" name="Errachidia" latitude="31.9314" longitude="-4.42663" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="8299790" name="Tamesna" latitude="33.81809" longitude="-6.91658" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="8431703" name="Touarga" latitude="34.01011" longitude="-6.8317" country.iso2="MA" feature_code="PPLX" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="8504942" name="Sidi Abdallah Ghiat" latitude="31.523" longitude="-7.833" country.iso2="MA" feature_code="PPLA3" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="8504943" name="Tamansourt" latitude="31.755" longitude="-8.11" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="8542188" name="Dakhla" latitude="30.41145" longitude="-9.55344" country.iso2="MA" feature_code="PPLX" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="8556210" name="Aghmat" latitude="31.4225" longitude="-7.80111" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="8556357" name="Sidi Bouzid" latitude="33.23151" longitude="-8.55062" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="8559176" name="Douar Sidi Bouafif" latitude="35.17244" longitude="-3.86732" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="8739768" name="Mosquée" latitude="34.80622" longitude="-2.41297" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="9645312" name="Akhfennir" latitude="28.09455" longitude="-12.05157" country.iso2="MA" feature_code="PPL" state.geoname_id="11281885" timezone="Africa/Casablanca" />
+  <City geoname_id="9645313" name="Gueltat Zemmour" latitude="25.14276" longitude="-12.37168" country.iso2="MA" feature_code="PPL" state.geoname_id="11281885" timezone="Africa/Casablanca" />
+  <City geoname_id="10374906" name="Dchira El Jihadia" latitude="30.37345" longitude="-9.54761" country.iso2="MA" feature_code="PPLX" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10374934" name="Ait Melloul" latitude="30.34164" longitude="-9.50356" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10374981" name="Tine Biougra" latitude="30.20942" longitude="-9.37922" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10375044" name="Lqoliaa" latitude="30.29759" longitude="-9.46597" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10375138" name="Oadar Temsia" latitude="30.36531" longitude="-9.41044" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10375207" name="My Drarga" latitude="30.37733" longitude="-9.47342" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10640347" name="Sidi Ahmed" latitude="32.20807" longitude="-8.49141" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="10795660" name="Sebt El Maarif" latitude="32.50149" longitude="-8.57453" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="10797349" name="Sidi Taibi" latitude="34.18698" longitude="-6.68176" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="10869575" name="Bellaa" latitude="30.05145" longitude="-9.56162" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10904142" name="Loudaya" latitude="31.63348" longitude="-8.24893" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="10916940" name="Zawit Al Bour" latitude="30.67478" longitude="-8.17424" country.iso2="MA" feature_code="PPLA2" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="10920963" name="Salé Al Jadida" latitude="33.99722" longitude="-6.74047" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="10933159" name="Had Oulad Zbair" latitude="34.2894" longitude="-4.31952" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="10955770" name="Cap Negro II" latitude="35.6597" longitude="-5.28525" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="10958491" name="Bni Bouayach" latitude="35.10506" longitude="-3.84028" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="10965229" name="Souq Khmis Aït Yadine" latitude="33.9716" longitude="-6.01689" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="10970845" name="Sebt Jahjouh" latitude="33.71581" longitude="-5.6687" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="10984425" name="Ain Karma" latitude="34.00664" longitude="-5.6157" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="11024543" name="Bouderbala" latitude="33.81672" longitude="-5.27583" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="11025160" name="Lemhaya" latitude="33.97716" longitude="-5.251" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="11025266" name="Sabaa Aiyoun" latitude="33.90331" longitude="-5.36868" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="11071896" name="Imlili" latitude="23.23441" longitude="-16.08041" country.iso2="MA" feature_code="PPL" state.geoname_id="11281886" timezone="Africa/El_Aaiun" />
+  <City geoname_id="11092343" name="Korouna" latitude="35.11628" longitude="-3.64215" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="11131249" name="Souk El Arba Des Aït Baha" latitude="30.06958" longitude="-9.15465" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="11396027" name="Mahroun" latitude="35.04349" longitude="-5.23378" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="11471726" name="Oulad El Rhadabne" latitude="33.17521" longitude="-8.60592" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="11707723" name="Tighza" latitude="33.18739" longitude="-5.62436" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="11708554" name="Sidi ’Addi" latitude="33.3957" longitude="-5.33341" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="11708832" name="Souq al Had" latitude="33.2923" longitude="-5.49078" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="11734596" name="Aït Lous" latitude="31.10772" longitude="-9.34422" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="12534572" name="Ait Khallouf" latitude="31.26179" longitude="-9.27259" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="12718658" name="Had Bouhssoussen" latitude="33.14861" longitude="-6.07972" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="12718659" name="Kahf Nssar" latitude="32.91361" longitude="-5.95873" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="12718660" name="Ighram Laalam" latitude="32.52378" longitude="-6.14977" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="12718661" name="Ouaouizeght" latitude="32.15872" longitude="-6.35408" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="12718662" name="Hattane" latitude="32.84085" longitude="-6.80027" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="12718663" name="Bejaâd" latitude="32.77133" longitude="-6.39231" country.iso2="MA" feature_code="PPL" state.geoname_id="11281878" timezone="Africa/Casablanca" />
+  <City geoname_id="12718664" name="Moulay Ali Cherif" latitude="31.28244" longitude="-4.26541" country.iso2="MA" feature_code="PPL" state.geoname_id="11281881" timezone="Africa/Casablanca" />
+  <City geoname_id="12718665" name="N'zalat" latitude="34.12301" longitude="-5.43068" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="12718666" name="Kantina" latitude="33.73177" longitude="-5.57938" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="12718667" name="Al Machouar - Stinia" latitude="33.88543" longitude="-5.55574" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="12718668" name="Zoualet" latitude="33.93664" longitude="-5.46514" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="12718669" name="Ouislane" latitude="33.91406" longitude="-5.48969" country.iso2="MA" feature_code="PPL" state.geoname_id="11281876" timezone="Africa/Casablanca" />
+  <City geoname_id="12718670" name="Oulad Amrane" latitude="32.39313" longitude="-8.51993" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718671" name="Méchouar de Casablanca" latitude="33.57918" longitude="-7.60615" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718672" name="Ras El Aïn" latitude="32.98253" longitude="-7.3975" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718673" name="Sidi Ali Ben Hamdouche" latitude="33.28665" longitude="-8.32664" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718674" name="Oulad M'Rah" latitude="32.91284" longitude="-7.26438" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718675" name="Had Soualem" latitude="33.41972" longitude="-7.85237" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718676" name="Lahraouyine" latitude="33.54138" longitude="-7.52848" country.iso2="MA" feature_code="PPL" state.geoname_id="11281879" timezone="Africa/Casablanca" />
+  <City geoname_id="12718677" name="Lakhsas" latitude="29.36606" longitude="-9.75082" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="12718678" name="El Ouatia" latitude="28.49624" longitude="-11.33268" country.iso2="MA" feature_code="PPL" state.geoname_id="11281884" timezone="Africa/Casablanca" />
+  <City geoname_id="12718679" name="M'Nabha" latitude="31.86662" longitude="-8.18195" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="12718680" name="Méchouar-Kasba" latitude="31.6008" longitude="-7.98653" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="12718681" name="Laâttaouia" latitude="31.83532" longitude="-7.31431" country.iso2="MA" feature_code="PPL" state.geoname_id="11281880" timezone="Africa/Casablanca" />
+  <City geoname_id="12718682" name="Kassita" latitude="34.89025" longitude="-3.72657" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="12718683" name="Bouizazarene Ihaddadene" latitude="35.15779" longitude="-2.97377" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="12718684" name="Sidi Slimane Echcharaa" latitude="34.90818" longitude="-2.35055" country.iso2="MA" feature_code="PPL" state.geoname_id="11281875" timezone="Africa/Casablanca" />
+  <City geoname_id="12718685" name="Zirara" latitude="34.24099" longitude="-5.7424" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="12718686" name="Mers El Kheir" latitude="33.86262" longitude="-6.92964" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="12718687" name="Aïn Attig" latitude="33.88758" longitude="-6.96807" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="12718688" name="Souk El Arbaa" latitude="34.68473" longitude="-6.00344" country.iso2="MA" feature_code="PPL" state.geoname_id="11281877" timezone="Africa/Casablanca" />
+  <City geoname_id="12718689" name="Fam El Hisn" latitude="29.01889" longitude="-8.89111" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="12718690" name="El Guerdane" latitude="30.37757" longitude="-9.01997" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="12718691" name="Karia" latitude="35.4665" longitude="-5.79715" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="12718692" name="Issaguen" latitude="34.91875" longitude="-4.56889" country.iso2="MA" feature_code="PPL" state.geoname_id="11281874" timezone="Africa/Casablanca" />
+  <City geoname_id="12747061" name="Idmine" latitude="30.61064" longitude="-9.34996" country.iso2="MA" feature_code="PPL" state.geoname_id="11281882" timezone="Africa/Casablanca" />
+  <City geoname_id="13608358" name="Tah" latitude="27.67311" longitude="-12.9576" country.iso2="MA" feature_code="PPL" timezone="Africa/Casablanca" />
+</SeedData>

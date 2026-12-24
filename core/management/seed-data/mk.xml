@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MKD" name="Denar" />
+  <Country geoname_id="718075" name="North Macedonia" iso2="MK" iso3="MKD" numeric_code="807" currency.code="MKD" capital="Skopje" continent="EU" dialling_code="389" languages="mk,sq,tr,rmm,sr" timezones="Europe/Skopje" neighbours.iso2="AL,GR,BG,RS,XK" latitude="41.66667" longitude="21.75" />
+  <State geoname_id="784732" name="Valandovo" country.iso2="MK" code="MK.E9" type="ADM1" latitude="41.33444" longitude="22.53222" />
+  <State geoname_id="786339" name="Resen" country.iso2="MK" code="MK.86" type="ADM1" latitude="41.03333" longitude="21.01667" />
+  <State geoname_id="789090" name="Kratovo" country.iso2="MK" code="MK.51" type="ADM1" latitude="42.08333" longitude="22.16667" />
+  <State geoname_id="862938" name="Pehchevo" country.iso2="MK" code="MK.78" type="ADM1" latitude="41.78333" longitude="22.91667" />
+  <State geoname_id="862945" name="Novo Selo" country.iso2="MK" code="MK.72" type="ADM1" latitude="41.41667" longitude="22.9" />
+  <State geoname_id="862946" name="Bosilovo" country.iso2="MK" code="MK.11" type="ADM1" latitude="41.46667" longitude="22.78333" />
+  <State geoname_id="862947" name="Vasilevo" country.iso2="MK" code="MK.A9" type="ADM1" latitude="41.53333" longitude="22.66667" />
+  <State geoname_id="862949" name="Dojran" country.iso2="MK" code="MK.E5" type="ADM1" latitude="41.23333" longitude="22.7" />
+  <State geoname_id="862950" name="Bogdanci" country.iso2="MK" code="MK.08" type="ADM1" latitude="41.2" longitude="22.6" />
+  <State geoname_id="862953" name="Konche" country.iso2="MK" code="MK.47" type="ADM1" latitude="41.53333" longitude="22.4" />
+  <State geoname_id="862956" name="Makedonska Kamenica" country.iso2="MK" code="MK.62" type="ADM1" latitude="42.05" longitude="22.58333" />
+  <State geoname_id="862958" name="Zrnovci" country.iso2="MK" code="MK.C6" type="ADM1" latitude="41.83333" longitude="22.45" />
+  <State geoname_id="862960" name="Karbinci" country.iso2="MK" code="MK.40" type="ADM1" latitude="41.8" longitude="22.28333" />
+  <State geoname_id="862961" name="Demir Kapija" country.iso2="MK" code="MK.25" type="ADM1" latitude="41.38333" longitude="22.25" />
+  <State geoname_id="862973" name="Rosoman" country.iso2="MK" code="MK.87" type="ADM1" latitude="41.51" longitude="21.92" />
+  <State geoname_id="862974" name="Gradsko" country.iso2="MK" code="MK.35" type="ADM1" latitude="41.6" longitude="21.91667" />
+  <State geoname_id="862975" name="Lozovo" country.iso2="MK" code="MK.60" type="ADM1" latitude="41.75" longitude="21.93333" />
+  <State geoname_id="862977" name="Češinovo-Obleševo" country.iso2="MK" code="MK.19" type="ADM1" latitude="41.9" longitude="22.26667" />
+  <State geoname_id="863468" name="Novaci" country.iso2="MK" code="MK.E1" type="ADM1" latitude="41.01944" longitude="21.6675" />
+  <State geoname_id="863485" name="Berovo" country.iso2="MK" code="MK.04" type="ADM1" latitude="41.7097" longitude="22.84796" />
+  <State geoname_id="863486" name="Bitola" country.iso2="MK" code="MK.06" type="ADM1" latitude="41.01667" longitude="21.31667" />
+  <State geoname_id="863488" name="Mogila" country.iso2="MK" code="MK.D9" type="ADM1" latitude="41.15806" longitude="21.43556" />
+  <State geoname_id="863831" name="Arachinovo" country.iso2="MK" code="MK.01" type="ADM1" latitude="42.05" longitude="21.58333" />
+  <State geoname_id="863834" name="Bogovinje" country.iso2="MK" code="MK.C7" type="ADM1" latitude="41.95028" longitude="20.88222" />
+  <State geoname_id="863835" name="Brvenica" country.iso2="MK" code="MK.12" type="ADM1" latitude="41.88333" longitude="21.03333" />
+  <State geoname_id="863838" name="Chashka" country.iso2="MK" code="MK.C9" type="ADM1" latitude="41.59833" longitude="21.59028" />
+  <State geoname_id="863841" name="Centar Zhupa" country.iso2="MK" code="MK.18" type="ADM1" latitude="41.46667" longitude="20.58333" />
+  <State geoname_id="863842" name="Chucher Sandevo" country.iso2="MK" code="MK.20" type="ADM1" latitude="42.16667" longitude="21.41667" />
+  <State geoname_id="863843" name="Debar" country.iso2="MK" code="MK.D2" type="ADM1" latitude="41.5325" longitude="20.58444" />
+  <State geoname_id="863844" name="Delchevo" country.iso2="MK" code="MK.22" type="ADM1" latitude="41.93333" longitude="22.76667" />
+  <State geoname_id="863846" name="Demir Hisar" country.iso2="MK" code="MK.D3" type="ADM1" latitude="41.28083" longitude="21.14389" />
+  <State geoname_id="863849" name="Dolneni" country.iso2="MK" code="MK.28" type="ADM1" latitude="41.48333" longitude="21.43333" />
+  <State geoname_id="863854" name="Gevgelija" country.iso2="MK" code="MK.33" type="ADM1" latitude="41.2" longitude="22.4" />
+  <State geoname_id="863855" name="Gostivar" country.iso2="MK" code="MK.D4" type="ADM1" latitude="41.79306" longitude="20.83222" />
+  <State geoname_id="863856" name="Ilinden" country.iso2="MK" code="MK.36" type="ADM1" latitude="42" longitude="21.63333" />
+  <State geoname_id="863858" name="Jegunovce" country.iso2="MK" code="MK.D5" type="ADM1" latitude="42.11306" longitude="21.14528" />
+  <State geoname_id="863861" name="Kavadarci" country.iso2="MK" code="MK.D6" type="ADM1" latitude="41.285" longitude="22.00139" />
+  <State geoname_id="863862" name="Kichevo" country.iso2="MK" code="MK.43" type="ADM1" latitude="41.51667" longitude="20.95" />
+  <State geoname_id="863865" name="Kochani" country.iso2="MK" code="MK.46" type="ADM1" latitude="41.98333" longitude="22.4" />
+  <State geoname_id="863869" name="Kriva Palanka" country.iso2="MK" code="MK.52" type="ADM1" latitude="42.25" longitude="22.33333" />
+  <State geoname_id="863870" name="Krivogashtani" country.iso2="MK" code="MK.53" type="ADM1" latitude="41.33333" longitude="21.36667" />
+  <State geoname_id="863871" name="Krushevo" country.iso2="MK" code="MK.54" type="ADM1" latitude="41.36667" longitude="21.26667" />
+  <State geoname_id="863873" name="Kumanovo" country.iso2="MK" code="MK.D7" type="ADM1" latitude="42.08944" longitude="21.77278" />
+  <State geoname_id="863875" name="Lipkovo" country.iso2="MK" code="MK.59" type="ADM1" latitude="42.16667" longitude="21.6" />
+  <State geoname_id="863877" name="Makedonski Brod" country.iso2="MK" code="MK.D8" type="ADM1" latitude="41.65556" longitude="21.23333" />
+  <State geoname_id="863881" name="Negotino" country.iso2="MK" code="MK.69" type="ADM1" latitude="41.51667" longitude="22.15" />
+  <State geoname_id="863883" name="Ohrid" country.iso2="MK" code="MK.E2" type="ADM1" latitude="41.13083" longitude="20.87028" />
+  <State geoname_id="863886" name="Petrovec" country.iso2="MK" code="MK.79" type="ADM1" latitude="41.91667" longitude="21.71667" />
+  <State geoname_id="863887" name="Plasnica" country.iso2="MK" code="MK.80" type="ADM1" latitude="41.45" longitude="21.11667" />
+  <State geoname_id="863888" name="Prilep" country.iso2="MK" code="MK.E3" type="ADM1" latitude="41.28778" longitude="21.67583" />
+  <State geoname_id="863889" name="Probishtip" country.iso2="MK" code="MK.83" type="ADM1" latitude="41.96667" longitude="22.15" />
+  <State geoname_id="863890" name="Radovish" country.iso2="MK" code="MK.84" type="ADM1" latitude="41.65" longitude="22.5" />
+  <State geoname_id="863891" name="Rankovce" country.iso2="MK" code="MK.85" type="ADM1" latitude="42.21667" longitude="22.15" />
+  <State geoname_id="863892" name="Mavrovo and Rostuša" country.iso2="MK" code="MK.E4" type="ADM1" latitude="41.65778" longitude="20.68389" />
+  <State geoname_id="863896" name="Sopište" country.iso2="MK" code="MK.92" type="ADM1" latitude="41.89" longitude="21.32" />
+  <State geoname_id="863899" name="Staro Nagorichane" country.iso2="MK" code="MK.97" type="ADM1" latitude="42.23333" longitude="21.93333" />
+  <State geoname_id="863900" name="Shtip" country.iso2="MK" code="MK.98" type="ADM1" latitude="41.7" longitude="22.2" />
+  <State geoname_id="863901" name="Struga" country.iso2="MK" code="MK.E6" type="ADM1" latitude="41.28139" longitude="20.63361" />
+  <State geoname_id="863902" name="Strumica" country.iso2="MK" code="MK.E7" type="ADM1" latitude="41.41111" longitude="22.64639" />
+  <State geoname_id="863903" name="Studenichani" country.iso2="MK" code="MK.A2" type="ADM1" latitude="41.83333" longitude="21.43333" />
+  <State geoname_id="863905" name="Sveti Nikole" country.iso2="MK" code="MK.A4" type="ADM1" latitude="41.9" longitude="21.98333" />
+  <State geoname_id="863906" name="Tearce" country.iso2="MK" code="MK.A5" type="ADM1" latitude="42.1" longitude="21.05" />
+  <State geoname_id="863907" name="Tetovo" country.iso2="MK" code="MK.E8" type="ADM1" latitude="42.04444" longitude="20.9025" />
+  <State geoname_id="863909" name="Veles" country.iso2="MK" code="MK.F1" type="ADM1" latitude="41.77583" longitude="21.76278" />
+  <State geoname_id="863911" name="Vevchani" country.iso2="MK" code="MK.B3" type="ADM1" latitude="41.23333" longitude="20.58333" />
+  <State geoname_id="863912" name="Vinica" country.iso2="MK" code="MK.B4" type="ADM1" latitude="41.85917" longitude="22.58417" />
+  <State geoname_id="863914" name="Vrapchishte" country.iso2="MK" code="MK.B7" type="ADM1" latitude="41.85" longitude="20.85" />
+  <State geoname_id="863918" name="Zelenikovo" country.iso2="MK" code="MK.C2" type="ADM1" latitude="41.83333" longitude="21.58333" />
+  <State geoname_id="863919" name="Zhelino" country.iso2="MK" code="MK.C3" type="ADM1" latitude="41.93333" longitude="21.13333" />
+  <State geoname_id="7056271" name="Debarca" country.iso2="MK" code="MK.F5" type="ADM1" latitude="41.33417" longitude="20.82222" />
+  <State geoname_id="11398357" name="Grad Skopje" country.iso2="MK" code="MK.F6" type="ADM1" latitude="42.005" longitude="21.42889" />
+  <City geoname_id="783771" name="Žvan" latitude="41.28997" longitude="21.1189" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="783779" name="Žurče" latitude="41.28296" longitude="21.23432" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="783809" name="Zrnovci" latitude="41.85545" longitude="22.44451" country.iso2="MK" feature_code="PPLA" state.geoname_id="862958" timezone="Europe/Skopje" />
+  <City geoname_id="783845" name="Zletovo" latitude="41.98861" longitude="22.23611" country.iso2="MK" feature_code="PPL" state.geoname_id="863889" timezone="Europe/Skopje" />
+  <City geoname_id="783877" name="Žitoše" latitude="41.41991" longitude="21.29078" country.iso2="MK" feature_code="PPL" state.geoname_id="863849" timezone="Europe/Skopje" />
+  <City geoname_id="783926" name="Zelino" latitude="41.98028" longitude="21.06417" country.iso2="MK" feature_code="PPLA" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="783938" name="Zelenikovo" latitude="41.88381" longitude="21.58962" country.iso2="MK" feature_code="PPLA" state.geoname_id="863918" timezone="Europe/Skopje" />
+  <City geoname_id="784027" name="Zajas" latitude="41.60722" longitude="20.93833" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="784114" name="Vrutok" latitude="41.76861" longitude="20.83917" country.iso2="MK" feature_code="PPL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="784205" name="Vratnica" latitude="42.14333" longitude="21.11694" country.iso2="MK" feature_code="PPL" state.geoname_id="863858" timezone="Europe/Skopje" />
+  <City geoname_id="784212" name="Vrapčište" latitude="41.83481" longitude="20.8857" country.iso2="MK" feature_code="PPLA" state.geoname_id="863914" timezone="Europe/Skopje" />
+  <City geoname_id="784239" name="Vraneštica" latitude="41.44496" longitude="21.02683" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="784256" name="Vozarci" latitude="41.42968" longitude="21.92456" country.iso2="MK" feature_code="PPL" state.geoname_id="863861" timezone="Europe/Skopje" />
+  <City geoname_id="784309" name="Voǵani" latitude="41.28253" longitude="21.33992" country.iso2="MK" feature_code="PPL" state.geoname_id="863870" timezone="Europe/Skopje" />
+  <City geoname_id="784351" name="Vladimirovo" latitude="41.71" longitude="22.79278" country.iso2="MK" feature_code="PPL" state.geoname_id="863485" timezone="Europe/Skopje" />
+  <City geoname_id="784359" name="Vizbegovo" latitude="42.03639" longitude="21.40944" country.iso2="MK" feature_code="PPLX" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="784422" name="Viničani" latitude="41.60083" longitude="21.89778" country.iso2="MK" feature_code="PPL" state.geoname_id="862974" timezone="Europe/Skopje" />
+  <City geoname_id="784424" name="Vinica" latitude="41.8812" longitude="22.51074" country.iso2="MK" feature_code="PPLA" state.geoname_id="863912" timezone="Europe/Skopje" />
+  <City geoname_id="784462" name="Vevčani" latitude="41.24041" longitude="20.59279" country.iso2="MK" feature_code="PPLA" state.geoname_id="863911" timezone="Europe/Skopje" />
+  <City geoname_id="784505" name="Veljusa" latitude="41.47611" longitude="22.5675" country.iso2="MK" feature_code="PPL" state.geoname_id="863902" timezone="Europe/Skopje" />
+  <City geoname_id="784679" name="Velesta" latitude="41.24083" longitude="20.64389" country.iso2="MK" feature_code="PPL" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="784692" name="Vataša" latitude="41.41694" longitude="22.01889" country.iso2="MK" feature_code="PPL" state.geoname_id="863861" timezone="Europe/Skopje" />
+  <City geoname_id="784700" name="Vasilevo" latitude="41.47423" longitude="22.64506" country.iso2="MK" feature_code="PPLA" state.geoname_id="862947" timezone="Europe/Skopje" />
+  <City geoname_id="784711" name="Markov Grad" latitude="41.35722" longitude="21.5325" country.iso2="MK" feature_code="PPLX" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="784733" name="Valandovo" latitude="41.31761" longitude="22.56303" country.iso2="MK" feature_code="PPLA" state.geoname_id="784732" timezone="Europe/Skopje" />
+  <City geoname_id="784737" name="Vaksince" latitude="42.20611" longitude="21.66306" country.iso2="MK" feature_code="PPL" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="784747" name="Usje" latitude="41.95871" longitude="21.45835" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="784854" name="Tuin" latitude="41.61944" longitude="21.04528" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="784906" name="Trnovci" latitude="41.25068" longitude="21.33037" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="785011" name="Topolčani" latitude="41.22772" longitude="21.43113" country.iso2="MK" feature_code="PPL" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="785058" name="Veles" latitude="41.71719" longitude="21.77196" country.iso2="MK" feature_code="PPLA" state.geoname_id="863909" timezone="Europe/Skopje" />
+  <City geoname_id="785082" name="Tetovo" latitude="42.00989" longitude="20.97138" country.iso2="MK" feature_code="PPLA" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="785113" name="Tearce" latitude="42.07593" longitude="21.05179" country.iso2="MK" feature_code="PPLA" state.geoname_id="863906" timezone="Europe/Skopje" />
+  <City geoname_id="785188" name="Sveto Mitrani" latitude="41.3218" longitude="21.30503" country.iso2="MK" feature_code="PPL" state.geoname_id="863871" timezone="Europe/Skopje" />
+  <City geoname_id="785201" name="Sveti Nikole" latitude="41.86956" longitude="21.95274" country.iso2="MK" feature_code="PPLA" state.geoname_id="863905" timezone="Europe/Skopje" />
+  <City geoname_id="785212" name="Sveta" latitude="41.26727" longitude="21.27236" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785223" name="Suvodol" latitude="41.2104" longitude="21.22247" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785251" name="Šutovo" latitude="41.54775" longitude="21.0235" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="785270" name="Sušica" latitude="41.43982" longitude="22.83676" country.iso2="MK" feature_code="PPL" state.geoname_id="862945" timezone="Europe/Skopje" />
+  <City geoname_id="785345" name="Studeničani" latitude="41.92208" longitude="21.53483" country.iso2="MK" feature_code="PPLA" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="785380" name="Strumica" latitude="41.43763" longitude="22.64288" country.iso2="MK" feature_code="PPLA" state.geoname_id="863902" timezone="Europe/Skopje" />
+  <City geoname_id="785381" name="Strugovo" latitude="41.19972" longitude="21.18139" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785387" name="Struga" latitude="41.17787" longitude="20.67894" country.iso2="MK" feature_code="PPLA" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="785427" name="Strelci" latitude="41.54046" longitude="21.00563" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="785445" name="Strajane" latitude="41.72217" longitude="21.0016" country.iso2="MK" feature_code="PPLL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="785466" name="Stojakovo" latitude="41.15556" longitude="22.5775" country.iso2="MK" feature_code="PPL" state.geoname_id="862950" timezone="Europe/Skopje" />
+  <City geoname_id="785482" name="Shtip" latitude="41.74583" longitude="22.19583" country.iso2="MK" feature_code="PPLA" state.geoname_id="863900" timezone="Europe/Skopje" />
+  <City geoname_id="785515" name="Старо Нагоричане" latitude="42.19806" longitude="21.82861" country.iso2="MK" feature_code="PPLA" state.geoname_id="863899" timezone="Europe/Skopje" />
+  <City geoname_id="785519" name="Staro Konjarevo" latitude="41.36749" longitude="22.95624" country.iso2="MK" feature_code="PPL" state.geoname_id="862945" timezone="Europe/Skopje" />
+  <City geoname_id="785537" name="Star Dojran" latitude="41.18688" longitude="22.71856" country.iso2="MK" feature_code="PPLA" state.geoname_id="862949" timezone="Europe/Skopje" />
+  <City geoname_id="785604" name="Dolno Srpci" latitude="41.1748" longitude="21.36464" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="785605" name="Srpci" latitude="41.08611" longitude="21.21139" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="785620" name="Sredno Konjari" latitude="41.95743" longitude="21.71494" country.iso2="MK" feature_code="PPL" state.geoname_id="863886" timezone="Europe/Skopje" />
+  <City geoname_id="785639" name="Srbinovo" latitude="41.70586" longitude="20.95859" country.iso2="MK" feature_code="PPL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="785643" name="Srbica" latitude="41.58672" longitude="21.03027" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="785669" name="Sopotnica" latitude="41.29594" longitude="21.15357" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785679" name="Sopište" latitude="41.95561" longitude="21.42942" country.iso2="MK" feature_code="PPLA" state.geoname_id="863896" timezone="Europe/Skopje" />
+  <City geoname_id="785733" name="Smolari" latitude="41.37496" longitude="22.90399" country.iso2="MK" feature_code="PPL" state.geoname_id="862945" timezone="Europe/Skopje" />
+  <City geoname_id="785747" name="Smilevo" latitude="41.15411" longitude="21.11054" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785759" name="Слупчане" latitude="42.17333" longitude="21.62778" country.iso2="MK" feature_code="PPL" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="785765" name="Sloeštica" latitude="41.26655" longitude="21.07812" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785792" name="Slepče" latitude="41.23333" longitude="21.175" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="785802" name="Slatino" latitude="42.06784" longitude="21.03902" country.iso2="MK" feature_code="PPL" state.geoname_id="863906" timezone="Europe/Skopje" />
+  <City geoname_id="785842" name="Skopje" latitude="41.99646" longitude="21.43141" country.iso2="MK" feature_code="PPLC" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="785871" name="Sirkovo" latitude="41.5055" longitude="21.89033" country.iso2="MK" feature_code="PPL" state.geoname_id="862973" timezone="Europe/Skopje" />
+  <City geoname_id="785881" name="Šipkovica" latitude="42.035" longitude="20.91556" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="786005" name="Selce" latitude="42.03482" longitude="20.94035" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="786014" name="Sekirnik" latitude="41.43999" longitude="22.79536" country.iso2="MK" feature_code="PPL" state.geoname_id="862946" timezone="Europe/Skopje" />
+  <City geoname_id="786026" name="Sedlarevo" latitude="41.88306" longitude="21.1275" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="786093" name="Saraj" latitude="42" longitude="21.32778" country.iso2="MK" feature_code="PPLX" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="786113" name="Samokov" latitude="41.68331" longitude="21.14625" country.iso2="MK" feature_code="PPL" state.geoname_id="863877" timezone="Europe/Skopje" />
+  <City geoname_id="786160" name="’Ržaničino" latitude="41.9271" longitude="21.63117" country.iso2="MK" feature_code="PPL" state.geoname_id="863886" timezone="Europe/Skopje" />
+  <City geoname_id="786171" name="Rusinovo" latitude="41.68728" longitude="22.80849" country.iso2="MK" feature_code="PPL" state.geoname_id="863485" timezone="Europe/Skopje" />
+  <City geoname_id="786237" name="Rotino" latitude="41.05748" longitude="21.21049" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="786238" name="Rostusa" latitude="41.61" longitude="20.6" country.iso2="MK" feature_code="PPLA" state.geoname_id="863892" timezone="Europe/Skopje" />
+  <City geoname_id="786239" name="Rosoman" latitude="41.51671" longitude="21.94585" country.iso2="MK" feature_code="PPLA" state.geoname_id="862973" timezone="Europe/Skopje" />
+  <City geoname_id="786245" name="Ropotovo" latitude="41.4498" longitude="21.37218" country.iso2="MK" feature_code="PPL" state.geoname_id="863849" timezone="Europe/Skopje" />
+  <City geoname_id="786251" name="Romanovci" latitude="42.09472" longitude="21.69306" country.iso2="MK" feature_code="PPL" state.geoname_id="863873" timezone="Europe/Skopje" />
+  <City geoname_id="786341" name="Resen" latitude="41.08999" longitude="21.00885" country.iso2="MK" feature_code="PPLA" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="786477" name="Rankovce" latitude="42.16964" longitude="22.11617" country.iso2="MK" feature_code="PPLA" state.geoname_id="863891" timezone="Europe/Skopje" />
+  <City geoname_id="786565" name="Radovis" latitude="41.63833" longitude="22.46472" country.iso2="MK" feature_code="PPLA" state.geoname_id="863890" timezone="Europe/Skopje" />
+  <City geoname_id="786582" name="Radolista" latitude="41.16417" longitude="20.62333" country.iso2="MK" feature_code="PPL" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="786595" name="Radishani" latitude="42.06111" longitude="21.44778" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="786674" name="Pršovce" latitude="42.08336" longitude="21.05994" country.iso2="MK" feature_code="PPL" state.geoname_id="863906" timezone="Europe/Skopje" />
+  <City geoname_id="786700" name="Probishtip" latitude="42.00306" longitude="22.17861" country.iso2="MK" feature_code="PPLA" state.geoname_id="863889" timezone="Europe/Skopje" />
+  <City geoname_id="786735" name="Prilep" latitude="41.34558" longitude="21.5537" country.iso2="MK" feature_code="PPLA" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="786769" name="Presil" latitude="41.29628" longitude="21.31358" country.iso2="MK" feature_code="PPL" state.geoname_id="863871" timezone="Europe/Skopje" />
+  <City geoname_id="786801" name="Preglovo" latitude="41.46544" longitude="21.11939" country.iso2="MK" feature_code="PPL" state.geoname_id="863887" timezone="Europe/Skopje" />
+  <City geoname_id="786957" name="Podmočani" latitude="41.02361" longitude="21.05083" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="786969" name="Podareš" latitude="41.61389" longitude="22.54222" country.iso2="MK" feature_code="PPL" state.geoname_id="863890" timezone="Europe/Skopje" />
+  <City geoname_id="787016" name="Plasnica" latitude="41.46786" longitude="21.12272" country.iso2="MK" feature_code="PPLA" state.geoname_id="863887" timezone="Europe/Skopje" />
+  <City geoname_id="787052" name="Pirok" latitude="41.91083" longitude="20.91056" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="787054" name="Pirava" latitude="41.32042" longitude="22.53047" country.iso2="MK" feature_code="PPL" state.geoname_id="784732" timezone="Europe/Skopje" />
+  <City geoname_id="787072" name="Петровец" latitude="41.93889" longitude="21.615" country.iso2="MK" feature_code="PPLA" state.geoname_id="863886" timezone="Europe/Skopje" />
+  <City geoname_id="787147" name="Pehčevo" latitude="41.76252" longitude="22.88982" country.iso2="MK" feature_code="PPLA" state.geoname_id="862938" timezone="Europe/Skopje" />
+  <City geoname_id="787172" name="Patiška Reka" latitude="41.8" longitude="21.31694" country.iso2="MK" feature_code="PPL" state.geoname_id="863896" timezone="Europe/Skopje" />
+  <City geoname_id="787190" name="Pašino Ruvci" latitude="41.27438" longitude="21.37011" country.iso2="MK" feature_code="PPL" state.geoname_id="863870" timezone="Europe/Skopje" />
+  <City geoname_id="787301" name="Otlja" latitude="42.14315" longitude="21.58675" country.iso2="MK" feature_code="PPL" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="787416" name="Orizari" latitude="41.92262" longitude="22.44628" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="787420" name="Oreše" latitude="41.61917" longitude="21.41889" country.iso2="MK" feature_code="PPL" state.geoname_id="863838" timezone="Europe/Skopje" />
+  <City geoname_id="787444" name="Orashac" latitude="42.0625" longitude="21.79972" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="787448" name="Oraovica" latitude="41.62583" longitude="22.51333" country.iso2="MK" feature_code="PPL" state.geoname_id="863890" timezone="Europe/Skopje" />
+  <City geoname_id="787475" name="Oktisi" latitude="41.2325" longitude="20.60722" country.iso2="MK" feature_code="PPL" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="787487" name="Ohrid" latitude="41.11701" longitude="20.80175" country.iso2="MK" feature_code="PPLA" state.geoname_id="863883" timezone="Europe/Skopje" />
+  <City geoname_id="787495" name="Ognjaci" latitude="41.92167" longitude="21.58306" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="787512" name="Obršani" latitude="41.28168" longitude="21.3615" country.iso2="MK" feature_code="PPL" state.geoname_id="863870" timezone="Europe/Skopje" />
+  <City geoname_id="787526" name="Oblesevo" latitude="41.88333" longitude="22.33389" country.iso2="MK" feature_code="PPL" state.geoname_id="862977" timezone="Europe/Skopje" />
+  <City geoname_id="787563" name="Novo Selo" latitude="41.96389" longitude="21.15889" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="787574" name="Novo Selo" latitude="41.41536" longitude="22.88336" country.iso2="MK" feature_code="PPLA" state.geoname_id="862945" timezone="Europe/Skopje" />
+  <City geoname_id="787624" name="Novaci" latitude="41.04197" longitude="21.45866" country.iso2="MK" feature_code="PPLA" state.geoname_id="863468" timezone="Europe/Skopje" />
+  <City geoname_id="787629" name="Nošpal" latitude="41.18319" longitude="21.45129" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="787641" name="Nižepole" latitude="41.01057" longitude="21.24548" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="787670" name="Никиштане" latitude="42.06722" longitude="21.335" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="787692" name="Nerašte" latitude="42.10711" longitude="21.1081" country.iso2="MK" feature_code="PPL" state.geoname_id="863906" timezone="Europe/Skopje" />
+  <City geoname_id="787715" name="Negotino" latitude="41.87792" longitude="20.88389" country.iso2="MK" feature_code="PPL" state.geoname_id="863914" timezone="Europe/Skopje" />
+  <City geoname_id="787716" name="Negotino" latitude="41.48456" longitude="22.09056" country.iso2="MK" feature_code="PPLA" state.geoname_id="863881" timezone="Europe/Skopje" />
+  <City geoname_id="787744" name="Nakolec" latitude="40.89333" longitude="21.10722" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="787772" name="Murtino" latitude="41.41537" longitude="22.72589" country.iso2="MK" feature_code="PPL" state.geoname_id="863902" timezone="Europe/Skopje" />
+  <City geoname_id="787778" name="Demir Hisar" latitude="41.22029" longitude="21.20405" country.iso2="MK" feature_code="PPLA" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="787827" name="Мралино" latitude="41.95694" longitude="21.60194" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="787853" name="Morani" latitude="41.90978" longitude="21.54997" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="787877" name="Mogila" latitude="41.10806" longitude="21.37897" country.iso2="MK" feature_code="PPLA" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="787902" name="Mislesevo" latitude="41.185" longitude="20.70861" country.iso2="MK" feature_code="PPL" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="787923" name="Мирковци" latitude="42.09444" longitude="21.40639" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="787928" name="Miravci" latitude="41.30925" longitude="22.43641" country.iso2="MK" feature_code="PPL" state.geoname_id="863854" timezone="Europe/Skopje" />
+  <City geoname_id="787971" name="Miletino" latitude="41.90753" longitude="21.01601" country.iso2="MK" feature_code="PPL" state.geoname_id="863835" timezone="Europe/Skopje" />
+  <City geoname_id="787985" name="Miladinovci" latitude="41.98029" longitude="21.64982" country.iso2="MK" feature_code="PPL" state.geoname_id="863856" timezone="Europe/Skopje" />
+  <City geoname_id="788021" name="Mešeišta" latitude="41.23814" longitude="20.77414" country.iso2="MK" feature_code="PPL" state.geoname_id="7056271" timezone="Europe/Skopje" />
+  <City geoname_id="788023" name="Merovo" latitude="41.93753" longitude="21.17459" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="788035" name="Melnica" latitude="41.64167" longitude="21.59" country.iso2="MK" feature_code="PPL" state.geoname_id="863838" timezone="Europe/Skopje" />
+  <City geoname_id="788099" name="Mavrovi Anovi" latitude="41.70224" longitude="20.75723" country.iso2="MK" feature_code="PPL" state.geoname_id="863892" timezone="Europe/Skopje" />
+  <City geoname_id="788105" name="Matejce" latitude="42.12556" longitude="21.59778" country.iso2="MK" feature_code="PPL" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="788145" name="Marino" latitude="41.98776" longitude="21.59148" country.iso2="MK" feature_code="PPL" state.geoname_id="863856" timezone="Europe/Skopje" />
+  <City geoname_id="788209" name="Malo Konjari" latitude="41.33638" longitude="21.46387" country.iso2="MK" feature_code="PPL" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="788415" name="Lukovo" latitude="41.35339" longitude="20.60637" country.iso2="MK" feature_code="PPL" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="788466" name="Loznani" latitude="41.20778" longitude="21.40389" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="788493" name="Lopatica" latitude="41.15973" longitude="21.25449" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="788516" name="Lojane" latitude="42.23276" longitude="21.6655" country.iso2="MK" feature_code="PPL" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="788517" name="Logovardi" latitude="41.03096" longitude="21.40967" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="788555" name="Ljubojno" latitude="40.89417" longitude="21.14083" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="788564" name="Ljubin" latitude="42.00139" longitude="21.30917" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="788602" name="Lisolaj" latitude="41.14832" longitude="21.30251" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="788610" name="Lisičani" latitude="41.46139" longitude="21.05444" country.iso2="MK" feature_code="PPL" state.geoname_id="863887" timezone="Europe/Skopje" />
+  <City geoname_id="788654" name="Lipkovo" latitude="42.15696" longitude="21.58559" country.iso2="MK" feature_code="PPLA" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="788774" name="Lažani" latitude="41.44222" longitude="21.31583" country.iso2="MK" feature_code="PPL" state.geoname_id="863849" timezone="Europe/Skopje" />
+  <City geoname_id="788777" name="Lavci" latitude="41.01472" longitude="21.3025" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="788789" name="Laskarci" latitude="41.97502" longitude="21.2109" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="788790" name="Larce" latitude="41.93319" longitude="21.12628" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="788819" name="Labunista" latitude="41.26861" longitude="20.59611" country.iso2="MK" feature_code="PPLA2" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="788886" name="Kumanovo" latitude="42.13279" longitude="21.71585" country.iso2="MK" feature_code="PPLA" state.geoname_id="863873" timezone="Europe/Skopje" />
+  <City geoname_id="788906" name="Kukurečani" latitude="41.09562" longitude="21.32454" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="788915" name="Kuklis" latitude="41.40528" longitude="22.66528" country.iso2="MK" feature_code="PPL" state.geoname_id="863902" timezone="Europe/Skopje" />
+  <City geoname_id="788929" name="Кучково" latitude="42.05694" longitude="21.305" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="788950" name="Krušopek" latitude="41.99651" longitude="21.34355" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="788961" name="Krusevo" latitude="41.36889" longitude="21.24889" country.iso2="MK" feature_code="PPLA" state.geoname_id="863871" timezone="Europe/Skopje" />
+  <City geoname_id="788978" name="Krušeani" latitude="41.31186" longitude="21.3487" country.iso2="MK" feature_code="PPL" state.geoname_id="863870" timezone="Europe/Skopje" />
+  <City geoname_id="789026" name="Krklino" latitude="41.07357" longitude="21.32959" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="789028" name="Krivogashtani" latitude="41.33611" longitude="21.33306" country.iso2="MK" feature_code="PPLA" state.geoname_id="863870" timezone="Europe/Skopje" />
+  <City geoname_id="789045" name="Kriva Palanka" latitude="42.20197" longitude="22.33385" country.iso2="MK" feature_code="PPLA" state.geoname_id="863869" timezone="Europe/Skopje" />
+  <City geoname_id="789091" name="Kratovo" latitude="42.07906" longitude="22.18167" country.iso2="MK" feature_code="PPLA" state.geoname_id="789090" timezone="Europe/Skopje" />
+  <City geoname_id="789101" name="Krani" latitude="40.93934" longitude="21.10911" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="789247" name="Kosel" latitude="41.17444" longitude="20.83556" country.iso2="MK" feature_code="PPL" state.geoname_id="863883" timezone="Europe/Skopje" />
+  <City geoname_id="789267" name="Korito" latitude="41.80583" longitude="21.02667" country.iso2="MK" feature_code="PPL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="789311" name="Kopačin Dol" latitude="41.959" longitude="21.13867" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="789339" name="Kondovo" latitude="42.01151" longitude="21.31427" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="789342" name="Konče" latitude="41.49528" longitude="22.38547" country.iso2="MK" feature_code="PPLA" state.geoname_id="862953" timezone="Europe/Skopje" />
+  <City geoname_id="789403" name="Kochani" latitude="41.91639" longitude="22.41278" country.iso2="MK" feature_code="PPLA" state.geoname_id="863865" timezone="Europe/Skopje" />
+  <City geoname_id="789473" name="Klečevce" latitude="42.11636" longitude="21.85436" country.iso2="MK" feature_code="PPL" state.geoname_id="863873" timezone="Europe/Skopje" />
+  <City geoname_id="789527" name="Kičevo" latitude="41.51274" longitude="20.95867" country.iso2="MK" feature_code="PPLA" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="789541" name="Kavadarci" latitude="41.43344" longitude="22.01218" country.iso2="MK" feature_code="PPLA" state.geoname_id="863861" timezone="Europe/Skopje" />
+  <City geoname_id="789545" name="Katlanovo" latitude="41.89214" longitude="21.68087" country.iso2="MK" feature_code="PPL" state.geoname_id="863886" timezone="Europe/Skopje" />
+  <City geoname_id="789563" name="Karbinci" latitude="41.81769" longitude="22.23253" country.iso2="MK" feature_code="PPLA" state.geoname_id="862960" timezone="Europe/Skopje" />
+  <City geoname_id="789566" name="Karatmanovo" latitude="41.76288" longitude="21.86779" country.iso2="MK" feature_code="PPL" state.geoname_id="862975" timezone="Europe/Skopje" />
+  <City geoname_id="789574" name="Karamani" latitude="41.06472" longitude="21.39389" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="789603" name="Kanatlarci" latitude="41.21028" longitude="21.50333" country.iso2="MK" feature_code="PPL" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="789611" name="Kamenjane" latitude="41.94568" longitude="20.92894" country.iso2="MK" feature_code="PPL" state.geoname_id="863834" timezone="Europe/Skopje" />
+  <City geoname_id="789629" name="Makedonska Kamenica" latitude="42.02141" longitude="22.58981" country.iso2="MK" feature_code="PPLA" state.geoname_id="862956" timezone="Europe/Skopje" />
+  <City geoname_id="789703" name="Kadino" latitude="41.96889" longitude="21.60139" country.iso2="MK" feature_code="PPL" state.geoname_id="863856" timezone="Europe/Skopje" />
+  <City geoname_id="789734" name="Јурумлери" latitude="41.96722" longitude="21.55694" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="789822" name="Jegunovce" latitude="42.07243" longitude="21.12314" country.iso2="MK" feature_code="PPLA" state.geoname_id="863858" timezone="Europe/Skopje" />
+  <City geoname_id="789883" name="Jargulica" latitude="41.58778" longitude="22.56194" country.iso2="MK" feature_code="PPL" state.geoname_id="863890" timezone="Europe/Skopje" />
+  <City geoname_id="789893" name="Jankovec" latitude="41.11028" longitude="21.01139" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="789916" name="Jakimovo" latitude="41.9" longitude="22.51222" country.iso2="MK" feature_code="PPL" state.geoname_id="863912" timezone="Europe/Skopje" />
+  <City geoname_id="789962" name="Izvor" latitude="42.20322" longitude="21.57812" country.iso2="MK" feature_code="PPL" state.geoname_id="863875" timezone="Europe/Skopje" />
+  <City geoname_id="789963" name="Извор" latitude="41.55472" longitude="21.69722" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="789985" name="Ivankovci" latitude="41.84889" longitude="21.82028" country.iso2="MK" feature_code="PPL" state.geoname_id="863909" timezone="Europe/Skopje" />
+  <City geoname_id="789989" name="Ivanjevci" latitude="41.20639" longitude="21.35889" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="790018" name="Ilovica" latitude="41.47224" longitude="22.8048" country.iso2="MK" feature_code="PPL" state.geoname_id="862946" timezone="Europe/Skopje" />
+  <City geoname_id="790034" name="Идризово" latitude="41.96083" longitude="21.57556" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="790084" name="Gurgurnica" latitude="41.84508" longitude="21.10538" country.iso2="MK" feature_code="PPL" state.geoname_id="863835" timezone="Europe/Skopje" />
+  <City geoname_id="790118" name="Grupčin" latitude="41.96749" longitude="21.13053" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="790137" name="Grnčari" latitude="41.01722" longitude="21.05333" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="790183" name="Grčec" latitude="41.98806" longitude="21.33028" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="790217" name="Gradsko" latitude="41.57853" longitude="21.94255" country.iso2="MK" feature_code="PPLA" state.geoname_id="862974" timezone="Europe/Skopje" />
+  <City geoname_id="790242" name="Gradešnica" latitude="41.08399" longitude="21.7628" country.iso2="MK" feature_code="PPL" state.geoname_id="863468" timezone="Europe/Skopje" />
+  <City geoname_id="790248" name="Gradec" latitude="41.89696" longitude="20.90398" country.iso2="MK" feature_code="PPL" state.geoname_id="863914" timezone="Europe/Skopje" />
+  <City geoname_id="790249" name="Gradec" latitude="41.85068" longitude="22.51132" country.iso2="MK" feature_code="PPL" state.geoname_id="863912" timezone="Europe/Skopje" />
+  <City geoname_id="790295" name="Gostivar" latitude="41.79627" longitude="20.90799" country.iso2="MK" feature_code="PPLA" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="790305" name="Gorobinci" latitude="41.87507" longitude="21.87599" country.iso2="MK" feature_code="PPL" state.geoname_id="863905" timezone="Europe/Skopje" />
+  <City geoname_id="790312" name="Gorno Strogomište" latitude="41.60611" longitude="20.96556" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="790319" name="Gorno Orizari" latitude="41.68583" longitude="21.73475" country.iso2="MK" feature_code="PPL" state.geoname_id="863909" timezone="Europe/Skopje" />
+  <City geoname_id="790320" name="Gorno Orizari" latitude="41.05188" longitude="21.34548" country.iso2="MK" feature_code="PPLX" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="790331" name="Gorno Količani" latitude="41.88023" longitude="21.47228" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="790334" name="Горно Јаболчиште" latitude="41.7225" longitude="21.48583" country.iso2="MK" feature_code="PPL" timezone="Europe/Skopje" />
+  <City geoname_id="790534" name="Gorna Bela Crkva" latitude="41.05028" longitude="21.02806" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="790608" name="Golemo Konjari" latitude="41.34306" longitude="21.44028" country.iso2="MK" feature_code="PPL" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="790634" name="Golema Rečica" latitude="41.98803" longitude="20.94517" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="790744" name="Gevgelija" latitude="41.14289" longitude="22.50108" country.iso2="MK" feature_code="PPLA" state.geoname_id="863854" timezone="Europe/Skopje" />
+  <City geoname_id="790812" name="Forino" latitude="41.82334" longitude="20.96174" country.iso2="MK" feature_code="PPL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="790830" name="Erekovci" latitude="41.21345" longitude="21.48277" country.iso2="MK" feature_code="PPL" state.geoname_id="863888" timezone="Europe/Skopje" />
+  <City geoname_id="790846" name="Edinakovci" latitude="41.26031" longitude="21.24873" country.iso2="MK" feature_code="PPL" state.geoname_id="863846" timezone="Europe/Skopje" />
+  <City geoname_id="790848" name="Lozovo" latitude="41.78364" longitude="21.90615" country.iso2="MK" feature_code="PPLA" state.geoname_id="862975" timezone="Europe/Skopje" />
+  <City geoname_id="790857" name="Džepčište" latitude="42.03287" longitude="20.99817" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="791009" name="Drugovo" latitude="41.4849" longitude="20.92636" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="791029" name="Drenovo" latitude="41.41944" longitude="21.89" country.iso2="MK" feature_code="PPL" state.geoname_id="863861" timezone="Europe/Skopje" />
+  <City geoname_id="791076" name="Draževo" latitude="41.37356" longitude="22.92063" country.iso2="MK" feature_code="PPL" state.geoname_id="862945" timezone="Europe/Skopje" />
+  <City geoname_id="791131" name="Dračevo" latitude="41.93667" longitude="21.52167" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="791132" name="Dračevica" latitude="41.88217" longitude="21.44213" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="791142" name="Dorfulija" latitude="41.76548" longitude="21.8928" country.iso2="MK" feature_code="PPL" state.geoname_id="862975" timezone="Europe/Skopje" />
+  <City geoname_id="791149" name="Gjorče Petro" latitude="42.00778" longitude="21.35306" country.iso2="MK" feature_code="PPLX" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="791330" name="Dolno Sonje" latitude="41.94077" longitude="21.37861" country.iso2="MK" feature_code="PPL" state.geoname_id="863896" timezone="Europe/Skopje" />
+  <City geoname_id="791332" name="Dolno Palčište" latitude="41.96859" longitude="20.92899" country.iso2="MK" feature_code="PPL" state.geoname_id="863834" timezone="Europe/Skopje" />
+  <City geoname_id="791334" name="Dolno Orizari" latitude="41.05028" longitude="21.37944" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="791342" name="Dolno Konjari" latitude="41.94288" longitude="21.70917" country.iso2="MK" feature_code="PPL" state.geoname_id="863886" timezone="Europe/Skopje" />
+  <City geoname_id="791343" name="Dolno Količani" latitude="41.88639" longitude="21.48556" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="791349" name="Dolno Dupeni" latitude="40.87556" longitude="21.11972" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="791355" name="Dolna Čarlija" latitude="41.14132" longitude="21.43847" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="791363" name="Dolneni" latitude="41.42459" longitude="21.45455" country.iso2="MK" feature_code="PPLA" state.geoname_id="863849" timezone="Europe/Skopje" />
+  <City geoname_id="791366" name="Dolna Lešnica" latitude="41.95667" longitude="21.06028" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="791371" name="Dolna Banjica" latitude="41.78611" longitude="20.90611" country.iso2="MK" feature_code="PPL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="791407" name="Dobruševo" latitude="41.16861" longitude="21.4825" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="791419" name="Dobrošte" latitude="42.10333" longitude="21.07778" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="791429" name="Dobromiri" latitude="41.06944" longitude="21.45583" country.iso2="MK" feature_code="PPL" state.geoname_id="863468" timezone="Europe/Skopje" />
+  <City geoname_id="791443" name="Dobri Dol" latitude="41.8652" longitude="20.89009" country.iso2="MK" feature_code="PPL" state.geoname_id="863914" timezone="Europe/Skopje" />
+  <City geoname_id="791492" name="Dihovo" latitude="41.03028" longitude="21.26389" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="791517" name="Desovo" latitude="41.46278" longitude="21.49111" country.iso2="MK" feature_code="PPL" state.geoname_id="863849" timezone="Europe/Skopje" />
+  <City geoname_id="791542" name="Demir Kapija" latitude="41.40633" longitude="22.24305" country.iso2="MK" feature_code="PPLA" state.geoname_id="862961" timezone="Europe/Skopje" />
+  <City geoname_id="791548" name="Delogožda" latitude="41.25728" longitude="20.7218" country.iso2="MK" feature_code="PPL" state.geoname_id="863901" timezone="Europe/Skopje" />
+  <City geoname_id="791559" name="Delcevo" latitude="41.96722" longitude="22.76944" country.iso2="MK" feature_code="PPLA" state.geoname_id="863844" timezone="Europe/Skopje" />
+  <City geoname_id="791606" name="Debar" latitude="41.52286" longitude="20.52198" country.iso2="MK" feature_code="PPLA" state.geoname_id="863843" timezone="Europe/Skopje" />
+  <City geoname_id="791616" name="Ǵavato" latitude="41.08224" longitude="21.13654" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="791665" name="Cvetovo" latitude="41.85773" longitude="21.40985" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="791720" name="Chucher-Sandevo" latitude="42.10361" longitude="21.38222" country.iso2="MK" feature_code="PPLA" state.geoname_id="863842" timezone="Europe/Skopje" />
+  <City geoname_id="791752" name="Crn Vrv" latitude="41.81194" longitude="21.37778" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="791756" name="Crnovec" latitude="41.15574" longitude="21.22399" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="791769" name="Crnobuki" latitude="41.12356" longitude="21.32229" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="791819" name="Crnilište" latitude="41.53025" longitude="21.41416" country.iso2="MK" feature_code="PPL" state.geoname_id="863849" timezone="Europe/Skopje" />
+  <City geoname_id="791885" name="Cresevo" latitude="42.05083" longitude="21.50972" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="791929" name="Čiflik" latitude="41.95139" longitude="21.12056" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="791954" name="Češinovo" latitude="41.87148" longitude="22.28961" country.iso2="MK" feature_code="PPL" state.geoname_id="862977" timezone="Europe/Skopje" />
+  <City geoname_id="792007" name="Čelopek" latitude="41.93167" longitude="21.01333" country.iso2="MK" feature_code="PPLL" state.geoname_id="863835" timezone="Europe/Skopje" />
+  <City geoname_id="792019" name="Cegrane" latitude="41.83889" longitude="20.97583" country.iso2="MK" feature_code="PPL" state.geoname_id="863855" timezone="Europe/Skopje" />
+  <City geoname_id="792034" name="Čaška" latitude="41.65056" longitude="21.66222" country.iso2="MK" feature_code="PPLA" state.geoname_id="863838" timezone="Europe/Skopje" />
+  <City geoname_id="792055" name="Capari" latitude="41.05656" longitude="21.17884" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="792068" name="Čajlane" latitude="41.96245" longitude="21.25503" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="792084" name="Buzalkovo" latitude="41.73858" longitude="21.67578" country.iso2="MK" feature_code="PPL" state.geoname_id="863909" timezone="Europe/Skopje" />
+  <City geoname_id="792129" name="Bulacani" latitude="42.07056" longitude="21.50278" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="792150" name="Bukovik" latitude="41.97103" longitude="21.23905" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="792197" name="Bučin" latitude="41.27377" longitude="21.31692" country.iso2="MK" feature_code="PPL" state.geoname_id="863871" timezone="Europe/Skopje" />
+  <City geoname_id="792227" name="Brvenica" latitude="41.96707" longitude="20.98091" country.iso2="MK" feature_code="PPLA" state.geoname_id="863835" timezone="Europe/Skopje" />
+  <City geoname_id="792235" name="Brusnik" latitude="41.02306" longitude="21.28528" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="792257" name="Makedonski Brod" latitude="41.51328" longitude="21.21641" country.iso2="MK" feature_code="PPLA" state.geoname_id="863877" timezone="Europe/Skopje" />
+  <City geoname_id="792373" name="Brajčino" latitude="40.90639" longitude="21.15917" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="792419" name="Bosilovo" latitude="41.44064" longitude="22.72786" country.iso2="MK" feature_code="PPLA" state.geoname_id="862946" timezone="Europe/Skopje" />
+  <City geoname_id="792489" name="Bojane" latitude="42.00009" longitude="21.19265" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="792501" name="Bogovinje" latitude="41.92235" longitude="20.91533" country.iso2="MK" feature_code="PPLA" state.geoname_id="863834" timezone="Europe/Skopje" />
+  <City geoname_id="792509" name="Bogomila" latitude="41.59306" longitude="21.47167" country.iso2="MK" feature_code="PPL" state.geoname_id="863838" timezone="Europe/Skopje" />
+  <City geoname_id="792523" name="Bogdanci" latitude="41.20363" longitude="22.57586" country.iso2="MK" feature_code="PPLA" state.geoname_id="862950" timezone="Europe/Skopje" />
+  <City geoname_id="792553" name="Blatec" latitude="41.83668" longitude="22.57909" country.iso2="MK" feature_code="PPL" state.geoname_id="863912" timezone="Europe/Skopje" />
+  <City geoname_id="792578" name="Bitola" latitude="41.03226" longitude="21.33553" country.iso2="MK" feature_code="PPLA" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="792592" name="Bistrica" latitude="40.97892" longitude="21.3658" country.iso2="MK" feature_code="PPL" state.geoname_id="863486" timezone="Europe/Skopje" />
+  <City geoname_id="792656" name="Berovo" latitude="41.70182" longitude="22.85716" country.iso2="MK" feature_code="PPLA" state.geoname_id="863485" timezone="Europe/Skopje" />
+  <City geoname_id="792676" name="Beranci" latitude="41.15969" longitude="21.35963" country.iso2="MK" feature_code="PPL" state.geoname_id="863488" timezone="Europe/Skopje" />
+  <City geoname_id="792767" name="Belčišta" latitude="41.30346" longitude="20.82991" country.iso2="MK" feature_code="PPLA" state.geoname_id="7056271" timezone="Europe/Skopje" />
+  <City geoname_id="792796" name="Bela Crkva" latitude="41.28029" longitude="21.34515" country.iso2="MK" feature_code="PPL" state.geoname_id="863870" timezone="Europe/Skopje" />
+  <City geoname_id="792809" name="Bedinje" latitude="42.14167" longitude="21.69639" country.iso2="MK" feature_code="PPLX" state.geoname_id="863873" timezone="Europe/Skopje" />
+  <City geoname_id="792835" name="Batinci" latitude="41.91909" longitude="21.47978" country.iso2="MK" feature_code="PPL" state.geoname_id="863903" timezone="Europe/Skopje" />
+  <City geoname_id="792841" name="Bašino Selo" latitude="41.7484" longitude="21.75971" country.iso2="MK" feature_code="PPL" state.geoname_id="863909" timezone="Europe/Skopje" />
+  <City geoname_id="792895" name="Bansko" latitude="41.38389" longitude="22.74361" country.iso2="MK" feature_code="PPL" state.geoname_id="863902" timezone="Europe/Skopje" />
+  <City geoname_id="793032" name="Bač" latitude="40.93173" longitude="21.55763" country.iso2="MK" feature_code="PPL" state.geoname_id="863468" timezone="Europe/Skopje" />
+  <City geoname_id="793085" name="Arvati" latitude="40.94443" longitude="21.1152" country.iso2="MK" feature_code="PPL" state.geoname_id="786339" timezone="Europe/Skopje" />
+  <City geoname_id="793089" name="Arnakija" latitude="41.98616" longitude="21.28682" country.iso2="MK" feature_code="PPL" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="793109" name="Arangel" latitude="41.59547" longitude="21.02348" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="793113" name="Арачиново" latitude="42.02679" longitude="21.56276" country.iso2="MK" feature_code="PPLA" state.geoname_id="863831" timezone="Europe/Skopje" />
+  <City geoname_id="793121" name="Amzabegovo" latitude="41.81169" longitude="21.99379" country.iso2="MK" feature_code="PPL" state.geoname_id="863905" timezone="Europe/Skopje" />
+  <City geoname_id="795062" name="Poroj" latitude="42.02913" longitude="20.99266" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="796071" name="Star Karaorman" latitude="41.78167" longitude="22.20361" country.iso2="MK" feature_code="PPL" state.geoname_id="863900" timezone="Europe/Skopje" />
+  <City geoname_id="796094" name="Fališe" latitude="41.98103" longitude="21.00647" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="796095" name="Strimnica" latitude="41.96719" longitude="21.03598" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="796096" name="Dobarce" latitude="41.9553" longitude="21.08875" country.iso2="MK" feature_code="PPL" state.geoname_id="863919" timezone="Europe/Skopje" />
+  <City geoname_id="798465" name="Monospitovo" latitude="41.41559" longitude="22.75286" country.iso2="MK" feature_code="PPL" state.geoname_id="862946" timezone="Europe/Skopje" />
+  <City geoname_id="798605" name="Sveta Petka" latitude="41.94122" longitude="21.33365" country.iso2="MK" feature_code="PPL" state.geoname_id="863896" timezone="Europe/Skopje" />
+  <City geoname_id="829541" name="Saračino" latitude="41.98188" longitude="21.04163" country.iso2="MK" feature_code="PPL" state.geoname_id="863907" timezone="Europe/Skopje" />
+  <City geoname_id="829616" name="Zelenikovo" latitude="41.87333" longitude="21.60306" country.iso2="MK" feature_code="PPL" state.geoname_id="863918" timezone="Europe/Skopje" />
+  <City geoname_id="833258" name="Šuto Orizare" latitude="42.04" longitude="21.425" country.iso2="MK" feature_code="PPLA2" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="833260" name="Butel" latitude="42.03083" longitude="21.44667" country.iso2="MK" feature_code="PPLA2" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="833262" name="Čair" latitude="42.01528" longitude="21.44111" country.iso2="MK" feature_code="PPLA2" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="833357" name="Ilinden" latitude="41.99297" longitude="21.58084" country.iso2="MK" feature_code="PPLA" state.geoname_id="863856" timezone="Europe/Skopje" />
+  <City geoname_id="833703" name="Gorni Dlapkin Dol" latitude="41.55917" longitude="20.93528" country.iso2="MK" feature_code="PPL" state.geoname_id="863862" timezone="Europe/Skopje" />
+  <City geoname_id="863664" name="Rakotinci" latitude="41.94089" longitude="21.41371" country.iso2="MK" feature_code="PPL" state.geoname_id="863896" timezone="Europe/Skopje" />
+  <City geoname_id="863675" name="Kisela Voda" latitude="41.94889" longitude="21.50278" country.iso2="MK" feature_code="PPLA2" state.geoname_id="11398357" timezone="Europe/Skopje" />
+  <City geoname_id="863699" name="Prevalec" latitude="41.69833" longitude="21.75472" country.iso2="MK" feature_code="PPL" state.geoname_id="863909" timezone="Europe/Skopje" />
+  <City geoname_id="7886881" name="Centar Župa" latitude="41.47849" longitude="20.55945" country.iso2="MK" feature_code="PPLA" state.geoname_id="863841" timezone="Europe/Skopje" />
+</SeedData>

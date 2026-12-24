@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="PKR" name="Pakistan Rupee" />
+  <Country geoname_id="1168579" name="Pakistan" iso2="PK" iso3="PAK" numeric_code="586" currency.code="PKR" capital="Islamabad" continent="AS" dialling_code="92" languages="ur-PK,en-PK,pa,sd,ps,brh" timezones="Asia/Karachi" neighbours.iso2="CN,AF,IR,IN" latitude="30" longitude="70" />
+  <State geoname_id="1162015" name="Islamabad" country.iso2="PK" code="PK.08" type="ADM1" latitude="33.71039" longitude="73.13382" />
+  <State geoname_id="1164807" name="Sindh" country.iso2="PK" code="PK.05" type="ADM1" latitude="26.13333" longitude="68.76667" />
+  <State geoname_id="1167710" name="Punjab" country.iso2="PK" code="PK.04" type="ADM1" latitude="30.85" longitude="72.31667" />
+  <State geoname_id="1168873" name="Khyber Pakhtunkhwa" country.iso2="PK" code="PK.03" type="ADM1" latitude="33.98306" longitude="71.68611" />
+  <State geoname_id="1168878" name="Gilgit-Baltistan" country.iso2="PK" code="PK.07" type="ADM1" latitude="36" longitude="75" />
+  <State geoname_id="1183606" name="Balochistan" country.iso2="PK" code="PK.02" type="ADM1" latitude="28.47849" longitude="65.64355" />
+  <State geoname_id="1184196" name="Azad Kashmir" country.iso2="PK" code="PK.06" type="ADM1" latitude="33.94718" longitude="73.9104" />
+  <City geoname_id="1106880" name="Sharifabad" latitude="33.4341" longitude="73.36276" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1107099" name="Inzari" latitude="34.66879" longitude="71.3888" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1108161" name="Chuhar Jamali" latitude="24.3944" longitude="67.99298" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1109262" name="Datta Khel" latitude="32.90849" longitude="69.74477" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1111188" name="Timargara" latitude="34.82659" longitude="71.84423" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1111532" name="Maimola" latitude="34.63507" longitude="71.61144" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1111737" name="Batwar Salarzai" latitude="34.92564" longitude="71.51414" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1161983" name="Rawalakot" latitude="33.85782" longitude="73.76043" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1161991" name="Pir Jo Goth" latitude="27.59178" longitude="68.61848" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1162004" name="Khairpur Mir’s" latitude="27.52948" longitude="68.75915" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1162035" name="Adilpur" latitude="27.93677" longitude="69.31941" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1162094" name="Ziarat" latitude="30.38244" longitude="67.72562" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1162105" name="Zhob" latitude="31.34082" longitude="69.4493" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1162261" name="Zaida" latitude="34.0595" longitude="72.4669" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1162275" name="Zahir Pir" latitude="28.81284" longitude="70.52341" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1162285" name="Zafarwal" latitude="32.34464" longitude="74.8999" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1162311" name="Yougu" latitude="35.18434" longitude="76.15882" country.iso2="PK" feature_code="PPL" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1162316" name="Yazman" latitude="29.12122" longitude="71.74459" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1162456" name="Wazirabad" latitude="32.44324" longitude="74.12" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1162500" name="Washuk" latitude="27.72728" longitude="64.80972" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1162572" name="Chak Five Hundred Seventy-five" latitude="31.54514" longitude="73.82891" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1162589" name="Warah" latitude="27.44805" longitude="67.79654" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1162634" name="Wana" latitude="32.29889" longitude="69.5725" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1162813" name="Vihari" latitude="30.0445" longitude="72.3556" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1162855" name="Utmanzai" latitude="34.18775" longitude="71.76274" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1162862" name="Uthal" latitude="25.80722" longitude="66.62194" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1162868" name="Usta Muhammad" latitude="28.17723" longitude="68.04367" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1162959" name="Umarkot" latitude="25.36329" longitude="69.74184" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163021" name="Ubauro" latitude="28.16429" longitude="69.73114" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163054" name="Turbat" latitude="26.00122" longitude="63.04849" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1163071" name="Tump" latitude="26.10144" longitude="62.36587" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1163198" name="Tordher" latitude="33.99047" longitude="72.2863" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1163224" name="Topi" latitude="34.07034" longitude="72.62147" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1163237" name="Tolti" latitude="35.02819" longitude="76.09213" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1163272" name="Toba Tek Singh" latitude="30.97127" longitude="72.48275" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1163414" name="Thul" latitude="28.2403" longitude="68.7755" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163582" name="Thatta" latitude="24.74745" longitude="67.92353" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163595" name="Tharu Shah" latitude="26.9423" longitude="68.11759" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163634" name="Thamewali" latitude="32.78357" longitude="71.7808" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1163724" name="Taunsa" latitude="30.70358" longitude="70.65054" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1163905" name="Tank" latitude="32.21707" longitude="70.38315" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1163912" name="Tangwani" latitude="28.27886" longitude="68.9976" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163927" name="Tangi" latitude="34.3009" longitude="71.65238" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1163952" name="Tando Muhammad Khan" latitude="25.12384" longitude="68.53677" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163953" name="Tando Mitha Khan" latitude="25.99625" longitude="69.20251" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163958" name="Tando Jam" latitude="25.42813" longitude="68.52923" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163964" name="Tando Bago" latitude="24.78914" longitude="68.96535" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163965" name="Tando Allahyar" latitude="25.4605" longitude="68.71745" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163967" name="Tando Adam" latitude="25.76818" longitude="68.66196" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1163968" name="Tandlianwala" latitude="31.03359" longitude="73.13268" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164045" name="Talhar" latitude="24.88454" longitude="68.81437" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1164064" name="Talamba" latitude="30.52693" longitude="72.24079" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164069" name="Talagang" latitude="32.92766" longitude="72.41594" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164076" name="Thal" latitude="35.47836" longitude="72.24383" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1164216" name="Swabi" latitude="34.12018" longitude="72.46982" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1164245" name="Surkhpur" latitude="32.71816" longitude="74.44773" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164306" name="Surab" latitude="28.49276" longitude="66.25999" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1164408" name="Sukkur" latitude="27.70323" longitude="68.85889" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1164419" name="Sukheke Mandi" latitude="31.86541" longitude="73.50875" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164660" name="Sohbatpur" latitude="28.52038" longitude="68.54298" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1164679" name="Sodhri" latitude="32.46211" longitude="74.18207" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164698" name="Sobhodero" latitude="27.30475" longitude="68.39715" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1164709" name="Skardu" latitude="35.29787" longitude="75.63372" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1164716" name="Sita Road" latitude="27.03333" longitude="67.85" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1164776" name="Sinjhoro" latitude="26.03008" longitude="68.80867" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1164825" name="Sillanwali" latitude="31.82539" longitude="72.54064" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164896" name="Sibi" latitude="29.54299" longitude="67.87726" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1164909" name="Sialkot" latitude="32.49268" longitude="74.53134" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164970" name="Shujaabad" latitude="29.88092" longitude="71.29344" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1164987" name="Shorkot" latitude="31.91023" longitude="70.87757" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1165057" name="Shinpokh" latitude="34.32959" longitude="71.17852" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1165108" name="Shikarpur" latitude="27.95558" longitude="68.63823" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1165119" name="Shigar" latitude="35.42376" longitude="75.73911" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1165221" name="Shekhupura" latitude="31.71287" longitude="73.98556" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1165260" name="Sharqpur Sharif" latitude="31.46116" longitude="74.10091" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1165322" name="Goth Shams Pir" latitude="24.84414" longitude="66.92181" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1165388" name="Shakargarh" latitude="32.26361" longitude="75.16008" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1165486" name="Shahr Sultan" latitude="29.57517" longitude="71.02209" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1165507" name="Shahpur Chakar" latitude="26.15411" longitude="68.65013" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1165518" name="Shahpur" latitude="32.2682" longitude="72.46884" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1165569" name="Shahkot" latitude="31.5709" longitude="73.48531" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1165635" name="Shahdadpur" latitude="25.92539" longitude="68.6228" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1165638" name="Shahdad Kot" latitude="27.84726" longitude="67.90679" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1165744" name="Shabqadar" latitude="34.21599" longitude="71.5548" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1165778" name="Sehnsa" latitude="33.51366" longitude="73.75479" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1165789" name="Sehwan" latitude="26.42495" longitude="67.86126" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166000" name="Sargodha" latitude="32.08586" longitude="72.67418" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166062" name="Sarai Sidhu" latitude="30.59476" longitude="71.9699" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166066" name="Sarai Naurang" latitude="32.82581" longitude="70.78107" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1166073" name="Sarai Alamgir" latitude="32.90495" longitude="73.75518" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166115" name="Sann" latitude="26.0403" longitude="68.13763" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166118" name="Sanjwal" latitude="33.76105" longitude="72.43315" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166146" name="Sangla Hill" latitude="31.71667" longitude="73.38333" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166164" name="Sanghar" latitude="26.04694" longitude="68.94917" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166231" name="Samungli" latitude="30.24359" longitude="66.91823" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1166265" name="Sambrial" latitude="32.47835" longitude="74.35338" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166275" name="Samaro" latitude="25.28143" longitude="69.39623" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166381" name="Sakrand" latitude="26.13845" longitude="68.27444" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166475" name="Saidu Sharif" latitude="34.74655" longitude="72.35568" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1166480" name="Saidpur" latitude="33.74188" longitude="73.07046" country.iso2="PK" feature_code="PPL" state.geoname_id="1162015" timezone="Asia/Karachi" />
+  <City geoname_id="1166547" name="Sahiwal" latitude="31.97386" longitude="72.33109" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166548" name="Sahiwal" latitude="30.66595" longitude="73.10186" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166652" name="Saddiqabad" latitude="28.3091" longitude="70.12652" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166720" name="Rustam" latitude="27.96705" longitude="68.80386" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166735" name="Chak One Hundred Forty-one Nine Left" latitude="30.51562" longitude="72.96403" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166819" name="Rojhan" latitude="28.68735" longitude="69.9535" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166827" name="Rohri" latitude="27.69203" longitude="68.89503" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1166933" name="Renala Khurd" latitude="30.87878" longitude="73.59857" country.iso2="PK" feature_code="PPLA3" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1166993" name="Rawalpindi" latitude="33.59733" longitude="73.0479" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167031" name="Ratodero" latitude="27.80227" longitude="68.28902" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167064" name="Rasulnagar" latitude="32.32794" longitude="73.7804" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167142" name="Ranipur" latitude="27.2872" longitude="68.50623" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167342" name="Rajo Khanani" latitude="24.98391" longitude="68.8537" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167380" name="Rajanpur" latitude="29.10408" longitude="70.32969" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167386" name="Raja Jang" latitude="31.22078" longitude="74.25483" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167398" name="Raiwind" latitude="31.24895" longitude="74.21534" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167460" name="Rahim Yar Khan" latitude="28.41987" longitude="70.30345" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167501" name="Goth Radhan" latitude="27.19846" longitude="67.95348" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167507" name="Rabwah" latitude="31.75511" longitude="72.91403" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167528" name="Quetta" latitude="30.18414" longitude="67.00141" country.iso2="PK" feature_code="PPLA" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1167534" name="Qubo Saeed Khan" latitude="27.87437" longitude="67.70886" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167550" name="Qila Saifullah" latitude="30.70077" longitude="68.35984" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1167579" name="Qila Abdullah" latitude="30.72803" longitude="66.66117" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1167622" name="Kambar" latitude="27.58753" longitude="68.00066" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167648" name="Qadirpur Ran" latitude="30.29184" longitude="71.67164" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167669" name="Qabula" latitude="30.17784" longitude="73.0651" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167747" name="Chak One Hundred Eighty-six Nine Left" latitude="30.58736" longitude="72.95292" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1167798" name="Pithoro" latitude="25.51122" longitude="69.37803" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1167809" name="Pishukan" latitude="25.12364" longitude="62.06674" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1167821" name="Pishin" latitude="30.58176" longitude="66.99406" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1167873" name="Pir Mahal" latitude="30.76663" longitude="72.43455" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168015" name="Pindi Gheb" latitude="33.24095" longitude="72.2648" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168021" name="Pindi Bhattian" latitude="31.89844" longitude="73.27339" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168036" name="Pind Dadan Khan" latitude="32.58662" longitude="73.04456" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168087" name="Phulra" latitude="34.33524" longitude="73.05555" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168101" name="Goth Phulji" latitude="26.88099" longitude="67.68239" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1168166" name="Phalia" latitude="32.43104" longitude="73.579" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168197" name="Peshawar" latitude="34.008" longitude="71.57849" country.iso2="PK" feature_code="PPLA" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168226" name="Pattoki" latitude="31.02021" longitude="73.85333" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168288" name="Patan" latitude="35.10964" longitude="73.00781" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168307" name="Pasrur" latitude="32.26286" longitude="74.66327" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168312" name="Pasni" latitude="25.26302" longitude="63.46921" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1168394" name="Parachinar" latitude="33.89968" longitude="70.10012" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168412" name="Pano Aqil" latitude="27.85619" longitude="69.11111" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1168446" name="Panjgur" latitude="26.97186" longitude="64.09459" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1168544" name="Pallandri" latitude="33.71527" longitude="73.68366" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1168555" name="Pakpattan" latitude="30.34314" longitude="73.38944" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168633" name="Paharpur" latitude="32.10502" longitude="70.97055" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168643" name="Bhagowal" latitude="32.43751" longitude="74.66939" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168652" name="Pad Idan" latitude="26.77455" longitude="68.30094" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1168680" name="Pabbi" latitude="34.00968" longitude="71.79445" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168700" name="Ormara" latitude="25.21018" longitude="64.63626" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1168718" name="Okara" latitude="30.81029" longitude="73.45155" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1168749" name="Nushki" latitude="29.55218" longitude="66.02288" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1168825" name="Nurar" latitude="32.9042" longitude="70.53415" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168864" name="Nowshera" latitude="34.01583" longitude="71.98123" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1168889" name="Nok Kundi" latitude="28.82704" longitude="62.75039" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1169027" name="New Mirpur City" latitude="33.14782" longitude="73.75187" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1169035" name="Chak Eighty-eight -Six Right" latitude="30.71727" longitude="73.08187" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169116" name="Nawabshah" latitude="26.23939" longitude="68.40369" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1169143" name="Naushahro Firoz" latitude="26.8401" longitude="68.12265" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1169145" name="Naushahra Virkan" latitude="31.96258" longitude="73.97117" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169182" name="Nohsar" latitude="30.24144" longitude="66.89081" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1169187" name="Naudero" latitude="27.66684" longitude="68.3609" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1169254" name="Nasirabad" latitude="27.38137" longitude="67.91644" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1169267" name="Narwanwala" latitude="31.3919" longitude="73.57885" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169278" name="Narowal" latitude="32.10197" longitude="74.87303" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169334" name="Narang Mandi" latitude="31.90376" longitude="74.51587" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169367" name="Naukot" latitude="24.85822" longitude="69.40153" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1169372" name="Nankana Sahib" latitude="31.4501" longitude="73.70653" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169504" name="Chak One Hundred Forty-three Nine Left" latitude="30.52978" longitude="72.93996" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169544" name="Nagir" latitude="36.27542" longitude="74.71959" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1169580" name="Nabisar" latitude="25.06717" longitude="69.6434" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1169605" name="Muzaffargarh" latitude="30.07258" longitude="71.19379" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169607" name="Muzaffarābād" latitude="34.37002" longitude="73.47082" country.iso2="PK" feature_code="PPLA" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1169620" name="Mustafabad" latitude="30.89222" longitude="73.49889" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169663" name="Musa Khel Bazar" latitude="30.85944" longitude="69.82208" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1169684" name="Murree" latitude="33.90836" longitude="73.3903" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169692" name="Muridke" latitude="31.80258" longitude="74.25772" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1169825" name="Multan" latitude="30.19679" longitude="71.47824" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170013" name="Moro" latitude="26.66317" longitude="68.00016" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170157" name="Model Town" latitude="31.48104" longitude="74.32563" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170219" name="Mithi" latitude="24.73701" longitude="69.79707" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170222" name="Mitha Tiwana" latitude="32.2454" longitude="72.10615" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170281" name="Mirwah Gorchani" latitude="25.30981" longitude="69.05019" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170290" name="Mirpur Sakro" latitude="24.54692" longitude="67.62797" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170294" name="Mirpur Mathelo" latitude="28.02136" longitude="69.54914" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170295" name="Mirpur Khas" latitude="25.5276" longitude="69.01255" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170299" name="Mirpur Bhtoro" latitude="24.72852" longitude="68.2601" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170312" name="Miro Khan" latitude="27.75985" longitude="68.09195" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170344" name="Mirdad Muafi" latitude="30.67676" longitude="72.92855" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170367" name="Miran Shah" latitude="33.00059" longitude="70.07117" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1170395" name="Mingora" latitude="34.7795" longitude="72.36265" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1170398" name="Minchinabad" latitude="30.16356" longitude="73.56858" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170425" name="Mianwali" latitude="32.57756" longitude="71.52847" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170436" name="Mian Sahib" latitude="28.15341" longitude="68.64182" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170486" name="Mian Channun" latitude="30.44067" longitude="72.35679" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170584" name="Mehar" latitude="27.18027" longitude="67.82051" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170667" name="Matli" latitude="25.0429" longitude="68.65591" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170677" name="Matiari" latitude="25.59709" longitude="68.4467" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1170706" name="Mastung" latitude="29.79966" longitude="66.84553" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1170880" name="Mardan" latitude="34.19794" longitude="72.04965" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1170951" name="Mansehra" latitude="34.33023" longitude="73.19679" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1170974" name="Mankera" latitude="31.38771" longitude="71.44047" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1170989" name="Manjhand" latitude="25.90827" longitude="68.23683" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1171006" name="Manhala" latitude="31.53333" longitude="74.55" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171050" name="Mangla" latitude="31.89306" longitude="72.38167" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171123" name="Mandi Bahauddin" latitude="32.58704" longitude="73.49123" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171165" name="Mananwala" latitude="31.58803" longitude="73.68927" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171198" name="Mamu Kanjan" latitude="30.83044" longitude="72.79943" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171305" name="Malir Cantonment" latitude="24.94343" longitude="67.20591" country.iso2="PK" feature_code="PPLX" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1171355" name="Malazai" latitude="30.31841" longitude="66.92215" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1171376" name="Malakwal" latitude="32.55449" longitude="73.21274" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171389" name="Malakand" latitude="34.56561" longitude="71.93043" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1171502" name="Mailsi" latitude="29.80123" longitude="72.17398" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171677" name="Madeji" latitude="27.75314" longitude="68.45166" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1171757" name="Mach" latitude="29.86371" longitude="67.33018" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1171868" name="Loralai" latitude="30.37051" longitude="68.59795" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1171888" name="Lollianwala" latitude="32.66457" longitude="73.55776" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171965" name="Lodhran" latitude="29.5339" longitude="71.63244" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1171991" name="Liliani" latitude="32.20393" longitude="72.9512" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172035" name="Layyah" latitude="30.96128" longitude="70.93904" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172059" name="Lawa" latitude="32.69683" longitude="71.93266" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172128" name="Larkana" latitude="27.55898" longitude="68.21204" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1172208" name="Landi Kotal" latitude="34.0988" longitude="71.14108" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1172286" name="Chak One Hundred Eighty-eight Nine A Left" latitude="30.62234" longitude="72.96035" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172295" name="Lalian" latitude="31.82462" longitude="72.80116" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172318" name="Lala Musa" latitude="32.70138" longitude="73.95746" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172339" name="Lakki" latitude="32.60724" longitude="70.91234" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1172389" name="Lakhi" latitude="27.84884" longitude="68.69972" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1172451" name="Lahore" latitude="31.558" longitude="74.35071" country.iso2="PK" feature_code="PPLA" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172488" name="Ladhewala Waraich" latitude="32.15692" longitude="74.11564" country.iso2="PK" feature_code="PPLX" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172513" name="Lachi" latitude="33.38291" longitude="71.33733" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1172595" name="Kuri Dulal" latitude="33.38437" longitude="73.26367" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172657" name="Kunri" latitude="25.17874" longitude="69.56572" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1172663" name="Kunjah" latitude="32.52982" longitude="73.97486" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172682" name="Kundian" latitude="32.45775" longitude="71.47892" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172779" name="Kulachi" latitude="31.93058" longitude="70.45959" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1172826" name="Kuchlagh" latitude="30.35218" longitude="66.94017" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1172866" name="Kot Sultan" latitude="30.7737" longitude="70.93125" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172888" name="Kot Samaba" latitude="28.55207" longitude="70.46837" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172904" name="Kotri" latitude="25.36566" longitude="68.30831" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1172909" name="Kot Rajkour" latitude="32.41208" longitude="74.62855" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172915" name="Kot Radha Kishan" latitude="31.17068" longitude="74.10126" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172964" name="Kot Mumin" latitude="32.18843" longitude="73.02987" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1172993" name="Kot Malik Barkhurdar" latitude="30.20379" longitude="66.98723" country.iso2="PK" feature_code="PPLX" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1173025" name="Kotli Loharan" latitude="32.58893" longitude="74.49466" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1173055" name="Kotli" latitude="33.51836" longitude="73.9022" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1173176" name="Kot Khaira" latitude="31.18764" longitude="72.24796" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1173272" name="Kot Ghulam Muhammad" latitude="32.33311" longitude="74.54694" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1173302" name="Kot Diji" latitude="27.34156" longitude="68.70821" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1173378" name="Kot Addu" latitude="30.46907" longitude="70.96699" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1173464" name="Kohlu" latitude="29.903" longitude="69.231" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1173491" name="Kohat" latitude="33.58196" longitude="71.44929" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1173664" name="Khuzdar" latitude="27.81193" longitude="66.61096" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1173687" name="Khushāb" latitude="32.29667" longitude="72.3525" country.iso2="PK" feature_code="PPLA3" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1173692" name="Khurarianwala" latitude="31.49936" longitude="73.26763" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1173744" name="Khuiratta" latitude="33.35731" longitude="74.02785" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1173920" name="Khewra" latitude="32.6491" longitude="73.01059" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174042" name="Kharian" latitude="32.81612" longitude="73.88697" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174062" name="Kharan" latitude="28.58459" longitude="65.41501" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1174074" name="Karak" latitude="33.11633" longitude="71.09354" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1174089" name="Khar" latitude="34.7361" longitude="71.52739" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1174094" name="Khaplu" latitude="35.16221" longitude="76.33381" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1174167" name="Khanpur" latitude="28.64739" longitude="70.65694" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174171" name="Khanpur Mahar" latitude="27.84088" longitude="69.41302" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174211" name="Khangarh" latitude="29.91446" longitude="71.16067" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174217" name="Khangah Dogran" latitude="31.83294" longitude="73.62213" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174220" name="Khanewal" latitude="30.30173" longitude="71.93212" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174224" name="Khandowa" latitude="32.74255" longitude="72.73478" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174301" name="Khalabat" latitude="34.05997" longitude="72.88963" country.iso2="PK" feature_code="PPLW" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1174344" name="Khairpur Nathan Shah" latitude="27.09064" longitude="67.73489" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174355" name="Khairpur Tamewah" latitude="29.58139" longitude="72.23804" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174357" name="Khairpur" latitude="28.06437" longitude="69.70363" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174376" name="Garhi Khairo" latitude="28.05717" longitude="67.97898" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174408" name="Khadro" latitude="26.14713" longitude="68.71777" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174451" name="Keti Bandar" latitude="24.14422" longitude="67.45094" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174456" name="Keshupur" latitude="32.26" longitude="72.5" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174515" name="Kaure Shah Zerin" latitude="30.84219" longitude="73.1078" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174572" name="Katir" latitude="30.34196" longitude="66.92169" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1174625" name="Kasur" latitude="31.11866" longitude="74.45025" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174653" name="Kashmor" latitude="28.4326" longitude="69.58364" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174720" name="Karor" latitude="31.2246" longitude="70.95153" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1174765" name="Kario Ghanwar" latitude="24.80817" longitude="68.60483" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174815" name="Karaundi" latitude="26.89709" longitude="68.40643" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174858" name="Karak" latitude="30.33484" longitude="66.90067" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1174872" name="Karachi" latitude="24.8608" longitude="67.0104" country.iso2="PK" feature_code="PPLA" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1174984" name="Kanganpur" latitude="30.76468" longitude="74.12286" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175010" name="Kandiaro" latitude="27.05918" longitude="68.21022" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1175012" name="Kandiari" latitude="26.9155" longitude="68.52193" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1175021" name="Kandhkot" latitude="28.24574" longitude="69.17974" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1175082" name="Kamra" latitude="33.74698" longitude="73.51229" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175088" name="Kamoke" latitude="31.97526" longitude="74.22304" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175098" name="Chak One Hundred Twenty Nine Left" latitude="30.42919" longitude="73.04522" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175125" name="Kamar Mushani" latitude="32.84318" longitude="71.36192" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175156" name="Kamalia" latitude="30.72708" longitude="72.64607" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175180" name="Kalur Kot" latitude="32.15512" longitude="71.26631" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175232" name="Kallar Kahar" latitude="32.77998" longitude="72.69793" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175283" name="Kaleke Mandi" latitude="31.97597" longitude="73.59999" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175296" name="Kalat" latitude="29.02663" longitude="66.59361" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1175297" name="Kalaswala" latitude="32.20081" longitude="74.64858" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175365" name="Kalabagh" latitude="32.96164" longitude="71.54638" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175436" name="Kahuta" latitude="33.59183" longitude="73.38736" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175446" name="Kahror Pakka" latitude="29.6243" longitude="71.91437" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175453" name="Kahna Nau" latitude="31.36709" longitude="74.36899" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175506" name="Kadhan" latitude="24.48041" longitude="68.98551" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1175560" name="Kabirwala" latitude="30.40472" longitude="71.86269" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175678" name="Johi" latitude="26.69225" longitude="67.61431" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1175712" name="Jiwani" latitude="25.04852" longitude="61.74573" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1175748" name="Chak Jhumra" latitude="31.56808" longitude="73.18317" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175762" name="Jhol" latitude="25.95533" longitude="68.88871" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1175864" name="Jhelum" latitude="32.93448" longitude="73.73102" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175870" name="Jhawarian" latitude="32.36192" longitude="72.62275" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1175873" name="Dera Allahyar" latitude="28.37353" longitude="68.35078" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1175892" name="Jhang Sadr" latitude="31.26981" longitude="72.31687" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176022" name="Jauharabad" latitude="32.29016" longitude="72.28182" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176035" name="Jatoi Shimali" latitude="29.51827" longitude="70.84474" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176047" name="Jattial" latitude="33.87518" longitude="72.44049" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176048" name="Jati" latitude="24.35492" longitude="68.26732" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1176106" name="Jaranwala" latitude="31.3332" longitude="73.41868" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176206" name="Jandiala Sher Khan" latitude="31.82098" longitude="73.91815" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176218" name="Jand" latitude="33.43304" longitude="72.01877" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176229" name="Jamshoro" latitude="25.43608" longitude="68.28017" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1176233" name="Jamrud" latitude="34.00152" longitude="71.38007" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1176241" name="Jampur" latitude="29.64235" longitude="70.59518" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176261" name="Jamgah" latitude="33.89624" longitude="72.28968" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176358" name="Jalalpur Pirwala" latitude="29.5051" longitude="71.22202" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176368" name="Jalalpur Jattan" latitude="32.64118" longitude="74.20561" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176444" name="Jahanian Shah" latitude="31.80541" longitude="72.2774" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176445" name="Jahanian" latitude="30.03928" longitude="71.8167" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176452" name="Jahangira" latitude="33.96416" longitude="72.22097" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1176470" name="Jaglot" latitude="35.68842" longitude="74.62412" country.iso2="PK" feature_code="PPL" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1176515" name="Jacobabad" latitude="28.28187" longitude="68.43761" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1176606" name="Chak One Hundred Fifty-three -Nine Left" latitude="30.44539" longitude="72.99238" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176608" name="Islamkot" latitude="24.69904" longitude="70.17982" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1176615" name="Islamabad" latitude="33.72148" longitude="73.04329" country.iso2="PK" feature_code="PPLC" state.geoname_id="1162015" timezone="Asia/Karachi" />
+  <City geoname_id="1176734" name="Hyderabad" latitude="25.39689" longitude="68.37718" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1176800" name="Hujra Shah Muqim" latitude="30.74168" longitude="73.82327" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176889" name="Hingorja" latitude="27.21088" longitude="68.41598" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1176948" name="Hazro City" latitude="33.9099" longitude="72.49179" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1176995" name="Havelian" latitude="34.05348" longitude="73.15993" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1176997" name="Haveli Lakha" latitude="30.45097" longitude="73.69371" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177009" name="Hattiān Bāla" latitude="34.1704" longitude="73.73379" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1177042" name="Hasilpur" latitude="29.69221" longitude="72.54566" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177064" name="Chak Thirty-one -Eleven Left" latitude="30.42388" longitude="72.69737" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177073" name="Harunabad" latitude="29.61206" longitude="73.13802" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177089" name="Harnoli" latitude="32.27871" longitude="71.55429" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177098" name="Harnai" latitude="30.10077" longitude="67.93824" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1177107" name="Haripur" latitude="33.99783" longitude="72.93493" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1177116" name="Chak One Hundred Forty Nine Left" latitude="30.4977" longitude="72.98525" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177169" name="Harappa" latitude="30.63251" longitude="72.87032" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177203" name="Hangu" latitude="33.53198" longitude="71.0595" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1177257" name="Chak One Hundred Twelve -Nine Left" latitude="30.53561" longitude="73.13924" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177278" name="Hala" latitude="25.81459" longitude="68.42198" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1177303" name="Haji Shah" latitude="33.87686" longitude="72.32763" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177308" name="Hajira" latitude="33.77389" longitude="73.89438" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1177384" name="Hafizabad" latitude="32.07095" longitude="73.68802" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177397" name="Hadali" latitude="32.64043" longitude="74.56898" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177446" name="Gwadar" latitude="25.12163" longitude="62.32541" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1177494" name="Chak Sixty-eight-Four Right" latitude="30.75228" longitude="73.20257" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177498" name="Chak One Hundred Thirty-nine Nine Left" latitude="30.52962" longitude="72.98869" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177654" name="Gujrat" latitude="32.5742" longitude="74.07542" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177662" name="Gujranwala" latitude="32.15567" longitude="74.18705" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1177682" name="Gujar Khan" latitude="33.25411" longitude="73.30433" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1178231" name="Gojra" latitude="31.14926" longitude="72.68323" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1178338" name="Gilgit" latitude="35.91869" longitude="74.31245" country.iso2="PK" feature_code="PPLA" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1178456" name="Ghotki" latitude="28.00437" longitude="69.31569" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1178560" name="Ghauspur" latitude="28.13882" longitude="69.08245" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1178587" name="Gharo" latitude="24.74182" longitude="67.58534" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1178841" name="Garh Maharaja" latitude="30.83383" longitude="71.90491" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1178843" name="Garhiyasin" latitude="27.90631" longitude="68.5121" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1178902" name="Goth Garelo" latitude="27.43521" longitude="68.07572" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1179030" name="Gandava" latitude="28.61321" longitude="67.48564" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1179038" name="Gandakha" latitude="28.01057" longitude="67.84976" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1179061" name="Gambat" latitude="27.3517" longitude="68.5215" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1179082" name="Gahkuch" latitude="36.17683" longitude="73.76383" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1179185" name="Gadani" latitude="25.11879" longitude="66.73219" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1179223" name="Fort Abbas" latitude="29.19344" longitude="72.85525" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179255" name="Fazilpur" latitude="32.17629" longitude="75.06583" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179305" name="Fatehpur" latitude="31.17772" longitude="71.2048" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179331" name="Fatehjang" latitude="33.56492" longitude="72.64281" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179346" name="Faruka" latitude="31.88642" longitude="72.41362" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179370" name="Goth Faridabad" latitude="27.45793" longitude="68.22973" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1179377" name="Faqirwali" latitude="29.46799" longitude="73.03489" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179400" name="Faisalabad" latitude="31.41554" longitude="73.08969" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179406" name="Eminabad" latitude="32.04237" longitude="74.25996" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179423" name="Dursh Khela" latitude="35.00028" longitude="72.45217" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1179439" name="Dureji" latitude="25.88405" longitude="67.30311" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1179450" name="Dunyapur" latitude="29.80275" longitude="71.74344" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179463" name="Dunga Bunga" latitude="29.74975" longitude="73.24294" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179496" name="Dullewala" latitude="31.83439" longitude="71.43639" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179515" name="Duki" latitude="30.15307" longitude="68.57323" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1179660" name="Dokri" latitude="27.37421" longitude="68.09715" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1179724" name="Doaba" latitude="33.4245" longitude="70.73676" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1179737" name="Dittewal" latitude="32.5969" longitude="73.9905" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179757" name="Upper Dir" latitude="35.2074" longitude="71.8768" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1179758" name="Diplo" latitude="24.46688" longitude="69.58114" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1179760" name="Dipalpur" latitude="30.66984" longitude="73.65306" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179762" name="Dinan Bashnoian Wala" latitude="29.76584" longitude="73.26557" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179769" name="Chak Three Ten Left" latitude="30.58218" longitude="72.88106" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179790" name="Dinga" latitude="32.64101" longitude="73.72039" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179834" name="Dijkot" latitude="31.21735" longitude="72.99621" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1179837" name="Digri" latitude="25.15657" longitude="69.11098" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1179902" name="Dhoro Naro" latitude="25.50484" longitude="69.5709" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1180071" name="Dhaunkal" latitude="32.40613" longitude="74.13706" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180133" name="Dhanot" latitude="29.57991" longitude="71.75213" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180281" name="Dera Ismail Khan" latitude="31.83129" longitude="70.9017" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1180289" name="Dera Ghazi Khan" latitude="30.04587" longitude="70.64029" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180295" name="Dera Bugti" latitude="29.03619" longitude="69.15849" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1180359" name="Chak One Hundred Eighty-seven Nine Left" latitude="30.60569" longitude="72.95684" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180374" name="Daur" latitude="26.45528" longitude="68.31835" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1180379" name="Daultala" latitude="33.19282" longitude="73.14099" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180397" name="Daulatpur" latitude="26.50158" longitude="67.97079" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1180419" name="Daud Khel" latitude="32.87533" longitude="71.57118" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180436" name="Daska" latitude="32.32422" longitude="74.35039" country.iso2="PK" feature_code="PPLA4" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180453" name="Darya Khan Marri" latitude="26.67765" longitude="68.28666" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1180454" name="Darya Khan" latitude="31.78447" longitude="71.10197" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180491" name="Daromehar" latitude="24.79382" longitude="68.17978" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1180729" name="Dalbandin" latitude="28.88846" longitude="64.40616" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1180752" name="Dajal" latitude="29.55769" longitude="70.37614" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180757" name="Daira Din Panah" latitude="30.57053" longitude="70.93722" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180787" name="Daggar" latitude="34.51106" longitude="72.48438" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1180809" name="Dadu" latitude="26.73033" longitude="67.7769" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1180825" name="Dadhar" latitude="29.47489" longitude="67.65167" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1180942" name="Chunian" latitude="30.96621" longitude="73.97908" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1180983" name="Chuhar Kana" latitude="31.75" longitude="73.8" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181022" name="Chhor" latitude="25.5126" longitude="69.78437" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1181053" name="Choa Saidan Shah" latitude="32.71962" longitude="72.98625" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181065" name="Chitral" latitude="35.8518" longitude="71.78636" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1181073" name="Chishtian" latitude="29.79713" longitude="72.85772" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181096" name="Chiniot" latitude="31.72091" longitude="72.97836" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181138" name="Chilas" latitude="35.41287" longitude="74.10407" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1181163" name="Chichawatni" latitude="30.5301" longitude="72.69155" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181327" name="Cherat Cantonement" latitude="33.82342" longitude="71.89292" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1181352" name="Chawinda" latitude="32.34434" longitude="74.70507" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181439" name="Charsadda" latitude="34.14822" longitude="71.7406" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1181600" name="Chamber" latitude="25.29362" longitude="68.81176" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1181611" name="Chaman" latitude="30.91769" longitude="66.45259" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1181636" name="Chakwal" latitude="32.93286" longitude="72.85394" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181887" name="Chak Azam Sahu" latitude="30.75202" longitude="73.02834" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1181910" name="Chak" latitude="27.85838" longitude="68.83378" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182092" name="Burewala" latitude="30.16667" longitude="72.65" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182122" name="Buni" latitude="36.27333" longitude="72.25929" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1182159" name="Bulri" latitude="24.86667" longitude="68.33333" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182295" name="Bozdar Wada" latitude="27.183" longitude="68.6358" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182577" name="Bhopalwala" latitude="32.42968" longitude="74.3635" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182607" name="Bhit Shah" latitude="25.80565" longitude="68.49143" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182622" name="Bhiria" latitude="26.91041" longitude="68.19466" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182637" name="Bhimber" latitude="32.97465" longitude="74.07846" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1182665" name="Bhera" latitude="32.48206" longitude="72.90865" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182682" name="Bhawana" latitude="31.56884" longitude="72.64917" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182688" name="Bhaun" latitude="32.86048" longitude="72.75677" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182717" name="Bhata" latitude="33.41957" longitude="73.30083" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182775" name="Bhan" latitude="26.55831" longitude="67.72139" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182787" name="Bhalwal" latitude="32.26576" longitude="72.89809" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182815" name="Bhakkar" latitude="31.62685" longitude="71.06471" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182829" name="Phool Nagar" latitude="31.2024" longitude="73.94857" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1182872" name="Bhag" latitude="29.04174" longitude="67.82394" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1182953" name="Berani" latitude="25.78497" longitude="68.80754" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1182998" name="Bela" latitude="26.22718" longitude="66.31178" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1183018" name="Begowala" latitude="32.43816" longitude="74.26794" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183090" name="Bat Khela" latitude="34.6178" longitude="71.97247" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1183105" name="Battagram" latitude="34.67719" longitude="73.02329" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1183212" name="Basra" latitude="32.36637" longitude="72.69836" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183224" name="Basirpur" latitude="30.57759" longitude="73.83912" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183307" name="Barkhan" latitude="29.89773" longitude="69.52558" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1183460" name="Bannu" latitude="32.98527" longitude="70.60403" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1183465" name="Banian" latitude="32.61799" longitude="73.99235" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183511" name="Bandhi" latitude="26.58761" longitude="68.30215" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1183592" name="Chak One Hundred Three Seven Right" latitude="30.61657" longitude="72.84482" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183614" name="Karimabad" latitude="36.32692" longitude="74.66141" country.iso2="PK" feature_code="PPL" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1183749" name="Bakhri Ahmad Khan" latitude="30.73586" longitude="70.83796" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183880" name="Bahawalpur" latitude="29.39779" longitude="71.6752" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183883" name="Bahawalnagar" latitude="29.99835" longitude="73.25272" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1183992" name="Bāgh" latitude="33.98111" longitude="73.77608" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1183994" name="Bagh" latitude="31.18936" longitude="72.34742" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1184008" name="Bagarji" latitude="27.75431" longitude="68.75866" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1184020" name="Baffa" latitude="34.4377" longitude="73.22368" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1184055" name="Badin" latitude="24.656" longitude="68.837" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1184075" name="Baddomalhi" latitude="31.99042" longitude="74.6641" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1184205" name="Awaran" latitude="26.45677" longitude="65.23144" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1184249" name="Attock City" latitude="33.76671" longitude="72.35977" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1184370" name="Arifwala" latitude="30.29058" longitude="73.06574" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1184569" name="Amangarh" latitude="34.00584" longitude="71.92971" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1184626" name="Alizai" latitude="33.53613" longitude="70.34607" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1184644" name="Alipur" latitude="33.64894" longitude="73.17787" country.iso2="PK" feature_code="PPL" state.geoname_id="1162015" timezone="Asia/Karachi" />
+  <City geoname_id="1184655" name="Alipur" latitude="29.38242" longitude="70.91106" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1184701" name="Aliabad" latitude="36.30703" longitude="74.61545" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="1184752" name="Akora Khattak" latitude="34.00337" longitude="72.12561" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1184845" name="Ahmadpur East" latitude="29.14269" longitude="71.25771" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1185056" name="Abbottabad" latitude="34.1463" longitude="73.21168" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1330335" name="Jhang City" latitude="31.30568" longitude="72.32594" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1332083" name="Bahawalnagar" latitude="30.55083" longitude="73.39083" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1332174" name="Chak Seventy-five - Five Right" latitude="30.72605" longitude="73.25023" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1335232" name="Talagang" latitude="33.07278" longitude="71.93222" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1336754" name="Shooli Bazar" latitude="25.56831" longitude="62.14419" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1339742" name="Gulishah Kach" latitude="32.67087" longitude="70.33917" country.iso2="PK" feature_code="PPLQ" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1340606" name="Abdul Khel" latitude="32.39967" longitude="70.91311" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1340665" name="Kamra" latitude="33.85497" longitude="72.39421" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1341204" name="Nowshera Cantonment" latitude="33.99829" longitude="71.99834" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1344320" name="Sakran" latitude="25.06369" longitude="66.95828" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1346926" name="Pakistan Employees Cooperative Housing Society" latitude="24.87417" longitude="67.06419" country.iso2="PK" feature_code="PPLX" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1347134" name="Alik Ghund" latitude="30.48976" longitude="67.52177" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1347927" name="Khadan Khak" latitude="30.75236" longitude="67.71133" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1350277" name="Goth Lashkar Khan Lashari" latitude="27.31686" longitude="67.70885" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1354487" name="Basti Aukharvand" latitude="30.77339" longitude="70.85845" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1354961" name="Ali Pur" latitude="28.51581" longitude="70.12279" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1355192" name="Adam Sohaba" latitude="28.36449" longitude="70.19365" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1356491" name="Ahmadpur Sial" latitude="30.67791" longitude="71.74344" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1357699" name="New Badah" latitude="27.34167" longitude="68.03194" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1359673" name="Kurkali Sindh Pakistan" latitude="25.94123" longitude="68.81765" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1362261" name="Abdullah Khaskheli" latitude="25.28056" longitude="69.325" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1370858" name="Dandot RS" latitude="32.64167" longitude="72.975" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1380401" name="Chak Pindi" latitude="32.59677" longitude="73.97301" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1383465" name="Kotlai" latitude="34.78655" longitude="72.23517" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1385128" name="Musa Banda/Musa khan kallay" latitude="34.03374" longitude="72.48176" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1385319" name="Dregun" latitude="34.5981" longitude="73.58658" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1386114" name="Khai Gala" latitude="33.84589" longitude="73.82722" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1386292" name="Charhoi" latitude="33.30185" longitude="73.95484" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1386329" name="Islamgarh" latitude="33.18969" longitude="73.83834" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="1387786" name="Chak Hundred One" latitude="30.64411" longitude="72.92556" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1387846" name="Chak One Hundred Thirty-eight Nine Left" latitude="30.55988" longitude="72.96739" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1387847" name="Chak One Hundred Forty-two Nine Left" latitude="30.55177" longitude="72.94758" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1390088" name="Sarni" latitude="34.31713" longitude="73.04879" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1390288" name="Arbora" latitude="34.46235" longitude="73.05705" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1396860" name="Nao Mian Sahib" latitude="28.15441" longitude="68.63706" country.iso2="PK" feature_code="PPLL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1397479" name="Dera Murad Jamali" latitude="28.54657" longitude="68.22308" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1403734" name="Jām Sāhib" latitude="26.29583" longitude="68.62917" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1410428" name="Basti Imam Din Nagar" latitude="30.41127" longitude="71.99472" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1410796" name="Chowki Jamali" latitude="28.01944" longitude="67.92083" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="1412008" name="Setharja Old" latitude="27.2127" longitude="68.46883" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="1412851" name="Sook Kalan" latitude="32.59702" longitude="74.14652" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="1434326" name="Bannu Cantonment" latitude="32.99889" longitude="70.60083" country.iso2="PK" feature_code="PPLX" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1448637" name="Risalpur Cantonment" latitude="34.06048" longitude="71.99276" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1453226" name="Noorabad" latitude="34.25195" longitude="71.96656" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1482305" name="Alpurai" latitude="34.92039" longitude="72.63265" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="1482375" name="Shingli Bala" latitude="34.67872" longitude="72.98491" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="6457378" name="Malakwal City" latitude="32.55492" longitude="73.2122" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="6696322" name="Nooriabad" latitude="25.17504" longitude="67.79955" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="6940901" name="Mehmand Chak" latitude="32.78518" longitude="73.82306" country.iso2="PK" feature_code="PPLL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="6949083" name="Basti Dosa" latitude="30.78769" longitude="70.86853" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="6949140" name="Moza Shahwala" latitude="30.80563" longitude="70.84911" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="6949142" name="Dajjal wala" latitude="30.77875" longitude="70.88544" country.iso2="PK" feature_code="PPLL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="7046010" name="Karachi University Employees Co-operative Housing Society" latitude="24.96281" longitude="67.11937" country.iso2="PK" feature_code="PPLX" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="7091688" name="Oghi" latitude="34.49847" longitude="73.01399" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="7101024" name="Dayal" latitude="33.31222" longitude="73.70346" country.iso2="PK" feature_code="PPLW" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="7108768" name="Dhok Awan" latitude="32.84452" longitude="72.52357" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="7375860" name="Muhammad Moryal Sahito Jo Goth" latitude="27.16825" longitude="68.40328" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="7419667" name="Dambudas" latitude="35.59759" longitude="75.22493" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="7423730" name="Eidghah" latitude="35.34712" longitude="74.85632" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="7427390" name="Dasu" latitude="35.29169" longitude="73.2906" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="7427939" name="Barishal" latitude="36.32162" longitude="74.69502" country.iso2="PK" feature_code="PPL" state.geoname_id="1168878" timezone="Asia/Karachi" />
+  <City geoname_id="7536245" name="Athmuqam" latitude="34.57173" longitude="73.89724" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="7649128" name="Nazir Town" latitude="33.30614" longitude="73.4833" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="8224628" name="Amirabad" latitude="34.18729" longitude="73.09078" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="8426446" name="Kakad Wari Dir Upper" latitude="34.99798" longitude="72.07295" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="8740226" name="Chak Eighty Three Twelve L" latitude="30.28068" longitude="72.50178" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="8986037" name="Dhirkot" latitude="34.03917" longitude="73.57694" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="8990172" name="Garhi Dupatta" latitude="34.2256" longitude="73.6154" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="9030991" name="Hattian Bala" latitude="34.1691" longitude="73.7432" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="9969716" name="Taftan" latitude="28.94687" longitude="61.58661" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="9973340" name="Allah Abad" latitude="28.93333" longitude="70.96667" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="10867126" name="Fatehpur" latitude="33.4915" longitude="74.10552" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="10941911" name="Ashanagro Koto" latitude="34.10773" longitude="72.24517" country.iso2="PK" feature_code="PPLF" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="10944629" name="Athhmuqam" latitude="34.58887" longitude="73.91306" country.iso2="PK" feature_code="PPLA2" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="11027195" name="Noorabad" latitude="27.8484" longitude="69.5396" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="11083275" name="Jalaugir" latitude="30.42271" longitude="66.93279" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="11124382" name="Nowshera Kalan" latitude="34.0191" longitude="71.97445" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+  <City geoname_id="11179544" name="Daharki" latitude="28.05361" longitude="69.70249" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="11250625" name="Arif Wala" latitude="26.32478" longitude="66.29587" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="11467709" name="Chaksawari" latitude="33.2641" longitude="73.7853" country.iso2="PK" feature_code="PPL" state.geoname_id="1184196" timezone="Asia/Karachi" />
+  <City geoname_id="11535259" name="Alahabad" latitude="30.87696" longitude="74.05524" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11538943" name="Chak Sixty-five A Gugera Distributary" latitude="30.81901" longitude="73.22666" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539306" name="Chak One Hundred Thirty-two -Nine Left" latitude="30.62251" longitude="73.0127" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539312" name="Chak One Hundred Four -Nine Left" latitude="30.59539" longitude="73.03006" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539315" name="Chak One Hundred Six -Nine Left" latitude="30.56919" longitude="73.05113" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539316" name="Chak One Hundred Twenty-nine -Nine Left" latitude="30.56816" longitude="73.01283" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539345" name="Chak One Hundred Eight -Nine Left" latitude="30.56043" longitude="73.09316" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539348" name="Chak Ninety-eight -Nine Left" latitude="30.595" longitude="73.11335" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539361" name="Chak Ninety-nine -Nine Left" latitude="30.61742" longitude="73.12186" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539368" name="Chak One Hundred -Nine Left" latitude="30.59378" longitude="73.09016" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539407" name="Chak Fifty-six -Four Right" latitude="30.73972" longitude="73.09342" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539438" name="Chak One Hundred Ten -Nine Left" latitude="30.56437" longitude="73.13949" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539500" name="Chak Ninety-nine -Six Right" latitude="30.6362" longitude="73.00173" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539513" name="Chak One Hundred Eighteen Nine Left" latitude="30.47779" longitude="73.056" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539519" name="Chak One Hundred Twenty-one Nine Left" latitude="30.42899" longitude="73.00773" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11539605" name="Chak One Hundred Seventeen Nine Left" latitude="30.49799" longitude="73.0799" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11648362" name="Chak One Hundred Twenty -Fifteen Left" latitude="30.36981" longitude="72.40351" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11650784" name="Chak One Hundred Four Seven Right" latitude="30.61919" longitude="72.82404" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11650805" name="Chak One Hundred Eighty-five A Nine Left" latitude="30.56427" longitude="72.92878" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11650814" name="Chak One Hundred Ninety Nine A Left" latitude="30.62561" longitude="72.9248" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11766136" name="Zahir Peer Mamay Wala" latitude="29.1766" longitude="71.35359" country.iso2="PK" feature_code="PPLL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="11785389" name="Wah Cantt" latitude="33.77094" longitude="72.75116" country.iso2="PK" feature_code="PPLX" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="12225026" name="Mughalabad" latitude="33.89731" longitude="73.42545" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="12524485" name="Hub" latitude="25.02555" longitude="66.88534" country.iso2="PK" feature_code="PPL" state.geoname_id="1183606" timezone="Asia/Karachi" />
+  <City geoname_id="12747019" name="Muhammad Pur" latitude="30.71015" longitude="73.01782" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="12747020" name="Tibbi Jay Singh" latitude="30.87699" longitude="73.21607" country.iso2="PK" feature_code="PPL" state.geoname_id="1167710" timezone="Asia/Karachi" />
+  <City geoname_id="13607780" name="Dil Sher Brohi" latitude="28.04546" longitude="68.07108" country.iso2="PK" feature_code="PPL" state.geoname_id="1164807" timezone="Asia/Karachi" />
+  <City geoname_id="13732115" name="Kabal" latitude="34.79176" longitude="72.28451" country.iso2="PK" feature_code="PPL" state.geoname_id="1168873" timezone="Asia/Karachi" />
+</SeedData>

@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SYP" name="Syrian Pound" />
+  <Country geoname_id="163843" name="Syria" iso2="SY" iso3="SYR" numeric_code="760" currency.code="SYP" capital="Damascus" continent="AS" dialling_code="963" languages="ar-SY,ku,hy,arc,fr,en" timezones="Asia/Damascus" neighbours.iso2="IQ,JO,IL,TR,LB" latitude="35" longitude="38" />
+  <State geoname_id="163342" name="Tartus" country.iso2="SY" code="SY.14" type="ADM1" latitude="34.92504" longitude="36.01652" />
+  <State geoname_id="167541" name="Damascus Governorate" country.iso2="SY" code="SY.13" type="ADM1" latitude="33.51667" longitude="36.28333" />
+  <State geoname_id="169387" name="Idlib" country.iso2="SY" code="SY.12" type="ADM1" latitude="35.76667" longitude="36.66667" />
+  <State geoname_id="169575" name="Homs" country.iso2="SY" code="SY.11" type="ADM1" latitude="34.46667" longitude="38.3" />
+  <State geoname_id="170015" name="Hama" country.iso2="SY" code="SY.10" type="ADM1" latitude="35.23333" longitude="37.2" />
+  <State geoname_id="170062" name="Aleppo" country.iso2="SY" code="SY.09" type="ADM1" latitude="36.25" longitude="37.61667" />
+  <State geoname_id="170652" name="Rif-dimashq" country.iso2="SY" code="SY.08" type="ADM1" latitude="33.5" longitude="37.38333" />
+  <State geoname_id="170792" name="Deir ez-Zor" country.iso2="SY" code="SY.07" type="ADM1" latitude="35.16667" longitude="40.28333" />
+  <State geoname_id="170903" name="Daraa" country.iso2="SY" code="SY.06" type="ADM1" latitude="32.85" longitude="36.21667" />
+  <State geoname_id="172410" name="Suwayda" country.iso2="SY" code="SY.05" type="ADM1" latitude="32.76667" longitude="36.85" />
+  <State geoname_id="172957" name="Raqqa" country.iso2="SY" code="SY.04" type="ADM1" latitude="36" longitude="38.93333" />
+  <State geoname_id="173336" name="Quneitra" country.iso2="SY" code="SY.03" type="ADM1" latitude="33.03333" longitude="35.78333" />
+  <State geoname_id="173578" name="Latakia" country.iso2="SY" code="SY.02" type="ADM1" latitude="35.56667" longitude="36.03333" />
+  <State geoname_id="173813" name="Al-Hasakah" country.iso2="SY" code="SY.01" type="ADM1" latitude="36.51667" longitude="40.9" />
+  <City geoname_id="2960" name="Ayn Halaqim" latitude="34.93998" longitude="36.32212" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="4273" name="Al Karāmah" latitude="35.86865" longitude="39.27803" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="5174" name="‘Arīqah" latitude="32.88994" longitude="36.48342" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="12795" name="Aş Şūrah aş Şaghīrah" latitude="33.03247" longitude="36.5742" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="162284" name="Mūḩ Ḩasan" latitude="35.23349" longitude="40.3166" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="162560" name="Zākīyah" latitude="33.33406" longitude="36.1588" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="162627" name="Yabrūd" latitude="33.96921" longitude="36.65729" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="162706" name="Wādī al ‘Uyūn" latitude="35.00119" longitude="36.18683" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="162803" name="‘Uqayribāt" latitude="35.0431" longitude="37.46442" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="163270" name="Ţayyibat al Imām" latitude="35.26592" longitude="36.71219" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="163330" name="Tasīl" latitude="32.83395" longitude="35.96973" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="163345" name="Ţarţūs" latitude="34.88902" longitude="35.88659" country.iso2="SY" feature_code="PPLA" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="163434" name="Tall Tamr" latitude="36.65556" longitude="40.37079" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="163470" name="Tall Salḩab" latitude="35.25884" longitude="36.38461" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="163476" name="Tall Rif‘at" latitude="36.47229" longitude="37.09471" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="163533" name="Tallkalakh" latitude="34.66842" longitude="36.25995" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="163568" name="Tall Ḩamīs" latitude="36.75678" longitude="41.39943" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="163596" name="Talldaww" latitude="34.87632" longitude="36.524" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="163747" name="Tall aḑ Ḑamān" latitude="35.80776" longitude="37.25378" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="163750" name="Tall Abyaḑ" latitude="36.69648" longitude="38.95382" country.iso2="SY" feature_code="PPLA2" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="163774" name="Tālīn" latitude="35.14849" longitude="36.03288" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="163779" name="Tallbīsah" latitude="34.84072" longitude="36.73092" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="163799" name="Taftanāz" latitude="35.99832" longitude="36.78579" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="163806" name="Ţafas" latitude="32.73709" longitude="36.06654" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="163808" name="Tadmur" latitude="34.5624" longitude="38.28402" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="163811" name="Tādif" latitude="36.34814" longitude="37.5309" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="163913" name="Şūrān" latitude="36.56579" longitude="37.2127" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="163915" name="Şūrān" latitude="35.29193" longitude="36.74848" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="163921" name="As Suqaylibīyah" latitude="35.36674" longitude="36.39359" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="164025" name="Subaykhān" latitude="34.85305" longitude="40.59987" country.iso2="SY" feature_code="PPL" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="164052" name="Şlinfah" latitude="35.59822" longitude="36.1877" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="164071" name="Şirrīn ash Shamālīyah" latitude="36.58838" longitude="38.29788" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="164083" name="Sirghāyā" latitude="33.8104" longitude="36.15787" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="164094" name="Sinjār" latitude="35.59011" longitude="37.00472" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="164159" name="Shuyūkh Taḩtānī" latitude="36.75059" longitude="38.07676" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="164261" name="Shīn" latitude="34.77863" longitude="36.42366" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="164328" name="Shaykh Miskīn" latitude="32.82666" longitude="36.16052" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="164354" name="Shaykh al Ḩadīd" latitude="36.50069" longitude="36.59945" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="164398" name="Shaţḩah" latitude="35.50509" longitude="36.24377" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="164451" name="Sharān" latitude="36.62336" longitude="36.93659" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="164479" name="Shaqqā" latitude="32.89773" longitude="36.69653" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="164626" name="Shahbā" latitude="32.85237" longitude="36.62847" country.iso2="SY" feature_code="PPLA2" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="164717" name="Şaydnāyā" latitude="33.69473" longitude="36.37146" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="164773" name="Sa‘sa‘" latitude="33.28198" longitude="36.01947" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="164782" name="Sarmīn" latitude="35.90403" longitude="36.72501" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="164816" name="Saraqib" latitude="35.86447" longitude="36.80591" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="164889" name="Şamād" latitude="32.47637" longitude="36.52106" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="164895" name="Sulūk" latitude="36.59596" longitude="39.1299" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="164898" name="Salqīn" latitude="36.13865" longitude="36.45244" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="164917" name="Şalkhad" latitude="32.492" longitude="36.71114" country.iso2="SY" feature_code="PPLA2" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="164947" name="As Salamīyah" latitude="35.01127" longitude="37.05324" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="164952" name="Şalākhid" latitude="32.87149" longitude="36.57284" country.iso2="SY" feature_code="PPL" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="164994" name="Şaḩnāyā" latitude="33.42531" longitude="36.22552" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="165060" name="Şāfītā" latitude="34.82099" longitude="36.11773" country.iso2="SY" feature_code="PPLA2" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="165109" name="Şadad" latitude="34.31248" longitude="36.92562" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="165143" name="Şabbūrah" latitude="35.15595" longitude="37.20908" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="165158" name="As Sab‘ Biyār" latitude="33.77974" longitude="37.68357" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="165303" name="Ar Riqāmā" latitude="34.53879" longitude="36.91909" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="165428" name="Rasm al Ḩarmal" latitude="36.24486" longitude="37.71607" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="165509" name="Ra’s al ‘Ayn" latitude="36.85034" longitude="40.07055" country.iso2="SY" feature_code="PPLA2" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="165533" name="Rankūs" latitude="33.75623" longitude="36.3883" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="165571" name="Rājū" latitude="36.67598" longitude="36.66415" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="165637" name="Al Quţaylibīyah" latitude="35.29203" longitude="36.01592" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="165672" name="Qūrqīnā" latitude="36.13849" longitude="36.61247" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="165757" name="Al Qaḩţānīyah" latitude="37.029" longitude="41.54596" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="165929" name="Qaţanā" latitude="33.43757" longitude="36.07888" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="165940" name="Qasţal Ma‘āf" latitude="35.82439" longitude="35.95193" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="165997" name="Jāsim" latitude="32.99125" longitude="36.06093" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="166111" name="Qārah" latitude="34.15558" longitude="36.74284" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="166141" name="Qanawāt" latitude="32.75403" longitude="36.61449" country.iso2="SY" feature_code="PPL" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="166158" name="Al Qamşīyah" latitude="35.03357" longitude="36.01455" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="166227" name="Qal‘at al Maḑīq" latitude="35.41465" longitude="36.39085" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="166251" name="Qadsayyā" latitude="33.54832" longitude="36.21563" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="166285" name="Kabbasin" latitude="36.43274" longitude="37.56857" country.iso2="SY" feature_code="PPL" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="166331" name="Nubl" latitude="36.37867" longitude="36.99294" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="166365" name="Nawá" latitude="32.88646" longitude="36.03905" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="166503" name="Al Muzayrīb" latitude="32.71084" longitude="36.02751" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="166507" name="Al Muzayri‘ah" latitude="35.5318" longitude="36.07003" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="166597" name="Al Jalā’" latitude="34.63346" longitude="40.84054" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="166640" name="Mūrak" latitude="35.37615" longitude="36.6897" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="166716" name="al-Yarmūk" latitude="33.4699" longitude="36.3018" country.iso2="SY" feature_code="PPL" state.geoname_id="167541" timezone="Asia/Damascus" />
+  <City geoname_id="166719" name="Mukharram al Fawqānī" latitude="34.81521" longitude="37.08677" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="166742" name="Maharda" latitude="35.2479" longitude="36.5725" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="166757" name="Muḩambal" latitude="35.78735" longitude="36.4721" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="166833" name="Muadamiyat al-Sham" latitude="33.46466" longitude="36.20175" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="166946" name="Mazra‘at Bayt Jinn" latitude="33.32836" longitude="35.92144" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="167046" name="Maşyāf" latitude="35.0653" longitude="36.3406" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="167080" name="Maskanah" latitude="35.96577" longitude="38.04165" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="167100" name="Mashtá al Ḩulw" latitude="34.87462" longitude="36.25099" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="167167" name="Mas‘adah" latitude="33.23203" longitude="35.75572" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173336" timezone="Asia/Damascus" />
+  <City geoname_id="167208" name="Markadah" latitude="35.74607" longitude="40.75304" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="167245" name="Māri‘" latitude="36.48259" longitude="37.19709" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="167357" name="Manbij" latitude="36.52815" longitude="37.95495" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="167375" name="Ma‘lūlā" latitude="33.84529" longitude="36.54514" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="167408" name="Malaḩ" latitude="32.5068" longitude="36.85377" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="167488" name="Mahīn" latitude="34.24168" longitude="37.05843" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="167538" name="Ma‘dān" latitude="35.7552" longitude="39.59835" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="167558" name="Maḑāyā" latitude="33.69032" longitude="36.10354" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="167577" name="Al Ma‘baţlī" latitude="36.56246" longitude="36.74292" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="167605" name="Ma‘arratmişrīn" latitude="36.01152" longitude="36.67183" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="167611" name="Ma‘arrat an Nu‘mān" latitude="35.6483" longitude="36.67693" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="167713" name="Kuwayris Sharqī" latitude="36.16685" longitude="37.53815" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="167739" name="Kurnāz" latitude="35.38972" longitude="36.48773" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="167863" name="Kinnsibbā" latitude="35.7441" longitude="36.164" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="167880" name="Rabī‘ah" latitude="35.78656" longitude="36.03825" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="167899" name="Khushām" latitude="35.30088" longitude="40.28916" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="168052" name="Khirbat Tīn Nūr" latitude="34.70122" longitude="36.55658" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="168061" name="Qabbāsīn" latitude="36.30774" longitude="38.15598" country.iso2="SY" feature_code="PPL" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="168098" name="Al Qabw" latitude="34.84324" longitude="36.45493" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="168102" name="Khirbat al Ma‘azzah" latitude="34.80454" longitude="36.00077" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="168120" name="Khirbat Ghazālah" latitude="32.73376" longitude="36.20455" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="168325" name="Khān Shaykhūn" latitude="35.44208" longitude="36.65095" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="168351" name="Khanāşir" latitude="35.78159" longitude="37.49919" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="168355" name="Khān Arnabah" latitude="33.18378" longitude="35.89158" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173336" timezone="Asia/Damascus" />
+  <City geoname_id="168422" name="Al Khafsah" latitude="36.2311" longitude="38.02172" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="168478" name="Al Ghandūrah" latitude="36.66945" longitude="37.73251" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="168519" name="Kassab" latitude="35.92639" longitude="35.9897" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="168538" name="Ra’s al Khashūfah" latitude="34.82653" longitude="36.05167" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="168541" name="Al Karīmah" latitude="34.66941" longitude="36.07546" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="168579" name="Kanākir" latitude="33.26664" longitude="36.09625" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="168620" name="Kafr Zaytā" latitude="35.37425" longitude="36.6033" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="168629" name="Kafr Takhārīm" latitude="36.1168" longitude="36.51522" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="168634" name="Kafr Shams" latitude="33.11807" longitude="36.10626" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="168653" name="Kafr Nāsij" latitude="33.15051" longitude="36.03877" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="168661" name="Kafranbel" latitude="35.61376" longitude="36.56449" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="168668" name="Kafr Lāhā" latitude="34.89469" longitude="36.49582" country.iso2="SY" feature_code="PPL" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="168708" name="Kafr Buhum" latitude="35.05965" longitude="36.69905" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="168713" name="Kafr Baţnā" latitude="33.51168" longitude="36.37273" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="168724" name="Kafr Şaghīr" latitude="36.29264" longitude="37.2559" country.iso2="SY" feature_code="PPL" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="168852" name="Junaynat Raslān" latitude="34.92789" longitude="36.124" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="168886" name="Judaydat Yābūs" latitude="33.65453" longitude="35.97337" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="168917" name="Jubb Ramlah" latitude="35.20922" longitude="36.43104" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="168972" name="Jubb al Jarrāḩ" latitude="34.83444" longitude="37.32396" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="169017" name="Al Jīzah" latitude="32.57034" longitude="36.31544" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="169023" name="Jisr ash Shughūr" latitude="35.81418" longitude="36.31983" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="169041" name="Jinnīyah" latitude="36.31869" longitude="38.91419" country.iso2="SY" feature_code="PPLQ" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="169113" name="Jayrūd" latitude="33.80709" longitude="36.73861" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="169135" name="Jawbat Burghāl" latitude="35.48995" longitude="36.17473" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="169138" name="Ar Rā‘ī" latitude="36.61182" longitude="37.4478" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="169162" name="Al Jarnīyah" latitude="36.16054" longitude="38.23337" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="169174" name="Jaramānā" latitude="33.4862" longitude="36.34614" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="169179" name="Jarābulus" latitude="36.8175" longitude="38.01111" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="169190" name="Jindayris" latitude="36.39496" longitude="36.6889" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="169304" name="Jablah" latitude="35.36211" longitude="35.92759" country.iso2="SY" feature_code="PPLA2" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="169334" name="Jabā" latitude="33.1628" longitude="35.92589" country.iso2="SY" feature_code="PPL" state.geoname_id="173336" timezone="Asia/Damascus" />
+  <City geoname_id="169341" name="Izra‘" latitude="32.86709" longitude="36.25072" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="169358" name="Lislāmīn" latitude="35.85691" longitude="36.9036" country.iso2="SY" feature_code="PPL" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="169372" name="‘Irbīn" latitude="33.53719" longitude="36.36635" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="169375" name="Inkhil" latitude="33.01809" longitude="36.12828" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="169389" name="Idlib" latitude="35.93062" longitude="36.63393" country.iso2="SY" feature_code="PPLA" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="169557" name="Ḩisyā’" latitude="34.41197" longitude="36.75867" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="169563" name="Ḩīsh" latitude="35.54793" longitude="36.64356" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="169577" name="Homs" latitude="34.72405" longitude="36.72559" country.iso2="SY" feature_code="PPLA" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="169579" name="Ḩimmīn" latitude="34.90035" longitude="36.0401" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="169843" name="Ḩarrān al ‘Awāmīd" latitude="33.44885" longitude="36.56001" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="169858" name="Ḩuraytān" latitude="36.28861" longitude="37.08527" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="169866" name="Ḩārim" latitude="36.21176" longitude="36.52078" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="169873" name="Ḩarf al Musaytirah" latitude="35.38808" longitude="36.13439" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="169886" name="Ḩarbinafsah" latitude="34.93745" longitude="36.62243" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="169897" name="Ḩarastā" latitude="33.55869" longitude="36.36515" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="169966" name="Ḩammām Wāşil" latitude="35.07437" longitude="36.08677" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="170017" name="Ḩamāh" latitude="35.13179" longitude="36.75783" country.iso2="SY" feature_code="PPLA" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="170044" name="Ḩalfāyā" latitude="35.26014" longitude="36.60581" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="170063" name="Aleppo" latitude="36.20124" longitude="37.16117" country.iso2="SY" feature_code="PPLA" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="170136" name="Ḩadīdah" latitude="34.67337" longitude="36.39734" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="170137" name="Al Ḩāḑir" latitude="35.99024" longitude="37.05086" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="170245" name="Ghaşam" latitude="32.54583" longitude="36.37541" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="170325" name="Ghabāghib" latitude="33.18235" longitude="36.22534" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="170340" name="Al Furqlus" latitude="34.60638" longitude="37.08745" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="170483" name="Al Fākhūrah" latitude="35.49846" longitude="36.00955" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="170517" name="Duwayr Raslān" latitude="34.9491" longitude="36.18179" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="170572" name="Ad Duraykīsh" latitude="34.89514" longitude="36.14303" country.iso2="SY" feature_code="PPLA2" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="170589" name="Aḑ Ḑumayr" latitude="33.64389" longitude="36.69376" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="170592" name="Dūmā" latitude="33.57175" longitude="36.4027" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="170654" name="Damascus" latitude="33.5102" longitude="36.29128" country.iso2="SY" feature_code="PPLC" state.geoname_id="167541" timezone="Asia/Damascus" />
+  <City geoname_id="170689" name="Dhībbīn" latitude="32.43691" longitude="36.56332" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="170691" name="Dhībān" latitude="35.01498" longitude="40.51028" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="170777" name="Dayr Mākir" latitude="33.23289" longitude="36.02751" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="170785" name="Dayr Ḩāfir" latitude="36.15694" longitude="37.70778" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="170794" name="Deir ez-Zor" latitude="35.33588" longitude="40.14084" country.iso2="SY" feature_code="PPLA" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="170797" name="Dayr ‘Aţīyah" latitude="34.09541" longitude="36.76791" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="170817" name="Dayr al ‘Aşāfīr" latitude="33.46585" longitude="36.42044" country.iso2="SY" feature_code="PPL" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="170857" name="Dārat ‘Izzah" latitude="36.28247" longitude="36.85216" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="170865" name="Darkūsh" latitude="35.9918" longitude="36.39361" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="170887" name="Ad Darbāsīyah" latitude="37.07279" longitude="40.65199" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="170892" name="Dārayyā" latitude="33.45835" longitude="36.23256" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="170905" name="Dar‘ā" latitude="32.61889" longitude="36.10213" country.iso2="SY" feature_code="PPLA" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="170959" name="Dā‘il" latitude="32.75355" longitude="36.13076" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="171126" name="Buşrá ash Shām" latitude="32.5174" longitude="36.48163" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="171147" name="Burj Islām" latitude="35.67396" longitude="35.80259" country.iso2="SY" feature_code="PPL" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="171186" name="Buraydīj" latitude="35.38688" longitude="36.46098" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="171200" name="Buq‘ātā" latitude="33.20111" longitude="35.77917" country.iso2="SY" feature_code="PPL" state.geoname_id="173336" timezone="Asia/Damascus" />
+  <City geoname_id="171212" name="Bulbul" latitude="36.76947" longitude="36.81969" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="171295" name="Brummānat al Mashāyikh" latitude="35.01883" longitude="36.17083" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="171410" name="Bi’r al Ḩulw al Wardīyah" latitude="36.69694" longitude="41.03528" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="171451" name="Binnish" latitude="35.95664" longitude="36.7138" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="171494" name="Bdāmā" latitude="35.81151" longitude="36.19649" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="171501" name="Ar Rawḑah" latitude="35.07204" longitude="35.91375" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="171694" name="Batabo" latitude="36.13447" longitude="36.73979" country.iso2="SY" feature_code="PPL" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="171706" name="Başīr" latitude="33.06268" longitude="36.2323" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="171757" name="Barrī ash Sharqī" latitude="34.98099" longitude="37.20096" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="171830" name="Bāniyās" latitude="35.18188" longitude="35.94871" country.iso2="SY" feature_code="PPLA2" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="171851" name="Banān" latitude="35.97358" longitude="37.30234" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="171998" name="Babīlā" latitude="33.47101" longitude="36.33076" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="172027" name="Az Ziyārah" latitude="35.68482" longitude="36.33867" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="172045" name="Az Zarbah" latitude="36.06771" longitude="36.98012" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="172059" name="Az Zabadānī" latitude="33.72488" longitude="36.1005" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="172082" name="I‘zāz" latitude="36.58742" longitude="37.04661" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="172093" name="Ayyūbīyah" latitude="35.03288" longitude="36.73578" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="172134" name="‘Ayn ‘Īsá" latitude="36.3855" longitude="38.86228" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="172157" name="‘Ayn at Tīnah" latitude="35.56445" longitude="36.10098" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="172159" name="Sabbah" latitude="34.90292" longitude="36.23711" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172172" name="‘Ayn Shiqāq" latitude="35.39441" longitude="36.03012" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="172173" name="‘Ayn ash Sharqīyah" latitude="35.33169" longitude="36.09973" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="172198" name="‘Ayn al Kurūm" latitude="35.35283" longitude="36.26429" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="172232" name="‘Ayn al Fījah" latitude="33.61529" longitude="36.18285" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="172243" name="‘Ayn al Bayḑā" latitude="35.65599" longitude="35.88871" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="172256" name="‘Ayn al ‘Arab" latitude="36.89095" longitude="38.35347" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="172266" name="‘Aynab" latitude="35.42843" longitude="36.24023" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="172308" name="‘Awaj" latitude="34.90704" longitude="36.40444" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="172327" name="At Tibnī" latitude="35.6117" longitude="39.8181" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="172339" name="Aţ Ţawāḩīn" latitude="35.12751" longitude="36.21444" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172347" name="At Tamāni‘ah" latitude="35.45846" longitude="36.74816" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="172349" name="At Tall" latitude="33.61033" longitude="36.3107" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="172374" name="Al-Tabqa" latitude="35.83758" longitude="38.54828" country.iso2="SY" feature_code="PPLA2" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="172408" name="As-Suwayda" latitude="32.70896" longitude="36.56951" country.iso2="SY" feature_code="PPLA" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="172415" name="As Sūsah" latitude="34.53366" longitude="40.95819" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="172425" name="As Sukhnah" latitude="34.88533" longitude="38.8711" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="172432" name="As Sīsnīyah" latitude="34.78108" longitude="36.14298" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172441" name="Al Mazra‘ah" latitude="32.78152" longitude="36.47838" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="172454" name="As Sawdā" latitude="34.98151" longitude="35.94414" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172469" name="Aş Şanamayn" latitude="33.07186" longitude="36.18316" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="172487" name="‘Assāl al Ward" latitude="33.86453" longitude="36.4139" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="172497" name="Aş Şafşāfah" latitude="34.73481" longitude="36.05318" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172503" name="As Safīrah" latitude="36.07696" longitude="37.37251" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="172511" name="As Sabkhah" latitude="35.81182" longitude="39.26268" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="172515" name="As Si‘in" latitude="35.26375" longitude="37.37402" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="172743" name="Ash Shaykh Badr" latitude="34.99174" longitude="36.0835" country.iso2="SY" feature_code="PPLA2" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172829" name="Ash Shajarah" latitude="32.77411" longitude="35.88202" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="172837" name="Ash Shaddādah" latitude="36.05756" longitude="40.73478" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="172880" name="Arwād" latitude="34.85604" longitude="35.85854" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="172922" name="Ar Ruḩaybah" latitude="33.74424" longitude="36.70394" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="172946" name="Ar Rastan" latitude="34.92667" longitude="36.73241" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="172955" name="Ar Raqqah" latitude="35.95283" longitude="39.00788" country.iso2="SY" feature_code="PPLA" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="172988" name="Armanāz" latitude="36.08363" longitude="36.5031" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="172994" name="Arīḩā" latitude="35.81374" longitude="36.60964" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="173126" name="‘Aqrabā" latitude="33.10925" longitude="36.00722" country.iso2="SY" feature_code="PPL" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="173178" name="An Nashābīyah" latitude="33.51051" longitude="36.48569" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="173193" name="An Nabk" latitude="34.02403" longitude="36.72848" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="173230" name="‘Āmūdā" latitude="37.10417" longitude="40.93" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="173244" name="‘Ammūrīn" latitude="35.32174" longitude="36.38164" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="173311" name="Al Ghanţū" latitude="34.82202" longitude="36.69613" country.iso2="SY" feature_code="PPL" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="173312" name="Al Quţayfah" latitude="33.73848" longitude="36.60071" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="173322" name="Al Quşayr" latitude="34.5078" longitude="36.58029" country.iso2="SY" feature_code="PPLA2" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="173331" name="Al Qurayyā" latitude="32.54337" longitude="36.59776" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="173334" name="Al Qunayţirah" latitude="33.12595" longitude="35.82461" country.iso2="SY" feature_code="PPLA" state.geoname_id="173336" timezone="Asia/Damascus" />
+  <City geoname_id="173361" name="Al Qaryatayn" latitude="34.22956" longitude="37.24066" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="173364" name="Al Qardāḩah" latitude="35.45644" longitude="36.05909" country.iso2="SY" feature_code="PPLA2" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="173377" name="Al Qāmishlī" latitude="37.05215" longitude="41.23142" country.iso2="SY" feature_code="PPLA2" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="173389" name="Al Qadmūs" latitude="35.09855" longitude="36.15984" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="173414" name="Al Mushannaf" latitude="32.74379" longitude="36.77593" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="173416" name="Al Musayfirah" latitude="32.63263" longitude="36.33977" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="173434" name="Al Mulayḩah" latitude="33.48522" longitude="36.37561" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="173462" name="Mismīyah" latitude="33.12902" longitude="36.39402" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="173480" name="Al Mayādīn" latitude="35.01982" longitude="40.45154" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="173530" name="Al Mālikīyah" latitude="37.17701" longitude="42.14006" country.iso2="SY" feature_code="PPLA2" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="173576" name="Latakia" latitude="35.53125" longitude="35.79088" country.iso2="SY" feature_code="PPLA" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="173598" name="Al Kiswah" latitude="33.3581" longitude="36.2419" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="173606" name="An Nāşirah" latitude="34.78769" longitude="36.28559" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="173711" name="Al Jawādīyah" latitude="36.9866" longitude="41.82015" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="173715" name="Al Jānūdīyah" latitude="35.88469" longitude="36.29108" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="173777" name="Al Hinādī" latitude="35.51324" longitude="35.8744" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="173797" name="Al Ḩawl" latitude="36.39042" longitude="41.14983" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="173802" name="Al Ḩawāsh" latitude="34.76004" longitude="36.32127" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="173811" name="Al Ḩasakah" latitude="36.50237" longitude="40.74772" country.iso2="SY" feature_code="PPLA" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="173819" name="Al Ḩirāk" latitude="32.74948" longitude="36.30582" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170903" timezone="Asia/Damascus" />
+  <City geoname_id="173830" name="Al Ḩamrā’" latitude="35.315" longitude="37.08632" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="173842" name="Al Ḩamīdīyah" latitude="34.71455" longitude="35.95163" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="173852" name="Al Ḩājib" latitude="35.86409" longitude="37.3968" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="173856" name="Al Ḩaffah" latitude="35.59824" longitude="36.03006" country.iso2="SY" feature_code="PPLA2" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="173869" name="Al Ghizlānīyah" latitude="33.39671" longitude="36.45491" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="173880" name="Al Ghāriyah" latitude="32.39332" longitude="36.65067" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172410" timezone="Asia/Damascus" />
+  <City geoname_id="173927" name="Al Buşayrah" latitude="35.15618" longitude="40.42716" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="173991" name="Al Bāriqīyah" latitude="34.82924" longitude="36.22863" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="174012" name="Al Bahlūlīyah" latitude="35.63679" longitude="35.96022" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="174018" name="Al Bāb" latitude="36.37051" longitude="37.5157" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="174030" name="Al Atārib" latitude="36.13907" longitude="36.82504" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="174036" name="Al ‘Ashārah" latitude="34.92133" longitude="40.56007" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="174043" name="Al ‘Arīmah" latitude="36.47296" longitude="37.72113" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="174057" name="Al ‘Annāzah" latitude="35.19503" longitude="36.06571" country.iso2="SY" feature_code="PPLA3" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="174115" name="Akhtarīn" latitude="36.51072" longitude="37.33571" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="174144" name="Iḩsim" latitude="35.72078" longitude="36.55631" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="174186" name="‘Afrīn" latitude="36.51194" longitude="36.86954" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="174191" name="Afis" latitude="35.9069" longitude="36.80419" country.iso2="SY" feature_code="PPL" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="174239" name="Ad Dīmās" latitude="33.58739" longitude="36.09262" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="174259" name="Ad Dānā" latitude="36.21254" longitude="36.76998" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="174262" name="Ad Dālīyah" latitude="35.23605" longitude="36.14371" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="174407" name="Abū Qalqal" latitude="36.43806" longitude="38.11984" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="174448" name="Ālbū Kamāl" latitude="34.45226" longitude="40.91854" country.iso2="SY" feature_code="PPLA2" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="174506" name="Hajīn" latitude="34.69508" longitude="40.83138" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="174611" name="Abū az̧ Z̧uhūr" latitude="35.74058" longitude="37.0448" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169387" timezone="Asia/Damascus" />
+  <City geoname_id="174620" name="‘Abr Bayt Sayf" latitude="35.37826" longitude="36.31691" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="383661" name="Al Ya‘rubīyah" latitude="36.81138" longitude="42.06206" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="421015" name="‘Arīshah" latitude="36.23154" longitude="40.77214" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173813" timezone="Asia/Damascus" />
+  <City geoname_id="6943439" name="Kaff al-Jaa" latitude="35.08638" longitude="36.20605" country.iso2="SY" feature_code="PPL" state.geoname_id="163342" timezone="Asia/Damascus" />
+  <City geoname_id="7891616" name="‘Ayn an Nasr" latitude="34.84113" longitude="36.92837" country.iso2="SY" feature_code="PPLA3" state.geoname_id="169575" timezone="Asia/Damascus" />
+  <City geoname_id="7905767" name="Nāḩiyat as Sab‘ Biyār" latitude="33.53228" longitude="38.00818" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="8308210" name="Al Kasrah" latitude="35.56743" longitude="39.9202" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170792" timezone="Asia/Damascus" />
+  <City geoname_id="8419677" name="Al Ḩajar al Aswad" latitude="33.45759" longitude="36.30419" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170652" timezone="Asia/Damascus" />
+  <City geoname_id="8559276" name="Al Manşūrah" latitude="35.83917" longitude="38.74288" country.iso2="SY" feature_code="PPLA3" state.geoname_id="172957" timezone="Asia/Damascus" />
+  <City geoname_id="8609252" name="Bayt Yāshūţ" latitude="35.31025" longitude="36.11523" country.iso2="SY" feature_code="PPLA3" state.geoname_id="173578" timezone="Asia/Damascus" />
+  <City geoname_id="9847679" name="Tremseh" latitude="35.27181" longitude="36.50395" country.iso2="SY" feature_code="PPL" state.geoname_id="170015" timezone="Asia/Damascus" />
+  <City geoname_id="11257949" name="Qenterê" latitude="36.5635" longitude="36.72841" country.iso2="SY" feature_code="PPLA3" state.geoname_id="170062" timezone="Asia/Damascus" />
+  <City geoname_id="11431916" name="Kafr Mūsá Al-Hmidiya" latitude="34.58288" longitude="36.53389" country.iso2="SY" feature_code="PPLH" state.geoname_id="169575" timezone="Asia/Damascus" />
+</SeedData>

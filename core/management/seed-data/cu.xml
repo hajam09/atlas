@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="CUP" name="Cuban Peso" />
+  <Country geoname_id="3562981" name="Cuba" iso2="CU" iso3="CUB" numeric_code="192" currency.code="CUP" capital="Havana" continent="NA" dialling_code="53" languages="es-CU,pap" timezones="America/Havana" neighbours.iso2="US" latitude="22" longitude="-79.5" />
+  <State geoname_id="3534168" name="Villa Clara Province" country.iso2="CU" code="CU.16" type="ADM1" latitude="22.56667" longitude="-80" />
+  <State geoname_id="3536725" name="Santiago de Cuba Province" country.iso2="CU" code="CU.15" type="ADM1" latitude="20.2" longitude="-75.93333" />
+  <State geoname_id="3540665" name="Sancti Spíritus Province" country.iso2="CU" code="CU.14" type="ADM1" latitude="21.91667" longitude="-79.41667" />
+  <State geoname_id="3544088" name="Pinar del Río" country.iso2="CU" code="CU.01" type="ADM1" latitude="22.41667" longitude="-83.83333" />
+  <State geoname_id="3547394" name="Matanzas Province" country.iso2="CU" code="CU.03" type="ADM1" latitude="22.66667" longitude="-81.16667" />
+  <State geoname_id="3550595" name="Las Tunas Province" country.iso2="CU" code="CU.13" type="ADM1" latitude="21.1" longitude="-76.9" />
+  <State geoname_id="3556608" name="Isla de la Juventud" country.iso2="CU" code="CU.04" type="ADM1" latitude="21.7" longitude="-82.81667" />
+  <State geoname_id="3556965" name="Holguín Province" country.iso2="CU" code="CU.12" type="ADM1" latitude="20.75" longitude="-75.91667" />
+  <State geoname_id="3557685" name="Guantánamo Province" country.iso2="CU" code="CU.10" type="ADM1" latitude="20.21667" longitude="-74.86667" />
+  <State geoname_id="3558052" name="Granma Province" country.iso2="CU" code="CU.09" type="ADM1" latitude="20.28333" longitude="-76.86667" />
+  <State geoname_id="3564073" name="Havana" country.iso2="CU" code="CU.02" type="ADM1" latitude="23.08333" longitude="-82.3" />
+  <State geoname_id="3564120" name="Cienfuegos Province" country.iso2="CU" code="CU.08" type="ADM1" latitude="22.26667" longitude="-80.45" />
+  <State geoname_id="3564175" name="Ciego de Ávila Province" country.iso2="CU" code="CU.07" type="ADM1" latitude="21.96667" longitude="-78.63333" />
+  <State geoname_id="3566062" name="Camagüey" country.iso2="CU" code="CU.05" type="ADM1" latitude="21.35" longitude="-77.85" />
+  <State geoname_id="7668824" name="Artemisa" country.iso2="CU" code="CU.AR" type="ADM1" latitude="22.814" longitude="-82.75606" />
+  <State geoname_id="7668827" name="Mayabeque" country.iso2="CU" code="CU.MA" type="ADM1" latitude="22.96155" longitude="-82.14718" />
+  <City geoname_id="3533556" name="Zaza del Medio" latitude="21.99707" longitude="-79.36678" country.iso2="CU" feature_code="PPL" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3533753" name="Yara" latitude="20.27417" longitude="-76.95227" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3533826" name="Yaguajay" latitude="22.32693" longitude="-79.23687" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3534094" name="Viñales" latitude="22.61892" longitude="-83.70694" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3534332" name="Víbora Park" latitude="23.08105" longitude="-82.35448" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3534363" name="Vertientes" latitude="21.25892" longitude="-78.14932" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3534432" name="Venezuela" latitude="21.73792" longitude="-78.79331" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3534583" name="Vega Alta" latitude="22.54978" longitude="-79.81898" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3534597" name="Vedado del Cotorro" latitude="23.05" longitude="-82.25" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3534599" name="Vedado" latitude="23.13767" longitude="-82.39339" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3534632" name="Varadero" latitude="23.15678" longitude="-81.24441" country.iso2="CU" feature_code="PPL" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3534749" name="San Germán" latitude="20.59971" longitude="-76.1347" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3534761" name="Unión de Reyes" latitude="22.79528" longitude="-81.53685" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3534915" name="Trinidad" latitude="21.79956" longitude="-79.98349" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3535143" name="Topes de Collantes" latitude="21.91412" longitude="-80.01543" country.iso2="CU" feature_code="PPL" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3535498" name="Tarará" latitude="23.17452" longitude="-82.20655" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3535579" name="Taguasco" latitude="22.00275" longitude="-79.26415" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3535775" name="Soroa" latitude="22.79837" longitude="-83.01253" country.iso2="CU" feature_code="PPL" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3536259" name="Sibanicú" latitude="21.23631" longitude="-77.52561" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3536640" name="Santo Domingo" latitude="22.5867" longitude="-80.24259" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3536724" name="Santiago de las Vegas" latitude="22.97" longitude="-82.38694" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3536729" name="Santiago de Cuba" latitude="20.02287" longitude="-75.82171" country.iso2="CU" feature_code="PPLA" state.geoname_id="3536725" timezone="America/Havana" />
+  <City geoname_id="3537840" name="Santa Cruz del Sur" latitude="20.71549" longitude="-77.99551" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3537845" name="Santa Cruz del Norte" latitude="23.15356" longitude="-81.92262" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3537906" name="Santa Clara" latitude="22.40711" longitude="-79.96581" country.iso2="CU" feature_code="PPLA" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3538758" name="San Nicolás de Bari" latitude="22.78444" longitude="-81.91333" country.iso2="CU" feature_code="PPL" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3538803" name="San Miguel del Padrón" latitude="23.09544" longitude="-82.32669" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3539092" name="San Luis" latitude="22.27829" longitude="-83.76086" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3539093" name="San Luis" latitude="20.18813" longitude="-75.8503" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3536725" timezone="America/Havana" />
+  <City geoname_id="3539258" name="San Juan y Martínez" latitude="22.27953" longitude="-83.84009" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3539560" name="San José de las Lajas" latitude="22.96121" longitude="-82.15151" country.iso2="CU" feature_code="PPLA" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3540209" name="San Francisco de Paula" latitude="23.06325" longitude="-82.29619" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3540618" name="San Diego de Los Baños" latitude="22.64711" longitude="-83.36829" country.iso2="CU" feature_code="PPL" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3540667" name="Sancti Spíritus" latitude="21.93429" longitude="-79.4398" country.iso2="CU" feature_code="PPLA" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3540680" name="San Cristobal" latitude="22.71658" longitude="-83.05647" country.iso2="CU" feature_code="PPL" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3540881" name="San Antonio del Sur" latitude="20.05722" longitude="-74.80961" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3540885" name="San Antonio de los Baños" latitude="22.889" longitude="-82.5059" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3541440" name="Sagua la Grande" latitude="22.80599" longitude="-80.0742" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3541446" name="Sagua de Tánamo" latitude="20.5828" longitude="-75.24119" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3541999" name="Rodas" latitude="22.34185" longitude="-80.5558" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3542137" name="Río Guayabal de Yateras" latitude="20.36667" longitude="-75.01667" country.iso2="CU" feature_code="PPLL" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3542167" name="Río Cauto" latitude="20.55981" longitude="-76.91665" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3542455" name="Remedios" latitude="22.49493" longitude="-79.54536" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3542502" name="Regla" latitude="23.12576" longitude="-82.33058" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3542744" name="Ranchuelo" latitude="22.37266" longitude="-80.15046" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3542753" name="Rancho Veloz" latitude="22.88051" longitude="-80.39106" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3542935" name="Santa Lucía" latitude="21.02921" longitude="-75.9935" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3542965" name="Quivicán" latitude="22.82341" longitude="-82.35563" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3543077" name="Quemado de Güines" latitude="22.78849" longitude="-80.25275" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3543299" name="Puerto Padre" latitude="21.19594" longitude="-76.60351" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3543361" name="Puentes Grandes" latitude="23.1" longitude="-82.4" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3543498" name="Primero de Enero" latitude="21.9455" longitude="-78.42853" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3543913" name="Playa Baracoa" latitude="23.04601" longitude="-82.56723" country.iso2="CU" feature_code="PPL" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3543961" name="Placetas" latitude="22.31377" longitude="-79.65384" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3544091" name="Pinar del Río" latitude="22.41649" longitude="-83.69657" country.iso2="CU" feature_code="PPLA" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3544171" name="Pilón" latitude="19.90553" longitude="-77.32152" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3544393" name="Perico" latitude="22.76889" longitude="-81.01845" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3544607" name="Pedro Betancourt" latitude="22.72778" longitude="-81.28872" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3545040" name="Palmira" latitude="22.24217" longitude="-80.39164" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3545064" name="Palma Soriano" latitude="20.21149" longitude="-75.99438" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3536725" timezone="America/Havana" />
+  <City geoname_id="3545308" name="Palenque" latitude="20.36479" longitude="-74.96982" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3545841" name="Nuevitas" latitude="21.54446" longitude="-77.26489" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3545854" name="Nueva Paz" latitude="22.76199" longitude="-81.75594" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3545867" name="Nueva Gerona" latitude="21.88759" longitude="-82.80662" country.iso2="CU" feature_code="PPLA" state.geoname_id="3556608" timezone="America/Havana" />
+  <City geoname_id="3545981" name="Niquero" latitude="20.04592" longitude="-77.58042" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3546242" name="Naranjito" latitude="23.07939" longitude="-82.3769" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3546282" name="Najasa" latitude="21.07247" longitude="-77.7442" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3546434" name="Morón" latitude="22.10881" longitude="-78.62685" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3546791" name="Moa" latitude="20.65776" longitude="-74.95075" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3546882" name="Minas de Matahambre" latitude="22.58692" longitude="-83.94567" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3546894" name="Minas" latitude="21.48764" longitude="-77.6094" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3547181" name="Melena del Sur" latitude="22.78813" longitude="-82.15138" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3547260" name="Media Luna" latitude="20.14211" longitude="-77.43594" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3547318" name="Mayarí" latitude="20.6552" longitude="-75.67923" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3547398" name="Matanzas" latitude="23.04388" longitude="-81.58284" country.iso2="CU" feature_code="PPLA" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3547519" name="Martí" latitude="22.94691" longitude="-80.9187" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3547600" name="Mariel" latitude="22.98976" longitude="-82.75422" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3547640" name="Marianao" latitude="23.07387" longitude="-82.42969" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3547867" name="Manzanillo" latitude="20.3424" longitude="-77.11928" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3547930" name="Mantua" latitude="22.29172" longitude="-84.283" country.iso2="CU" feature_code="PPL" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3547932" name="Mantilla" latitude="23.06794" longitude="-82.34143" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3547976" name="Manicaragua" latitude="22.15021" longitude="-79.97867" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3548000" name="Manguito" latitude="22.58688" longitude="-80.91405" country.iso2="CU" feature_code="PPL" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3548099" name="Manatí" latitude="21.31117" longitude="-76.93456" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3548410" name="Majagua" latitude="21.91748" longitude="-79.00336" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3548441" name="Maisí" latitude="20.24673" longitude="-74.15181" country.iso2="CU" feature_code="PPL" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3548529" name="Madruga" latitude="22.90977" longitude="-81.85663" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3548993" name="Los Palacios" latitude="22.58756" longitude="-83.24757" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3549463" name="Los Arabos" latitude="22.72959" longitude="-80.72084" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3549835" name="Limonar" latitude="22.95002" longitude="-81.41113" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3550002" name="Leader" latitude="23.03333" longitude="-82.25" country.iso2="CU" feature_code="PPLL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3550209" name="Víbora" latitude="23.09387" longitude="-82.37191" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3550598" name="Las Tunas" latitude="20.96135" longitude="-76.95192" country.iso2="CU" feature_code="PPLA" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3551184" name="La Sierpe" latitude="21.77166" longitude="-79.26775" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3551608" name="La Salud" latitude="22.87369" longitude="-82.41989" country.iso2="CU" feature_code="PPL" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3552322" name="La Palma" latitude="22.74819" longitude="-83.55477" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3552821" name="La Luz" latitude="22.52513" longitude="-79.79765" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3553343" name="Lajas" latitude="22.41436" longitude="-80.29363" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3553478" name="Havana" latitude="23.13302" longitude="-82.38304" country.iso2="CU" feature_code="PPLC" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3554097" name="Puerto Esperanza" latitude="22.76879" longitude="-83.73159" country.iso2="CU" feature_code="PPL" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3554850" name="La Casualidad" latitude="23" longitude="-82.21667" country.iso2="CU" feature_code="PPLL" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3555907" name="Jovellanos" latitude="22.80454" longitude="-81.19177" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3556077" name="Jobabo" latitude="20.96917" longitude="-76.29944" country.iso2="CU" feature_code="PPLL" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3556078" name="Jobabo" latitude="20.90981" longitude="-77.28454" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3556168" name="Jiguaní" latitude="20.36839" longitude="-76.42905" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3556268" name="Jesús Menéndez" latitude="21.16153" longitude="-76.4777" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3556334" name="Jatibonico" latitude="21.94332" longitude="-79.16745" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3556351" name="Jaruco" latitude="23.044" longitude="-82.00919" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3556406" name="Jamaica" latitude="22.97559" longitude="-82.16852" country.iso2="CU" feature_code="PPL" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3556437" name="Jagüey Grande" latitude="22.52629" longitude="-81.12855" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3556629" name="Isabela de Sagua" latitude="22.93871" longitude="-80.01214" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3556969" name="Holguín" latitude="20.88722" longitude="-76.26306" country.iso2="CU" feature_code="PPLA" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3557268" name="La Máquina" latitude="20.19141" longitude="-74.22702" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3557332" name="Guisa" latitude="20.25606" longitude="-76.53914" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3557347" name="Güira de Melena" latitude="22.79688" longitude="-82.50651" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3557378" name="Güines" latitude="22.83837" longitude="-82.02673" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3557432" name="Guayos" latitude="22.04888" longitude="-79.46104" country.iso2="CU" feature_code="PPL" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3557678" name="Guara" latitude="22.81" longitude="-82.20306" country.iso2="CU" feature_code="PPLA3" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3557689" name="Guantánamo" latitude="20.14444" longitude="-75.20917" country.iso2="CU" feature_code="PPLA" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3557758" name="Guane" latitude="22.20397" longitude="-84.0885" country.iso2="CU" feature_code="PPL" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3557801" name="Guanajay" latitude="22.92615" longitude="-82.68686" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3557823" name="Guanabo" latitude="23.16831" longitude="-82.13737" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3557846" name="Guanabacoa" latitude="23.12518" longitude="-82.30067" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3557923" name="Guáimaro" latitude="21.05383" longitude="-77.3494" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3558032" name="Mañalich" latitude="22.81112" longitude="-82.14748" country.iso2="CU" feature_code="PPLA3" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3558315" name="Gibara" latitude="21.10982" longitude="-76.13031" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3558406" name="Gaspar" latitude="21.73956" longitude="-78.54449" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3558729" name="Fontanar" latitude="23.02389" longitude="-82.408" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3558744" name="Fomento" latitude="22.10349" longitude="-79.71984" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3558771" name="Florida" latitude="21.5264" longitude="-78.22553" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3558792" name="Florencia" latitude="22.14594" longitude="-78.97221" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3559235" name="Esperanza" latitude="22.44649" longitude="-80.09644" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3559318" name="Esmeralda" latitude="21.85207" longitude="-78.11694" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3559416" name="Encrucijada" latitude="22.61775" longitude="-79.86495" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3561287" name="Corojal" latitude="22.96104" longitude="-83.20367" country.iso2="CU" feature_code="PPL" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3561408" name="El Cobre" latitude="20.05045" longitude="-75.94656" country.iso2="CU" feature_code="PPL" state.geoname_id="3536725" timezone="America/Havana" />
+  <City geoname_id="3561667" name="El Caney" latitude="21.3" longitude="-78.48333" country.iso2="CU" feature_code="PPLL" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3562827" name="Cumanayagua" latitude="22.15247" longitude="-80.20354" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3562895" name="Cueto" latitude="20.64855" longitude="-75.92967" country.iso2="CU" feature_code="PPL" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3563145" name="Cruces" latitude="22.34282" longitude="-80.27082" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3563317" name="Corralillo" latitude="22.98213" longitude="-80.58532" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3563504" name="Contramaestre" latitude="20.29884" longitude="-76.24499" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3536725" timezone="America/Havana" />
+  <City geoname_id="3563559" name="Consolación del Sur" latitude="22.50545" longitude="-83.51309" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3544088" timezone="America/Havana" />
+  <City geoname_id="3563609" name="Condado" latitude="21.87596" longitude="-79.84008" country.iso2="CU" feature_code="PPL" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3563843" name="Colón" latitude="22.72108" longitude="-80.90368" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3563856" name="Colombia" latitude="20.98553" longitude="-77.42555" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3563908" name="Cojímar" latitude="23.16481" longitude="-82.30116" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3564084" name="Ciro Redondo" latitude="22.01921" longitude="-78.70365" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3564114" name="Cifuentes" latitude="22.6493" longitude="-80.04935" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3564124" name="Cienfuegos" latitude="22.14681" longitude="-80.4481" country.iso2="CU" feature_code="PPLA" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3564178" name="Ciego de Ávila" latitude="21.8422" longitude="-78.76034" country.iso2="CU" feature_code="PPLA" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3564394" name="Chambas" latitude="22.19265" longitude="-78.91414" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3564436" name="Cerro" latitude="23.10789" longitude="-82.38356" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3564699" name="Cayo Mambí" latitude="20.66358" longitude="-75.26858" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3564885" name="Cauto Cristo" latitude="20.55711" longitude="-76.47273" country.iso2="CU" feature_code="PPL" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3565136" name="Casablanca" latitude="23.14292" longitude="-82.3399" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3565244" name="Luis Arcos Bergnes" latitude="22.50381" longitude="-79.81478" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3565319" name="Carlos Manuel de Céspedes" latitude="21.57591" longitude="-78.28263" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3565432" name="Cárdenas" latitude="23.03632" longitude="-81.20602" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3565768" name="Candelaria" latitude="22.73851" longitude="-82.95954" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3565938" name="Campo Florido" latitude="22.81222" longitude="-81.00167" country.iso2="CU" feature_code="PPL" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3565951" name="Campechuela" latitude="20.23272" longitude="-77.27949" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3566054" name="Camajuaní" latitude="22.48333" longitude="-79.75" country.iso2="CU" feature_code="PPLL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3566055" name="Camajuaní" latitude="22.46539" longitude="-79.7232" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3566067" name="Camagüey" latitude="21.38083" longitude="-77.91694" country.iso2="CU" feature_code="PPLA" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3566127" name="Calixto" latitude="20.92017" longitude="-76.86973" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3566134" name="Calimete" latitude="22.5342" longitude="-80.91105" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3566235" name="Calabazar de Sagua" latitude="22.64608" longitude="-79.89633" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3566293" name="Caimito" latitude="22.95218" longitude="-82.59816" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3566356" name="Caibarién" latitude="22.51992" longitude="-79.46601" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3566429" name="Cacocum" latitude="20.73682" longitude="-76.32622" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3566573" name="Cabañas" latitude="22.97944" longitude="-82.92214" country.iso2="CU" feature_code="PPL" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3566603" name="Cabaiguán" latitude="22.0784" longitude="-79.49626" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3540665" timezone="America/Havana" />
+  <City geoname_id="3566662" name="Buey Arriba" latitude="20.17153" longitude="-76.75647" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3567082" name="Bolondrón" latitude="22.76307" longitude="-81.4478" country.iso2="CU" feature_code="PPL" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3567086" name="Bolivia" latitude="22.08444" longitude="-78.34068" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3567546" name="Bejucal" latitude="22.92832" longitude="-82.38875" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3567597" name="Bayamo" latitude="20.37368" longitude="-76.64272" country.iso2="CU" feature_code="PPLA" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3567612" name="Bauta" latitude="22.9821" longitude="-82.54764" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3567655" name="Batabanó" latitude="22.71736" longitude="-82.29006" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668827" timezone="America/Havana" />
+  <City geoname_id="3567669" name="Bartolomé Masó" latitude="20.16657" longitude="-76.94395" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3558052" timezone="America/Havana" />
+  <City geoname_id="3567823" name="Baraguá" latitude="21.68216" longitude="-78.62567" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3564175" timezone="America/Havana" />
+  <City geoname_id="3567834" name="Baracoa" latitude="20.34801" longitude="-74.49714" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3557685" timezone="America/Havana" />
+  <City geoname_id="3567869" name="Banes" latitude="20.96134" longitude="-75.72306" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3567924" name="Balcón de la Lisa" latitude="23.05346" longitude="-82.4476" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3567995" name="Bahía Honda" latitude="22.90333" longitude="-83.15994" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3568003" name="Báguano" latitude="20.75156" longitude="-76.02552" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3568312" name="Artemisa" latitude="22.81366" longitude="-82.75814" country.iso2="CU" feature_code="PPLA" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3568342" name="Arroyo Naranjo" latitude="23.03811" longitude="-82.37703" country.iso2="CU" feature_code="PPL" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3568726" name="Antilla" latitude="20.83168" longitude="-75.73596" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3556965" timezone="America/Havana" />
+  <City geoname_id="3569024" name="Amancio" latitude="20.82876" longitude="-77.5786" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3550595" timezone="America/Havana" />
+  <City geoname_id="3569116" name="Alta Habana" latitude="23.06302" longitude="-82.39542" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3569136" name="Alquízar" latitude="22.80474" longitude="-82.58381" country.iso2="CU" feature_code="PPLA2" state.geoname_id="7668824" timezone="America/Havana" />
+  <City geoname_id="3569175" name="Almendares" latitude="23.11012" longitude="-82.42322" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3569370" name="Alamar" latitude="23.15794" longitude="-82.27837" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3569379" name="Alacranes" latitude="22.76723" longitude="-81.568" country.iso2="CU" feature_code="PPL" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3569546" name="Aguada de Pasajeros" latitude="22.3852" longitude="-80.84792" country.iso2="CU" feature_code="PPL" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3569548" name="Aguada de Moya" latitude="22.54692" longitude="-79.7201" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="3569741" name="Abreus" latitude="22.27776" longitude="-80.5689" country.iso2="CU" feature_code="PPL" state.geoname_id="3564120" timezone="America/Havana" />
+  <City geoname_id="3746181" name="Ciudad Camilo Cienfuegos" latitude="23.16076" longitude="-82.32798" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3746183" name="Centro Habana" latitude="23.13488" longitude="-82.36893" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3746184" name="La Habana Vieja" latitude="23.13028" longitude="-82.35306" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="3749701" name="Australia" latitude="22.49939" longitude="-81.1359" country.iso2="CU" feature_code="PPL" state.geoname_id="3547394" timezone="America/Havana" />
+  <City geoname_id="3754915" name="Jimaguayú" latitude="21.24194" longitude="-77.82574" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3566062" timezone="America/Havana" />
+  <City geoname_id="3763126" name="Crucero Carmita" latitude="22.45469" longitude="-79.79186" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="6956647" name="Boyeros" latitude="23.0072" longitude="-82.4017" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="6956648" name="Diez de Octubre" latitude="23.0881" longitude="-82.3597" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="8393989" name="Plaza de la Revolución" latitude="23.11936" longitude="-82.39197" country.iso2="CU" feature_code="PPLX" state.geoname_id="3564073" timezone="America/Havana" />
+  <City geoname_id="9348769" name="Segundo Frente" latitude="20.41384" longitude="-75.49635" country.iso2="CU" feature_code="PPLA2" state.geoname_id="3536725" timezone="America/Havana" />
+  <City geoname_id="11784278" name="Chorrerón" latitude="22.53639" longitude="-79.7131" country.iso2="CU" feature_code="PPL" state.geoname_id="3534168" timezone="America/Havana" />
+  <City geoname_id="13527055" name="Naval Station Guantanamo Bay" latitude="19.91579" longitude="-75.14385" country.iso2="CU" feature_code="PPL" state.geoname_id="3557685" timezone="America/New_York" />
+</SeedData>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XAF" name="CFA Franc BEAC" />
+  <Country geoname_id="239880" name="Central African Republic" iso2="CF" iso3="CAF" numeric_code="140" currency.code="XAF" capital="Bangui" continent="AF" dialling_code="236" languages="fr-CF,sg,ln,kg" timezones="Africa/Bangui" neighbours.iso2="TD,SD,CD,SS,CM,CG" latitude="7" longitude="21" />
+  <State geoname_id="236178" name="Vakaga" country.iso2="CF" code="CF.14" type="ADM1" latitude="9.83333" longitude="22.5" />
+  <State geoname_id="236887" name="Ouaka" country.iso2="CF" code="CF.11" type="ADM1" latitude="6.25" longitude="20.75" />
+  <State geoname_id="237556" name="Mbomou" country.iso2="CF" code="CF.08" type="ADM1" latitude="5.5" longitude="23.33333" />
+  <State geoname_id="238639" name="Haut-Mbomou" country.iso2="CF" code="CF.05" type="ADM1" latitude="6.33333" longitude="25.66667" />
+  <State geoname_id="238640" name="Haute-Kotto" country.iso2="CF" code="CF.03" type="ADM1" latitude="7.41667" longitude="23" />
+  <State geoname_id="240396" name="Basse-Kotto" country.iso2="CF" code="CF.02" type="ADM1" latitude="5" longitude="21.36667" />
+  <State geoname_id="240591" name="Bamingui-Bangoran" country.iso2="CF" code="CF.01" type="ADM1" latitude="8.41667" longitude="20.66667" />
+  <State geoname_id="2383204" name="Sangha-Mbaéré" country.iso2="CF" code="CF.16" type="ADM1" latitude="3.5" longitude="16.16667" />
+  <State geoname_id="2383650" name="Ouham-Pendé" country.iso2="CF" code="CF.13" type="ADM1" latitude="6.75" longitude="16.08333" />
+  <State geoname_id="2383653" name="Ouham" country.iso2="CF" code="CF.12" type="ADM1" latitude="6.68868" longitude="17.29882" />
+  <State geoname_id="2383765" name="Ombella-M'Poko" country.iso2="CF" code="CF.17" type="ADM1" latitude="5.08333" longitude="18" />
+  <State geoname_id="2384205" name="Nana-Mambéré" country.iso2="CF" code="CF.09" type="ADM1" latitude="5.97122" longitude="15.26276" />
+  <State geoname_id="2385105" name="Lobaye" country.iso2="CF" code="CF.07" type="ADM1" latitude="4.16667" longitude="17.66667" />
+  <State geoname_id="2385836" name="Kémo" country.iso2="CF" code="CF.06" type="ADM1" latitude="5.86667" longitude="19.2" />
+  <State geoname_id="2386161" name="Mambéré-Kadéï" country.iso2="CF" code="CF.04" type="ADM1" latitude="4.5" longitude="16" />
+  <State geoname_id="2386243" name="Nana-Grébizi" country.iso2="CF" code="CF.15" type="ADM1" latitude="7.08333" longitude="19.33333" />
+  <State geoname_id="2596686" name="Bangui" country.iso2="CF" code="CF.18" type="ADM1" latitude="4.38333" longitude="18.56667" />
+  <State geoname_id="12902745" name="Mambéré" country.iso2="CF" code="CF.19" type="ADM1" latitude="4.89934" longitude="15.87112" />
+  <State geoname_id="12902746" name="Ouham-Fafa" country.iso2="CF" code="CF.20" type="ADM1" latitude="7.27678" longitude="18.2469" />
+  <State geoname_id="12902747" name="Lim-Pendé" country.iso2="CF" code="CF.21" type="ADM1" latitude="7.17785" longitude="16.34001" />
+  <City geoname_id="235826" name="Zemio" latitude="5.03144" longitude="25.13614" country.iso2="CF" feature_code="PPL" state.geoname_id="238639" timezone="Africa/Bangui" />
+  <City geoname_id="236844" name="Ouango" latitude="4.31325" longitude="22.55524" country.iso2="CF" feature_code="PPL" state.geoname_id="237556" timezone="Africa/Bangui" />
+  <City geoname_id="236863" name="Ouanda Djallé" latitude="8.90025" longitude="22.80277" country.iso2="CF" feature_code="PPL" state.geoname_id="236178" timezone="Africa/Bangui" />
+  <City geoname_id="236901" name="Ouadda" latitude="8.07771" longitude="22.40075" country.iso2="CF" feature_code="PPL" state.geoname_id="238640" timezone="Africa/Bangui" />
+  <City geoname_id="236950" name="Obo" latitude="5.39586" longitude="26.49211" country.iso2="CF" feature_code="PPLA" state.geoname_id="238639" timezone="Africa/Bangui" />
+  <City geoname_id="237379" name="Ndélé" latitude="8.41091" longitude="20.64728" country.iso2="CF" feature_code="PPLA" state.geoname_id="240591" timezone="Africa/Bangui" />
+  <City geoname_id="237478" name="Mobaye" latitude="4.31902" longitude="21.17861" country.iso2="CF" feature_code="PPLA" state.geoname_id="240396" timezone="Africa/Bangui" />
+  <City geoname_id="238373" name="Kembé" latitude="4.62275" longitude="21.88645" country.iso2="CF" feature_code="PPL" state.geoname_id="240396" timezone="Africa/Bangui" />
+  <City geoname_id="238566" name="Ippy" latitude="6.26793" longitude="21.22468" country.iso2="CF" feature_code="PPL" state.geoname_id="236887" timezone="Africa/Bangui" />
+  <City geoname_id="238714" name="Grimari" latitude="5.73948" longitude="20.05564" country.iso2="CF" feature_code="PPL" state.geoname_id="236887" timezone="Africa/Bangui" />
+  <City geoname_id="239300" name="Gambo" latitude="4.64816" longitude="22.26331" country.iso2="CF" feature_code="PPL" state.geoname_id="237556" timezone="Africa/Bangui" />
+  <City geoname_id="239899" name="Bria" latitude="6.54233" longitude="21.98633" country.iso2="CF" feature_code="PPLA" state.geoname_id="238640" timezone="Africa/Bangui" />
+  <City geoname_id="240210" name="Birao" latitude="10.28488" longitude="22.78818" country.iso2="CF" feature_code="PPLA" state.geoname_id="236178" timezone="Africa/Bangui" />
+  <City geoname_id="240498" name="Bangassou" latitude="4.74132" longitude="22.81838" country.iso2="CF" feature_code="PPLA" state.geoname_id="237556" timezone="Africa/Bangui" />
+  <City geoname_id="240592" name="Bamingui" latitude="7.55591" longitude="20.17667" country.iso2="CF" feature_code="PPL" state.geoname_id="240591" timezone="Africa/Bangui" />
+  <City geoname_id="240604" name="Bambari" latitude="5.76795" longitude="20.67565" country.iso2="CF" feature_code="PPLA" state.geoname_id="236887" timezone="Africa/Bangui" />
+  <City geoname_id="240999" name="Alindao" latitude="5.02667" longitude="21.20876" country.iso2="CF" feature_code="PPL" state.geoname_id="240396" timezone="Africa/Bangui" />
+  <City geoname_id="2382505" name="Yaloké" latitude="5.31953" longitude="17.10114" country.iso2="CF" feature_code="PPL" state.geoname_id="2383765" timezone="Africa/Bangui" />
+  <City geoname_id="2383119" name="Sibut" latitude="5.71801" longitude="19.07389" country.iso2="CF" feature_code="PPLA" state.geoname_id="2385836" timezone="Africa/Bangui" />
+  <City geoname_id="2383523" name="Paoua" latitude="7.24269" longitude="16.44059" country.iso2="CF" feature_code="PPLA" state.geoname_id="12902747" timezone="Africa/Bangui" />
+  <City geoname_id="2383827" name="Nola" latitude="3.52494" longitude="16.04583" country.iso2="CF" feature_code="PPLA" state.geoname_id="2383204" timezone="Africa/Bangui" />
+  <City geoname_id="2384377" name="Mongoumba" latitude="3.64153" longitude="18.59364" country.iso2="CF" feature_code="PPL" state.geoname_id="2385105" timezone="Africa/Bangui" />
+  <City geoname_id="2384574" name="Mbrés" latitude="6.668" longitude="19.80323" country.iso2="CF" feature_code="PPL" state.geoname_id="2386243" timezone="Africa/Bangui" />
+  <City geoname_id="2384770" name="Mbaïki" latitude="3.86781" longitude="17.98923" country.iso2="CF" feature_code="PPLA" state.geoname_id="2385105" timezone="Africa/Bangui" />
+  <City geoname_id="2385535" name="Kouango" latitude="4.99337" longitude="19.96186" country.iso2="CF" feature_code="PPL" state.geoname_id="236887" timezone="Africa/Bangui" />
+  <City geoname_id="2386012" name="Kaga-Bandoro" latitude="6.98961" longitude="19.18744" country.iso2="CF" feature_code="PPLA" state.geoname_id="2386243" timezone="Africa/Bangui" />
+  <City geoname_id="2386035" name="Kaboro" latitude="6.96953" longitude="17.52837" country.iso2="CF" feature_code="PPL" state.geoname_id="2383653" timezone="Africa/Bangui" />
+  <City geoname_id="2386042" name="Kabo" latitude="7.69937" longitude="18.62903" country.iso2="CF" feature_code="PPL" state.geoname_id="12902746" timezone="Africa/Bangui" />
+  <City geoname_id="2386756" name="Gamboula" latitude="4.11775" longitude="15.13926" country.iso2="CF" feature_code="PPL" state.geoname_id="2386161" timezone="Africa/Bangui" />
+  <City geoname_id="2387319" name="Dekoa" latitude="6.32229" longitude="19.07922" country.iso2="CF" feature_code="PPL" state.geoname_id="2385836" timezone="Africa/Bangui" />
+  <City geoname_id="2387435" name="Damara" latitude="4.96075" longitude="18.7035" country.iso2="CF" feature_code="PPL" state.geoname_id="2383765" timezone="Africa/Bangui" />
+  <City geoname_id="2387495" name="Carnot" latitude="4.94273" longitude="15.87735" country.iso2="CF" feature_code="PPLA" state.geoname_id="12902745" timezone="Africa/Bangui" />
+  <City geoname_id="2387546" name="Bozoum" latitude="6.31933" longitude="16.37992" country.iso2="CF" feature_code="PPLA" state.geoname_id="2383650" timezone="Africa/Bangui" />
+  <City geoname_id="2387890" name="Bouca" latitude="6.50734" longitude="18.2767" country.iso2="CF" feature_code="PPL" state.geoname_id="12902746" timezone="Africa/Bangui" />
+  <City geoname_id="2387926" name="Bouar" latitude="5.93404" longitude="15.59599" country.iso2="CF" feature_code="PPLA" state.geoname_id="2384205" timezone="Africa/Bangui" />
+  <City geoname_id="2388018" name="Bossemtele I" latitude="5.79695" longitude="16.51792" country.iso2="CF" feature_code="PPL" state.geoname_id="2383650" timezone="Africa/Bangui" />
+  <City geoname_id="2388025" name="Bossembélé" latitude="5.26667" longitude="17.65" country.iso2="CF" feature_code="PPL" state.geoname_id="2383765" timezone="Africa/Bangui" />
+  <City geoname_id="2388036" name="Bossangoa" latitude="6.49263" longitude="17.45518" country.iso2="CF" feature_code="PPLA" state.geoname_id="2383653" timezone="Africa/Bangui" />
+  <City geoname_id="2388614" name="Boda" latitude="4.31887" longitude="17.46953" country.iso2="CF" feature_code="PPL" state.geoname_id="2385105" timezone="Africa/Bangui" />
+  <City geoname_id="2388625" name="Bocaranga" latitude="6.98533" longitude="15.64062" country.iso2="CF" feature_code="PPL" state.geoname_id="2383650" timezone="Africa/Bangui" />
+  <City geoname_id="2388693" name="Bobangui" latitude="4.05" longitude="18.11667" country.iso2="CF" feature_code="PPL" state.geoname_id="2385105" timezone="Africa/Bangui" />
+  <City geoname_id="2388720" name="Boali" latitude="4.80048" longitude="18.12747" country.iso2="CF" feature_code="PPL" state.geoname_id="2383765" timezone="Africa/Bangui" />
+  <City geoname_id="2388873" name="Bimbo" latitude="4.25671" longitude="18.41583" country.iso2="CF" feature_code="PPLA" state.geoname_id="2383765" timezone="Africa/Bangui" />
+  <City geoname_id="2389086" name="Berbérati" latitude="4.26116" longitude="15.79216" country.iso2="CF" feature_code="PPLA" state.geoname_id="2386161" timezone="Africa/Bangui" />
+  <City geoname_id="2389422" name="Bégoua" latitude="4.45437" longitude="18.53475" country.iso2="CF" feature_code="PPL" state.geoname_id="2383765" timezone="Africa/Bangui" />
+  <City geoname_id="2389614" name="Bayanga" latitude="2.90496" longitude="16.26028" country.iso2="CF" feature_code="PPL" state.geoname_id="2383204" timezone="Africa/Bangui" />
+  <City geoname_id="2389691" name="Batangafo" latitude="7.30082" longitude="18.2833" country.iso2="CF" feature_code="PPLA" state.geoname_id="12902746" timezone="Africa/Bangui" />
+  <City geoname_id="2389804" name="Baoro" latitude="5.66667" longitude="15.96667" country.iso2="CF" feature_code="PPL" state.geoname_id="2384205" timezone="Africa/Bangui" />
+  <City geoname_id="2389853" name="Bangui" latitude="4.36122" longitude="18.55496" country.iso2="CF" feature_code="PPLC" state.geoname_id="2596686" timezone="Africa/Bangui" />
+  <City geoname_id="2390513" name="Baboua" latitude="5.79565" longitude="14.82799" country.iso2="CF" feature_code="PPL" state.geoname_id="2384205" timezone="Africa/Bangui" />
+  <City geoname_id="2390694" name="Abba" latitude="5.33354" longitude="15.15199" country.iso2="CF" feature_code="PPL" state.geoname_id="2384205" timezone="Africa/Bangui" />
+</SeedData>

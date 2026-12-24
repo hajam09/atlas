@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TOP" name="Pa'anga" />
+  <Country geoname_id="4032283" name="Tonga" iso2="TO" iso3="TON" numeric_code="776" currency.code="TOP" capital="Nuku'alofa" continent="OC" dialling_code="676" languages="to,en-TO" timezones="Pacific/Tongatapu" latitude="-20" longitude="-175" />
+  <State geoname_id="4032231" name="Vavau" country.iso2="TO" code="TO.03" type="ADM1" latitude="-18.66667" longitude="-174" />
+  <State geoname_id="4032279" name="Tongatapu" country.iso2="TO" code="TO.02" type="ADM1" latitude="-21.13333" longitude="-175.2" />
+  <State geoname_id="4032637" name="Haapai" country.iso2="TO" code="TO.01" type="ADM1" latitude="-19.75134" longitude="-174.30656" />
+  <State geoname_id="7668021" name="ʻEua" country.iso2="TO" code="TO.EU" type="ADM1" latitude="-21.3632" longitude="-174.92972" />
+  <State geoname_id="7668055" name="Niuas" country.iso2="TO" code="TO.NI" type="ADM1" latitude="-15.9544" longitude="-173.78963" />
+  <City geoname_id="4032228" name="Veitongo" latitude="-21.18478" longitude="-175.21251" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032243" name="Vainī" latitude="-21.19292" longitude="-175.17678" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032251" name="'Utulau" latitude="-21.18333" longitude="-175.26667" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032288" name="Tokomololo" latitude="-21.17656" longitude="-175.24512" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032306" name="Tefisi" latitude="-18.62976" longitude="-174.01448" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032307" name="Te‘ekiu" latitude="-21.12822" longitude="-175.31868" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032326" name="Ta'anea" latitude="-18.60769" longitude="-173.93739" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032352" name="Puke" latitude="-21.13178" longitude="-175.23872" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032363" name="Pea" latitude="-21.17178" longitude="-175.23502" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032369" name="Pangai" latitude="-19.81468" longitude="-174.35423" country.iso2="TO" feature_code="PPLA" state.geoname_id="4032637" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032370" name="Pangaimotu" latitude="-18.6855" longitude="-173.99739" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032384" name="'Ohonua" latitude="-21.34135" longitude="-174.95656" country.iso2="TO" feature_code="PPLA" state.geoname_id="7668021" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032392" name="Nukunuku" latitude="-21.13333" longitude="-175.3" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032402" name="Nuku‘alofa" latitude="-21.13683" longitude="-175.20114" country.iso2="TO" feature_code="PPLC" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032411" name="Niutoua" latitude="-21.13333" longitude="-175.05" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032420" name="Neiafu" latitude="-18.65144" longitude="-173.98354" country.iso2="TO" feature_code="PPLA" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032421" name="Navutoka" latitude="-21.11667" longitude="-175.1" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032443" name="Mu‘a" latitude="-21.18195" longitude="-175.11832" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032478" name="Mataika" latitude="-18.61733" longitude="-173.96632" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032480" name="Matahau" latitude="-21.1425" longitude="-175.3129" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032496" name="Malapo" latitude="-21.20112" longitude="-175.15456" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032518" name="Longoteme" latitude="-21.1807" longitude="-175.16982" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032519" name="Longomapu" latitude="-18.64463" longitude="-174.0579" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032535" name="Leimātu'a" latitude="-18.59964" longitude="-173.98121" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032543" name="Lapaha" latitude="-21.17735" longitude="-175.1172" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032563" name="Kolovai" latitude="-21.10101" longitude="-175.33766" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032566" name="Kolonga" latitude="-21.13333" longitude="-175.06667" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032606" name="Houma" latitude="-21.17005" longitude="-175.30213" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032613" name="Holonga" latitude="-21.19258" longitude="-175.14282" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032616" name="Hōfoa" latitude="-21.13135" longitude="-175.22733" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032619" name="Hihifo" latitude="-15.9544" longitude="-173.79616" country.iso2="TO" feature_code="PPLA" state.geoname_id="7668055" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032623" name="Haveluloto" latitude="-21.15216" longitude="-175.21333" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032632" name="Ha'ateiho" latitude="-21.1776" longitude="-175.23291" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032635" name="Ha'asini" latitude="-21.24814" longitude="-175.11008" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032642" name="Ha'alalo" latitude="-21.18451" longitude="-175.28088" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032644" name="Ha'akame" latitude="-21.18288" longitude="-175.28491" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032652" name="Fua'amotu" latitude="-21.26403" longitude="-175.13902" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032653" name="Fo‘ui" latitude="-21.11329" longitude="-175.33832" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032670" name="Fangale’ounga" latitude="-19.75285" longitude="-174.32257" country.iso2="TO" feature_code="PPL" state.geoname_id="4032637" timezone="Pacific/Tongatapu" />
+  <City geoname_id="4032671" name="Folaha" latitude="-21.16895" longitude="-175.17961" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="8529147" name="Pelehake" latitude="-21.21283" longitude="-175.14328" country.iso2="TO" feature_code="PPL" state.geoname_id="4032231" timezone="Pacific/Tongatapu" />
+  <City geoname_id="11543613" name="Tatakamotonga" latitude="-21.18627" longitude="-175.12453" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="13527023" name="Tofoa-Koloua" latitude="-21.15555" longitude="-175.22922" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="13527024" name="Sia'atoutai" latitude="-21.1341" longitude="-175.25518" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="13527025" name="Popua" latitude="-21.1532" longitude="-175.1789" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="13527026" name="Tukutonga" latitude="-21.15093" longitude="-175.16075" country.iso2="TO" feature_code="PPL" state.geoname_id="4032279" timezone="Pacific/Tongatapu" />
+  <City geoname_id="13527027" name="Ha'atu'a" latitude="-21.37662" longitude="-174.95465" country.iso2="TO" feature_code="PPLA2" state.geoname_id="7668021" timezone="Pacific/Tongatapu" />
+</SeedData>

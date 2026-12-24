@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="4796775" name="U.S. Virgin Islands" iso2="VI" iso3="VIR" numeric_code="850" currency.code="USD" capital="Charlotte Amalie" continent="NA" dialling_code="+1-340" languages="en-VI" timezones="America/St_Thomas" />
+  <State geoname_id="7267902" name="Saint Croix Island" country.iso2="VI" code="VI.010" type="ADM1" latitude="17.73563" longitude="-64.74795" />
+  <State geoname_id="7267903" name="Saint John Island" country.iso2="VI" code="VI.020" type="ADM1" latitude="18.32758" longitude="-64.73771" />
+  <State geoname_id="7267904" name="Saint Thomas Island" country.iso2="VI" code="VI.030" type="ADM1" latitude="18.34537" longitude="-64.92755" />
+  <City geoname_id="4795186" name="Altona" latitude="18.33885" longitude="-64.94876" country.iso2="VI" feature_code="PPL" state.geoname_id="7267904" timezone="America/St_Thomas" />
+  <City geoname_id="4795467" name="Charlotte Amalie" latitude="18.3419" longitude="-64.9307" country.iso2="VI" feature_code="PPLC" state.geoname_id="7267904" timezone="America/St_Thomas" />
+  <City geoname_id="4795479" name="Christiansted" latitude="17.74681" longitude="-64.70557" country.iso2="VI" feature_code="PPL" state.geoname_id="7267902" timezone="America/St_Thomas" />
+  <City geoname_id="4795549" name="Coral Bay" latitude="18.34801" longitude="-64.71319" country.iso2="VI" feature_code="PPL" state.geoname_id="7267903" timezone="America/St_Thomas" />
+  <City geoname_id="4795577" name="Cruz Bay" latitude="18.33134" longitude="-64.79375" country.iso2="VI" feature_code="PPLA" state.geoname_id="7267903" timezone="America/St_Thomas" />
+  <City geoname_id="4795761" name="Frederiksted" latitude="17.71233" longitude="-64.88179" country.iso2="VI" feature_code="PPL" state.geoname_id="7267902" timezone="America/St_Thomas" />
+  <City geoname_id="4796512" name="Saint Croix" latitude="17.72751" longitude="-64.74698" country.iso2="VI" feature_code="PPLA" state.geoname_id="7267902" timezone="America/St_Thomas" />
+  <City geoname_id="4796736" name="Tutu" latitude="18.33884" longitude="-64.88653" country.iso2="VI" feature_code="PPL" state.geoname_id="7267904" timezone="America/St_Thomas" />
+</SeedData>

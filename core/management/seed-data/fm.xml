@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="2081918" name="Micronesia" iso2="FM" iso3="FSM" numeric_code="583" currency.code="USD" capital="Palikir" continent="OC" dialling_code="691" languages="en-FM,chk,pon,yap,kos,uli,woe,nkr,kpg" timezones="Pacific/Chuuk,Pacific/Kosrae,Pacific/Pohnpei" />
+  <State geoname_id="2081175" name="Yap State" country.iso2="FM" code="FM.04" type="ADM1" latitude="9.538" longitude="138.097" />
+  <State geoname_id="2081550" name="Pohnpei State" country.iso2="FM" code="FM.02" type="ADM1" latitude="6.964" longitude="158.2056" />
+  <State geoname_id="2082036" name="Kosrae" country.iso2="FM" code="FM.01" type="ADM1" latitude="5.325" longitude="162.981" />
+  <State geoname_id="2082282" name="Chuuk" country.iso2="FM" code="FM.03" type="ADM1" latitude="7.44077" longitude="151.85431" />
+  <City geoname_id="2081114" name="Weno" latitude="7.44648" longitude="151.84135" country.iso2="FM" feature_code="PPLA" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="2081342" name="Tofol" latitude="5.32479" longitude="163.00781" country.iso2="FM" feature_code="PPLA" state.geoname_id="2082036" timezone="Pacific/Kosrae" />
+  <City geoname_id="2081986" name="Palikir" latitude="6.92477" longitude="158.16109" country.iso2="FM" feature_code="PPLC" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="2082038" name="Kolonia Town" latitude="6.964" longitude="158.206" country.iso2="FM" feature_code="PPL" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="4036933" name="Rumung" latitude="9.622" longitude="138.154" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="4041810" name="Ifalik Village" latitude="7.25439" longitude="144.45338" country.iso2="FM" feature_code="PPL" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="4043034" name="Kolonia" latitude="6.964" longitude="158.2062" country.iso2="FM" feature_code="PPLA" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7627032" name="Kapingamarangi" latitude="1.07861" longitude="154.80752" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7627037" name="Nukuoro" latitude="3.83619" longitude="154.97143" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7627088" name="Ngatik" latitude="5.78849" longitude="157.15954" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7627186" name="Pingelap" latitude="6.20589" longitude="160.70327" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7627586" name="Namoluk" latitude="5.924" longitude="153.152" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7627628" name="Houk" latitude="6.6894" longitude="149.29908" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628103" name="Polowat" latitude="7.35661" longitude="149.19908" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628249" name="Pulap Village" latitude="7.63665" longitude="149.42788" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628250" name="Pulap" latitude="7.6366" longitude="149.42878" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628253" name="Tamatam" latitude="7.53868" longitude="149.41428" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628259" name="Onoun" latitude="8.575" longitude="149.687" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628272" name="Onoun" latitude="8.57895" longitude="149.68328" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628274" name="Pisaras" latitude="8.569" longitude="150.4195" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628277" name="Onou" latitude="8.799" longitude="150.2915" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628280" name="Unanu" latitude="8.75" longitude="150.341" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628283" name="Makur" latitude="8.985" longitude="150.1275" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7628452" name="Mokil" latitude="6.69281" longitude="159.76283" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7644931" name="Nomwin" latitude="8.43" longitude="151.748" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7644932" name="Nomwin Village" latitude="8.43269" longitude="151.74628" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645169" name="Fananu" latitude="8.55811" longitude="151.90922" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645191" name="Murilo" latitude="8.69242" longitude="152.33934" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645195" name="Ruo" latitude="8.609" longitude="152.2455" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645215" name="Nema" latitude="6.98922" longitude="152.57377" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645217" name="Losap" latitude="6.894" longitude="152.74" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645221" name="Piis" latitude="6.834" longitude="152.701" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645270" name="Ettal" latitude="5.584" longitude="153.586" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645369" name="Lukunor" latitude="5.507" longitude="153.8205" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645370" name="Lukunor Village" latitude="5.507" longitude="153.821" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645372" name="Oneop" latitude="5.5066" longitude="153.7105" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645373" name="Oneop Village" latitude="5.5066" longitude="153.711" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645375" name="Moch" latitude="5.4918" longitude="153.54" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645376" name="Moch Village" latitude="5.4918" longitude="153.5405" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645378" name="Kuttu" latitude="5.453" longitude="153.4575" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645379" name="Kuttu Village" latitude="5.45674" longitude="153.45965" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645381" name="Ta" latitude="5.2842" longitude="153.648" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645384" name="Satowan" latitude="5.334" longitude="153.738" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645385" name="Satowan Village" latitude="5.334" longitude="153.7385" country.iso2="FM" feature_code="PPL" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645723" name="Satawal" latitude="7.382" longitude="147.0322" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645725" name="Satawal Village" latitude="7.38035" longitude="147.02598" country.iso2="FM" feature_code="PPL" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645726" name="Lamotrek" latitude="7.491" longitude="146.305" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645731" name="Elato" latitude="7.502" longitude="146.166" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645749" name="Faraulep" latitude="8.588" longitude="144.508" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645754" name="Ifalik" latitude="7.25" longitude="144.4445" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645763" name="Eauripik" latitude="6.687" longitude="143.0375" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645768" name="Sorol" latitude="8.1435" longitude="140.394" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645769" name="Fais" latitude="9.766" longitude="140.52" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7645772" name="Ngulu" latitude="8.45" longitude="137.484" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7648112" name="Colonia" latitude="9.51638" longitude="138.12167" country.iso2="FM" feature_code="PPLA" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+  <City geoname_id="7648249" name="Lelu" latitude="5.33359" longitude="163.02248" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082036" timezone="Pacific/Kosrae" />
+  <City geoname_id="7648250" name="Tafunsak" latitude="5.3671" longitude="162.98532" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082036" timezone="Pacific/Kosrae" />
+  <City geoname_id="7648440" name="Malem" latitude="5.28599" longitude="163.02609" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082036" timezone="Pacific/Kosrae" />
+  <City geoname_id="7648441" name="Utwe" latitude="5.27486" longitude="162.97656" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082036" timezone="Pacific/Kosrae" />
+  <City geoname_id="7667608" name="Madolenihm Municipality Government" latitude="6.83493" longitude="158.2987" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081550" timezone="Pacific/Pohnpei" />
+  <City geoname_id="7668874" name="Tonoas Municipal Building" latitude="7.37597" longitude="151.88433" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2082282" timezone="Pacific/Chuuk" />
+  <City geoname_id="13697223" name="Eauripik Village" latitude="6.68355" longitude="143.07761" country.iso2="FM" feature_code="PPLA2" state.geoname_id="2081175" timezone="Pacific/Chuuk" />
+</SeedData>

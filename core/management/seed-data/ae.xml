@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AED" name="UAE Dirham" />
+  <Country geoname_id="290557" name="United Arab Emirates" iso2="AE" iso3="ARE" numeric_code="784" currency.code="AED" capital="Abu Dhabi" continent="AS" dialling_code="971" languages="ar-AE,fa,en,hi,ur" timezones="Asia/Dubai" neighbours.iso2="SA,OM" latitude="23.75" longitude="54.5" />
+  <State geoname_id="290595" name="Umm Al Quwain" country.iso2="AE" code="AE.07" type="ADM1" latitude="25.5" longitude="55.75" />
+  <State geoname_id="291075" name="Ras Al Khaimah" country.iso2="AE" code="AE.05" type="ADM1" latitude="25.66757" longitude="56.0021" />
+  <State geoname_id="292224" name="Dubai" country.iso2="AE" code="AE.03" type="ADM1" latitude="25" longitude="55.33333" />
+  <State geoname_id="292673" name="Sharjah" country.iso2="AE" code="AE.06" type="ADM1" latitude="25.31763" longitude="55.44057" />
+  <State geoname_id="292879" name="Fujairah" country.iso2="AE" code="AE.04" type="ADM1" latitude="25.13333" longitude="56.25" />
+  <State geoname_id="292933" name="Ajman" country.iso2="AE" code="AE.02" type="ADM1" latitude="25.38417" longitude="55.51848" />
+  <State geoname_id="292969" name="Abu Dhabi" country.iso2="AE" code="AE.01" type="ADM1" latitude="23.66667" longitude="54" />
+  <City geoname_id="290503" name="Warīsān" latitude="25.16744" longitude="55.40708" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="290581" name="Umm Suqaym" latitude="25.15491" longitude="55.21015" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="290594" name="Umm Al Quwain City" latitude="25.56473" longitude="55.55517" country.iso2="AE" feature_code="PPLA" state.geoname_id="290595" timezone="Asia/Dubai" />
+  <City geoname_id="290680" name="Ţarīf Kalbā" latitude="25.0695" longitude="56.33115" country.iso2="AE" feature_code="PPL" state.geoname_id="292879" timezone="Asia/Dubai" />
+  <City geoname_id="291061" name="Ar Rāshidīyah" latitude="25.22499" longitude="55.38947" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="291074" name="Ras Al Khaimah" latitude="25.78953" longitude="55.9432" country.iso2="AE" feature_code="PPLA" state.geoname_id="291075" timezone="Asia/Dubai" />
+  <City geoname_id="291279" name="Muzayri‘" latitude="23.14355" longitude="53.7881" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="291339" name="Murbaḩ" latitude="25.27623" longitude="56.36256" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="291489" name="Maşfūţ" latitude="24.81089" longitude="56.10657" country.iso2="AE" feature_code="PPL" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="291580" name="Zayed City" latitude="23.65416" longitude="53.70522" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="291696" name="Khawr Fakkān" latitude="25.33132" longitude="56.34199" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="291763" name="Kalbā" latitude="25.0513" longitude="56.35422" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="291775" name="Jumayrā" latitude="25.20795" longitude="55.24969" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="291794" name="Al Jazīrah al Ḩamrā’" latitude="25.7091" longitude="55.80772" country.iso2="AE" feature_code="PPL" state.geoname_id="291075" timezone="Asia/Dubai" />
+  <City geoname_id="292223" name="Dubai" latitude="25.07725" longitude="55.30927" country.iso2="AE" feature_code="PPLA" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="292231" name="Dibba Al-Fujairah" latitude="25.59246" longitude="56.26176" country.iso2="AE" feature_code="PPL" state.geoname_id="292879" timezone="Asia/Dubai" />
+  <City geoname_id="292239" name="Dibba Al-Hisn" latitude="25.61955" longitude="56.27291" country.iso2="AE" feature_code="PPL" state.geoname_id="292879" timezone="Asia/Dubai" />
+  <City geoname_id="292261" name="Dayrah" latitude="25.27143" longitude="55.30207" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="292672" name="Sharjah" latitude="25.3342" longitude="55.41221" country.iso2="AE" feature_code="PPLA" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="292674" name="Ash Sha‘m" latitude="26.0279" longitude="56.08352" country.iso2="AE" feature_code="PPL" state.geoname_id="291075" timezone="Asia/Dubai" />
+  <City geoname_id="292688" name="Ar Ruways" latitude="24.11028" longitude="52.73056" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="292692" name="Ar Rams" latitude="25.87658" longitude="56.01862" country.iso2="AE" feature_code="PPL" state.geoname_id="291075" timezone="Asia/Dubai" />
+  <City geoname_id="292799" name="Al Manāmah" latitude="25.3299" longitude="56.02188" country.iso2="AE" feature_code="PPL" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="292856" name="Al Ḩamrīyah" latitude="25.47819" longitude="55.53377" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="292862" name="Ḩattā" latitude="24.80073" longitude="56.12726" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="292878" name="Fujairah" latitude="25.11641" longitude="56.34141" country.iso2="AE" feature_code="PPLA" state.geoname_id="292879" timezone="Asia/Dubai" />
+  <City geoname_id="292913" name="Al Ain City" latitude="24.19167" longitude="55.76056" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="292932" name="Ajman" latitude="25.40177" longitude="55.47878" country.iso2="AE" feature_code="PPLA" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="292953" name="Adh Dhayd" latitude="25.28812" longitude="55.88157" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="292968" name="Abu Dhabi" latitude="24.45118" longitude="54.39696" country.iso2="AE" feature_code="PPLC" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="292991" name="Abū Hayl" latitude="25.28413" longitude="55.33153" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="385024" name="As Saţwah" latitude="25.22192" longitude="55.27459" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="394142" name="Margham" latitude="24.89952" longitude="55.62545" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="400747" name="Abū Mūsá" latitude="25.86698" longitude="55.02363" country.iso2="AE" feature_code="PPL" timezone="Asia/Dubai" />
+  <City geoname_id="412567" name="Nadd al Ḩumr" latitude="25.20131" longitude="55.38388" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="412981" name="Al Lusaylī" latitude="24.93138" longitude="55.47531" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="413256" name="Suwayḩān" latitude="24.46235" longitude="55.33715" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="414901" name="Al Ḩamīdīyah" latitude="25.40001" longitude="55.52925" country.iso2="AE" feature_code="PPLX" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="6691079" name="Al Waheda" latitude="25.29173" longitude="55.33822" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691083" name="Al Twar First" latitude="25.27148" longitude="55.36165" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691085" name="AL Twar Second" latitude="25.26309" longitude="55.38028" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691086" name="Al Qusais Second" latitude="25.27148" longitude="55.38603" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691091" name="Al Karama" latitude="25.24004" longitude="55.30106" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691093" name="Al Hudaiba" latitude="25.24151" longitude="55.27805" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691096" name="Al Wasl" latitude="25.19881" longitude="55.25565" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691109" name="Knowledge Village" latitude="25.10223" longitude="55.16433" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691113" name="The Palm Jumeirah" latitude="25.11607" longitude="55.13506" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691114" name="Za'abeel" latitude="25.22536" longitude="55.305" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="6691115" name="Oud Metha" latitude="25.23685" longitude="55.31419" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="7289825" name="Bur Dubai" latitude="25.26038" longitude="55.29891" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8057551" name="Khalifah A City" latitude="24.42588" longitude="54.605" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="8057552" name="Shakhbout City" latitude="24.36727" longitude="54.63721" country.iso2="AE" feature_code="PPLX" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="8200824" name="Mirdif" latitude="25.22443" longitude="55.41412" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8201275" name="Hawr al ‘Anz" latitude="25.27744" longitude="55.33675" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8225407" name="Mankhūl" latitude="25.24612" longitude="55.29222" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8225949" name="Būr Sa‘īd" latitude="25.261" longitude="55.33016" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8226485" name="Nāyf" latitude="25.27139" longitude="55.30323" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8226590" name="Al Murar al Qadīm" latitude="25.27576" longitude="55.30738" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8226648" name="Ar Riqqah" latitude="25.26797" longitude="55.31272" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469658" name="Al Warqaa" latitude="25.19272" longitude="55.42013" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469668" name="International City" latitude="25.16383" longitude="55.40987" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469788" name="Dubai Marina" latitude="25.08525" longitude="55.14646" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469805" name="Dubai Sports City" latitude="25.03878" longitude="55.21725" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469811" name="Dubai Internet City" latitude="25.09538" longitude="55.16171" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469814" name="Al Sufouh" latitude="25.12015" longitude="55.18285" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8469819" name="Al Safa" latitude="25.17047" longitude="55.23336" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8475866" name="Ar Rumaylah" latitude="25.40338" longitude="55.4334" country.iso2="AE" feature_code="PPLX" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="8475913" name="Mushayrif" latitude="25.40977" longitude="55.47106" country.iso2="AE" feature_code="PPLX" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="8475923" name="Al Jurf" latitude="25.41814" longitude="55.50791" country.iso2="AE" feature_code="PPLX" state.geoname_id="292933" timezone="Asia/Dubai" />
+  <City geoname_id="8476509" name="Al Majaz" latitude="25.32354" longitude="55.38774" country.iso2="AE" feature_code="PPLX" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="8539023" name="As Saţwah Sharq" latitude="25.23796" longitude="55.28678" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8541937" name="Dubai Festival City" latitude="25.22177" longitude="55.35733" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="8541977" name="Dubai International Financial Centre" latitude="25.2106" longitude="55.27787" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="10172907" name="Downtown Dubai" latitude="25.19408" longitude="55.2781" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="11048853" name="Dubai Investments Park" latitude="25.00827" longitude="55.15682" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="11524601" name="Jebel Ali" latitude="25.00255" longitude="55.10811" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="12042052" name="Bani Yas City" latitude="24.30978" longitude="54.62944" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12042053" name="Musaffah" latitude="24.35893" longitude="54.48267" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12047416" name="Al Shamkhah City" latitude="24.39268" longitude="54.70779" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12047417" name="Reef Al Fujairah City" latitude="25.14479" longitude="56.24764" country.iso2="AE" feature_code="PPL" state.geoname_id="292879" timezone="Asia/Dubai" />
+  <City geoname_id="12470174" name="Al Wiqan" latitude="23.75355" longitude="55.32739" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12470175" name="Al'Arad" latitude="23.8472" longitude="55.52719" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12470177" name="Al Araad" latitude="23.86471" longitude="55.52341" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12748542" name="Al Faqaa" latitude="24.71242" longitude="55.67048" country.iso2="AE" feature_code="PPLX" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="12748680" name="Sha'biyyat Al Hiyar" latitude="24.58242" longitude="55.7467" country.iso2="AE" feature_code="PPLX" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="13117825" name="Sha'biyyat Milе̄hah" latitude="25.13518" longitude="55.8843" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="13118419" name="Umm Al Sheif" latitude="25.13227" longitude="55.20567" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118420" name="Al Bada'a" latitude="25.22462" longitude="55.26888" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118421" name="Al Muteena" latitude="25.27375" longitude="55.32265" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118422" name="Al Mizhar First" latitude="25.24805" longitude="55.44128" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118423" name="Al Mizhar Second" latitude="25.24332" longitude="55.4619" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118424" name="Dubai Silicon Oasis" latitude="25.11985" longitude="55.38718" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118429" name="Dubai Motor City" latitude="25.04593" longitude="55.24102" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118430" name="DAMAC Hills" latitude="25.02924" longitude="55.25277" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118431" name="Al Furjan" latitude="25.02651" longitude="55.14565" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118432" name="Business Bay" latitude="25.18544" longitude="55.26969" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118433" name="Al Qusais 1" latitude="25.27925" longitude="55.36995" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118434" name="Al Twar 3" latitude="25.25159" longitude="55.39408" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118435" name="Al Khabaisi" latitude="25.26628" longitude="55.33379" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118436" name="Al Khawaneej 1" latitude="25.24882" longitude="55.48545" country.iso2="AE" feature_code="PPLX" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118437" name="Halwan" latitude="25.34586" longitude="55.42165" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="13118438" name="Al Sajaah" latitude="25.31532" longitude="55.63211" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="13118439" name="Lahbab" latitude="25.03763" longitude="55.59135" country.iso2="AE" feature_code="PPL" state.geoname_id="292224" timezone="Asia/Dubai" />
+  <City geoname_id="13118445" name="Al Madam" latitude="24.97355" longitude="55.77781" country.iso2="AE" feature_code="PPL" state.geoname_id="292673" timezone="Asia/Dubai" />
+  <City geoname_id="13118446" name="Al Raafah" latitude="25.55073" longitude="55.68619" country.iso2="AE" feature_code="PPL" state.geoname_id="290595" timezone="Asia/Dubai" />
+  <City geoname_id="13118447" name="Mohammed Bin Zayed City" latitude="24.34794" longitude="54.55368" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+  <City geoname_id="13118448" name="Masdar City" latitude="24.43208" longitude="54.61582" country.iso2="AE" feature_code="PPL" state.geoname_id="292969" timezone="Asia/Dubai" />
+</SeedData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BHD" name="Bahraini Dinar" />
+  <Country geoname_id="290291" name="Bahrain" iso2="BH" iso3="BHR" numeric_code="048" currency.code="BHD" capital="Manama" continent="AS" dialling_code="973" languages="ar-BH,en,fa,ur" timezones="Asia/Bahrain" latitude="26.03333" longitude="50.55" />
+  <State geoname_id="290333" name="Muharraq" country.iso2="BH" code="BH.15" type="ADM1" latitude="26.25" longitude="50.61667" />
+  <State geoname_id="7090954" name="Manama" country.iso2="BH" code="BH.16" type="ADM1" latitude="26.21667" longitude="50.58333" />
+  <State geoname_id="7090972" name="Southern Governorate" country.iso2="BH" code="BH.17" type="ADM1" latitude="25.86667" longitude="50.58333" />
+  <State geoname_id="7090974" name="Northern" country.iso2="BH" code="BH.19" type="ADM1" latitude="26.15" longitude="50.46667" />
+  <City geoname_id="290104" name="Sitrah" latitude="26.15472" longitude="50.62056" country.iso2="BH" feature_code="PPL" state.geoname_id="7090954" timezone="Asia/Bahrain" />
+  <City geoname_id="290118" name="Sār" latitude="26.19417" longitude="50.48194" country.iso2="BH" feature_code="PPL" state.geoname_id="7090974" timezone="Asia/Bahrain" />
+  <City geoname_id="290121" name="Sanābis" latitude="26.22722" longitude="50.55083" country.iso2="BH" feature_code="PPL" state.geoname_id="7090954" timezone="Asia/Bahrain" />
+  <City geoname_id="290187" name="Madīnat ‘Īsá" latitude="26.17361" longitude="50.54778" country.iso2="BH" feature_code="PPL" state.geoname_id="7090972" timezone="Asia/Bahrain" />
+  <City geoname_id="290215" name="Jidd Ḩafş" latitude="26.21861" longitude="50.54778" country.iso2="BH" feature_code="PPL" state.geoname_id="7090954" timezone="Asia/Bahrain" />
+  <City geoname_id="290247" name="Madīnat Ḩamad" latitude="26.11528" longitude="50.50694" country.iso2="BH" feature_code="PPL" state.geoname_id="7090974" timezone="Asia/Bahrain" />
+  <City geoname_id="290269" name="Dār Kulayb" latitude="26.06861" longitude="50.50389" country.iso2="BH" feature_code="PPL" state.geoname_id="7090972" timezone="Asia/Bahrain" />
+  <City geoname_id="290296" name="Az Zallāq" latitude="26.0475" longitude="50.48639" country.iso2="BH" feature_code="PPL" state.geoname_id="7090972" timezone="Asia/Bahrain" />
+  <City geoname_id="290332" name="Al Muharraq" latitude="26.25722" longitude="50.61194" country.iso2="BH" feature_code="PPL" state.geoname_id="290333" timezone="Asia/Bahrain" />
+  <City geoname_id="290340" name="Manama" latitude="26.22787" longitude="50.58565" country.iso2="BH" feature_code="PPLC" state.geoname_id="7090954" timezone="Asia/Bahrain" />
+  <City geoname_id="290363" name="Al Ḩadd" latitude="26.24556" longitude="50.65417" country.iso2="BH" feature_code="PPL" state.geoname_id="290333" timezone="Asia/Bahrain" />
+  <City geoname_id="385038" name="Ar Rifā‘" latitude="26.13" longitude="50.555" country.iso2="BH" feature_code="PPL" state.geoname_id="7090972" timezone="Asia/Bahrain" />
+</SeedData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="4030945" name="Kiribati" iso2="KI" iso3="KIR" numeric_code="296" currency.code="AUD" capital="Tarawa" continent="OC" dialling_code="686" languages="en-KI,gil" timezones="Pacific/Kanton,Pacific/Kiritimati,Pacific/Tarawa" latitude="1.421" longitude="172.984" />
+  <State geoname_id="2110215" name="Gilbert Islands" country.iso2="KI" code="KI.01" type="ADM1" latitude="1.42" longitude="172.984" />
+  <State geoname_id="4030940" name="Line Islands" country.iso2="KI" code="KI.02" type="ADM1" latitude="1.942" longitude="-157.475" />
+  <State geoname_id="7521379" name="Phoenix Islands" country.iso2="KI" code="KI.03" type="ADM1" latitude="-2.808" longitude="-171.678" />
+  <City geoname_id="2110023" name="Utiroa" latitude="-1.21268" longitude="174.75677" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110026" name="Toboiaki Village" latitude="-0.73842" longitude="174.45422" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110050" name="Matang Village" latitude="-0.67058" longitude="174.44954" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110070" name="Teaoraereke Village" latitude="1.33309" longitude="173.01162" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110085" name="Tanaeang Village" latitude="-1.13765" longitude="174.67741" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110098" name="Taborio Village" latitude="1.52009" longitude="173.00302" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110111" name="Tabiang Village" latitude="0.48589" longitude="173.82937" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110121" name="Rungata" latitude="-1.34244" longitude="176.43567" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110122" name="Rotuma Village" latitude="-0.63125" longitude="174.41433" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110124" name="Roreti Village" latitude="-2.65512" longitude="176.83302" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110131" name="Rawannawi Village" latitude="2.05379" longitude="173.26354" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110193" name="Kuma Village" latitude="3.17315" longitude="172.95972" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110221" name="Eita Village" latitude="-1.178" longitude="174.72788" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110229" name="Buota Village" latitude="1.39078" longitude="173.13082" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110230" name="Buariki Village" latitude="1.60909" longitude="172.95526" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110248" name="Betio Village" latitude="1.35797" longitude="172.92105" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110254" name="Banraeaba Village" latitude="1.3454" longitude="173.03464" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="2110257" name="Tarawa" latitude="1.3278" longitude="172.97696" country.iso2="KI" feature_code="PPLC" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="4030926" name="Napari Village" latitude="3.90806" longitude="-159.38832" country.iso2="KI" feature_code="PPLA3" state.geoname_id="4030940" timezone="Pacific/Kiritimati" />
+  <City geoname_id="4030939" name="London Village" latitude="1.98487" longitude="-157.47502" country.iso2="KI" feature_code="PPL" state.geoname_id="4030940" timezone="Pacific/Kiritimati" />
+  <City geoname_id="7521902" name="Tabwakea Village" latitude="2.01643" longitude="-157.48773" country.iso2="KI" feature_code="PPL" state.geoname_id="4030940" timezone="Pacific/Kiritimati" />
+  <City geoname_id="7521903" name="Banana Village" latitude="1.98329" longitude="-157.36526" country.iso2="KI" feature_code="PPL" state.geoname_id="4030940" timezone="Pacific/Kiritimati" />
+  <City geoname_id="7576334" name="Bakaka Village" latitude="-2.50016" longitude="175.9798" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7576713" name="Buariki Village" latitude="0.17708" longitude="173.63715" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7576909" name="Makin Village" latitude="3.3644" longitude="172.98352" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7576912" name="Kiebu Village" latitude="3.32342" longitude="172.97462" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601762" name="Bairiki Village" latitude="1.32924" longitude="172.97522" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601763" name="Nanikai Village" latitude="1.33015" longitude="172.9978" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601765" name="Ambo Village" latitude="1.35317" longitude="173.04259" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601767" name="Taborio Village" latitude="1.35621" longitude="173.054" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601768" name="Bonriki Village" latitude="1.38081" longitude="173.13887" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601770" name="Temaiku Village" latitude="1.36292" longitude="173.16226" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601771" name="Nawerewere Village" latitude="1.36362" longitude="173.13935" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601774" name="Bikenibeu Village" latitude="1.3673" longitude="173.12415" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601776" name="Eita Village" latitude="1.36154" longitude="173.08113" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="7601778" name="Abarao Village" latitude="1.36301" longitude="173.10965" country.iso2="KI" feature_code="PPL" state.geoname_id="2110215" timezone="Pacific/Tarawa" />
+  <City geoname_id="11185878" name="Banana" latitude="1.96865" longitude="-157.39361" country.iso2="KI" feature_code="PPLL" state.geoname_id="4030940" timezone="Pacific/Kiritimati" />
+</SeedData>

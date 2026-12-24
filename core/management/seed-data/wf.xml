@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XPF" name="CFP Franc" />
+  <Country geoname_id="4034749" name="Wallis and Futuna" iso2="WF" iso3="WLF" numeric_code="876" currency.code="XPF" capital="Mata Utu" continent="OC" dialling_code="681" languages="wls,fud,fr-WF" timezones="Pacific/Wallis" />
+  <State geoname_id="4034759" name="Uvea" country.iso2="WF" code="WF.98613" type="ADM1" latitude="-13.29884" longitude="-176.22053" />
+  <State geoname_id="4034776" name="Sigave" country.iso2="WF" code="WF.98612" type="ADM1" latitude="-14.26667" longitude="-178.16667" />
+  <State geoname_id="4034884" name="Alo" country.iso2="WF" code="WF.98611" type="ADM1" latitude="-14.30664" longitude="-178.11876" />
+  <City geoname_id="4034763" name="Utufua" latitude="-13.34261" longitude="-176.19435" country.iso2="WF" feature_code="PPL" state.geoname_id="4034759" timezone="Pacific/Wallis" />
+  <City geoname_id="4034778" name="Leava" latitude="-14.29333" longitude="-178.15833" country.iso2="WF" feature_code="PPLA" state.geoname_id="4034776" timezone="Pacific/Wallis" />
+  <City geoname_id="4034821" name="Mata-Utu" latitude="-13.28163" longitude="-176.17453" country.iso2="WF" feature_code="PPLC" state.geoname_id="4034759" timezone="Pacific/Wallis" />
+  <City geoname_id="4034831" name="Liku" latitude="-13.26852" longitude="-176.16586" country.iso2="WF" feature_code="PPL" state.geoname_id="4034759" timezone="Pacific/Wallis" />
+  <City geoname_id="4034856" name="Halalo" latitude="-13.3454" longitude="-176.21464" country.iso2="WF" feature_code="PPL" state.geoname_id="4034759" timezone="Pacific/Wallis" />
+  <City geoname_id="4034872" name="Falaleu" latitude="-13.29266" longitude="-176.18328" country.iso2="WF" feature_code="PPL" state.geoname_id="4034759" timezone="Pacific/Wallis" />
+  <City geoname_id="4034885" name="Alo" latitude="-14.31096" longitude="-178.11094" country.iso2="WF" feature_code="PPLA" state.geoname_id="4034884" timezone="Pacific/Wallis" />
+  <City geoname_id="4034886" name="Alele" latitude="-13.24667" longitude="-176.18341" country.iso2="WF" feature_code="PPL" state.geoname_id="4034759" timezone="Pacific/Wallis" />
+</SeedData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NZD" name="New Zealand Dollar" />
+  <Country geoname_id="4036232" name="Niue" iso2="NU" iso3="NIU" numeric_code="570" currency.code="NZD" capital="Alofi" continent="OC" dialling_code="683" languages="niu,en-NU" timezones="Pacific/Niue" />
+  <City geoname_id="4036284" name="Alofi" latitude="-19.05294" longitude="-169.91957" country.iso2="NU" feature_code="PPLC" timezone="Pacific/Niue" />
+</SeedData>

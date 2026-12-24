@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="2993457" name="Monaco" iso2="MC" iso3="MCO" numeric_code="492" currency.code="EUR" capital="Monaco" continent="EU" dialling_code="377" languages="fr-MC,en,it" timezones="Europe/Monaco" neighbours.iso2="FR" latitude="43.73141" longitude="7.41903" />
+  <State geoname_id="3319178" name="Municipality of Monaco" country.iso2="MC" code="MC.00" type="ADM1" latitude="43.73216" longitude="7.41981" />
+  <City geoname_id="2992741" name="Monte-Carlo" latitude="43.73976" longitude="7.42732" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="2993458" name="Monaco" latitude="43.73718" longitude="7.42145" country.iso2="MC" feature_code="PPLC" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="3009937" name="La Condamine" latitude="43.73439" longitude="7.42024" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="3017814" name="Fontvieille" latitude="43.72687" longitude="7.41766" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="3225774" name="Saint-Roman" latitude="43.7489" longitude="7.43423" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="3319177" name="Moneghetti" latitude="43.73679" longitude="7.41647" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="8029385" name="Les Révoires" latitude="43.73422" longitude="7.41306" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="13527008" name="Monaco-Ville" latitude="43.73147" longitude="7.4217" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="13527009" name="Jardin Exotique" latitude="43.73049" longitude="7.41399" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="13527010" name="La Rousse" latitude="43.74754" longitude="7.43141" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="13527011" name="Larvotto" latitude="43.74361" longitude="7.43151" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+  <City geoname_id="13697292" name="Mareterra" latitude="43.74235" longitude="7.43262" country.iso2="MC" feature_code="PPLX" state.geoname_id="3319178" timezone="Europe/Monaco" />
+</SeedData>

@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NZD" name="New Zealand Dollar" />
+  <Country geoname_id="2186224" name="New Zealand" iso2="NZ" iso3="NZL" numeric_code="554" currency.code="NZD" capital="Wellington" continent="OC" dialling_code="64" languages="en-NZ,mi" timezones="Pacific/Auckland,Pacific/Chatham" latitude="-42" longitude="174" />
+  <State geoname_id="2179538" name="Wellington Region" country.iso2="NZ" code="NZ.G2" type="ADM1" latitude="-41.28333" longitude="174.76667" />
+  <State geoname_id="2179671" name="Manawatu-Wanganui" country.iso2="NZ" code="NZ.F3" type="ADM1" latitude="-39.95" longitude="175.01667" />
+  <State geoname_id="2180293" name="Waikato Region" country.iso2="NZ" code="NZ.G1" type="ADM1" latitude="-37.5" longitude="175.33333" />
+  <State geoname_id="2181818" name="Tasman District" country.iso2="NZ" code="NZ.TAS" type="ADM1" latitude="-41.2" longitude="173.05" />
+  <State geoname_id="2181872" name="Taranaki Region" country.iso2="NZ" code="NZ.F9" type="ADM1" latitude="-39.16667" longitude="174.66667" />
+  <State geoname_id="2182501" name="Southland" country.iso2="NZ" code="NZ.F8" type="ADM1" latitude="-45.66667" longitude="168" />
+  <State geoname_id="2182560" name="Bay of Plenty" country.iso2="NZ" code="NZ.E8" type="ADM1" latitude="-38.1648" longitude="176.91284" />
+  <State geoname_id="2185978" name="Northland" country.iso2="NZ" code="NZ.F6" type="ADM1" latitude="-35.5" longitude="174" />
+  <State geoname_id="2187304" name="Marlborough" country.iso2="NZ" code="NZ.F4" type="ADM1" latitude="-41.66667" longitude="173.5" />
+  <State geoname_id="2190146" name="Hawke's Bay Region" country.iso2="NZ" code="NZ.F2" type="ADM1" latitude="-39.66667" longitude="176.5" />
+  <State geoname_id="2190767" name="Gisborne" country.iso2="NZ" code="NZ.F1" type="ADM1" latitude="-38.65" longitude="178" />
+  <State geoname_id="2192628" name="Canterbury" country.iso2="NZ" code="NZ.E9" type="ADM1" latitude="-43.5" longitude="171.5" />
+  <State geoname_id="2193734" name="Auckland" country.iso2="NZ" code="NZ.E7" type="ADM1" latitude="-36.85" longitude="174.78333" />
+  <State geoname_id="4033013" name="Chatham Islands" country.iso2="NZ" code="NZ.10" type="ADM1" latitude="-44" longitude="-176.5" />
+  <State geoname_id="6612108" name="Nelson Region" country.iso2="NZ" code="NZ.F5" type="ADM1" latitude="-41.27089" longitude="173.28401" />
+  <State geoname_id="6612109" name="Otago" country.iso2="NZ" code="NZ.F7" type="ADM1" latitude="-45.26392" longitude="169.53501" />
+  <State geoname_id="6612113" name="West Coast" country.iso2="NZ" code="NZ.G3" type="ADM1" latitude="-42.45658" longitude="171.22081" />
+  <City geoname_id="2178896" name="Arthur’s Pass" latitude="-42.95" longitude="171.56667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2178931" name="Yaldhurst" latitude="-43.51667" longitude="172.51667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2178933" name="Wyndham" latitude="-46.33333" longitude="168.85" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2178982" name="Woodend" latitude="-43.31667" longitude="172.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2179017" name="Wingatui" latitude="-45.88333" longitude="170.38333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2179089" name="Wigram" latitude="-43.55" longitude="172.55" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2179103" name="Whitianga" latitude="-36.83333" longitude="175.7" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2179104" name="Whitford" latitude="-36.93333" longitude="174.96667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2179287" name="Whangarei Heads" latitude="-35.81667" longitude="174.5" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2179313" name="Whangaparaoa" latitude="-36.63333" longitude="174.76667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2179328" name="Whangamata" latitude="-37.2" longitude="175.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2179362" name="Whakatu" latitude="-39.6" longitude="176.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2179386" name="Whakarongo" latitude="-40.33333" longitude="175.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2179454" name="Weston" latitude="-45.08333" longitude="170.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2179460" name="West Melton" latitude="-43.51667" longitude="172.36667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2179474" name="West Eyreton" latitude="-43.35" longitude="172.38333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2179532" name="Wellsford" latitude="-36.28333" longitude="174.51667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2179537" name="Wellington" latitude="-41.28664" longitude="174.77557" country.iso2="NZ" feature_code="PPLC" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2179581" name="Waverley" latitude="-39.76667" longitude="174.63333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2179624" name="Washdyke" latitude="-44.35" longitude="171.23333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2179639" name="Warkworth" latitude="-36.4" longitude="174.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2179670" name="Whanganui" latitude="-39.93333" longitude="175.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2179689" name="Wallaceville" latitude="-41.13333" longitude="175.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2179690" name="Wallacetown" latitude="-46.33333" longitude="168.28333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2179702" name="Wakefield" latitude="-41.4" longitude="173.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2179756" name="Waiuku" latitude="-37.24806" longitude="174.73489" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2179794" name="Waitoa" latitude="-37.61667" longitude="175.63333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2179825" name="Waitati" latitude="-45.75" longitude="170.56667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2179855" name="Waitangi" latitude="-35.27025" longitude="174.08062" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2179867" name="Waitakere" latitude="-36.85126" longitude="174.54477" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2179940" name="Wairau Valley" latitude="-41.56667" longitude="173.53333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="2179959" name="Wairakei" latitude="-38.63333" longitude="176.1" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2179985" name="Waipu" latitude="-35.98333" longitude="174.45" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2180063" name="Waiouru" latitude="-39.47753" longitude="175.66834" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2180118" name="Wainuiomata" latitude="-41.26667" longitude="174.95" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2180127" name="Wainui" latitude="-38.68873" longitude="178.07048" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2180167" name="Waimauku" latitude="-36.75" longitude="174.5" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2180173" name="Waimate North" latitude="-35.31667" longitude="173.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2180197" name="Waimana" latitude="-38.15" longitude="177.08333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2180217" name="Waikuku Beach" latitude="-43.28333" longitude="172.71667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2180221" name="Waikowhai" latitude="-43.45" longitude="169.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2180255" name="Waikiwi" latitude="-46.38333" longitude="168.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2180286" name="Waikawa" latitude="-41.26667" longitude="174.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="2180320" name="Waikanae" latitude="-40.88333" longitude="175.06667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2180393" name="Waihi Beach" latitude="-37.4" longitude="175.93333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2180448" name="Waiatarua" latitude="-36.93333" longitude="174.58333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2180471" name="Waharoa" latitude="-37.76667" longitude="175.76667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2180482" name="Wadestown" latitude="-41.26667" longitude="174.76667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2180737" name="Turangi" latitude="-38.99037" longitude="175.80837" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2180815" name="Tuatapere" latitude="-46.13333" longitude="167.68333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2180831" name="Tuakau" latitude="-37.27047" longitude="174.94384" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2180837" name="Tuahiwi" latitude="-43.33333" longitude="172.65" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2180991" name="Tolaga Bay" latitude="-38.36667" longitude="178.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2180995" name="Tokoroa" latitude="-38.23333" longitude="175.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2181001" name="Tokomaru" latitude="-40.473" longitude="175.50934" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2181002" name="Tokomaru" latitude="-38.13333" longitude="178.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2181073" name="Titahi Bay" latitude="-41.1" longitude="174.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2181100" name="Tirau" latitude="-37.98333" longitude="175.75" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2181108" name="Tinwald" latitude="-43.91667" longitude="171.71667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2181120" name="Tiniroto" latitude="-38.76667" longitude="177.56667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2181133" name="Timaru" latitude="-44.39672" longitude="171.25364" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2181385" name="Te Poi" latitude="-37.88333" longitude="175.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2181429" name="Templeton" latitude="-43.55" longitude="172.46667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2181511" name="Te Kauwhata" latitude="-37.4" longitude="175.15" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2181521" name="Te Karaka" latitude="-38.46667" longitude="177.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2181558" name="Te Horo" latitude="-40.8" longitude="175.1" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2181589" name="Te Awanga" latitude="-39.63333" longitude="176.98333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2181625" name="Te Anau" latitude="-45.41667" longitude="167.71667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2181688" name="Tawa" latitude="-41.17038" longitude="174.82613" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2181742" name="Taupo" latitude="-38.68333" longitude="176.08333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2181747" name="Taupiri" latitude="-37.612" longitude="175.191" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2181932" name="Tangiteroria" latitude="-35.81667" longitude="174.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2181951" name="Taneatua" latitude="-38.06667" longitude="177.01667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2181988" name="Takapau" latitude="-40.03333" longitude="176.35" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2181997" name="Takaka" latitude="-40.85" longitude="172.8" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2182010" name="Tairua" latitude="-37.01667" longitude="175.85" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2182017" name="Taipa" latitude="-34.99604" longitude="173.46665" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2182051" name="Tahunanui" latitude="-41.28706" longitude="173.24573" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="2182123" name="Sydenham" latitude="-43.54696" longitude="172.63594" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182137" name="Swannanoa" latitude="-43.38333" longitude="172.46667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182311" name="Stoke" latitude="-41.31667" longitude="173.23333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="2182431" name="Springston" latitude="-43.65" longitude="172.41667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182444" name="Spreydon" latitude="-43.5567" longitude="172.61689" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182524" name="Southbrook" latitude="-43.33333" longitude="172.6" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182525" name="Southbridge" latitude="-43.81667" longitude="172.25" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182715" name="Silverstream" latitude="-41.15" longitude="175" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2182720" name="Silverdale" latitude="-36.6187" longitude="174.67764" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2182867" name="Sefton" latitude="-43.25" longitude="172.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2182871" name="Seddon" latitude="-41.66667" longitude="174.08333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="2182885" name="Seatoun" latitude="-41.32484" longitude="174.83226" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2182968" name="Sanson" latitude="-40.22011" longitude="175.42445" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2183023" name="Saint Heliers" latitude="-36.85" longitude="174.86667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2183028" name="Saint Clair" latitude="-45.91667" longitude="170.48333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2183076" name="Russell" latitude="-35.26153" longitude="174.12257" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2183115" name="Ruatoria" latitude="-37.88333" longitude="178.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2183288" name="Roslyn" latitude="-45.86667" longitude="170.48333" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2183299" name="Rongotea" latitude="-40.29262" longitude="175.42514" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2183310" name="Rolleston" latitude="-43.58333" longitude="172.38333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2183406" name="Riwaka" latitude="-41.08333" longitude="173" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2183413" name="Riverhead" latitude="-36.75" longitude="174.6" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2183472" name="Richmond" latitude="-41.33333" longitude="173.18333" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2183524" name="Reporoa" latitude="-38.43594" longitude="176.34117" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2183526" name="Renwick" latitude="-41.5" longitude="173.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="2183551" name="Reefton" latitude="-42.11667" longitude="171.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2183578" name="Redcliffs" latitude="-43.56152" longitude="172.73654" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2183601" name="Rawene" latitude="-35.40217" longitude="173.50317" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2183605" name="Ravensbourne" latitude="-45.86667" longitude="170.55" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2183609" name="Raupunga" latitude="-39.03333" longitude="177.21667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2183620" name="Raumati Beach" latitude="-40.91667" longitude="174.98333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2183643" name="Ratapiko" latitude="-39.2" longitude="174.31667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2183675" name="Rapaura" latitude="-41.46667" longitude="173.9" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="2183728" name="Rangiriri" latitude="-37.4305" longitude="175.12971" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2183774" name="Ranfurly" latitude="-45.13333" longitude="170.1" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2183794" name="Ramarama" latitude="-37.15" longitude="174.95" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2183824" name="Rakaia" latitude="-43.75" longitude="172.01667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2183847" name="Rahotu" latitude="-39.33333" longitude="173.8" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2183854" name="Raglan" latitude="-37.8" longitude="174.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2183984" name="Puniho" latitude="-39.2" longitude="173.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2184084" name="Pukerua Bay" latitude="-41.03333" longitude="174.9" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2184155" name="Pukekohe East" latitude="-37.2" longitude="174.95" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184297" name="Prebbleton" latitude="-43.58333" longitude="172.51667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2184355" name="Port Waikato" latitude="-37.39014" longitude="174.72755" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2184359" name="Portobello" latitude="-45.85" longitude="170.65" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2184361" name="Motueka" latitude="-41.13333" longitude="173.01667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2184397" name="Porirua" latitude="-41.13333" longitude="174.85" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2184426" name="Ponsonby" latitude="-36.85" longitude="174.73333" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184459" name="Pokeno" latitude="-37.24502" longitude="175.02049" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2184472" name="Point Chevalier" latitude="-36.86328" longitude="174.70493" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184504" name="Plimmerton" latitude="-41.08333" longitude="174.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2184512" name="Pleasant Point" latitude="-44.26667" longitude="171.13333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2184539" name="Pirongia" latitude="-38" longitude="175.2" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2184564" name="Piopio" latitude="-38.46667" longitude="175.01667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2184612" name="Piha" latitude="-36.95" longitude="174.46667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184692" name="Penrose" latitude="-36.91667" longitude="174.81667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184707" name="Wanaka" latitude="-44.7" longitude="169.15" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2184763" name="Pauatahanui" latitude="-41.1" longitude="174.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2184766" name="Pauanui" latitude="-37.01667" longitude="175.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2184778" name="Patumahoe" latitude="-37.18333" longitude="174.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184846" name="Parnell" latitude="-36.86667" longitude="174.78333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184888" name="Paremoremo" latitude="-36.76667" longitude="174.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184889" name="Paremata" latitude="-41.11667" longitude="174.86667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2184904" name="Paraparaumu" latitude="-40.91667" longitude="175.01667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2184927" name="Parakai" latitude="-36.65" longitude="174.43333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2184943" name="Papatowai" latitude="-46.56069" longitude="169.47068" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2184972" name="Papanui" latitude="-43.5" longitude="172.61667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2185018" name="Palmerston North" latitude="-40.35636" longitude="175.61113" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2185081" name="Paihia" latitude="-35.28067" longitude="174.09103" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2185128" name="Paengaroa" latitude="-37.81667" longitude="176.41667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2185134" name="Paekakariki" latitude="-40.98544" longitude="174.95449" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2185148" name="Oxford" latitude="-43.3" longitude="172.18333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2185183" name="Outram" latitude="-45.86667" longitude="170.23333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2185213" name="Otumoetai" latitude="-37.67156" longitude="176.13865" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2185245" name="Otorohanga" latitude="-38.18333" longitude="175.2" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2185296" name="Otautau" latitude="-46.15" longitude="168" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2185302" name="Otatara" latitude="-46.43333" longitude="168.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2185329" name="Otane" latitude="-39.88333" longitude="176.63333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2185360" name="Otaki Beach" latitude="-40.75" longitude="175.11667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2185423" name="Oropi" latitude="-37.83948" longitude="176.16105" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2185445" name="Orewa" latitude="-36.581" longitude="174.679" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2185462" name="Oratia" latitude="-36.91667" longitude="174.61667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2185493" name="Opua" latitude="-35.31667" longitude="174.11667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2185548" name="Opaheke" latitude="-37.08333" longitude="174.96667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2185579" name="Onerahi" latitude="-35.76667" longitude="174.36667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2185587" name="Onekawa" latitude="-39.50914" longitude="176.88958" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2185613" name="Omokoroa" latitude="-37.64849" longitude="176.03497" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2185763" name="Okato" latitude="-39.2" longitude="173.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2185814" name="Ohope Beach" latitude="-37.97519" longitude="177.07588" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2185836" name="Ohinemutu" latitude="-38.15" longitude="176.28333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2185868" name="Ohariu" latitude="-41.2" longitude="174.76667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2185883" name="Ohaeawai" latitude="-35.35" longitude="173.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2185922" name="Oakura" latitude="-39.11667" longitude="173.95" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2185964" name="North Shore" latitude="-36.8" longitude="174.75" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2185977" name="Northland" latitude="-41.28271" longitude="174.75626" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2185994" name="North East Valley" latitude="-45.85" longitude="170.53333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2186049" name="Normanby" latitude="-39.53333" longitude="174.28333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2186111" name="Ngunguru" latitude="-35.61667" longitude="174.5" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2186116" name="Ngongotaha" latitude="-38.08333" longitude="176.2" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2186152" name="Ngatea" latitude="-37.28333" longitude="175.5" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2186216" name="Ngaio" latitude="-41.25039" longitude="174.77394" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2186233" name="Newton" latitude="-36.85843" longitude="174.75005" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2186239" name="New Plymouth" latitude="-39.06667" longitude="174.08333" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2186255" name="New Brighton" latitude="-43.51667" longitude="172.73333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2186280" name="Nelson" latitude="-41.27078" longitude="173.28404" country.iso2="NZ" feature_code="PPLA" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="2186313" name="Napier" latitude="-39.4926" longitude="176.91233" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2186338" name="Murupara" latitude="-38.46667" longitude="176.7" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2186363" name="Muriwai Beach" latitude="-36.83659" longitude="174.43298" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2186377" name="Murchison" latitude="-41.8" longitude="172.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2186498" name="Moturoa" latitude="-39.06428" longitude="174.03563" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2186608" name="Mornington" latitude="-45.88333" longitude="170.46667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2186722" name="Moerewa" latitude="-35.38333" longitude="174.03333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2186745" name="Moawhango" latitude="-39.58016" longitude="175.86227" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2186895" name="Methven" latitude="-43.63333" longitude="171.65" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2187060" name="Maungaturoto" latitude="-36.1" longitude="174.36667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2187074" name="Maungatapere" latitude="-35.75" longitude="174.2" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2187175" name="Matata" latitude="-37.88333" longitude="176.75" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2187348" name="Maramarua" latitude="-37.25" longitude="175.23333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2187356" name="Maraetai" latitude="-36.88333" longitude="175.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2187365" name="Mapua" latitude="-41.25" longitude="173.1" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2187404" name="Manukau City" latitude="-36.99282" longitude="174.87986" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2187441" name="Mangorei" latitude="-39.15" longitude="174.08333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2187454" name="Mangere" latitude="-36.96807" longitude="174.79875" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2187476" name="Mangawhai" latitude="-36.11667" longitude="174.56667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2187826" name="Manaia" latitude="-39.55" longitude="174.13333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2187834" name="Mamaku" latitude="-38.1" longitude="176.08333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2187908" name="Maketu" latitude="-37.76667" longitude="176.45" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2188089" name="Macandrew Bay" latitude="-45.86667" longitude="170.6" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2188164" name="Lower Hutt" latitude="-41.21667" longitude="174.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2188277" name="Loburn" latitude="-43.25" longitude="172.53333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2188371" name="Lincoln" latitude="-43.65" longitude="172.48333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2188424" name="Leithfield" latitude="-43.2" longitude="172.73333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2188426" name="Leigh" latitude="-36.28333" longitude="174.81667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2188444" name="Leeston" latitude="-43.76667" longitude="172.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2188559" name="Ladbrooks" latitude="-43.61667" longitude="172.53333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2188591" name="Kumeu" latitude="-36.76667" longitude="174.56667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2188666" name="Kopuaranga" latitude="-40.83333" longitude="175.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2188796" name="Kirwee" latitude="-43.5" longitude="172.21667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2188847" name="Kilbirnie" latitude="-41.31824" longitude="174.79506" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2188853" name="Kihikihi" latitude="-38.03333" longitude="175.35" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2188858" name="Khandallah" latitude="-41.245" longitude="174.79422" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2188874" name="Kerikeri" latitude="-35.22676" longitude="173.94739" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2188882" name="Kerepehi" latitude="-37.3" longitude="175.53333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2188909" name="Kelvin Grove" latitude="-40.32875" longitude="175.64512" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2188922" name="Kelburn" latitude="-41.28333" longitude="174.76667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2188937" name="Kawhia" latitude="-38.06667" longitude="174.81667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2188942" name="Kawerau" latitude="-38.1" longitude="176.7" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2188966" name="Kawakawa" latitude="-35.38333" longitude="174.06667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2188993" name="Kaukapakapa" latitude="-36.61667" longitude="174.5" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2189016" name="Katikati" latitude="-37.55" longitude="175.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2189028" name="Karori" latitude="-41.28374" longitude="174.74141" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2189167" name="Kaiwaka" latitude="-36.16667" longitude="174.45" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2189272" name="Kaikoura" latitude="-42.41667" longitude="173.68333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2189338" name="Kaharoa" latitude="-37.99513" longitude="176.23467" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2189343" name="Kaeo" latitude="-35.1" longitude="173.78333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2189364" name="Judgeford" latitude="-41.11667" longitude="174.93333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2189397" name="Johnsonville" latitude="-41.22132" longitude="174.80295" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2189425" name="Jerusalem" latitude="-39.55" longitude="175.06667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2189529" name="Invercargill" latitude="-46.4" longitude="168.35" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2189697" name="Huia" latitude="-36.99834" longitude="174.56665" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2189715" name="Howick" latitude="-36.89359" longitude="174.93174" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2189793" name="Hornby" latitude="-43.55" longitude="172.53333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2189819" name="Hope" latitude="-41.36667" longitude="173.15" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2189854" name="Homai" latitude="-37.01667" longitude="174.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2189947" name="Himatangi" latitude="-40.39146" longitude="175.3153" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2189978" name="Hikurangi" latitude="-35.6" longitude="174.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2190011" name="Hicks Bay" latitude="-37.6" longitude="178.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2190034" name="Heretaunga" latitude="-41.15" longitude="175.03333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2190110" name="Heathcote Valley" latitude="-43.57787" longitude="172.71224" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2190169" name="Havelock North" latitude="-39.66667" longitude="176.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2190172" name="Havelock" latitude="-41.28333" longitude="173.76667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="2190202" name="Haumoana" latitude="-39.6037" longitude="176.94571" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2190224" name="Hastings" latitude="-39.6381" longitude="176.84918" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2190227" name="Haruru" latitude="-35.28066" longitude="174.05434" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2190262" name="Harewood" latitude="-43.48333" longitude="172.58333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2190299" name="Hanmer Springs" latitude="-42.51667" longitude="172.81667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2190311" name="Hamurana" latitude="-38.03333" longitude="176.26667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2190324" name="Hamilton" latitude="-37.78333" longitude="175.28333" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2190329" name="Halswell" latitude="-43.58333" longitude="172.56667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2190343" name="Halfway Bush" latitude="-45.85" longitude="170.46667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2190358" name="Halcombe" latitude="-40.14332" longitude="175.4944" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2190364" name="Hakataramea" latitude="-44.73333" longitude="170.48333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2190450" name="Greerton" latitude="-37.72541" longitude="176.13346" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2190715" name="Gleniti" latitude="-44.38333" longitude="171.2" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2190760" name="Gladstone" latitude="-41.08333" longitude="175.65" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2190929" name="Frankton Junction" latitude="-37.8" longitude="175.26667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2190931" name="Frankton" latitude="-45.02125" longitude="168.73361" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2190948" name="Foxton Beach" latitude="-40.46384" longitude="175.22716" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2191091" name="Fitzroy" latitude="-39.05" longitude="174.1" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2191167" name="Fendalton" latitude="-43.51667" longitude="172.6" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2191177" name="Favona" latitude="-36.93333" longitude="174.8" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2191220" name="Fairlie" latitude="-44.1" longitude="170.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2191224" name="Fairfield" latitude="-45.9" longitude="170.4" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2191451" name="Edgecumbe" latitude="-37.98333" longitude="176.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2191456" name="Edendale" latitude="-46.31667" longitude="168.78333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2191470" name="East Taieri" latitude="-45.9" longitude="170.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2191524" name="Ealing" latitude="-44.05" longitude="171.41667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2191562" name="Dunedin" latitude="-45.87416" longitude="170.50361" country.iso2="NZ" feature_code="PPLA" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2191610" name="Drury" latitude="-37.1" longitude="174.95" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2191717" name="Dobson" latitude="-42.45" longitude="171.35" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2191911" name="Dargaville" latitude="-35.93333" longitude="173.88333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2191913" name="Darfield" latitude="-43.48333" longitude="172.11667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2191945" name="Dairy Flat" latitude="-36.66667" longitude="174.65" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2192093" name="Coromandel" latitude="-36.7611" longitude="175.49634" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2192182" name="Colville" latitude="-36.63333" longitude="175.46667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2192264" name="Clyde" latitude="-45.18651" longitude="169.31545" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2192282" name="Clive" latitude="-39.58333" longitude="176.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2192295" name="Clevedon" latitude="-37" longitude="175.05" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2192313" name="Claudelands" latitude="-37.78333" longitude="175.28333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2192317" name="Clarkville" latitude="-43.41667" longitude="172.61667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2192362" name="Christchurch" latitude="-43.53333" longitude="172.63333" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2192521" name="Castlepoint" latitude="-40.9" longitude="176.21667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2192613" name="Cardrona" latitude="-44.88333" longitude="169" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2192676" name="Campbells Bay" latitude="-36.74645" longitude="174.75978" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2192779" name="Burwood" latitude="-43.5" longitude="172.7" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2192797" name="Burnham" latitude="-43.61667" longitude="172.31667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2192822" name="Bunnythorpe" latitude="-40.28333" longitude="175.63333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2192828" name="Bulls" latitude="-40.17487" longitude="175.38463" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2192941" name="Brooklyn" latitude="-41.30586" longitude="174.76257" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2192964" name="Brightwater" latitude="-41.38333" longitude="173.11667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181818" timezone="Pacific/Auckland" />
+  <City geoname_id="2192965" name="Brighton" latitude="-45.95" longitude="170.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2193111" name="Bombay" latitude="-37.16667" longitude="174.98333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2193370" name="Bethlehem" latitude="-37.69496" longitude="176.10861" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2193449" name="Bell Block" latitude="-39.03333" longitude="174.15" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2193452" name="Belfast" latitude="-43.45" longitude="172.63333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2193497" name="Beachlands" latitude="-36.88333" longitude="175" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2193500" name="Bay View" latitude="-39.42035" longitude="176.86727" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2193657" name="Awarua Plains" latitude="-46.48333" longitude="168.38333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2193687" name="Awakeri" latitude="-38" longitude="176.9" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2193703" name="Avondale" latitude="-36.88333" longitude="174.7" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2193733" name="Auckland" latitude="-36.84853" longitude="174.76349" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2193747" name="Athenree" latitude="-37.46667" longitude="175.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2193750" name="Atawhai" latitude="-41.23333" longitude="173.31667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="2193767" name="Ashhurst" latitude="-40.29108" longitude="175.75471" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2193778" name="Arthurs Point" latitude="-44.98333" longitude="168.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2193903" name="Aokautere" latitude="-40.36667" longitude="175.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2193968" name="Amberley" latitude="-43.15589" longitude="172.72975" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2194046" name="Albany" latitude="-36.71667" longitude="174.7" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2194098" name="Ahipara" latitude="-35.16604" longitude="173.15563" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="2194109" name="Ahaura" latitude="-42.34925" longitude="171.53928" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2194121" name="Addington" latitude="-43.55" longitude="172.61667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2206357" name="Opunake" latitude="-39.45556" longitude="173.85833" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2206358" name="Eltham" latitude="-39.42917" longitude="174.3" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2206359" name="Hawera" latitude="-39.59167" longitude="174.28333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2206361" name="Patea" latitude="-39.75833" longitude="174.48333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2206369" name="Foxton" latitude="-40.47277" longitude="175.28601" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2206371" name="Levin" latitude="-40.63333" longitude="175.275" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="2206372" name="Otaki" latitude="-40.75833" longitude="175.15" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2206375" name="Eastbourne" latitude="-41.3" longitude="174.9" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2206808" name="Wairoa" latitude="-39.03333" longitude="177.36667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="2206854" name="Gisborne" latitude="-38.65333" longitude="178.00417" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="2206874" name="Waipawa" latitude="-41.41222" longitude="175.51528" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2206890" name="Masterton" latitude="-40.95972" longitude="175.6575" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="2206894" name="Hokitika" latitude="-42.71667" longitude="170.96667" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2206895" name="Greymouth" latitude="-42.46667" longitude="171.2" country.iso2="NZ" feature_code="PPLA" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2206900" name="Westport" latitude="-41.75262" longitude="171.6037" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="2206939" name="Bluff" latitude="-46.6" longitude="168.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2206957" name="Riverton" latitude="-46.35" longitude="168.01667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2206968" name="Winton" latitude="-46.15" longitude="168.33333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="2207029" name="Clifton" latitude="-43.56435" longitude="172.7492" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="2207714" name="Mission Bay" latitude="-36.85472" longitude="174.83167" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2207731" name="Bayswater" latitude="-36.81556" longitude="174.77333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2207739" name="Belmont" latitude="-36.8075" longitude="174.78639" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2207740" name="Takapuna" latitude="-36.79167" longitude="174.77583" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2208032" name="Tauranga" latitude="-37.68611" longitude="176.16667" country.iso2="NZ" feature_code="PPLA2" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2208041" name="Mount Maunganui" latitude="-37.64167" longitude="176.18611" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2208091" name="Waitara" latitude="-39.00158" longitude="174.23836" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="2208238" name="Port Chalmers" latitude="-45.81664" longitude="170.62037" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2208241" name="Mosgiel" latitude="-45.875" longitude="170.34722" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2208242" name="Milton" latitude="-46.12083" longitude="169.96944" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2208245" name="Kaitangata" latitude="-46.275" longitude="169.85" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2208248" name="Balclutha" latitude="-46.23389" longitude="169.75" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="2208327" name="Paeroa" latitude="-37.36667" longitude="175.66667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2208328" name="Waihi" latitude="-37.38333" longitude="175.83333" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="2208329" name="Papakura" latitude="-37.0646" longitude="174.94212" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="2208330" name="Whakatane" latitude="-37.95855" longitude="176.98545" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2208332" name="Opotiki" latitude="-38.00915" longitude="177.28706" country.iso2="NZ" feature_code="PPLA2" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="2208333" name="Thames" latitude="-37.13832" longitude="175.54011" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="4032804" name="Waitangi" latitude="-43.95353" longitude="-176.55973" country.iso2="NZ" feature_code="PPLA" state.geoname_id="4033013" timezone="Pacific/Chatham" />
+  <City geoname_id="6201424" name="Gore" latitude="-46.10282" longitude="168.94357" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6204696" name="Queenstown" latitude="-45.03023" longitude="168.66271" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6205083" name="Grasmere" latitude="-46.37841" longitude="168.33009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205085" name="Gladstone" latitude="-46.38841" longitude="168.35009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205088" name="Avenal" latitude="-46.39842" longitude="168.34009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205090" name="Georgetown" latitude="-46.41842" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205091" name="Newfield" latitude="-46.41842" longitude="168.38009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205092" name="Windsor" latitude="-46.39842" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205093" name="Rosedale" latitude="-46.38841" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205095" name="Hawthorndale" latitude="-46.39841" longitude="168.38009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205096" name="Richmond" latitude="-46.40842" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205098" name="Glengarry" latitude="-46.39842" longitude="168.37009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205164" name="Kingswell" latitude="-46.43842" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205165" name="Clifton" latitude="-46.44842" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205166" name="Strathern" latitude="-46.42842" longitude="168.36009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205167" name="Heidelberg" latitude="-46.42842" longitude="168.37009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6205168" name="Kew" latitude="-46.42842" longitude="168.35009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6206253" name="Arrowtown" latitude="-44.93837" longitude="168.81007" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6206648" name="East Gore" latitude="-46.0884" longitude="168.95009" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6206745" name="Mataura" latitude="-46.1784" longitude="168.85009" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182501" timezone="Pacific/Auckland" />
+  <City geoname_id="6207712" name="Lake Hawea" latitude="-44.60836" longitude="169.26008" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6207775" name="Cromwell" latitude="-45.03837" longitude="169.20008" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6207905" name="Alexandra" latitude="-45.24837" longitude="169.37008" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6208093" name="Roxburgh" latitude="-45.54056" longitude="169.31466" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6209526" name="Twizel" latitude="-44.25842" longitude="170.10063" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6212017" name="Waikouaiti" latitude="-45.58837" longitude="170.6501" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212164" name="Balaclava" latitude="-45.88838" longitude="170.4601" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212166" name="Maryhill" latitude="-45.87838" longitude="170.4801" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212188" name="Kenmure" latitude="-45.87838" longitude="170.4601" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212198" name="South Dunedin" latitude="-45.88838" longitude="170.4901" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212200" name="Shiel Hill" latitude="-45.88838" longitude="170.5301" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212204" name="Andersons Bay" latitude="-45.89639" longitude="170.53107" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212206" name="Musselburgh" latitude="-45.89662" longitude="170.5145" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212209" name="Tainui" latitude="-45.90134" longitude="170.52326" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212210" name="Caversham" latitude="-45.88838" longitude="170.4701" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212211" name="Corstorphine" latitude="-45.89838" longitude="170.4601" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212213" name="Saint Kilda" latitude="-45.90188" longitude="170.50176" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212223" name="Concord" latitude="-45.89838" longitude="170.4501" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212226" name="Green Island" latitude="-45.88838" longitude="170.4301" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212257" name="Brockville" latitude="-45.85838" longitude="170.4501" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212260" name="Maori Hill" latitude="-45.85838" longitude="170.4901" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212264" name="Pine Hill" latitude="-45.83838" longitude="170.5201" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212268" name="Opoho" latitude="-45.84838" longitude="170.5201" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212324" name="Waverley" latitude="-45.88238" longitude="170.53913" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212403" name="Sawyers Bay" latitude="-45.81838" longitude="170.6001" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6212558" name="Blaketown" latitude="-42.4538" longitude="171.19562" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="6212566" name="Runanga" latitude="-42.39828" longitude="171.25013" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="6212658" name="Karoro" latitude="-42.47314" longitude="171.18721" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="6214317" name="Geraldine" latitude="-44.09061" longitude="171.24458" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214564" name="Kensington" latitude="-44.41202" longitude="171.24699" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214565" name="Parkside" latitude="-44.40291" longitude="171.25458" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214566" name="Watlington" latitude="-44.39835" longitude="171.2301" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214568" name="West End" latitude="-44.38835" longitude="171.2201" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214597" name="Seaview" latitude="-44.39657" longitude="171.24154" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214599" name="Waimataitai" latitude="-44.37866" longitude="171.24008" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214600" name="Marchwiel" latitude="-44.37728" longitude="171.22561" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214601" name="Glenwood" latitude="-44.37835" longitude="171.1901" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6214808" name="Waimate" latitude="-44.72836" longitude="171.05009" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6215045" name="Oamaru" latitude="-45.09758" longitude="170.97087" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6215161" name="Palmerston" latitude="-45.47837" longitude="170.7201" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6217081" name="Ashburton" latitude="-43.89834" longitude="171.73011" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6217203" name="Allenton" latitude="-43.88833" longitude="171.74011" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6217261" name="Temuka" latitude="-44.22834" longitude="171.2801" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6219009" name="Hampstead" latitude="-43.90834" longitude="171.75011" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6219010" name="Netherby" latitude="-43.89834" longitude="171.76011" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220340" name="Sockburn" latitude="-43.53263" longitude="172.55731" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220341" name="Hei Hei" latitude="-43.52833" longitude="172.52013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220343" name="Islington" latitude="-43.53833" longitude="172.50013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220344" name="Russley" latitude="-43.51833" longitude="172.53013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220345" name="Avonhead" latitude="-43.50833" longitude="172.55013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220346" name="Burnside" latitude="-43.49833" longitude="172.56013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220347" name="Upper Riccarton" latitude="-43.52833" longitude="172.57013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220348" name="Ilam" latitude="-43.51833" longitude="172.57013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220351" name="Riccarton" latitude="-43.52833" longitude="172.59013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220354" name="Bryndwr" latitude="-43.49833" longitude="172.59013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220355" name="Bishopdale" latitude="-43.47833" longitude="172.58013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220356" name="Merivale" latitude="-43.50833" longitude="172.61013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220358" name="Casebrook" latitude="-43.47833" longitude="172.59013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220359" name="Redwood" latitude="-43.46833" longitude="172.61013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220360" name="Mairehau" latitude="-43.49833" longitude="172.64013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220361" name="Richmond" latitude="-43.50833" longitude="172.65013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220363" name="Shirley" latitude="-43.49833" longitude="172.65013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220364" name="Dallington" latitude="-43.50833" longitude="172.67013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220365" name="Avonside" latitude="-43.51833" longitude="172.66013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220367" name="Wainoni" latitude="-43.50833" longitude="172.68013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220369" name="Avondale" latitude="-43.49833" longitude="172.69013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220371" name="Aranui" latitude="-43.50833" longitude="172.70013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220373" name="New Brighton North" latitude="-43.49179" longitude="172.72018" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220374" name="South New Brighton" latitude="-43.51833" longitude="172.73013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220375" name="Waimairi Beach" latitude="-43.47833" longitude="172.72013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220404" name="Parklands" latitude="-43.47833" longitude="172.69013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220417" name="Bexley" latitude="-43.50833" longitude="172.71013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220565" name="Rangiora" latitude="-43.30437" longitude="172.58356" country.iso2="NZ" feature_code="PPLA2" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220587" name="Kaiapoi" latitude="-43.37832" longitude="172.64013" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220787" name="Westmorland" latitude="-43.57833" longitude="172.60013" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220794" name="Mount Pleasant" latitude="-43.56276" longitude="172.71525" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220796" name="Opawa" latitude="-43.55499" longitude="172.66139" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220836" name="Diamond Harbour" latitude="-43.62888" longitude="172.7254" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220859" name="Hillsborough" latitude="-43.56257" longitude="172.67371" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220876" name="Waltham" latitude="-43.54824" longitude="172.65156" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220877" name="Saint Martins" latitude="-43.55533" longitude="172.64967" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220884" name="Somerfield" latitude="-43.55931" longitude="172.63131" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220886" name="Huntsbury" latitude="-43.5678" longitude="172.65156" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220887" name="Beckenham" latitude="-43.56497" longitude="172.64105" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220896" name="Cashmere" latitude="-43.5678" longitude="172.628" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220937" name="Hoon Hay" latitude="-43.56444" longitude="172.60766" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220972" name="Southshore" latitude="-43.5513" longitude="172.74839" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6220981" name="Lyttelton" latitude="-43.60314" longitude="172.71765" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6221943" name="Sumner" latitude="-43.56833" longitude="172.76013" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6222028" name="Akaroa" latitude="-43.80384" longitude="172.96817" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6222072" name="Scarborough" latitude="-43.57461" longitude="172.77138" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="6222799" name="Welbourn" latitude="-39.07221" longitude="174.09094" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222808" name="Frankleigh Park" latitude="-39.07824" longitude="174.0602" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222895" name="Hurdon" latitude="-39.07824" longitude="174.0402" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222897" name="Westown" latitude="-39.07135" longitude="174.06215" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222898" name="Spotswood" latitude="-39.07224" longitude="174.03438" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222900" name="Lynmouth" latitude="-39.06402" longitude="174.05378" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222901" name="Vogeltown" latitude="-39.07824" longitude="174.0802" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6222905" name="Merrilands" latitude="-39.06801" longitude="174.09772" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6223708" name="Inglewood" latitude="-39.15824" longitude="174.1802" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6223846" name="Stratford" latitude="-39.33762" longitude="174.28368" country.iso2="NZ" feature_code="PPL" state.geoname_id="2181872" timezone="Pacific/Auckland" />
+  <City geoname_id="6224624" name="Marton" latitude="-40.0692" longitude="175.37823" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6224722" name="Camborne" latitude="-41.08827" longitude="174.8702" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6224738" name="Birchville" latitude="-41.08827" longitude="175.0902" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6225059" name="Raetihi" latitude="-39.42877" longitude="175.27725" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6225082" name="Ohakune" latitude="-39.40824" longitude="175.40021" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6225241" name="Aotea" latitude="-39.62824" longitude="175.31021" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6225521" name="Awapuni" latitude="-40.37624" longitude="175.58384" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6225522" name="Cloverlea" latitude="-40.3455" longitude="175.59002" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6225657" name="Shannon" latitude="-40.54826" longitude="175.42021" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6225996" name="Greytown" latitude="-41.07827" longitude="175.4602" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6226000" name="Carterton" latitude="-41.01827" longitude="175.5302" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6226278" name="Martinborough" latitude="-41.20827" longitude="175.4302" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6226307" name="Featherston" latitude="-41.10827" longitude="175.3202" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6227202" name="Taihape" latitude="-39.67819" longitude="175.79799" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227686" name="Pahiatua" latitude="-40.45345" longitude="175.8406" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227728" name="Woodville" latitude="-40.33719" longitude="175.86678" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227739" name="Hokowhitu" latitude="-40.3626" longitude="175.63379" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227743" name="West End" latitude="-40.3659" longitude="175.59843" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227744" name="Terrace End" latitude="-40.34825" longitude="175.63021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227745" name="Milson" latitude="-40.32825" longitude="175.61021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227746" name="Roslyn" latitude="-40.33817" longitude="175.62521" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6227748" name="Takaro" latitude="-40.35793" longitude="175.58968" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6228827" name="Kaitaia" latitude="-35.11485" longitude="173.26366" country.iso2="NZ" feature_code="PPLA3" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6229575" name="Kaikohe" latitude="-35.39818" longitude="173.80018" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6230838" name="Otangarei" latitude="-35.68818" longitude="174.31018" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6230839" name="Tikipunga" latitude="-35.68818" longitude="174.32018" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6230919" name="Whangarei" latitude="-35.73167" longitude="174.32391" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6230952" name="Raumanga" latitude="-35.74488" longitude="174.30578" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6230953" name="Morningside" latitude="-35.73481" longitude="174.31994" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6231027" name="Ruakaka" latitude="-35.90818" longitude="174.45019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6231124" name="Helensville" latitude="-36.67819" longitude="174.45019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231568" name="Takanini" latitude="-37.0393" longitude="174.92815" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231571" name="Red Hill" latitude="-37.0582" longitude="174.97019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231794" name="Browns Bay" latitude="-36.71926" longitude="174.73666" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231795" name="Rothesay Bay" latitude="-36.72602" longitude="174.74064" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231804" name="Murrays Bay" latitude="-36.72819" longitude="174.75019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231811" name="Forrest Hill" latitude="-36.76447" longitude="174.74773" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231822" name="Greenhithe" latitude="-36.77081" longitude="174.68651" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231830" name="Milford" latitude="-36.77158" longitude="174.76585" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231929" name="Mangere East" latitude="-36.96587" longitude="174.82389" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231930" name="Sunnyvale" latitude="-36.8882" longitude="174.63019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231957" name="Wattle Downs" latitude="-37.0382" longitude="174.89019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6231999" name="Konini" latitude="-36.9282" longitude="174.64019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232008" name="Papatoetoe" latitude="-36.9682" longitude="174.84019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232009" name="Otahuhu" latitude="-36.9382" longitude="174.84019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232059" name="Manurewa East" latitude="-37.0182" longitude="174.91019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232063" name="Wiri" latitude="-36.9982" longitude="174.86019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232064" name="Manurewa" latitude="-37.0182" longitude="174.88019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232065" name="Glendowie" latitude="-36.8582" longitude="174.87019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232067" name="Otara" latitude="-36.9482" longitude="174.87019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232074" name="Pakuranga Heights" latitude="-36.9082" longitude="174.88019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232075" name="Botany Downs" latitude="-36.90596" longitude="174.91788" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232077" name="Shelly Park" latitude="-36.90749" longitude="174.9459" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232078" name="Cockle Bay" latitude="-36.8982" longitude="174.94019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232081" name="Mellons Bay" latitude="-36.88295" longitude="174.9299" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232082" name="Pakuranga" latitude="-36.88333" longitude="174.91667" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232083" name="Highland Park" latitude="-36.8982" longitude="174.90019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232086" name="Farm Cove" latitude="-36.8882" longitude="174.88019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232087" name="Half Moon Bay" latitude="-36.8782" longitude="174.89019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232088" name="Eastern Beach" latitude="-36.8682" longitude="174.90019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232092" name="Bucklands Beach" latitude="-36.8582" longitude="174.90019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232141" name="Beach Haven" latitude="-36.7882" longitude="174.68019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232142" name="Birkdale" latitude="-36.79718" longitude="174.70459" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232144" name="Chatswood" latitude="-36.81841" longitude="174.70984" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232146" name="Birkenhead" latitude="-36.8082" longitude="174.72019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232152" name="Hillcrest" latitude="-36.7882" longitude="174.73019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232153" name="Hauraki" latitude="-36.79961" longitude="174.778" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232157" name="Narrow Neck" latitude="-36.81542" longitude="174.79933" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232178" name="Saint Marys Bay" latitude="-36.8382" longitude="174.74019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232179" name="Freemans Bay" latitude="-36.8482" longitude="174.74019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232188" name="Waterview" latitude="-36.8782" longitude="174.69019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232191" name="Blockhouse Bay" latitude="-36.9182" longitude="174.70019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232192" name="New Lynn" latitude="-36.90694" longitude="174.68704" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232196" name="Green Bay" latitude="-36.93096" longitude="174.67489" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232200" name="Lynfield" latitude="-36.9282" longitude="174.72019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232206" name="Hillsborough" latitude="-36.9182" longitude="174.75019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232210" name="Te Papapa" latitude="-36.9182" longitude="174.80019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232212" name="Onehunga" latitude="-36.9182" longitude="174.78019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232213" name="Royal Oak" latitude="-36.9082" longitude="174.77019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232214" name="Oranga" latitude="-36.9082" longitude="174.79019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232216" name="Panmure" latitude="-36.88333" longitude="174.86667" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232217" name="Tamaki" latitude="-36.8882" longitude="174.86019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232229" name="Ellerslie" latitude="-36.8982" longitude="174.81019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232235" name="Epsom" latitude="-36.88745" longitude="174.77059" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232236" name="Balmoral" latitude="-36.8882" longitude="174.74019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232237" name="Mount Eden" latitude="-36.88158" longitude="174.76204" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232240" name="Three Kings" latitude="-36.8982" longitude="174.75019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232242" name="Sandringham" latitude="-36.8882" longitude="174.73019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232256" name="New Windsor" latitude="-36.8982" longitude="174.70019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232258" name="Owairaka" latitude="-36.8882" longitude="174.71019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232259" name="Westmere" latitude="-36.85538" longitude="174.71991" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232260" name="Grey Lynn" latitude="-36.86489" longitude="174.73695" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232266" name="Morningside" latitude="-36.8682" longitude="174.73019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232267" name="Kingsland" latitude="-36.87267" longitude="174.72592" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232269" name="Eden Terrace" latitude="-36.86579" longitude="174.75725" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232275" name="Waima" latitude="-36.9382" longitude="174.63019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232280" name="Titirangi" latitude="-36.93754" longitude="174.65584" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232296" name="Kohimarama" latitude="-36.8582" longitude="174.84019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232301" name="Kelston" latitude="-36.8982" longitude="174.66019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232302" name="Glen Innes" latitude="-36.8682" longitude="174.86019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232303" name="Saint Johns" latitude="-36.8682" longitude="174.84019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232304" name="Meadowbank" latitude="-36.8682" longitude="174.82019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232305" name="Remuera" latitude="-36.88041" longitude="174.79819" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232313" name="McLaren Park" latitude="-36.8882" longitude="174.61019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232324" name="West Harbour" latitude="-36.8182" longitude="174.61019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232326" name="Massey East" latitude="-36.8282" longitude="174.62019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232329" name="Te Atatu Peninsula" latitude="-36.84103" longitude="174.65223" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232330" name="Te Atatu South" latitude="-36.86472" longitude="174.64768" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232336" name="Lincoln" latitude="-36.8582" longitude="174.62019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232338" name="Henderson" latitude="-36.88012" longitude="174.61975" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232339" name="Western Heights" latitude="-36.8782" longitude="174.61019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232347" name="Woodlands Park" latitude="-36.9482" longitude="174.62019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232390" name="Massey" latitude="-36.8382" longitude="174.61019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232394" name="Glendene" latitude="-36.8882" longitude="174.64019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232400" name="Newmarket" latitude="-36.86977" longitude="174.77566" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6232401" name="Grafton" latitude="-36.86029" longitude="174.76566" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6233785" name="Oneroa" latitude="-36.77819" longitude="175.01019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6233790" name="Ostend" latitude="-36.7982" longitude="175.04019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6234244" name="Te Kuiti" latitude="-38.33627" longitude="175.17014" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6234582" name="Taumarunui" latitude="-38.87823" longitude="175.2602" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6235636" name="Te Aroha" latitude="-37.52821" longitude="175.71021" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6235745" name="Morrinsville" latitude="-37.64821" longitude="175.5202" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6235764" name="Matamata" latitude="-37.8106" longitude="175.76237" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6235878" name="Putaruru" latitude="-38.04822" longitude="175.78021" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6236549" name="Acacia Bay" latitude="-38.70293" longitude="176.03085" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6236557" name="Wharewaka" latitude="-38.73105" longitude="176.07337" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6240057" name="Mangapapa" latitude="-38.63824" longitude="178.01021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="6240058" name="Te Hapara" latitude="-38.64824" longitude="177.99021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="6240060" name="Whataupoko" latitude="-38.64824" longitude="178.02021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="6240062" name="Tamarau" latitude="-38.67824" longitude="178.05021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="6240063" name="Awapuni" latitude="-38.65824" longitude="177.99021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="6240088" name="Kaiti" latitude="-38.66824" longitude="178.03021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190767" timezone="Pacific/Auckland" />
+  <City geoname_id="6240770" name="Cambridge" latitude="-37.87822" longitude="175.4402" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6240801" name="Te Awamutu" latitude="-38.00822" longitude="175.3302" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6241104" name="Solway" latitude="-40.95827" longitude="175.6102" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6241325" name="Rotorua" latitude="-38.13874" longitude="176.24516" country.iso2="NZ" feature_code="PPLA2" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="6241329" name="Utuhina" latitude="-38.1436" longitude="176.23092" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="6242655" name="Monaco" latitude="-41.29827" longitude="173.21017" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6242981" name="Enner Glynn" latitude="-41.30534" longitude="173.25414" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6242982" name="Bishopdale" latitude="-41.29496" longitude="173.26478" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6242984" name="Moana" latitude="-41.27981" longitude="173.25427" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6242985" name="Nelson South" latitude="-41.28503" longitude="173.27491" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6242986" name="Washington Valley" latitude="-41.27148" longitude="173.27044" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6243006" name="Marybank" latitude="-41.2276" longitude="173.32147" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612108" timezone="Pacific/Auckland" />
+  <City geoname_id="6243776" name="Picton" latitude="-41.29067" longitude="174.00801" country.iso2="NZ" feature_code="PPL" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="6243926" name="Blenheim" latitude="-41.51603" longitude="173.9528" country.iso2="NZ" feature_code="PPLA" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="6243927" name="Springlands" latitude="-41.50851" longitude="173.93726" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="6243928" name="Mayfield" latitude="-41.49828" longitude="173.95018" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="6243930" name="Redwoodtown" latitude="-41.52828" longitude="173.95018" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="6243931" name="Witherlea" latitude="-41.52828" longitude="173.95018" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2187304" timezone="Pacific/Auckland" />
+  <City geoname_id="6244383" name="Mangawhai Heads" latitude="-36.08819" longitude="174.57019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="6244556" name="Snells Beach" latitude="-36.40819" longitude="174.72019" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6244598" name="Island Bay" latitude="-41.33616" longitude="174.77351" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244608" name="Houghton Bay" latitude="-41.34147" longitude="174.7854" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244689" name="Strathmore Park" latitude="-41.32887" longitude="174.81986" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244783" name="Lyall Bay" latitude="-41.32731" longitude="174.79448" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244784" name="Melrose" latitude="-41.32339" longitude="174.78819" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244789" name="Newtown" latitude="-41.31115" longitude="174.77935" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244793" name="Owhiro Bay" latitude="-41.33828" longitude="174.75019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244794" name="Mornington" latitude="-41.31862" longitude="174.76604" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244801" name="Mount Cook" latitude="-41.30151" longitude="174.77476" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244802" name="Hataitai" latitude="-41.30431" longitude="174.7942" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244804" name="Maupuia" latitude="-41.30347" longitude="174.82012" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244819" name="Mount Victoria" latitude="-41.29696" longitude="174.7936" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244821" name="Roseneath" latitude="-41.2909" longitude="174.80081" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244842" name="Homedale" latitude="-41.26828" longitude="174.95019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244844" name="Days Bay" latitude="-41.28148" longitude="174.90719" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244850" name="Glendale" latitude="-41.24827" longitude="174.95019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244854" name="Parkway" latitude="-41.24827" longitude="174.92019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244859" name="Arakura" latitude="-41.22827" longitude="174.95019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244861" name="Moera" latitude="-41.22827" longitude="174.90019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244862" name="Waiwhetu" latitude="-41.21827" longitude="174.91019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244863" name="Woburn" latitude="-41.21827" longitude="174.90019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244864" name="Petone" latitude="-41.22827" longitude="174.87019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244866" name="Waterloo" latitude="-41.2155" longitude="174.9256" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244867" name="Epuni" latitude="-41.20263" longitude="174.93043" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244869" name="Naenae" latitude="-41.19827" longitude="174.94019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244870" name="Stokes Valley" latitude="-41.17827" longitude="174.9802" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244873" name="Avalon" latitude="-41.19827" longitude="174.92019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244874" name="Taita" latitude="-41.17827" longitude="174.9502" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244875" name="Kelson" latitude="-41.17827" longitude="174.9302" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244877" name="Pinehaven" latitude="-41.15827" longitude="175.0002" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244886" name="Brown Owl" latitude="-41.09827" longitude="175.0902" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244889" name="Maoribank" latitude="-41.10827" longitude="175.0902" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244890" name="Totara Park" latitude="-41.10827" longitude="175.0702" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244895" name="Upper Hutt" latitude="-41.13827" longitude="175.0502" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244896" name="Heretaunga" latitude="-41.13827" longitude="175.0202" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244904" name="Belmont" latitude="-41.18827" longitude="174.91019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244909" name="Normandale" latitude="-41.19827" longitude="174.88019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244910" name="Maungaraki" latitude="-41.20827" longitude="174.87019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244913" name="Waitangirua" latitude="-41.11827" longitude="174.8802" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244914" name="Whitby" latitude="-41.10827" longitude="174.8902" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244917" name="Ascot Park" latitude="-41.11827" longitude="174.8702" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244919" name="Papakowhai" latitude="-41.11299" longitude="174.86641" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244921" name="Cannons Creek" latitude="-41.13992" longitude="174.86655" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244927" name="Grenada North" latitude="-41.18969" longitude="174.84125" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244928" name="Grenada Village" latitude="-41.20827" longitude="174.82019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244929" name="Paparangi" latitude="-41.21592" longitude="174.81771" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244930" name="Newlands" latitude="-41.22444" longitude="174.82192" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244944" name="Churton Park" latitude="-41.20662" longitude="174.80733" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244956" name="Boulcott" latitude="-41.19827" longitude="174.91019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244957" name="Onepoto" latitude="-41.10827" longitude="174.8402" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244970" name="Crofton Downs" latitude="-41.25729" longitude="174.76218" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6244981" name="Wilton" latitude="-41.2691" longitude="174.75995" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6245055" name="Te Puke" latitude="-37.77822" longitude="176.33021" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="6245102" name="Gate Pa" latitude="-37.71601" longitude="176.13891" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="6245107" name="Judea" latitude="-37.6953" longitude="176.14406" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+  <City geoname_id="6246205" name="Dannevirke" latitude="-40.20549" longitude="176.10084" country.iso2="NZ" feature_code="PPL" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6246563" name="Akina" latitude="-39.64824" longitude="176.84021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6246565" name="Mahora" latitude="-39.61824" longitude="176.84021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6246629" name="Maraenui" latitude="-39.50824" longitude="176.90022" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6246634" name="Taradale" latitude="-39.53333" longitude="176.85" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6246706" name="Raureka" latitude="-39.63824" longitude="176.82021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6246742" name="Flaxmere" latitude="-39.61824" longitude="176.78021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6247603" name="Wairoa" latitude="-39.03823" longitude="177.42022" country.iso2="NZ" feature_code="PPL" state.geoname_id="2190146" timezone="Pacific/Auckland" />
+  <City geoname_id="6247826" name="Ngaruawahia" latitude="-37.66738" longitude="175.15554" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6247832" name="Temple View" latitude="-37.82077" longitude="175.2255" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6249030" name="Sunnyhills" latitude="-36.8982" longitude="174.88019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="6249035" name="Wakari" latitude="-45.84838" longitude="170.4801" country.iso2="NZ" feature_code="PPLX" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="6249340" name="Hamilton East" latitude="-37.78821" longitude="175.2902" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6249342" name="Hamilton West" latitude="-37.78821" longitude="175.2702" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6249343" name="Huntly" latitude="-37.55821" longitude="175.1602" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="6250450" name="Fitzherbert" latitude="-40.37825" longitude="175.63021" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179671" timezone="Pacific/Auckland" />
+  <City geoname_id="6250787" name="Alicetown" latitude="-41.20827" longitude="174.89019" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6250954" name="Riverstone Terraces" latitude="-41.10827" longitude="175.0402" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="6251532" name="Pegasus" latitude="-43.30832" longitude="172.69013" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="7931913" name="Cable Bay" latitude="-34.99438" longitude="173.49283" country.iso2="NZ" feature_code="PPL" state.geoname_id="2185978" timezone="Pacific/Auckland" />
+  <City geoname_id="8298608" name="Rosebank" latitude="-36.87495" longitude="174.66991" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="8469227" name="Unsworth Heights" latitude="-36.75374" longitude="174.7215" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="8469228" name="Schnapper Rock" latitude="-36.7547" longitude="174.69489" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="8469230" name="Oteha Valley" latitude="-36.7201" longitude="174.71824" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="8556355" name="Te Puru" latitude="-37.04658" longitude="175.52041" country.iso2="NZ" feature_code="PPL" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="8556356" name="Governors Bay" latitude="-43.62266" longitude="172.64663" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="10173827" name="Te Aro" latitude="-41.294" longitude="174.77727" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694533" name="Karaka Bays" latitude="-41.30502" longitude="174.82879" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694534" name="Thorndon" latitude="-41.27632" longitude="174.77755" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694535" name="Vogeltown" latitude="-41.31411" longitude="174.76926" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694536" name="Woodridge" latitude="-41.21692" longitude="174.83072" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694540" name="Aro Valley" latitude="-41.29412" longitude="174.76089" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694543" name="Oriental Bay" latitude="-41.29174" longitude="174.79385" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11694544" name="Wellington Central" latitude="-41.28755" longitude="174.77523" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2179538" timezone="Pacific/Auckland" />
+  <City geoname_id="11748304" name="Gloriavale Christian Church" latitude="-42.60552" longitude="171.70301" country.iso2="NZ" feature_code="PPLF" state.geoname_id="6612113" timezone="Pacific/Auckland" />
+  <City geoname_id="11876516" name="Aidanfield" latitude="-43.56666" longitude="172.5686" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="11876518" name="Kennedys Bush" latitude="-43.60324" longitude="172.5816" country.iso2="NZ" feature_code="PPL" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="11876522" name="Northwood" latitude="-43.45848" longitude="172.61444" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="11876523" name="Northcote" latitude="-43.48592" longitude="172.60788" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="11876526" name="Strowan" latitude="-43.51014" longitude="172.60624" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2192628" timezone="Pacific/Auckland" />
+  <City geoname_id="12524410" name="Clarks Beach" latitude="-37.14173" longitude="174.71463" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="13191994" name="Jack's Point" latitude="-45.07356" longitude="168.74828" country.iso2="NZ" feature_code="PPL" state.geoname_id="6612109" timezone="Pacific/Auckland" />
+  <City geoname_id="13191995" name="Queenwood" latitude="-37.74861" longitude="175.26562" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2180293" timezone="Pacific/Auckland" />
+  <City geoname_id="13631316" name="Windsor Park" latitude="-36.73966" longitude="174.7423" country.iso2="NZ" feature_code="PPL" state.geoname_id="2193734" timezone="Pacific/Chatham" />
+  <City geoname_id="13631317" name="Wairau Valley" latitude="-36.77235" longitude="174.74107" country.iso2="NZ" feature_code="PPLX" state.geoname_id="2193734" timezone="Pacific/Chatham" />
+  <City geoname_id="13631341" name="Rosedale" latitude="-36.75143" longitude="174.70714" country.iso2="NZ" feature_code="PPLL" state.geoname_id="2193734" timezone="Pacific/Auckland" />
+  <City geoname_id="13631691" name="Victoria" latitude="-38.14235" longitude="176.25093" country.iso2="NZ" feature_code="PPL" state.geoname_id="2182560" timezone="Pacific/Auckland" />
+</SeedData>

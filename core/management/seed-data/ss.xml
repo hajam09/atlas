@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SSP" name="South Sudanese Pound" />
+  <Country geoname_id="7909807" name="South Sudan" iso2="SS" iso3="SSD" numeric_code="728" currency.code="SSP" capital="Juba" continent="AF" dialling_code="211" languages="en" timezones="Africa/Juba" neighbours.iso2="CD,CF,ET,KE,SD,UG" latitude="7.5" longitude="30" />
+  <State geoname_id="381229" name="Upper Nile" country.iso2="SS" code="SS.07" type="ADM1" latitude="10" longitude="32.7" />
+  <State geoname_id="408647" name="Lakes" country.iso2="SS" code="SS.04" type="ADM1" latitude="6.75" longitude="30" />
+  <State geoname_id="408650" name="Unity" country.iso2="SS" code="SS.06" type="ADM1" latitude="8.65" longitude="29.85" />
+  <State geoname_id="408655" name="Central Equatoria" country.iso2="SS" code="SS.01" type="ADM1" latitude="4.75" longitude="31" />
+  <State geoname_id="408656" name="Western Equatoria" country.iso2="SS" code="SS.10" type="ADM1" latitude="5.4" longitude="28.4" />
+  <State geoname_id="408657" name="Western Bahr al Ghazal" country.iso2="SS" code="SS.09" type="ADM1" latitude="8.15" longitude="26" />
+  <State geoname_id="408662" name="Jonglei" country.iso2="SS" code="SS.03" type="ADM1" latitude="7.4" longitude="32.4" />
+  <State geoname_id="408665" name="Northern Bahr al Ghazal" country.iso2="SS" code="SS.05" type="ADM1" latitude="8.85" longitude="27" />
+  <State geoname_id="408668" name="Eastern Equatoria" country.iso2="SS" code="SS.02" type="ADM1" latitude="4.9" longitude="33.8" />
+  <State geoname_id="408670" name="Warrap" country.iso2="SS" code="SS.08" type="ADM1" latitude="8" longitude="28.85" />
+  <City geoname_id="363594" name="Yirol" latitude="6.5525" longitude="30.49806" country.iso2="SS" feature_code="PPL" state.geoname_id="408647" timezone="Africa/Juba" />
+  <City geoname_id="363619" name="Yei" latitude="4.09444" longitude="30.67639" country.iso2="SS" feature_code="PPL" state.geoname_id="408655" timezone="Africa/Juba" />
+  <City geoname_id="363656" name="Yambio" latitude="4.57083" longitude="28.39417" country.iso2="SS" feature_code="PPLA" state.geoname_id="408656" timezone="Africa/Juba" />
+  <City geoname_id="363807" name="Winejok" latitude="9.01222" longitude="27.57081" country.iso2="SS" feature_code="PPL" state.geoname_id="408665" timezone="Africa/Juba" />
+  <City geoname_id="363885" name="Wau" latitude="7.70111" longitude="27.98972" country.iso2="SS" feature_code="PPLA" state.geoname_id="408657" timezone="Africa/Juba" />
+  <City geoname_id="364367" name="Aweil" latitude="8.76194" longitude="27.39194" country.iso2="SS" feature_code="PPLA" state.geoname_id="408665" timezone="Africa/Juba" />
+  <City geoname_id="365742" name="Torit" latitude="4.41177" longitude="32.57046" country.iso2="SS" feature_code="PPLA" state.geoname_id="408668" timezone="Africa/Juba" />
+  <City geoname_id="365763" name="Tonj" latitude="7.27389" longitude="28.6775" country.iso2="SS" feature_code="PPL" state.geoname_id="408670" timezone="Africa/Juba" />
+  <City geoname_id="366444" name="Tambura" latitude="5.6" longitude="27.46667" country.iso2="SS" feature_code="PPL" state.geoname_id="408656" timezone="Africa/Juba" />
+  <City geoname_id="367927" name="Rumbek" latitude="6.80619" longitude="29.67742" country.iso2="SS" feature_code="PPLA" state.geoname_id="408647" timezone="Africa/Juba" />
+  <City geoname_id="368246" name="Raja" latitude="8.4675" longitude="25.67833" country.iso2="SS" feature_code="PPL" state.geoname_id="408657" timezone="Africa/Juba" />
+  <City geoname_id="370457" name="Maridi" latitude="4.91667" longitude="29.46944" country.iso2="SS" feature_code="PPL" state.geoname_id="408656" timezone="Africa/Juba" />
+  <City geoname_id="370737" name="Malakal" latitude="9.53342" longitude="31.66049" country.iso2="SS" feature_code="PPLA" state.geoname_id="381229" timezone="Africa/Juba" />
+  <City geoname_id="371466" name="Leer" latitude="8.30306" longitude="30.14056" country.iso2="SS" feature_code="PPL" state.geoname_id="408650" timezone="Africa/Juba" />
+  <City geoname_id="371712" name="Kuacjok" latitude="8.30278" longitude="27.98" country.iso2="SS" feature_code="PPLA" state.geoname_id="408670" timezone="Africa/Juba" />
+  <City geoname_id="372299" name="Kodok" latitude="9.88889" longitude="32.10944" country.iso2="SS" feature_code="PPL" state.geoname_id="381229" timezone="Africa/Juba" />
+  <City geoname_id="372884" name="Kapoeta" latitude="4.77222" longitude="33.59139" country.iso2="SS" feature_code="PPL" state.geoname_id="408668" timezone="Africa/Juba" />
+  <City geoname_id="373130" name="Kafia Kingi" latitude="9.27345" longitude="24.41701" country.iso2="SS" feature_code="PPL" state.geoname_id="408657" timezone="Africa/Juba" />
+  <City geoname_id="373303" name="Juba" latitude="4.85165" longitude="31.58247" country.iso2="SS" feature_code="PPLC" state.geoname_id="408655" timezone="Africa/Juba" />
+  <City geoname_id="374739" name="Gogrial" latitude="8.53324" longitude="28.10037" country.iso2="SS" feature_code="PPL" state.geoname_id="408670" timezone="Africa/Juba" />
+  <City geoname_id="375495" name="Pajok" latitude="3.86512" longitude="32.48212" country.iso2="SS" feature_code="PPL" state.geoname_id="408668" timezone="Africa/Juba" />
+  <City geoname_id="377241" name="Bor" latitude="6.20889" longitude="31.55861" country.iso2="SS" feature_code="PPLA" state.geoname_id="408662" timezone="Africa/Juba" />
+  <City geoname_id="377472" name="Bentiu" latitude="9.25722" longitude="29.79833" country.iso2="SS" feature_code="PPLA" state.geoname_id="408650" timezone="Africa/Juba" />
+</SeedData>

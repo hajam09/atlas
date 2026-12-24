@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XOF" name="CFA Franc BCEAO" />
+  <Country geoname_id="2361809" name="Burkina Faso" iso2="BF" iso3="BFA" numeric_code="854" currency.code="XOF" capital="Ouagadougou" continent="AF" dialling_code="226" languages="fr-BF,mos" timezones="Africa/Ouagadougou" neighbours.iso2="NE,BJ,GH,CI,TG,ML" latitude="12.5" longitude="-1.66667" />
+  <State geoname_id="6930701" name="Boucle du Mouhoun" country.iso2="BF" code="BF.01" type="ADM1" latitude="12.47203" longitude="-3.47305" />
+  <State geoname_id="6930703" name="Cascades Region" country.iso2="BF" code="BF.02" type="ADM1" latitude="10.38" longitude="-4.5" />
+  <State geoname_id="6930704" name="Centre" country.iso2="BF" code="BF.03" type="ADM1" latitude="12.37874" longitude="-1.53276" />
+  <State geoname_id="6930705" name="Centre-Est" country.iso2="BF" code="BF.04" type="ADM1" latitude="11.78922" longitude="-0.35706" />
+  <State geoname_id="6930706" name="Centre-Nord" country.iso2="BF" code="BF.05" type="ADM1" latitude="13.09829" longitude="-1.0855" />
+  <State geoname_id="6930707" name="Centre-Ouest" country.iso2="BF" code="BF.06" type="ADM1" latitude="12.25488" longitude="-2.36876" />
+  <State geoname_id="6930708" name="Centre-Sud" country.iso2="BF" code="BF.07" type="ADM1" latitude="11.67132" longitude="-1.07374" />
+  <State geoname_id="6930709" name="Est" country.iso2="BF" code="BF.08" type="ADM1" latitude="12.06308" longitude="0.36349" />
+  <State geoname_id="6930710" name="Hauts-Bassins" country.iso2="BF" code="BF.09" type="ADM1" latitude="11.28" longitude="-4.32" />
+  <State geoname_id="6930711" name="Nord" country.iso2="BF" code="BF.10" type="ADM1" latitude="13.58809" longitude="-2.4212" />
+  <State geoname_id="6930712" name="Plateau-Central" country.iso2="BF" code="BF.11" type="ADM1" latitude="12.58774" longitude="-1.30102" />
+  <State geoname_id="6930713" name="Sahel" country.iso2="BF" code="BF.12" type="ADM1" latitude="14.03351" longitude="-0.04575" />
+  <State geoname_id="6930714" name="Sud-Ouest" country.iso2="BF" code="BF.13" type="ADM1" latitude="10.5" longitude="-3.2" />
+  <City geoname_id="2353197" name="Zorgo" latitude="12.24922" longitude="-0.61527" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2353238" name="Zitenga" latitude="12.74846" longitude="-1.30989" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2353257" name="Ziniaré" latitude="12.58236" longitude="-1.29753" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2353332" name="Zinguédéssé" latitude="12.24661" longitude="-1.58402" country.iso2="BF" feature_code="PPL" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2353436" name="Zabré" latitude="11.1825" longitude="-0.63222" country.iso2="BF" feature_code="PPL" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2353670" name="Yalgo" latitude="12.93333" longitude="-0.85" country.iso2="BF" feature_code="PPL" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2353688" name="Yako" latitude="12.9591" longitude="-2.26075" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930711" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354176" name="Tougan" latitude="13.07237" longitude="-3.06939" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354265" name="Toma" latitude="12.75844" longitude="-2.89879" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354319" name="Toéghin" latitude="12.8159" longitude="-1.72763" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354340" name="Tô" latitude="11.44379" longitude="-2.22548" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354349" name="Titao" latitude="13.76667" longitude="-2.06667" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930711" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354351" name="Tita" latitude="11.92092" longitude="-2.51536" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354675" name="Tenkodogo" latitude="11.78442" longitude="-0.37184" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2354971" name="Tanghin-Dassouri" latitude="12.27256" longitude="-1.71704" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355221" name="Sourgoubila" latitude="12.41462" longitude="-1.80644" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355404" name="Solenzo" latitude="12.1808" longitude="-4.07826" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355548" name="Sindou" latitude="10.66667" longitude="-5.16667" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930703" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355649" name="Siglé" latitude="12.55618" longitude="-1.88775" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355662" name="Sièn" latitude="12.6926" longitude="-2.8987" country.iso2="BF" feature_code="PPL" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355803" name="Sebba" latitude="13.43641" longitude="0.53044" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355869" name="Sapouy" latitude="11.55444" longitude="-1.77361" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355872" name="Saponé" latitude="12.05356" longitude="-1.60491" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2355886" name="Saonré" latitude="12.2751" longitude="-1.57692" country.iso2="BF" feature_code="PPL" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356032" name="Sam" latitude="12.08085" longitude="-2.00415" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356136" name="Sabou" latitude="12.06667" longitude="-2.23333" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356157" name="Saaba" latitude="12.37136" longitude="-1.41468" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356228" name="Réo" latitude="12.31963" longitude="-2.47094" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356300" name="Pouytenga" latitude="12.25162" longitude="-0.42565" country.iso2="BF" feature_code="PPL" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356436" name="Nagréongo" latitude="12.47847" longitude="-1.20129" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356454" name="Pô" latitude="11.16972" longitude="-1.145" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356459" name="Pitmoaga" latitude="12.24564" longitude="-1.88148" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356467" name="Pissila" latitude="13.16417" longitude="-0.8225" country.iso2="BF" feature_code="PPL" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356738" name="Pama" latitude="11.24972" longitude="0.7075" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356759" name="Pabré" latitude="12.52147" longitude="-1.58631" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356765" name="Pa" latitude="12.66667" longitude="-3.95" country.iso2="BF" feature_code="PPL" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356784" name="Oursi" latitude="14.67553" longitude="-0.46033" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2356792" name="Ourgou-Manéga" latitude="12.77994" longitude="-1.5077" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357012" name="Ouargaye" latitude="11.50202" longitude="0.05886" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357043" name="Ouahigouya" latitude="13.5769" longitude="-2.41786" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930711" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357048" name="Ouagadougou" latitude="12.36566" longitude="-1.53388" country.iso2="BF" feature_code="PPLC" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357062" name="Orodara" latitude="10.98115" longitude="-4.91885" country.iso2="BF" feature_code="PPL" state.geoname_id="6930710" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357095" name="Niou" latitude="12.76975" longitude="-1.93376" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357109" name="Nioko I" latitude="12.39501" longitude="-1.43861" country.iso2="BF" feature_code="PPL" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357163" name="Nouna" latitude="12.72939" longitude="-3.86305" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357371" name="Niangoloko" latitude="10.28333" longitude="-4.91667" country.iso2="BF" feature_code="PPL" state.geoname_id="6930703" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357392" name="Niaga" latitude="11.7" longitude="-3.15" country.iso2="BF" feature_code="PPL" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357487" name="Natiaboani" latitude="11.69917" longitude="0.50611" country.iso2="BF" feature_code="PPL" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357560" name="Nanoro" latitude="12.68662" longitude="-2.19375" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357561" name="Nanom" latitude="12.1" longitude="-0.71667" country.iso2="BF" feature_code="PPL" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357801" name="Koubri" latitude="12.19785" longitude="-1.40662" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2357931" name="Mogtédo" latitude="12.28444" longitude="-0.83722" country.iso2="BF" feature_code="PPL" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358095" name="Mangodara" latitude="9.90238" longitude="-4.3576" country.iso2="BF" feature_code="PPL" state.geoname_id="6930703" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358100" name="Manga" latitude="11.66496" longitude="-1.06977" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358109" name="Mané" latitude="12.98836" longitude="-1.34434" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358201" name="Loumbila" latitude="12.51863" longitude="-1.3734" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358382" name="Léo" latitude="11.10033" longitude="-2.10654" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358434" name="Laye" latitude="12.53118" longitude="-1.77684" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358738" name="Koupéla" latitude="12.17864" longitude="-0.35103" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358898" name="Kouka" latitude="13.4345" longitude="-1.61361" country.iso2="BF" feature_code="PPL" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2358946" name="Koudougou" latitude="12.25188" longitude="-2.36694" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359042" name="Korsimoro" latitude="12.82506" longitude="-1.06737" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359142" name="Kongoussi" latitude="13.32583" longitude="-1.53472" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359200" name="Komsilga" latitude="12.18653" longitude="-1.63379" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359214" name="Komki-Ipala" latitude="12.18279" longitude="-1.79131" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930704" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359227" name="Kombissiri" latitude="12.06884" longitude="-1.33644" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359317" name="Kokologo" latitude="12.19392" longitude="-1.87687" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359495" name="Kindi" latitude="12.4386" longitude="-2.03279" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359606" name="Kayao" latitude="12.01295" longitude="-1.8419" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359608" name="Kaya" latitude="13.0883" longitude="-1.08368" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2359695" name="Karankasso" latitude="11.22191" longitude="-4.64423" country.iso2="BF" feature_code="PPL" state.geoname_id="6930710" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360073" name="Houndé" latitude="11.5" longitude="-3.51667" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930710" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360210" name="Gousi" latitude="12.6561" longitude="-2.7953" country.iso2="BF" feature_code="PPL" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360238" name="Gourcy" latitude="13.20776" longitude="-2.35893" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930711" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360286" name="Goulouré" latitude="12.23484" longitude="-1.93394" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360372" name="Gorom-Gorom" latitude="14.4429" longitude="-0.23468" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360511" name="Gonna" latitude="13.60603" longitude="-2.86633" country.iso2="BF" feature_code="PPL" state.geoname_id="6930711" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360541" name="Gayéri" latitude="12.64824" longitude="0.49314" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360615" name="Garango" latitude="11.8" longitude="-0.55056" country.iso2="BF" feature_code="PPL" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360620" name="Gaoua" latitude="10.33137" longitude="-3.18202" country.iso2="BF" feature_code="PPL" state.geoname_id="6930714" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360621" name="Gaongo" latitude="12.00414" longitude="-1.16455" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360626" name="Gao" latitude="11.64967" longitude="-2.17777" country.iso2="BF" feature_code="PPL" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360855" name="Fara Department" latitude="11.52941" longitude="-2.76797" country.iso2="BF" feature_code="PPL" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2360886" name="Fada N'gourma" latitude="12.06157" longitude="0.35843" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361082" name="Dori" latitude="14.03326" longitude="-0.03333" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361177" name="Djibo" latitude="14.09864" longitude="-1.62665" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361342" name="Diébougou" latitude="10.96209" longitude="-3.24967" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930714" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361373" name="Diapaga" latitude="12.0729" longitude="1.78835" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361444" name="Déou" latitude="14.60084" longitude="-0.71901" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361477" name="Dédougou" latitude="12.4636" longitude="-3.46075" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361567" name="Dapélogo" latitude="12.67274" longitude="-1.53907" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361586" name="Dano" latitude="11.1464" longitude="-3.05784" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930714" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361778" name="Gomboussougou" latitude="11.42611" longitude="-0.77278" country.iso2="BF" feature_code="PPL" state.geoname_id="6930708" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361836" name="Boussouma" latitude="12.91069" longitude="-1.0819" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361845" name="Boussé" latitude="12.66121" longitude="-1.89515" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361853" name="Bourzanga" latitude="13.67806" longitude="-1.54611" country.iso2="BF" feature_code="PPL" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2361946" name="Boulsa" latitude="12.66664" longitude="-0.57469" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930706" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362150" name="Boromo" latitude="11.74542" longitude="-2.93006" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362323" name="Bogandé" latitude="12.97711" longitude="-0.14661" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362344" name="Bobo-Dioulasso" latitude="11.18064" longitude="-4.29489" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930710" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362376" name="Bittou" latitude="11.25806" longitude="-0.30611" country.iso2="BF" feature_code="PPL" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362458" name="Bingo" latitude="12.30092" longitude="-1.8348" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930707" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362498" name="Bilanga" latitude="12.54652" longitude="-0.02438" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362626" name="Béguédo" latitude="11.78083" longitude="-0.73389" country.iso2="BF" feature_code="PPL" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362669" name="Batié" latitude="9.88333" longitude="-2.91667" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930714" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362740" name="Barogo" latitude="12.55" longitude="-0.96667" country.iso2="BF" feature_code="PPL" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362781" name="Barani" latitude="13.1691" longitude="-3.8899" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362909" name="Banfora" latitude="10.64064" longitude="-4.75285" country.iso2="BF" feature_code="PPLA" state.geoname_id="6930703" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2362970" name="Bama" latitude="12.03946" longitude="-4.40177" country.iso2="BF" feature_code="PPL" state.geoname_id="6930701" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2363174" name="Aribinda" latitude="14.22963" longitude="-0.86537" country.iso2="BF" feature_code="PPL" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2363246" name="Absouya" latitude="12.6406" longitude="-1.05426" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930712" timezone="Africa/Ouagadougou" />
+  <City geoname_id="2596769" name="Tin-Akoff" latitude="14.96549" longitude="-0.16335" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="10342754" name="Mani" latitude="13.25833" longitude="-0.21306" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="12076761" name="Boundoré" latitude="13.44114" longitude="0.90735" country.iso2="BF" feature_code="PPLA3" state.geoname_id="6930713" timezone="Africa/Ouagadougou" />
+  <City geoname_id="12217144" name="Namponkoré" latitude="11.73748" longitude="1.77718" country.iso2="BF" feature_code="PPL" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="12640343" name="Cinkansé" latitude="11.11857" longitude="0.00993" country.iso2="BF" feature_code="PPL" state.geoname_id="6930705" timezone="Africa/Ouagadougou" />
+  <City geoname_id="12640344" name="Kompienga" latitude="11.08169" longitude="0.72365" country.iso2="BF" feature_code="PPLA2" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+  <City geoname_id="13545848" name="Kiougou-Kandaga" latitude="11.79258" longitude="0.07531" country.iso2="BF" feature_code="PPL" state.geoname_id="6930709" timezone="Africa/Ouagadougou" />
+</SeedData>

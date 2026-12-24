@@ -1,0 +1,1009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ZAR" name="Rand" />
+  <Country geoname_id="953987" name="South Africa" iso2="ZA" iso3="ZAF" numeric_code="710" currency.code="ZAR" capital="Pretoria" continent="AF" dialling_code="27" languages="zu,xh,af,nso,en-ZA,tn,st,ts,ss,ve,nr" timezones="Africa/Johannesburg" neighbours.iso2="ZW,SZ,MZ,BW,NA,LS" latitude="-29" longitude="24" />
+  <State geoname_id="967573" name="Free State" country.iso2="ZA" code="ZA.03" type="ADM1" latitude="-29" longitude="26" />
+  <State geoname_id="972062" name="KwaZulu-Natal" country.iso2="ZA" code="ZA.02" type="ADM1" latitude="-29" longitude="30" />
+  <State geoname_id="1085593" name="Eastern Cape" country.iso2="ZA" code="ZA.05" type="ADM1" latitude="-32" longitude="26" />
+  <State geoname_id="1085594" name="Gauteng" country.iso2="ZA" code="ZA.06" type="ADM1" latitude="-26.08333" longitude="28.25" />
+  <State geoname_id="1085595" name="Mpumalanga" country.iso2="ZA" code="ZA.07" type="ADM1" latitude="-26" longitude="30" />
+  <State geoname_id="1085596" name="Northern Cape" country.iso2="ZA" code="ZA.08" type="ADM1" latitude="-29.5" longitude="22" />
+  <State geoname_id="1085597" name="Limpopo" country.iso2="ZA" code="ZA.09" type="ADM1" latitude="-24" longitude="29.5" />
+  <State geoname_id="1085598" name="North West" country.iso2="ZA" code="ZA.10" type="ADM1" latitude="-26.5" longitude="26" />
+  <State geoname_id="1085599" name="Western Cape" country.iso2="ZA" code="ZA.11" type="ADM1" latitude="-34" longitude="20" />
+  <City geoname_id="936374" name="Roodepoort" latitude="-26.1625" longitude="27.8725" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="936953" name="Zoar" latitude="-33.4956" longitude="21.44373" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="937136" name="Zeerust" latitude="-25.53695" longitude="26.07512" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="937246" name="Zastron" latitude="-30.30225" longitude="27.08395" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="937796" name="Xanthia" latitude="-24.83429" longitude="31.14858" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="938457" name="Wolmaransstad" latitude="-27.1974" longitude="25.98311" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="938640" name="Wittedrif" latitude="-34.00422" longitude="23.33175" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="938694" name="White River" latitude="-25.33177" longitude="31.01166" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="938753" name="Witpoort" latitude="-27.17179" longitude="26.12699" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="939270" name="Emalahleni" latitude="-25.87133" longitude="29.23323" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="939340" name="Winterton" latitude="-28.81229" longitude="29.54123" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="939608" name="Winburg" latitude="-28.51805" longitude="27.00933" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="939658" name="Willowvale" latitude="-32.26588" longitude="28.50727" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="939676" name="Willowmore" latitude="-33.29265" longitude="23.48954" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="939702" name="Williston" latitude="-31.34048" longitude="20.91544" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="939930" name="Wilderness" latitude="-33.99385" longitude="22.57574" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="940186" name="Whittlesea" latitude="-32.17588" longitude="26.82437" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="940316" name="Westonaria" latitude="-26.31905" longitude="27.6486" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="940364" name="Western Areas" latitude="-26.35" longitude="27.7" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="940394" name="Westbrook" latitude="-29.59215" longitude="31.16549" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="940424" name="Wesselsbron" latitude="-27.8549" longitude="26.36583" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="940438" name="Wesley" latitude="-33.31949" longitude="27.33962" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="940477" name="Wepener" latitude="-29.72866" longitude="27.03805" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="940509" name="Wembesi" latitude="-29.04912" longitude="29.78232" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="940522" name="Welverdiend" latitude="-26.38752" longitude="27.27789" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="940524" name="Welverdiend" latitude="-24.58007" longitude="31.32559" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="940909" name="Welkom" latitude="-27.97742" longitude="26.73506" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="941335" name="Weenen" latitude="-28.84918" longitude="30.07722" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="941458" name="Waterval" latitude="-27.78333" longitude="30.26667" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="941914" name="Wasbank" latitude="-28.31314" longitude="30.10652" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="941923" name="Wartburg" latitude="-29.43184" longitude="30.57567" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="941931" name="Warrenton" latitude="-28.11396" longitude="24.84753" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="941966" name="Bela Bela" latitude="-24.88333" longitude="28.28333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="941976" name="Warden" latitude="-27.85452" longitude="28.9653" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="942097" name="Walkerville" latitude="-26.42093" longitude="27.95251" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="942112" name="Wales" latitude="-24.7" longitude="30.98333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="942136" name="Wakkerstroom" latitude="-27.35493" longitude="30.14384" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="942206" name="Arniston" latitude="-34.66739" longitude="20.23086" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="942245" name="Waay Hoek" latitude="-28.53333" longitude="30.1" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="942470" name="Vryheid" latitude="-27.76952" longitude="30.79165" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="942511" name="Vryburg" latitude="-26.95659" longitude="24.7284" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="942683" name="Vredefort" latitude="-27.00805" longitude="27.3646" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="942701" name="Vrede" latitude="-27.42573" longitude="29.16585" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="943032" name="Volksrust" latitude="-27.36541" longitude="29.88175" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="943882" name="Virginia" latitude="-28.10391" longitude="26.86593" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="943937" name="Villiers" latitude="-27.03026" longitude="28.60061" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="943960" name="Viljoenskroon" latitude="-27.20841" longitude="26.94855" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="944024" name="Victoria West" latitude="-31.40364" longitude="23.11461" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="944263" name="Verkeerdevlei" latitude="-28.83264" longitude="26.7777" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="944380" name="Verena" latitude="-25.48251" longitude="29.02763" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="944385" name="Vereeniging" latitude="-26.67313" longitude="27.92615" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="944480" name="Venterstad" latitude="-30.77619" longitude="25.79923" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="944531" name="Ventersdorp" latitude="-26.31401" longitude="26.82223" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="944540" name="Ventersburg" latitude="-28.08561" longitude="27.13814" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="944774" name="Van Wyksvlei" latitude="-30.35101" longitude="21.82498" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="944840" name="Van Stadensrus" latitude="-29.98737" longitude="27.0163" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="944986" name="Vanderbijlpark" latitude="-26.71171" longitude="27.83795" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="945141" name="Vaalwater" latitude="-24.2957" longitude="28.11415" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="945813" name="Utrecht" latitude="-27.65862" longitude="30.32166" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="945945" name="Upington" latitude="-28.44776" longitude="21.25612" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="945970" name="Uniondale" latitude="-33.65895" longitude="23.12317" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="945995" name="Underberg" latitude="-29.79084" longitude="29.49448" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="946010" name="eMuziwezinto" latitude="-30.31002" longitude="30.66275" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="946058" name="Mthatha" latitude="-31.58893" longitude="28.78443" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="946128" name="eMkhomazi" latitude="-30.20672" longitude="30.79641" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="946218" name="eMdloti" latitude="-29.66319" longitude="31.12103" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="946257" name="Ulundi" latitude="-28.33523" longitude="31.41617" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="946877" name="Kariega" latitude="-33.75562" longitude="25.40074" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="946932" name="Ugie" latitude="-31.19809" longitude="28.23351" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="946973" name="Tzaneen" latitude="-23.83322" longitude="30.16351" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="946981" name="Tyusha" latitude="-32.76494" longitude="27.318" country.iso2="ZA" feature_code="PPLL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="947187" name="Tweespruit" latitude="-29.18521" longitude="27.03189" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="947267" name="Tweeling" latitude="-27.55513" longitude="28.51609" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="947486" name="Tutuka" latitude="-26.77695" longitude="29.35266" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="947666" name="Tugela Ferry" latitude="-28.74649" longitude="30.45126" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="947679" name="Tugela" latitude="-29.17949" longitude="31.41695" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="947723" name="Tswafeng" latitude="-24.77028" longitude="30.97528" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="947730" name="Tsomo" latitude="-32.03679" longitude="27.81994" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="947739" name="Tsolo" latitude="-31.30781" longitude="28.75541" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="947846" name="Tshituni" latitude="-22.90384" longitude="30.03487" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="947962" name="Tshandama" latitude="-22.74567" longitude="30.50933" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="948099" name="Trompsburg" latitude="-30.03363" longitude="25.78041" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="948130" name="Trichardt" latitude="-26.49155" longitude="29.22878" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="948293" name="Touwsrivier" latitude="-33.33826" longitude="20.03092" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="948468" name="Tongaat" latitude="-29.57366" longitude="31.11552" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="948542" name="Tokoza" latitude="-26.36" longitude="28.129" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="949023" name="Thulani" latitude="-24.63847" longitude="31.41237" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="949026" name="Thulamahashi" latitude="-24.72459" longitude="31.19939" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="949224" name="Thohoyandou" latitude="-22.94564" longitude="30.48497" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="949282" name="Theunissen" latitude="-28.41098" longitude="26.70107" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="949683" name="Thabazimbi" latitude="-24.59165" longitude="27.41155" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="949703" name="Thaba Nchu" latitude="-29.20932" longitude="26.83898" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="949880" name="Thembisa" latitude="-25.99636" longitude="28.2268" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="949923" name="Teko Springs" latitude="-32.37664" longitude="28.30316" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="950002" name="Taung" latitude="-27.53113" longitude="24.78659" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="950037" name="Tarkastad" latitude="-32.00893" longitude="26.25935" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="950468" name="Ntabankulu" latitude="-30.95901" longitude="29.30297" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="950709" name="Swellendam" latitude="-34.02262" longitude="20.44171" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="950833" name="Swartruggens" latitude="-25.65021" longitude="26.68856" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="951046" name="Swartklip" latitude="-24.93603" longitude="27.15838" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="951242" name="Suurbraak" latitude="-34.00442" longitude="20.65432" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="951441" name="Sundumbili" latitude="-29.13371" longitude="31.39752" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="951650" name="Stutterheim" latitude="-32.57076" longitude="27.42396" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="951787" name="Struisbaai" latitude="-34.80365" longitude="20.05474" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="951910" name="Stormsrivier" latitude="-33.97041" longitude="23.88247" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="952192" name="Stilfontein" latitude="-26.84493" longitude="26.76829" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="952200" name="Stilbaai" latitude="-34.3693" longitude="21.40748" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="952213" name="Steytlerville" latitude="-33.33274" longitude="24.34539" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="952224" name="Steynsrus" latitude="-27.95333" longitude="27.56394" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="952249" name="Steynsburg" latitude="-31.29565" longitude="25.82338" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="952301" name="Sterkstroom" latitude="-31.55714" longitude="26.55417" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="952523" name="Stella" latitude="-26.55298" longitude="24.86683" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="952681" name="Steelpoort" latitude="-24.73118" longitude="30.20584" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="952734" name="KwaDukuza" latitude="-29.32816" longitude="31.28954" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="952747" name="Standerton" latitude="-26.93366" longitude="29.24152" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="952865" name="Springs" latitude="-26.25" longitude="28.4" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="952869" name="Springs" latitude="-26.25837" longitude="28.47173" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="952906" name="Springfontein" latitude="-30.26391" longitude="25.70401" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="953781" name="Soweto" latitude="-26.26781" longitude="27.85849" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="953979" name="Southbroom" latitude="-30.91414" longitude="30.32701" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="954013" name="Soshanguve" latitude="-25.47288" longitude="28.09919" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="954161" name="Somerset East" latitude="-32.72173" longitude="25.58804" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="954486" name="Smithfield" latitude="-30.21366" longitude="26.5307" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="955313" name="Siyabuswa" latitude="-25.11319" longitude="29.04454" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="956128" name="Sheepmoor" latitude="-26.71738" longitude="30.29916" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="956232" name="Shakaskraal" latitude="-29.44931" longitude="31.21532" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="956253" name="Sezela" latitude="-30.40605" longitude="30.68094" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="956254" name="Seymour" latitude="-32.55571" longitude="26.76534" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="956507" name="Senekal" latitude="-28.31971" longitude="27.62082" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="956754" name="Sedgefield" latitude="-34.0211" longitude="22.8055" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="956767" name="Secunda" latitude="-26.55" longitude="29.16667" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="956806" name="Sebayeng" latitude="-23.75827" longitude="29.66707" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="956878" name="Scottburgh" latitude="-30.28666" longitude="30.75316" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="956907" name="Schweizer-Reneke" latitude="-27.18871" longitude="25.32931" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="956945" name="Hlengesha" latitude="-25.74932" longitude="31.54034" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="957178" name="Schoemansdal" latitude="-25.70866" longitude="31.51025" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="957487" name="Sasolburg" latitude="-26.81358" longitude="27.81695" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="957592" name="Sannieshof" latitude="-26.52946" longitude="25.80894" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="957654" name="Sandton" latitude="-26.104" longitude="28.054" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="957811" name="Sandown" latitude="-26.10581" longitude="28.06183" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="957995" name="Sanddrif" latitude="-33.98298" longitude="23.99581" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="958273" name="Saint Lucia" latitude="-28.37622" longitude="32.41181" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="958441" name="Sabie" latitude="-25.0999" longitude="30.78001" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="958724" name="Rustenburg" latitude="-25.66756" longitude="27.24208" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="959018" name="Rouxville" latitude="-30.41827" longitude="26.83656" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="959172" name="Rosendal" latitude="-28.50481" longitude="27.93293" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="959290" name="Roossenekal" latitude="-25.19311" longitude="29.92544" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="960109" name="Rooiboklaagte B" latitude="-24.66173" longitude="31.05886" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="960144" name="Rooiberg" latitude="-24.77777" longitude="27.73337" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="961152" name="Riversdale" latitude="-34.09345" longitude="21.25725" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="961226" name="Ritchie" latitude="-29.03801" longitude="24.60278" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="961327" name="Rietvlei" latitude="-30.5105" longitude="29.82637" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="961712" name="Rietkuil" latitude="-25.93401" longitude="29.81168" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="962251" name="Rietbron" latitude="-32.90194" longitude="23.15084" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="962330" name="Richmond" latitude="-29.87196" longitude="30.27235" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="962367" name="Richards Bay" latitude="-28.78301" longitude="32.03768" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="962529" name="Rheenendal" latitude="-33.95" longitude="22.95" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="962847" name="Reitz" latitude="-27.80138" longitude="28.42726" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="962994" name="Reddersburg" latitude="-29.65301" longitude="26.16773" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="963049" name="Rayton" latitude="-25.73917" longitude="28.53338" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="963230" name="Randfontein" latitude="-26.1844" longitude="27.70203" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="963241" name="Randburg" latitude="-26.0941" longitude="28.00123" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="963488" name="Qumbu" latitude="-31.16304" longitude="28.87056" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="963516" name="Queenstown" latitude="-31.89756" longitude="26.87533" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="963525" name="Queensdale" latitude="-31.87101" longitude="26.97862" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="964078" name="Prince Albert" latitude="-33.22476" longitude="22.02673" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="964090" name="Prieska" latitude="-29.66803" longitude="22.74251" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="964137" name="Pretoria" latitude="-25.74486" longitude="28.18783" country.iso2="ZA" feature_code="PPLC" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="964315" name="Mokopane" latitude="-24.19436" longitude="29.00974" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="964349" name="Potchefstroom" latitude="-26.71667" longitude="27.1" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="964363" name="Postmasburg" latitude="-28.33392" longitude="23.06541" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="964406" name="Port Shepstone" latitude="-30.74137" longitude="30.45499" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="964408" name="Port Saint John’s" latitude="-31.62291" longitude="29.54477" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="964420" name="Gqeberha" latitude="-33.96109" longitude="25.61494" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="964424" name="Port Edward" latitude="-31.05067" longitude="30.22799" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="964432" name="Port Alfred" latitude="-33.58601" longitude="26.88329" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="964574" name="Pongola" latitude="-27.37808" longitude="31.61904" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="964596" name="Pomfret" latitude="-25.8156" longitude="23.52442" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="964599" name="Solomon Linda" latitude="-28.55393" longitude="30.42642" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="964712" name="Plettenberg Bay" latitude="-34.05274" longitude="23.3716" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="965154" name="Pinetown" latitude="-29.82068" longitude="30.88674" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="965179" name="Pilgrim’s Rest" latitude="-24.90502" longitude="30.75333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="965241" name="Piet Retief" latitude="-27.00706" longitude="30.81323" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="965245" name="Piet Plessis" latitude="-26.16353" longitude="24.41192" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="965289" name="Polokwane" latitude="-23.90449" longitude="29.46885" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="965301" name="Pietermaritzburg" latitude="-29.61679" longitude="30.39278" country.iso2="ZA" feature_code="PPLA" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="965330" name="Pienaarsrivier" latitude="-25.20417" longitude="28.30111" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="965401" name="Phuthaditjhaba" latitude="-28.52423" longitude="28.81582" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="965471" name="Philipstown" latitude="-30.43733" longitude="24.47261" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="965478" name="Philippolis" latitude="-30.26556" longitude="25.27427" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="965528" name="Phalaborwa" latitude="-23.94299" longitude="31.14107" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="965564" name="Petrusville" latitude="-30.08113" longitude="24.6593" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="965571" name="Mamafubedu" latitude="-27.66606" longitude="28.13132" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="965581" name="Petrusburg" latitude="-29.11597" longitude="25.41435" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="965722" name="Perdekop" latitude="-27.16575" longitude="29.62364" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="965925" name="Penge" latitude="-24.38689" longitude="30.2884" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="966007" name="Peddie" latitude="-33.20059" longitude="27.11385" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="966012" name="Pearston" latitude="-32.5822" longitude="25.13832" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="966058" name="Paul Roux" latitude="-28.29747" longitude="27.95042" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="966060" name="Paulpietersburg" latitude="-27.42426" longitude="30.81689" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="966134" name="Paterson" latitude="-33.44064" longitude="25.9741" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="966137" name="Patensie" latitude="-33.76007" longitude="24.81383" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="966166" name="Parys" latitude="-26.9033" longitude="27.45727" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="966380" name="Pampierstad" latitude="-27.78324" longitude="24.68768" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="967106" name="Oudtshoorn" latitude="-33.60047" longitude="22.19955" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="967238" name="Ottosdal" latitude="-26.80908" longitude="26.00538" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="967476" name="Orkney" latitude="-26.98023" longitude="26.67272" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="967511" name="Oranjeville" latitude="-26.99379" longitude="28.20967" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="967542" name="Orania" latitude="-29.81381" longitude="24.41205" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="967580" name="Orange Farm" latitude="-26.48333" longitude="27.86667" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="968442" name="Ogies" latitude="-26.04877" longitude="29.06391" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="968477" name="Odendaalsrus" latitude="-27.87394" longitude="26.69072" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="968562" name="Oakley" latitude="-24.92682" longitude="31.22888" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="968665" name="Modimolle" latitude="-24.7" longitude="28.4" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="969454" name="Nqutu" latitude="-28.21216" longitude="30.67542" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="969515" name="Ngqamakhwe" latitude="-32.19648" longitude="27.93807" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="969582" name="Noupoort" latitude="-31.18736" longitude="24.94991" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="969619" name="Nottingham Road" latitude="-29.35" longitude="29.98333" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="969698" name="Northam" latitude="-24.95775" longitude="27.26543" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="970133" name="Nongoma" latitude="-27.90968" longitude="31.64817" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="970148" name="Nondweni" latitude="-28.19228" longitude="30.81955" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="970341" name="Nkowakowa" latitude="-23.88782" longitude="30.28708" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="970480" name="Nkandla" latitude="-28.6207" longitude="31.09067" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="970566" name="Nigel" latitude="-26.43138" longitude="28.47713" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="970641" name="Nieu-Bethesda" latitude="-31.867" longitude="24.55499" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="971016" name="Ngqeleni" latitude="-31.67315" longitude="29.03327" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="971233" name="Ngagane" latitude="-27.84017" longitude="29.99771" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="971377" name="New Hanover" latitude="-29.35519" longitude="30.52801" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="971393" name="New Forest A" latitude="-24.74512" longitude="31.11911" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="971421" name="Newcastle" latitude="-27.75796" longitude="29.9318" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="971441" name="New Brighton" latitude="-33.89909" longitude="25.60341" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="971534" name="Mbombela" latitude="-25.47512" longitude="30.96935" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="971541" name="Nelspoort" latitude="-32.093" longitude="23.007" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="971669" name="Ndwedwe" latitude="-29.51686" longitude="30.92687" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="972147" name="Namakgale" latitude="-23.93399" longitude="31.03119" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="972206" name="Mookgophong" latitude="-24.51667" longitude="28.71667" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="972512" name="Mutale" latitude="-22.46972" longitude="30.87533" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="972549" name="Murraysburg" latitude="-31.96046" longitude="23.76204" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="972572" name="Murchison" latitude="-23.90209" longitude="30.69097" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="972673" name="Muldersdriseloop" latitude="-26.03673" longitude="27.83798" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="972787" name="Mtunzini" latitude="-28.95657" longitude="31.75431" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="972803" name="Mtubatuba" latitude="-28.41789" longitude="32.18483" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="972870" name="Mtititi" latitude="-23.09269" longitude="30.89928" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="973061" name="Mqanduli" latitude="-31.81919" longitude="28.76175" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="973111" name="Mpumalanga" latitude="-29.81292" longitude="30.63646" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="973139" name="Mpophomeni" latitude="-29.56822" longitude="30.18618" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="973350" name="Mpakeni" latitude="-25.48562" longitude="31.26075" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="973525" name="Mount Frere" latitude="-30.90173" longitude="28.99238" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="973527" name="Tlokoeng" latitude="-30.69268" longitude="28.5061" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="973551" name="Mount Ayliff" latitude="-30.80821" longitude="29.36644" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="973676" name="Motetema" latitude="-25.09468" longitude="29.46186" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="973709" name="Mossel Bay" latitude="-34.18307" longitude="22.14605" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="973816" name="Morolaneng" latitude="-24.75609" longitude="30.97452" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="973873" name="Morgenzon" latitude="-26.737" longitude="29.61774" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="974222" name="Mooi River" latitude="-29.20824" longitude="29.9946" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="974331" name="Mooinooi" latitude="-25.74892" longitude="27.55564" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="974611" name="Montagu" latitude="-33.78664" longitude="20.12106" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="974648" name="Monnakato" latitude="-25.35128" longitude="27.27377" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="974670" name="Mondlo" latitude="-27.98299" longitude="30.71769" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="974719" name="Molteno" latitude="-31.39675" longitude="26.36246" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="974738" name="Moloto South" latitude="-25.46279" longitude="28.65041" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="974742" name="Moloro" latitude="-24.61183" longitude="30.98003" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="974932" name="Mogwase" latitude="-25.27748" longitude="27.21605" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="974933" name="Mogwase" latitude="-25.18505" longitude="27.26654" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="975144" name="Modderfontein" latitude="-26.08909" longitude="28.16534" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="975404" name="Mmametlhake" latitude="-25.11222" longitude="28.55278" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="975436" name="Mmabatho" latitude="-25.85" longitude="25.63333" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="975509" name="eMkhuze" latitude="-27.62051" longitude="32.03385" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="975511" name="Mkuze" latitude="-27.61641" longitude="32.03861" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="975903" name="Migdol" latitude="-26.90414" longitude="25.45243" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="976009" name="Middledrift" latitude="-32.81851" longitude="26.98812" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="976197" name="Middelplaas" latitude="-25.71808" longitude="31.55094" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="976358" name="Middelburg" latitude="-31.49285" longitude="25.00633" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="976361" name="Middelburg" latitude="-25.77507" longitude="29.46482" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="976764" name="Meyerton" latitude="-26.55987" longitude="28.0195" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="976901" name="Merweville" latitude="-32.66756" longitude="21.51554" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="976922" name="Merry Pebble Stream" latitude="-24.76647" longitude="31.21869" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="977086" name="Memel" latitude="-27.68159" longitude="29.56686" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="977135" name="Melmoth" latitude="-28.58664" longitude="31.39783" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="977169" name="Melkhoutfontein" latitude="-34.32673" longitude="21.42093" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="977302" name="Meetse" latitude="-24.85346" longitude="31.3416" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="977432" name="Mdantsane" latitude="-32.93324" longitude="27.77656" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="977907" name="Maviljan A" latitude="-24.84822" longitude="31.08832" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="977975" name="Matsulu" latitude="-25.52297" longitude="31.35693" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="978327" name="Matatiele" latitude="-30.34357" longitude="28.81161" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="978677" name="Marquard" latitude="-28.66449" longitude="27.43048" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="978786" name="Marite" latitude="-24.97161" longitude="31.11249" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="978895" name="Margate" latitude="-30.8636" longitude="30.37052" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="978944" name="Marble Hall" latitude="-24.96627" longitude="29.29068" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="979365" name="Mankoeng" latitude="-23.9" longitude="29.81667" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="979405" name="Manguzi" latitude="-26.99096" longitude="32.75102" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="979837" name="Malelane" latitude="-25.49489" longitude="31.50891" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="979910" name="Makwassie" latitude="-27.31564" longitude="25.99497" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="980101" name="Makapanstad" latitude="-25.24373" longitude="28.1262" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="980213" name="Maile" latitude="-25.44152" longitude="27.28165" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="980322" name="Mahlabatini" latitude="-28.25856" longitude="31.44052" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="980457" name="Magogeni" latitude="-25.78841" longitude="31.60758" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="980557" name="Magaliesburg" latitude="-25.9936" longitude="27.55619" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="980579" name="Magabeni" latitude="-30.17242" longitude="30.76566" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="980595" name="Mafikeng" latitude="-25.86522" longitude="25.64421" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="980632" name="Madyembeni" latitude="-24.76969" longitude="31.02818" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="980661" name="Madras A" latitude="-24.99106" longitude="31.14838" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="980703" name="Madikwe" latitude="-25.35397" longitude="26.53009" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="980798" name="Maclear" latitude="-31.07104" longitude="28.35183" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="980845" name="Machadodorp" latitude="-25.6688" longitude="30.2497" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="980921" name="Mabopane" latitude="-25.509" longitude="28.064" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="981158" name="Lydenburg" latitude="-25.09598" longitude="30.44393" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="981294" name="Lusikisiki" latitude="-31.36199" longitude="29.57328" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="981331" name="Luphisi" latitude="-25.40637" longitude="31.27893" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="981517" name="Ludlow" latitude="-24.66921" longitude="31.27929" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="981554" name="Luckhoff" latitude="-29.75023" longitude="24.78794" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="981782" name="Louwsburg" latitude="-27.57857" longitude="31.2894" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="981802" name="Louterwater" latitude="-33.80009" longitude="23.66382" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="981827" name="Louis Trichardt" latitude="-23.04385" longitude="29.90319" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="981906" name="Lothair" latitude="-26.38939" longitude="30.43526" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="982298" name="Masakeng" latitude="-24.81927" longitude="31.04765" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="982494" name="eMbangweni" latitude="-26.1401" longitude="30.78316" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="982701" name="Lindley" latitude="-27.8791" longitude="27.91348" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="982806" name="Lillydale" latitude="-24.86638" longitude="31.36893" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="982891" name="Lidgetton" latitude="-29.44047" longitude="30.09997" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="982899" name="Lichtenburg" latitude="-26.152" longitude="26.15968" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="982906" name="Libode" latitude="-31.54331" longitude="29.0164" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="983065" name="Leslie" latitude="-26.36737" longitude="28.9189" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="983151" name="Lenyenye" latitude="-23.97056" longitude="30.26965" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="983857" name="Leeupoort" latitude="-24.91651" longitude="27.73154" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="983988" name="Leeu-Gamka" latitude="-32.77423" longitude="21.9786" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="984012" name="Leeudoringstad" latitude="-27.23712" longitude="26.23514" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="984118" name="Thuli" latitude="-26.37087" longitude="28.91521" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="984655" name="Emtfuntini" latitude="-25.68406" longitude="31.637" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="984896" name="La Mercy" latitude="-29.63918" longitude="31.13106" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="984962" name="Laingsburg" latitude="-33.19495" longitude="20.85872" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="984998" name="Ladysmith" latitude="-28.55874" longitude="29.77896" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="985004" name="Lady Grey" latitude="-30.71084" longitude="27.21613" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="985011" name="Lady Frere" latitude="-31.70312" longitude="27.2329" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="985015" name="Ladybrand" latitude="-29.19448" longitude="27.45739" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="985020" name="Ladismith" latitude="-33.49331" longitude="21.26755" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="985609" name="KwaMbonambi" latitude="-28.59827" longitude="32.0894" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="985885" name="Kwaggafontein" latitude="-25.32729" longitude="28.94224" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="986083" name="Kutloanong" latitude="-27.83333" longitude="26.75" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="986134" name="Kuruman" latitude="-27.46353" longitude="23.43552" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="986717" name="Kruisfontein" latitude="-34.00333" longitude="24.73142" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="986822" name="Krugersdorp" latitude="-26.08577" longitude="27.77515" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="986846" name="Kroonstad" latitude="-27.65036" longitude="27.23488" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="987202" name="Kriel" latitude="-26.25" longitude="29.26" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="987298" name="Kranskop" latitude="-28.96667" longitude="30.86667" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="987452" name="Krakeelrivier" latitude="-33.81706" longitude="23.73596" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="987458" name="Kragbron" latitude="-26.90782" longitude="27.88731" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="987648" name="Koster" latitude="-25.86301" longitude="26.89756" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="987875" name="Koppies" latitude="-27.24179" longitude="27.57422" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="988265" name="Komga" latitude="-32.57704" longitude="27.892" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="988290" name="Komatipoort" latitude="-25.43321" longitude="31.95478" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="988295" name="Komati" latitude="-26.09548" longitude="29.4608" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="988356" name="Kokstad" latitude="-30.54723" longitude="29.42412" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="988429" name="Koffiefontein" latitude="-29.40661" longitude="25.00309" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="988698" name="Knysna" latitude="-34.03627" longitude="23.04713" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="989173" name="Klipplaat" latitude="-33.01907" longitude="24.34077" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="989921" name="Klerksdorp" latitude="-26.85213" longitude="26.66672" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="990802" name="Kirkwood" latitude="-33.39829" longitude="25.44279" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="990825" name="Kinross" latitude="-26.41663" longitude="29.08668" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="990849" name="Qonce" latitude="-32.88076" longitude="27.39377" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="990930" name="Kimberley" latitude="-28.73226" longitude="24.76232" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="991310" name="Kestell" latitude="-28.31094" longitude="28.7036" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="991353" name="Kenton" latitude="-33.66667" longitude="26.65" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="991359" name="Centane" latitude="-32.50598" longitude="28.31578" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="991396" name="Kenhardt" latitude="-29.34574" longitude="21.15786" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="991478" name="Keiskammahoek" latitude="-32.68248" longitude="27.15027" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="991485" name="Kei Road" latitude="-32.70548" longitude="27.54697" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="991488" name="Kei Mouth" latitude="-32.68197" longitude="28.37632" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="991664" name="Kathu" latitude="-27.69569" longitude="23.04929" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="992071" name="Kareedouw" latitude="-33.9528" longitude="24.29053" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="992385" name="Ka-Mhinga" latitude="-22.7577" longitude="30.89983" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="993014" name="Kakamas" latitude="-28.77341" longitude="20.6147" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="993507" name="Justicia" latitude="-24.88002" longitude="31.41316" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="993568" name="Jozini" latitude="-27.4296" longitude="32.06658" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="993612" name="Joubertina" latitude="-33.82547" longitude="23.85618" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="993800" name="Johannesburg" latitude="-26.20227" longitude="28.04363" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="993894" name="Embhojeni" latitude="-25.71794" longitude="31.4793" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="993910" name="Jeffreys Bay" latitude="-34.04526" longitude="24.92146" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="993993" name="Jansenville" latitude="-32.94306" longitude="24.67218" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="994023" name="Jan Kempdorp" latitude="-27.92246" longitude="24.83051" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="994037" name="Jane Furse" latitude="-24.76021" longitude="29.86993" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="994060" name="James Calata" latitude="-31.12139" longitude="26.80667" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="994257" name="Jagersfontein" latitude="-29.76126" longitude="25.42706" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="994304" name="Jacobsdal" latitude="-29.12792" longitude="24.77382" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="994408" name="Izingolweni" latitude="-30.78409" longitude="30.12294" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="994418" name="Ixopo" latitude="-30.15" longitude="30.08333" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="994432" name="Itsoseng" latitude="-26.08159" longitude="25.88124" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="994758" name="Ingwavuma" latitude="-27.13313" longitude="31.99705" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="994804" name="Indwe" latitude="-31.46667" longitude="27.33333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="994860" name="Inanda" latitude="-29.61392" longitude="30.92816" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="994883" name="Impendle" latitude="-29.60049" longitude="29.86561" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="994939" name="Ilinge" latitude="-31.97676" longitude="27.04267" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="994978" name="Dutywa" latitude="-32.09618" longitude="28.30489" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="995061" name="Hundzukani" latitude="-24.91919" longitude="31.41489" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="995094" name="Humansdorp" latitude="-34.02903" longitude="24.76912" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="995202" name="Howick" latitude="-29.47795" longitude="30.23057" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="995469" name="Hopewell" latitude="-29.79171" longitude="30.39588" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="995508" name="Hopetown" latitude="-29.62464" longitude="24.08518" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="995573" name="Hoopstad" latitude="-27.83273" longitude="25.90833" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="996060" name="Hogsback" latitude="-32.59527" longitude="26.94019" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="996072" name="Hofmeyr" latitude="-31.65349" longitude="25.80366" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="996195" name="Hoedspruit" latitude="-24.35122" longitude="30.95332" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="996223" name="Hobhouse" latitude="-29.5272" longitude="27.14472" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="996236" name="Hluvukani" latitude="-24.64528" longitude="31.34103" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="996256" name="Hluhluwe" latitude="-28.01895" longitude="32.26762" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="996289" name="Hlobane" latitude="-27.71656" longitude="31.00112" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="996377" name="Hlabisa" latitude="-28.14519" longitude="31.87719" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="996409" name="Himeville" latitude="-29.74675" longitude="29.51361" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="996419" name="Hilton" latitude="-29.55453" longitude="30.301" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="996490" name="Hillshaven" latitude="-26.36447" longitude="27.65808" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="996643" name="Hibberdene" latitude="-30.57201" longitude="30.57361" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="996800" name="Hertzogville" latitude="-28.12759" longitude="25.50387" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="996918" name="Hennenman" latitude="-27.97654" longitude="27.02423" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="996930" name="Hendrina" latitude="-26.15881" longitude="29.71528" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="997140" name="Heilbron" latitude="-27.28115" longitude="27.9709" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="997150" name="Heidelberg" latitude="-34.09127" longitude="20.95661" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="997151" name="Heidelberg" latitude="-26.50476" longitude="28.35921" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="997184" name="Hectorspruit" latitude="-25.44115" longitude="31.68382" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="997255" name="Hazyview" latitude="-25.04398" longitude="31.12767" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="997373" name="Hartswater" latitude="-27.74964" longitude="24.79712" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="997678" name="Hartbeespoort" latitude="-25.7287" longitude="27.87" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="997718" name="Hartbeesfontein" latitude="-26.76566" longitude="26.42024" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="997751" name="Harrismith" latitude="-28.27276" longitude="29.12946" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="997861" name="Harding" latitude="-30.57643" longitude="29.88401" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="997971" name="Hanover" latitude="-32.81899" longitude="27.4806" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="998001" name="Hankey" latitude="-33.83308" longitude="24.88359" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="998082" name="Hammanskraal" latitude="-25.40892" longitude="28.287" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="998131" name="Hamburg" latitude="-33.29042" longitude="27.4747" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="998149" name="Ha-Mavhunga" latitude="-22.92493" longitude="30.11682" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="998360" name="Haarlem" latitude="-33.73302" longitude="23.34263" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="998836" name="Grootvlei" latitude="-26.76247" longitude="28.48382" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="999121" name="Groot-Marico" latitude="-25.597" longitude="26.41724" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="999602" name="Groot-Brakrivier" latitude="-34.04368" longitude="22.22574" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="999775" name="Groenpunt" latitude="-26.82634" longitude="28.03844" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="999962" name="Groblershoop" latitude="-28.89531" longitude="21.98378" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="999964" name="Groblersdal" latitude="-25.16843" longitude="29.39412" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000006" name="Greytown" latitude="-29.06415" longitude="30.59279" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000023" name="Nthrowane" latitude="-26.74777" longitude="28.75015" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000162" name="Gravelotte" latitude="-23.95307" longitude="30.61895" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000352" name="Graskop" latitude="-24.93144" longitude="30.84191" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000501" name="Grahamstown" latitude="-33.30422" longitude="26.53276" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000543" name="Graaff Reinet" latitude="-32.25215" longitude="24.53075" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1000937" name="Gonubie" latitude="-32.94433" longitude="28.01496" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1001642" name="Glenharvie" latitude="-26.38989" longitude="27.61592" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1001736" name="Glencoe" latitude="-28.17827" longitude="30.14702" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1001817" name="Glaudina" latitude="-27.03679" longitude="25.63026" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1001860" name="Giyani" latitude="-23.30246" longitude="30.71868" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1001869" name="KwaGingindlovu" latitude="-29.02671" longitude="31.58152" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1002044" name="Geysdorp" latitude="-26.537" longitude="25.30251" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1002108" name="Germiston" latitude="-26.215" longitude="28.164" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1002145" name="George" latitude="-33.963" longitude="22.46173" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1002851" name="Ga-Rankuwa" latitude="-25.61692" longitude="27.99471" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1002917" name="Ganyesa" latitude="-26.59613" longitude="24.17612" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003297" name="Ga-Maotole" latitude="-24.60516" longitude="30.9919" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003462" name="Ga-Kgapane" latitude="-23.64378" longitude="30.22324" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003508" name="Ga-Boelang" latitude="-24.59852" longitude="30.96818" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003702" name="Fraserburg" latitude="-31.91566" longitude="21.51335" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003753" name="Franklin" latitude="-30.31655" longitude="29.45216" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003761" name="Frankfort" latitude="-32.72985" longitude="27.46644" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003763" name="Frankfort" latitude="-27.27888" longitude="28.49696" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003843" name="Fouriesburg" latitude="-28.61961" longitude="28.20966" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1003953" name="Fort Beaufort" latitude="-32.77477" longitude="26.63376" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004109" name="Fochville" latitude="-26.48862" longitude="27.49387" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004210" name="Flagstaff" latitude="-31.08042" longitude="29.49522" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004303" name="Ficksburg" latitude="-28.872" longitude="27.87506" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004380" name="Felixton" latitude="-28.82957" longitude="31.89125" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004406" name="Fauresmith" latitude="-29.74893" longitude="25.31505" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004763" name="Excelsior" latitude="-28.94089" longitude="27.06069" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004866" name="Evaton" latitude="-26.53333" longitude="27.85" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004875" name="Evander" latitude="-26.47056" longitude="29.10973" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1004962" name="Estcourt" latitude="-29.01269" longitude="29.86619" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005029" name="eSikhaleni" latitude="-28.87097" longitude="31.89961" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005040" name="Eshowe" latitude="-28.88649" longitude="31.4699" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005125" name="Ermelo" latitude="-26.53333" longitude="29.98333" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005342" name="Enon" latitude="-33.39608" longitude="25.54653" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005470" name="Ngcobo" latitude="-31.6754" longitude="27.99664" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005544" name="Empangeni" latitude="-28.76197" longitude="31.89329" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005646" name="eMbalenhle" latitude="-26.53333" longitude="29.06667" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005753" name="Eloff" latitude="-26.16619" longitude="28.60704" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005779" name="Elliotdale" latitude="-31.96292" longitude="28.68401" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1005781" name="Khowa" latitude="-31.33306" longitude="27.85" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1006204" name="Elandshoek" latitude="-25.49851" longitude="30.71189" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1006420" name="Ekuvukeni" latitude="-28.46752" longitude="30.15513" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1006831" name="Edenville" latitude="-27.5518" longitude="27.67632" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1006834" name="Edenvale" latitude="-26.14095" longitude="28.15247" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1006852" name="Edenburg" latitude="-29.73661" longitude="25.9364" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1006984" name="East London" latitude="-33.01529" longitude="27.91162" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1007061" name="Dysselsdorp" latitude="-33.57565" longitude="22.44391" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1007140" name="Dwarsloop" latitude="-24.79456" longitude="31.10277" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1007311" name="Durban" latitude="-29.8579" longitude="31.0292" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1007400" name="Dundee" latitude="-28.16678" longitude="30.23371" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1007476" name="Dullstroom" latitude="-25.41672" longitude="30.10609" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1007514" name="Duiwelskloof" latitude="-23.69339" longitude="30.14002" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1008064" name="Driekoppies" latitude="-25.69776" longitude="31.564" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1008261" name="Driefontein" latitude="-26.96501" longitude="30.43571" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1008612" name="Douglas" latitude="-29.05531" longitude="23.7743" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1008858" name="Dordrecht" latitude="-31.372" longitude="27.04878" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1009781" name="Dirkiesdorp" latitude="-27.17445" longitude="30.40476" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1009863" name="Dimbaza" latitude="-32.83483" longitude="27.21742" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010586" name="Dewetsdorp" latitude="-29.58274" longitude="26.66511" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010627" name="Devon" latitude="-26.35576" longitude="28.77837" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010717" name="Despatch" latitude="-33.80172" longitude="25.46284" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010728" name="De Rust" latitude="-33.49035" longitude="22.53523" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010821" name="Derby" latitude="-25.90913" longitude="27.04157" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010962" name="Deneysville" latitude="-26.8908" longitude="28.09707" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1010967" name="Dendron" latitude="-23.36669" longitude="29.32371" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011031" name="Delmas" latitude="-26.1466" longitude="28.68322" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011062" name="Delareyville" latitude="-26.68638" longitude="25.45907" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011624" name="Dealesville" latitude="-28.67486" longitude="25.76681" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011632" name="De Aar" latitude="-30.64966" longitude="24.0123" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011708" name="Davel" latitude="-26.44477" longitude="29.66537" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011824" name="Darnall" latitude="-29.26679" longitude="31.35755" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011881" name="Dannhauser" latitude="-28.0151" longitude="30.05658" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1011918" name="Daniëlskuil" latitude="-28.18873" longitude="23.53951" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012080" name="Dalton" latitude="-29.34093" longitude="30.63119" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012413" name="Cullinan" latitude="-25.67088" longitude="28.52364" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012528" name="Creighton" latitude="-30.0272" longitude="29.83955" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012600" name="Cradock" latitude="-32.16422" longitude="25.61918" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012688" name="Coronation" latitude="-27.66667" longitude="31.05" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012724" name="Cornelia" latitude="-27.23227" longitude="28.85226" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1012807" name="Cookhouse" latitude="-32.74322" longitude="25.80037" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013067" name="Coligny" latitude="-26.33172" longitude="26.32065" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013076" name="Colesberg" latitude="-30.71999" longitude="25.09718" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013081" name="Colenso" latitude="-28.73933" longitude="29.82582" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013092" name="Coldstream" latitude="-33.96462" longitude="23.71516" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013125" name="Cofimvaba" latitude="-32.00115" longitude="27.58045" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013199" name="Clydesdale" latitude="-30.29831" longitude="29.93772" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013266" name="Hlohlolwane" latitude="-28.91588" longitude="27.56957" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013386" name="Clarkson" latitude="-34.01521" longitude="24.34291" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013397" name="Clarens" latitude="-28.5154" longitude="28.41985" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013464" name="Cintsa Mouth West" latitude="-32.84522" longitude="28.11598" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013550" name="Christiana" latitude="-27.91402" longitude="25.16111" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013563" name="Chrissiesmeer" latitude="-26.27953" longitude="30.2137" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013706" name="Charlestown" latitude="-27.41112" longitude="29.87375" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013716" name="Charl Cilliers" latitude="-26.66055" longitude="29.18566" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013835" name="Cedarville" latitude="-30.38419" longitude="29.04164" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013886" name="Cato Ridge" latitude="-29.73333" longitude="30.58333" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1013911" name="Cathcart" latitude="-32.2985" longitude="27.14362" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014012" name="Carolina" latitude="-26.06927" longitude="30.11489" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014034" name="Carnarvon" latitude="-30.96827" longitude="22.13303" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014073" name="Carletonville" latitude="-26.36094" longitude="27.39767" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014180" name="Camperdown" latitude="-29.72868" longitude="30.54256" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014220" name="Camden" latitude="-26.6007" longitude="30.08933" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014257" name="Calitzdorp" latitude="-33.52755" longitude="21.6762" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014306" name="Calcutta" latitude="-24.98317" longitude="31.23485" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014322" name="Cala" latitude="-31.52356" longitude="27.6952" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014489" name="Butterworth" latitude="-32.33083" longitude="28.14981" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014650" name="Burgersfort" latitude="-24.67554" longitude="30.32877" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014653" name="Burgersdorp" latitude="-30.99766" longitude="26.32862" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014709" name="Bulwer" latitude="-29.80593" longitude="29.76729" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014747" name="Bultfontein" latitude="-28.28756" longitude="26.14996" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1014994" name="Mhlambanyatsi" latitude="-25.66205" longitude="31.5159" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015228" name="Buffeljagsrivier" latitude="-34.04605" longitude="20.52687" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015504" name="Bronkhorstspruit" latitude="-25.81015" longitude="28.74248" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015621" name="Brits" latitude="-25.63473" longitude="27.78022" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015694" name="Breyten" latitude="-26.30176" longitude="29.98696" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015776" name="Bredasdorp" latitude="-34.53215" longitude="20.04031" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015837" name="Brandwag" latitude="-34.06501" longitude="22.06257" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015850" name="Brandvlei" latitude="-30.46532" longitude="20.48659" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1015969" name="Winnie Mandela" latitude="-28.70025" longitude="26.4581" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1016181" name="Brakpan" latitude="-26.23656" longitude="28.36938" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1016670" name="Botshabelo" latitude="-29.26737" longitude="26.72595" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1016698" name="Bothaville" latitude="-27.3887" longitude="26.61701" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1016747" name="Botha’s Hill" latitude="-29.7181" longitude="30.73331" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1017048" name="Boshof" latitude="-28.53914" longitude="25.23965" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1017076" name="Bosfontein" latitude="-25.74237" longitude="31.61798" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1017354" name="Bosbokrand" latitude="-24.83599" longitude="31.06718" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1017565" name="Bontrug" latitude="-33.39786" longitude="25.48283" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1017620" name="Bonnievale" latitude="-33.93224" longitude="20.09924" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1017780" name="Boksburg" latitude="-26.21197" longitude="28.25958" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1018148" name="Bochum" latitude="-23.28609" longitude="29.13964" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1018673" name="Bloemhof" latitude="-27.64685" longitude="25.60697" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1018725" name="Bloemfontein" latitude="-29.12107" longitude="26.214" country.iso2="ZA" feature_code="PPLA" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1018838" name="Blinkpan" latitude="-26.08266" longitude="29.43314" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019264" name="Bizana" latitude="-30.85907" longitude="29.85384" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019330" name="Bhisho" latitude="-32.84721" longitude="27.44218" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019700" name="Bethulie" latitude="-30.49864" longitude="25.97458" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019704" name="Bethlehem" latitude="-28.23078" longitude="28.30707" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019760" name="Bethal" latitude="-26.45794" longitude="29.46553" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019847" name="Bertha Shaft Village" latitude="-26.75488" longitude="27.93914" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019883" name="Ntabozuko" latitude="-32.88304" longitude="27.58186" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019933" name="Bergville" latitude="-28.73122" longitude="29.35187" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1019995" name="Bergnek" latitude="-24.18674" longitude="29.33533" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020066" name="Berea" latitude="-29.85185" longitude="30.99337" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020098" name="Benoni" latitude="-26.18848" longitude="28.32078" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020340" name="Belfast" latitude="-25.68991" longitude="30.03504" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020592" name="Bedford" latitude="-32.67903" longitude="26.08686" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020641" name="Beaufort West" latitude="-32.35671" longitude="22.58295" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020854" name="Bathurst" latitude="-33.4998" longitude="26.8294" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1020992" name="Barrydale" latitude="-33.9053" longitude="20.72439" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021040" name="Barkly West" latitude="-28.53537" longitude="24.52151" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021046" name="Barkly East" latitude="-30.9683" longitude="27.59567" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021086" name="Barberton" latitude="-25.78842" longitude="31.05319" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021360" name="Ballitoville" latitude="-29.53897" longitude="31.21439" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021395" name="Balfour" latitude="-32.5404" longitude="26.67944" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021396" name="Balfour" latitude="-26.66331" longitude="28.59016" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021770" name="eManzana" latitude="-25.95414" longitude="30.5627" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1021844" name="Babanango" latitude="-28.37734" longitude="31.08508" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022038" name="Augrabies" latitude="-28.63333" longitude="20.35" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022145" name="Ashton" latitude="-33.83136" longitude="20.05595" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022210" name="Arthur’s Seat" latitude="-24.65076" longitude="31.02247" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022283" name="Arlington" latitude="-28.02881" longitude="27.85335" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022508" name="Apel" latitude="-24.41445" longitude="29.74991" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022857" name="eMvelo" latitude="-26.62455" longitude="30.66234" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022912" name="Amersfoort" latitude="-27.00941" longitude="29.86643" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022953" name="eManzimtoti" latitude="-30.05219" longitude="30.88527" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1022982" name="Amandelbult" latitude="-24.81811" longitude="27.29659" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023003" name="Amalia" latitude="-27.24836" longitude="25.04581" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023281" name="Alldays" latitude="-22.66392" longitude="29.09336" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023287" name="Allanridge" latitude="-27.75431" longitude="26.64382" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023291" name="Allandale A" latitude="-24.71019" longitude="31.27612" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023309" name="Aliwal North" latitude="-30.69366" longitude="26.71141" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023319" name="Alicedale" latitude="-33.31905" longitude="26.09139" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023332" name="Alice" latitude="-32.78749" longitude="26.8344" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023365" name="Alexandria" latitude="-33.65346" longitude="26.41268" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023366" name="Hlanganani" latitude="-24.95911" longitude="31.17025" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023374" name="Alexandra" latitude="-26.10528" longitude="28.09884" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023441" name="Alberton" latitude="-26.26786" longitude="28.12225" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023445" name="Albertina" latitude="-34.20544" longitude="21.58001" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023454" name="Albert Falls" latitude="-29.44039" longitude="30.43344" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023656" name="Adelaide" latitude="-32.70747" longitude="26.29564" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023672" name="Addo" latitude="-33.54833" longitude="25.6899" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023713" name="Acornhoek" latitude="-24.5878" longitude="31.09467" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="1023790" name="Aberdeen" latitude="-32.47588" longitude="24.06525" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="1105726" name="Ekangala" latitude="-25.668" longitude="28.73" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1105727" name="Kwamhlanga" latitude="-25.43001" longitude="28.71218" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1105728" name="Somaroboro" latitude="-25.34604" longitude="28.83431" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1105730" name="Allemansdrif" latitude="-25.11399" longitude="28.90949" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="1105776" name="Midrand" latitude="-25.976" longitude="28.118" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="1105777" name="Centurion" latitude="-25.85891" longitude="28.18577" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="3358975" name="Yzerfontein" latitude="-33.34438" longitude="18.16157" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3359041" name="Worcester" latitude="-33.64651" longitude="19.44852" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3359094" name="Wolseley" latitude="-33.41403" longitude="19.20052" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3359510" name="Wellington" latitude="-33.63981" longitude="19.0112" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3359736" name="Vredendal" latitude="-31.66833" longitude="18.50119" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3359741" name="Vredenburg" latitude="-32.90719" longitude="17.98997" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3359957" name="Villiersdorp" latitude="-33.99121" longitude="19.29219" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3360020" name="Velddrif" latitude="-32.78518" longitude="18.17859" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3360078" name="Vanrhynsdorp" latitude="-31.60889" longitude="18.73968" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3360396" name="Tulbagh" latitude="-33.28596" longitude="19.14116" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3360605" name="Tesselaarsdal" latitude="-34.33333" longitude="19.53333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361025" name="Stellenbosch" latitude="-33.93462" longitude="18.86676" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361084" name="Stanford" latitude="-34.4394" longitude="19.45615" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361142" name="Springbok" latitude="-29.66434" longitude="17.8865" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361618" name="Simon's Town" latitude="-34.1934" longitude="18.43585" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361777" name="Saron" latitude="-33.18078" longitude="19.00892" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361934" name="Saldanha" latitude="-33.01167" longitude="17.9442" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3361943" name="Saint Helena Bay" latitude="-32.76667" longitude="18.03333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362024" name="Rosebank" latitude="-33.95556" longitude="18.47417" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362349" name="Robertson" latitude="-33.80342" longitude="19.88537" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362360" name="Riviersonderend" latitude="-34.14981" longitude="19.91429" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362482" name="Riebeek West" latitude="-33.35045" longitude="18.87019" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362485" name="Riebeek-Kasteel" latitude="-33.38445" longitude="18.89953" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362555" name="Rawsonville" latitude="-33.68622" longitude="19.31382" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362675" name="Prince Alfred Hamlet" latitude="-33.30392" longitude="19.32468" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362713" name="Port Nolloth" latitude="-29.25188" longitude="16.8697" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362714" name="Porterville" latitude="-33.01816" longitude="18.99279" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362755" name="Pofadder" latitude="-29.1283" longitude="19.39492" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362762" name="Pniel" latitude="-33.89314" longitude="18.95931" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362870" name="Piketberg" latitude="-32.90323" longitude="18.75704" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362900" name="Philadelphia" latitude="-33.66584" longitude="18.58123" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3362976" name="Pearly Beach" latitude="-34.66277" longitude="19.49647" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363003" name="Paternoster" latitude="-32.81016" longitude="17.89118" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363094" name="Paarl" latitude="-33.73378" longitude="18.97523" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363273" name="Op-die-Berg" latitude="-33.01726" longitude="19.3107" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363792" name="Napier" latitude="-34.47451" longitude="19.89812" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363848" name="Nababeep" latitude="-29.59169" longitude="17.78623" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363882" name="Muizenberg" latitude="-34.09702" longitude="18.47969" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3363957" name="Moorreesburg" latitude="-33.15388" longitude="18.66031" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364208" name="Melkbosstrand" latitude="-33.72614" longitude="18.44286" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364246" name="McGregor" latitude="-33.94725" longitude="19.82906" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364343" name="Mamre" latitude="-33.51273" longitude="18.47374" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364346" name="Malmesbury" latitude="-33.4608" longitude="18.72714" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364403" name="Lutzville" latitude="-31.55993" longitude="18.344" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364682" name="Lansdowne" latitude="-33.98735" longitude="18.49746" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364795" name="Langebaan" latitude="-33.09751" longitude="18.0315" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364847" name="Lamberts Bay" latitude="-32.09694" longitude="18.3085" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364872" name="Kylemore" latitude="-33.91515" longitude="18.95025" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3364937" name="Kuils River" latitude="-33.94208" longitude="18.70663" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3365083" name="Kraaifontein" latitude="-33.84808" longitude="18.71723" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3365182" name="Koringberg" latitude="-33.01806" longitude="18.67806" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3365354" name="Koekenaap" latitude="-31.52689" longitude="18.29128" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3365533" name="Klipheuwel" latitude="-33.70096" longitude="18.69886" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3365754" name="Kleinmond" latitude="-34.3394" longitude="19.03407" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3365921" name="Klawer" latitude="-31.77593" longitude="18.62497" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3366317" name="Kalbaskraal" latitude="-33.57316" longitude="18.64887" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3366695" name="Hopefield" latitude="-33.06255" longitude="18.34907" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3366880" name="Hermanus" latitude="-34.4187" longitude="19.23446" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367442" name="Greyton" latitude="-34.05048" longitude="19.60884" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367513" name="Grabouw" latitude="-34.15152" longitude="19.01509" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367527" name="Graafwater" latitude="-32.15466" longitude="18.60319" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367553" name="Gouda" latitude="-33.30034" longitude="19.04006" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367594" name="Goedverwag" latitude="-32.86752" longitude="18.69433" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367707" name="Genadendal" latitude="-34.03779" longitude="19.56224" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367786" name="Garies" latitude="-30.56223" longitude="17.98905" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367804" name="Gansbaai" latitude="-34.58301" longitude="19.35048" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3367877" name="Franschhoek" latitude="-33.91075" longitude="19.1198" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368033" name="eNduli" latitude="-33.35637" longitude="19.34097" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368057" name="Elim" latitude="-34.58972" longitude="19.75788" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368118" name="Elandsbaai" latitude="-32.31401" longitude="18.34413" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368187" name="Eendekuil" latitude="-32.68709" longitude="18.88363" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368195" name="Ebenhaeser" latitude="-31.58239" longitude="18.22527" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368254" name="Durbanville" latitude="-33.83079" longitude="18.6486" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368507" name="Doringbaai" latitude="-31.8171" longitude="18.23659" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368906" name="De Doorns" latitude="-33.47709" longitude="19.66625" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3368962" name="Darling" latitude="-33.37817" longitude="18.37938" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369056" name="Constantia" latitude="-34.03139" longitude="18.41833" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369098" name="Claremont" latitude="-33.98056" longitude="18.46528" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369100" name="Clanwilliam" latitude="-32.18173" longitude="18.89217" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369103" name="Citrusdal" latitude="-32.59215" longitude="19.01516" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369115" name="Chatsworth" latitude="-33.54778" longitude="18.58201" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369129" name="Ceres" latitude="-33.36889" longitude="19.31095" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369157" name="Cape Town" latitude="-33.92584" longitude="18.42322" country.iso2="ZA" feature_code="PPLA" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369174" name="Calvinia" latitude="-31.47069" longitude="19.77601" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369179" name="Caledon" latitude="-34.22997" longitude="19.4265" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369367" name="Brandvlei" latitude="-33.73333" longitude="19.4" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3369569" name="Botrivier" latitude="-34.22568" longitude="19.20313" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3370086" name="Betty’s Bay" latitude="-34.3535" longitude="18.91268" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3370105" name="Bergvliet" latitude="-34.04746" longitude="18.4525" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3370352" name="Atlantis" latitude="-33.56668" longitude="18.48335" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3370356" name="Athlone" latitude="-33.96722" longitude="18.50214" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="3370511" name="Alexander Bay" latitude="-28.59608" longitude="16.48535" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="6692734" name="Pennington" latitude="-30.36847" longitude="30.7025" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="6942527" name="Century City" latitude="-33.89115" longitude="18.51274" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="6942529" name="Sunset Beach" latitude="-33.85395" longitude="18.49231" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="6951112" name="Somerset West" latitude="-34.08401" longitude="18.82113" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="7289237" name="Marloth Park" latitude="-25.36512" longitude="31.78465" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="7302797" name="Eden Glen" latitude="-26.1323" longitude="28.16859" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="7302802" name="Rondebosch" latitude="-33.96333" longitude="18.47639" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="7304422" name="Herolds Bay" latitude="-34.04832" longitude="22.39709" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="7506857" name="Newlands" latitude="-33.97846" longitude="18.4481" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="7576313" name="Bela-Bela" latitude="-24.885" longitude="28.29417" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="7730334" name="Lephalale" latitude="-23.66607" longitude="27.74477" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="8030223" name="Musina" latitude="-22.34881" longitude="30.04074" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="8030233" name="Midstream" latitude="-25.91849" longitude="28.19881" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="8063456" name="Mandeni" latitude="-29.14691" longitude="31.41403" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="8063467" name="St Francis Bay" latitude="-34.16026" longitude="24.82618" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="8184439" name="Vierlanden" latitude="-33.81229" longitude="18.65727" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="8555959" name="Klapmuts" latitude="-33.8111" longitude="18.86421" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="8604596" name="Retreat" latitude="-34.05515" longitude="18.47617" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="8604906" name="Hartbeestfontein-A" latitude="-25.44141" longitude="27.51114" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="8629684" name="Marapong" latitude="-23.65506" longitude="27.62495" country.iso2="ZA" feature_code="PPLL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="8643436" name="Colchester" latitude="-33.69135" longitude="25.82199" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="8764562" name="Diepsloot" latitude="-25.93312" longitude="28.01213" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="11203982" name="Kurland" latitude="-33.94489" longitude="23.49272" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204017" name="Tjakastad" latitude="-25.989" longitude="30.823" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204092" name="Leeuwfontein-C" latitude="-25.17046" longitude="28.90361" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204106" name="Etwatwa" latitude="-26.12516" longitude="28.45472" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204123" name="Marikana" latitude="-25.699" longitude="27.47475" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204214" name="Ga-Malakhe" latitude="-30.8063" longitude="30.33484" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204237" name="Ivory Park" latitude="-26.002" longitude="28.19" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204240" name="Lukwatini" latitude="-26.05501" longitude="30.82292" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204446" name="Mankweng" latitude="-23.88384" longitude="29.70557" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204546" name="Phatsima" latitude="-25.3946" longitude="27.0149" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204552" name="Mkhuhlu" latitude="-24.98776" longitude="31.2385" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204578" name="Trust Feed" latitude="-29.39967" longitude="30.54276" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204670" name="Eastleigh" latitude="-26.12965" longitude="28.15541" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="11204695" name="Kamaqhekeza" latitude="-25.67031" longitude="31.86288" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11205133" name="Phola" latitude="-26.002" longitude="29.034" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11205248" name="Motherwell" latitude="-33.7943" longitude="25.5858" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="11205667" name="Ntuzuma" latitude="-29.739" longitude="30.949" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11205753" name="Ncotshane" latitude="-27.342" longitude="31.58" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11256886" name="Skoonplaas" latitude="-25.75694" longitude="31.63611" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11258592" name="Lehurutshe" latitude="-25.4812" longitude="25.96508" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="11282157" name="Malamulele" latitude="-22.97111" longitude="30.67361" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="11287120" name="Maluti" latitude="-30.26207" longitude="28.79242" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="11287518" name="Tukakgomo" latitude="-24.74334" longitude="30.10764" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="11287980" name="Poortje" latitude="-26.45951" longitude="27.76726" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="11288103" name="Folweni" latitude="-29.99569" longitude="30.80724" country.iso2="ZA" feature_code="PPLX" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11395710" name="Shatale" latitude="-24.79571" longitude="31.04708" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11427405" name="Eden Glen Ext 60" latitude="-26.12593" longitude="28.165" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="11427426" name="Tongaat Beach" latitude="-29.61376" longitude="31.15281" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11428880" name="Lebohang" latitude="-26.37945" longitude="28.92112" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="11428969" name="Cool Air" latitude="-29.36365" longitude="30.63398" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="11495909" name="Mathibela" latitude="-24.31249" longitude="29.31245" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12104196" name="Thornhill" latitude="-33.89511" longitude="25.13914" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12420903" name="Khaya Mnandi" latitude="-33.82628" longitude="25.45378" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12626041" name="Gariep Dam" latitude="-30.60093" longitude="25.49501" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718742" name="Santombe" latitude="-30.81595" longitude="29.36159" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718743" name="Glenmore" latitude="-33.13235" longitude="26.87483" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718744" name="Mkukwini" latitude="-31.97144" longitude="27.43361" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718745" name="Msobomvu" latitude="-32.69854" longitude="26.85864" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718746" name="Woodlands" latitude="-34.00208" longitude="24.17132" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718747" name="Clarendon Marine" latitude="-34.01235" longitude="25.36577" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718748" name="Ngabangu" latitude="-32.62924" longitude="27.39823" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718749" name="Loerieheuwel" latitude="-33.87596" longitude="25.02064" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718750" name="Ducats" latitude="-32.92795" longitude="27.90373" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718751" name="Phakamisa" latitude="-32.93328" longitude="27.4571" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718752" name="Ilitha" latitude="-32.89243" longitude="27.5305" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718753" name="Nomathamasanqa" latitude="-33.52276" longitude="25.71044" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718754" name="Ndevana" latitude="-32.90769" longitude="27.50973" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718755" name="Ikgomotseng" latitude="-28.73477" longitude="26.10788" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718756" name="Tshiame" latitude="-28.33057" longitude="28.99087" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718757" name="Phomolong" latitude="-28.01274" longitude="27.08234" country.iso2="ZA" feature_code="PPL" state.geoname_id="967573" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718758" name="Mamello" latitude="-26.87212" longitude="28.2534" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718759" name="Kameelkraal" latitude="-25.9009" longitude="28.53333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718760" name="Onverwacht" latitude="-25.60233" longitude="28.59898" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718761" name="Orient Hills" latitude="-26.03137" longitude="27.60266" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718762" name="Leeudoorn Mine" latitude="-26.44244" longitude="27.57278" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718763" name="Randvaal" latitude="-26.43358" longitude="28.09267" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718764" name="Seberuberung" latitude="-26.41447" longitude="27.6991" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718765" name="Elsburg Gold Mine" latitude="-26.40967" longitude="27.68114" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718766" name="Thembisile" latitude="-25.60362" longitude="28.88795" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718767" name="Rethabiseng" latitude="-25.72286" longitude="28.71689" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718768" name="Bagale" latitude="-26.06566" longitude="27.64765" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085594" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718769" name="Hlalanathi" latitude="-27.49124" longitude="32.18304" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718770" name="Loss" latitude="-28.10478" longitude="30.82101" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718771" name="Ocean Drive-In" latitude="-29.58971" longitude="31.14713" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718772" name="Thembalethu" latitude="-27.61748" longitude="32.02791" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718773" name="Hambanathi" latitude="-29.55416" longitude="31.10513" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718774" name="Drummond" latitude="-29.75575" longitude="30.68977" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718775" name="Randgate" latitude="-28.39885" longitude="32.21782" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718776" name="Glen Mill" latitude="-29.29371" longitude="31.1397" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718777" name="Mpungamhlophe" latitude="-28.26748" longitude="31.25298" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718778" name="Cibelichle" latitude="-29.63451" longitude="29.78891" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718779" name="Emona" latitude="-29.55376" longitude="31.09656" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718780" name="Greylands" latitude="-29.52848" longitude="31.15385" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718781" name="Ashburton" latitude="-29.66664" longitude="30.45502" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718782" name="Emaqeleni" latitude="-28.92643" longitude="31.70659" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718783" name="Ezibomvu" latitude="-28.09016" longitude="30.77948" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718784" name="Nkongolwane" latitude="-27.68858" longitude="31.03867" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718785" name="Ibisikululwa" latitude="-30.41119" longitude="29.89194" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718786" name="Hazelmere" latitude="-29.59665" longitude="31.04358" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718787" name="Kgwaripe" latitude="-28.37007" longitude="32.34879" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718788" name="Craigieburn" latitude="-30.19709" longitude="30.75222" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718789" name="Frischgewaagd" latitude="-27.38985" longitude="30.95469" country.iso2="ZA" feature_code="PPL" state.geoname_id="972062" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718790" name="KaNdengeza" latitude="-23.26352" longitude="30.39554" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718791" name="Thusang" latitude="-24.62123" longitude="29.04054" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718792" name="Louis Trichardt Airforce Base" latitude="-23.15265" longitude="29.70407" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718793" name="Lwamondo" latitude="-23.03847" longitude="30.40458" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718794" name="Moshate" latitude="-23.85685" longitude="29.83668" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718795" name="Mvelaphanda" latitude="-23.0703" longitude="30.40252" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718796" name="Phaweni" latitude="-22.88181" longitude="30.77882" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718797" name="Laersdrift" latitude="-25.36529" longitude="29.8569" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718798" name="Thabo Mbeki" latitude="-23.34099" longitude="28.01422" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718799" name="Morbeng" latitude="-23.49265" longitude="29.93865" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718800" name="Ka-Xihosana" latitude="-23.16436" longitude="30.58221" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718801" name="Mokgoba" latitude="-23.71188" longitude="30.1345" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718802" name="Nthabiseng" latitude="-23.48258" longitude="29.91478" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718803" name="Vuwani" latitude="-23.13524" longitude="30.42136" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718804" name="Saselamani" latitude="-22.85611" longitude="30.83353" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718805" name="Ka-Mahonisi" latitude="-23.05613" longitude="30.63581" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718806" name="Babirwa" latitude="-23.42968" longitude="28.60902" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718807" name="GaSekhaolelo" latitude="-23.95524" longitude="28.98335" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718808" name="Senwamokgope" latitude="-23.40924" longitude="30.16038" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718809" name="Nthabalala" latitude="-23.21959" longitude="29.99269" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718810" name="Elandskraal" latitude="-24.7209" longitude="29.40783" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718811" name="Tshitereke" latitude="-22.88416" longitude="30.49358" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718812" name="Praktiseer" latitude="-24.58398" longitude="30.31684" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718813" name="Lebowakgomo" latitude="-24.31457" longitude="29.50078" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085597" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718815" name="Bosoord" latitude="-25.23237" longitude="30.33051" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718816" name="Sizanane" latitude="-26.11447" longitude="29.4086" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718817" name="Betty's Goed" latitude="-26.25394" longitude="30.91187" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718818" name="Kriel Power Station" latitude="-26.27466" longitude="29.1715" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718819" name="Iswepe" latitude="-26.8406" longitude="30.53511" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718820" name="Warburton" latitude="-26.22909" longitude="30.47643" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718821" name="Wolfenkop" latitude="-25.52121" longitude="28.99197" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718822" name="Pullens Hope" latitude="-26.02036" longitude="29.59486" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718823" name="Ngodwana" latitude="-25.56923" longitude="30.67895" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718824" name="KwaDela" latitude="-26.46389" longitude="29.66585" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718825" name="Mapulaneng View" latitude="-24.85009" longitude="31.07125" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718826" name="Masakhane" latitude="-25.95354" longitude="29.33068" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718827" name="Ekulindeni" latitude="-26.04605" longitude="31.02317" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718828" name="Doornkop" latitude="-25.60828" longitude="29.43117" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718829" name="Emgwenya" latitude="-25.63684" longitude="30.32404" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718830" name="Kamhlushwa" latitude="-25.66365" longitude="31.68337" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718831" name="Gemsbokspruit" latitude="-25.40339" longitude="28.87862" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718832" name="Empuluzu" latitude="-26.30497" longitude="30.77365" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718833" name="Daggakraal" latitude="-27.13246" longitude="29.97635" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718834" name="Thubelihle" latitude="-26.21551" longitude="29.29164" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718835" name="Tekwane" latitude="-25.47776" longitude="31.14559" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718836" name="Vaalbank" latitude="-25.15226" longitude="28.85563" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718837" name="Redhill" latitude="-26.26074" longitude="30.82545" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718839" name="Sun City" latitude="-25.33997" longitude="27.09738" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718840" name="Sun Village" latitude="-25.35916" longitude="27.10296" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718841" name="Bray" latitude="-25.46145" longitude="23.69713" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718842" name="Boipelo" latitude="-27.56543" longitude="24.18493" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718843" name="Itekeng" latitude="-26.35931" longitude="25.90688" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718844" name="Umzimhle" latitude="-26.935" longitude="26.73074" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718845" name="Carousel View" latitude="-25.32264" longitude="28.28964" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718846" name="Letlhabile" latitude="-25.48238" longitude="27.83925" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085598" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718847" name="Philandersbron" latitude="-26.81168" longitude="20.09484" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718848" name="Leerkrans" latitude="-28.406" longitude="21.52342" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718849" name="Gannaput" latitude="-28.7526" longitude="21.84764" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718850" name="Swartkop" latitude="-28.51852" longitude="21.2043" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718851" name="Cillie" latitude="-28.73997" longitude="20.58895" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718852" name="Wegdraai" latitude="-28.8413" longitude="21.8747" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718853" name="Grootdrink" latitude="-28.56402" longitude="21.74656" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718854" name="Raaswater" latitude="-28.59337" longitude="21.1906" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718855" name="Oakglen" latitude="-31.05073" longitude="24.4326" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718856" name="Nuwerus NC" latitude="-28.47438" longitude="21.27042" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085596" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718857" name="Wemmershoek" latitude="-33.87286" longitude="19.04329" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718858" name="Hugenote" latitude="-33.90673" longitude="19.11792" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718859" name="Friemersheim" latitude="-33.95528" longitude="22.1425" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718860" name="Pella WC" latitude="-33.53957" longitude="18.52149" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718861" name="Wiesiesdraai" latitude="-33.89498" longitude="19.07536" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718862" name="Victor Verster" latitude="-33.84088" longitude="18.99893" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718863" name="Slangrivier" latitude="-34.13722" longitude="20.86167" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718864" name="Abbotsdale" latitude="-33.48694" longitude="18.67583" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718865" name="Languedoc" latitude="-33.8973" longitude="18.96726" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718866" name="Kranshoek" latitude="-34.0878" longitude="23.28333" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718867" name="Fisantekraal" latitude="-33.78545" longitude="18.71406" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12718868" name="Le Roux" latitude="-33.89058" longitude="19.10328" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085599" timezone="Africa/Johannesburg" />
+  <City geoname_id="12746698" name="Westville" latitude="-33.82908" longitude="25.48575" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="12750584" name="Nhlazatje" latitude="-26.04027" longitude="30.79268" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12750585" name="Mooiplaas" latitude="-26.06282" longitude="30.87868" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12750586" name="Swalluwnest" latitude="-26.23218" longitude="30.87115" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12750587" name="Glenmore" latitude="-26.26469" longitude="30.84358" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12750588" name="Dundonald" latitude="-26.24656" longitude="30.81802" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12750601" name="Fernie" latitude="-26.39015" longitude="30.78742" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12808666" name="KwaThandeka" latitude="-26.65372" longitude="30.678" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12808667" name="KwaNgema" latitude="-27.01067" longitude="30.48566" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12808668" name="Ngema Tribal Trust" latitude="-27.07309" longitude="30.54204" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="12808734" name="Palmietfontein" latitude="-27.10565" longitude="29.94074" country.iso2="ZA" feature_code="PPLX" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527121" name="Sidlamafa" latitude="-25.67045" longitude="31.69017" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527123" name="Matsamo" latitude="-25.71869" longitude="31.61362" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527126" name="Louieville" latitude="-25.67704" longitude="31.30575" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527133" name="Hlalakahle" latitude="-24.62164" longitude="31.43162" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527135" name="Thorndale" latitude="-24.64772" longitude="31.44744" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527137" name="Seville A" latitude="-24.66885" longitude="31.41703" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527138" name="Seville B" latitude="-24.67663" longitude="31.44538" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527139" name="Utlha B" latitude="-24.693" longitude="31.44679" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527140" name="Utlha A" latitude="-24.70131" longitude="31.44183" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527141" name="Hlavekisa" latitude="-24.62923" longitude="31.38002" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527142" name="Eglington A" latitude="-24.65698" longitude="31.36365" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527143" name="Humulani" latitude="-24.70959" longitude="31.34667" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527144" name="Clare C" latitude="-24.64887" longitude="31.3266" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527146" name="Clare A" latitude="-24.63293" longitude="31.30041" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527147" name="Eglington B" latitude="-24.67424" longitude="31.31677" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527148" name="Islington" latitude="-24.62412" longitude="31.26708" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527149" name="Burlington" latitude="-24.62456" longitude="31.21988" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527150" name="Edinburgh B" latitude="-24.68134" longitude="31.22759" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527151" name="Edinburgh A" latitude="-24.68985" longitude="31.17964" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527152" name="Dumfries C" latitude="-24.74721" longitude="31.308" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527153" name="Dumfries A" latitude="-24.77052" longitude="31.32178" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527154" name="Dumfries B" latitude="-24.76579" longitude="31.29522" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527155" name="Kumana" latitude="-24.75034" longitude="31.22105" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527156" name="Thulamahashe" latitude="-24.72455" longitude="31.21181" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527157" name="Godide" latitude="-24.72898" longitude="31.23695" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527158" name="New Forest B" latitude="-24.72473" longitude="31.15417" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527161" name="Dingleydale A" latitude="-24.70122" longitude="31.11743" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527162" name="Dingleydale B" latitude="-24.6768" longitude="31.13601" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527163" name="Bolla-Tau" latitude="-24.63276" longitude="31.13108" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527164" name="Xikhusese" latitude="-24.60238" longitude="31.13456" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527165" name="Mapaleng B" latitude="-24.61547" longitude="31.12495" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527166" name="Rooiboklaagte A" latitude="-24.62853" longitude="31.08247" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527167" name="Tsakani" latitude="-24.61933" longitude="31.05133" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527168" name="Kgapamadi" latitude="-24.60858" longitude="31.01772" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527169" name="Mamelodi" latitude="-24.59764" longitude="31.02379" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527170" name="Mapaleng A" latitude="-24.5976" longitude="31.01104" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527171" name="Pelindaba" latitude="-24.60752" longitude="31.01168" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527174" name="New Line" latitude="-24.63881" longitude="31.00509" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527175" name="Motlamogatsane" latitude="-24.63826" longitude="31.02226" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527176" name="Ga-Josepha" latitude="-24.66797" longitude="31.02554" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527177" name="Setlhake" latitude="-24.66282" longitude="30.98311" country.iso2="ZA" feature_code="STLMT" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527178" name="Graigieburn" latitude="-24.66984" longitude="30.99611" country.iso2="ZA" feature_code="PPLL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527179" name="Motlamogale" latitude="-24.69669" longitude="30.99934" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527180" name="Maboke" latitude="-24.7254" longitude="31.01826" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527181" name="Violetbank D" latitude="-24.73697" longitude="31.01595" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527182" name="Rivoni" latitude="-24.7375" longitude="31.0298" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527185" name="Orinoco A" latitude="-24.76259" longitude="31.06516" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527186" name="Relani" latitude="-24.77478" longitude="31.05966" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527187" name="Shata" latitude="-24.77186" longitude="31.0394" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527188" name="Thabakgolo" latitude="-24.8005" longitude="31.03186" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527189" name="Mafemani" latitude="-24.78864" longitude="31.07938" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527190" name="Orinoco B" latitude="-24.73137" longitude="31.06501" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527191" name="Orinoco C" latitude="-24.73987" longitude="31.10057" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527192" name="Buyisonto" latitude="-24.79013" longitude="31.13034" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527193" name="Maviljan B" latitude="-24.81994" longitude="31.08675" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527194" name="Masana" latitude="-24.84993" longitude="31.0575" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527195" name="Mphenyatsatsi" latitude="-24.83786" longitude="31.04432" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527196" name="Matsavana" latitude="-24.82188" longitude="31.26" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527197" name="Manyakatana" latitude="-24.81173" longitude="31.28049" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527198" name="Croquet Lawn B" latitude="-24.83487" longitude="31.25675" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527199" name="Croquet Lawn A" latitude="-24.84745" longitude="31.28932" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527200" name="Matshaye" latitude="-24.8101" longitude="31.31361" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527201" name="Khomanani" latitude="-24.83782" longitude="31.30996" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527202" name="Sabi-Sand Game Reserve" latitude="-24.79855" longitude="31.49851" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527203" name="Rulani" latitude="-24.88407" longitude="31.37773" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527204" name="Mabharule" latitude="-24.90109" longitude="31.39344" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527205" name="Mahlobyanini" latitude="-24.90107" longitude="31.39389" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527208" name="eMakhazeni B" latitude="-24.9512" longitude="31.37171" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527209" name="Khokhamoya" latitude="-24.95375" longitude="31.32135" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527210" name="Kamalamule" latitude="-24.87576" longitude="31.31181" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527211" name="Malamule" latitude="-24.88111" longitude="31.29794" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527212" name="Tiyimeleni B" latitude="-24.89151" longitude="31.2614" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527213" name="Tiyimeleni A" latitude="-24.89844" longitude="31.20793" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527214" name="Fayini" latitude="-24.922" longitude="31.29931" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527216" name="Teka Mahala" latitude="-24.96277" longitude="31.21438" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527219" name="Mahukule B" latitude="-25.01486" longitude="31.18172" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527220" name="Jim Brown" latitude="-24.98016" longitude="31.08813" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13527221" name="Sekrepeng" latitude="-24.96414" longitude="31.09429" country.iso2="ZA" feature_code="PPL" state.geoname_id="1085595" timezone="Africa/Johannesburg" />
+  <City geoname_id="13665080" name="Cacadu" latitude="-31.70208" longitude="27.23305" country.iso2="ZA" feature_code="PPLA3" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+  <City geoname_id="13665309" name="Ekhephini" latitude="-30.96815" longitude="27.59278" country.iso2="ZA" feature_code="PPLA2" state.geoname_id="1085593" timezone="Africa/Johannesburg" />
+</SeedData>

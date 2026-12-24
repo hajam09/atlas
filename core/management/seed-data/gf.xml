@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3381670" name="French Guiana" iso2="GF" iso3="GUF" numeric_code="254" currency.code="EUR" capital="Cayenne" continent="SA" dialling_code="594" languages="fr-GF" timezones="America/Cayenne" neighbours.iso2="SR,BR" />
+  <State geoname_id="6690605" name="Guyane" country.iso2="GF" code="GF.GF" type="ADM1" latitude="3.99929" longitude="-52.99856" />
+  <City geoname_id="3380169" name="Tonate" latitude="5.01171" longitude="-52.47241" country.iso2="GF" feature_code="PPLA4" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380290" name="Sinnamary" latitude="5.37676" longitude="-52.95679" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380387" name="Saint-Laurent-du-Maroni" latitude="5.50153" longitude="-54.02916" country.iso2="GF" feature_code="PPLA2" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380402" name="Saint-Georges" latitude="3.88857" longitude="-51.80243" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380450" name="Roura" latitude="4.72874" longitude="-52.32495" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380520" name="Rémire" latitude="4.88585" longitude="-52.27857" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380523" name="Régina" latitude="4.313" longitude="-52.13083" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380892" name="Rémire-Montjoly" latitude="4.91667" longitude="-52.26667" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380965" name="Matoury" latitude="4.84921" longitude="-52.32355" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3380994" name="Maripasoula" latitude="3.64155" longitude="-54.03167" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3381041" name="Mana" latitude="5.66906" longitude="-53.77897" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3381117" name="Macouria" latitude="4.91216" longitude="-52.37432" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3381303" name="Kourou" latitude="5.16281" longitude="-52.64265" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3381398" name="Javouhey" latitude="5.60659" longitude="-53.81855" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3381428" name="Iracoubo" latitude="5.47952" longitude="-53.20524" country.iso2="GF" feature_code="PPLA3" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3381538" name="Grand-Santi" latitude="4.27295" longitude="-54.38146" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3382124" name="Charvein" latitude="5.57555" longitude="-53.89628" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3382160" name="Cayenne" latitude="4.9381" longitude="-52.33455" country.iso2="GF" feature_code="PPLC" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3382401" name="Bellevue" latitude="5.47693" longitude="-53.26062" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3382527" name="Apatou" latitude="5.15526" longitude="-54.34311" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="3382530" name="Awala-Yalimapo" latitude="5.73636" longitude="-53.90869" country.iso2="GF" feature_code="PPL" state.geoname_id="6690605" timezone="America/Cayenne" />
+  <City geoname_id="11953175" name="Résidence Arc-en-Ciel" latitude="4.89308" longitude="-52.28659" country.iso2="GF" feature_code="PPLX" timezone="America/Cayenne" />
+  <City geoname_id="11953214" name="Résidence Cogneau-Larivot" latitude="4.89382" longitude="-52.34122" country.iso2="GF" feature_code="PPL" timezone="America/Cayenne" />
+</SeedData>

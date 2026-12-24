@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="JOD" name="Jordanian Dinar" />
+  <Country geoname_id="248816" name="Jordan" iso2="JO" iso3="JOR" numeric_code="400" currency.code="JOD" capital="Amman" continent="AS" dialling_code="962" languages="ar-JO,en" timezones="Asia/Amman" neighbours.iso2="SY,SA,IQ,IL,PS" latitude="31" longitude="36" />
+  <State geoname_id="248380" name="Ma’an" country.iso2="JO" code="JO.19" type="ADM1" latitude="30.33333" longitude="36.58333" />
+  <State geoname_id="248944" name="Irbid" country.iso2="JO" code="JO.18" type="ADM1" latitude="32.5" longitude="35.83333" />
+  <State geoname_id="250092" name="Zarqa" country.iso2="JO" code="JO.17" type="ADM1" latitude="32.08374" longitude="36.07773" />
+  <State geoname_id="250199" name="Tafielah" country.iso2="JO" code="JO.12" type="ADM1" latitude="30.75" longitude="35.58333" />
+  <State geoname_id="250439" name="Amman" country.iso2="JO" code="JO.16" type="ADM1" latitude="31.58369" longitude="36.33335" />
+  <State geoname_id="250583" name="Mafraq" country.iso2="JO" code="JO.15" type="ADM1" latitude="32.33333" longitude="37.91667" />
+  <State geoname_id="250625" name="Karak" country.iso2="JO" code="JO.09" type="ADM1" latitude="31.16667" longitude="35.75" />
+  <State geoname_id="250751" name="Balqa" country.iso2="JO" code="JO.02" type="ADM1" latitude="32" longitude="35.66667" />
+  <State geoname_id="443120" name="Ajloun" country.iso2="JO" code="JO.20" type="ADM1" latitude="32.33333" longitude="35.75" />
+  <State geoname_id="443121" name="Jerash" country.iso2="JO" code="JO.22" type="ADM1" latitude="32.25" longitude="35.91667" />
+  <State geoname_id="443122" name="Aqaba" country.iso2="JO" code="JO.21" type="ADM1" latitude="29.75" longitude="35.33333" />
+  <State geoname_id="443123" name="Madaba" country.iso2="JO" code="JO.23" type="ADM1" latitude="31.58333" longitude="35.66667" />
+  <City geoname_id="245915" name="Zaḩar" latitude="32.5667" longitude="35.77811" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="245939" name="Yarqā" latitude="31.97583" longitude="35.69638" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="245989" name="Waqqāş" latitude="32.54214" longitude="35.60508" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="246008" name="Wādī Mūsá" latitude="30.32096" longitude="35.47895" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="246013" name="Wādī as Sīr" latitude="31.9545" longitude="35.81831" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="246202" name="Umm Qays" latitude="32.65348" longitude="35.68457" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="246314" name="Umm as Summāq" latitude="31.88542" longitude="35.8543" country.iso2="JO" feature_code="PPL" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="246330" name="Umm ar Raşāş" latitude="31.51225" longitude="35.91837" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="246345" name="Umm al Qiţţayn" latitude="32.31449" longitude="36.62826" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="246371" name="Umm al Jimāl" latitude="32.32863" longitude="36.36788" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="246384" name="Umm al Basātīn" latitude="31.82454" longitude="35.87795" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="246474" name="Adhruḩ" latitude="30.3307" longitude="35.59659" country.iso2="JO" feature_code="PPLA3" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="246522" name="Tibnah" latitude="32.47521" longitude="35.73056" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="246636" name="Ţabaqat Faḩl" latitude="32.45103" longitude="35.60898" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="246725" name="Sūf" latitude="32.31372" longitude="35.83713" country.iso2="JO" feature_code="PPL" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="246756" name="Şarfā" latitude="31.32964" longitude="35.65439" country.iso2="JO" feature_code="PPL" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="246816" name="Ash Shūnah al Janūbīyah" latitude="31.8915" longitude="35.6178" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="247014" name="Sammā ar Rawsān" latitude="32.63794" longitude="35.82661" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="247015" name="Şammā" latitude="32.57102" longitude="35.68984" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="247021" name="Samā as Sirḩān" latitude="32.46859" longitude="36.24363" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="247061" name="Sāl" latitude="32.56897" longitude="35.91185" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="247068" name="Sakib" latitude="32.28431" longitude="35.80909" country.iso2="JO" feature_code="PPL" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="247074" name="Şakhrah" latitude="32.37087" longitude="35.84267" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="247103" name="Saḩam al Kaffārāt" latitude="32.69848" longitude="35.77438" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="247105" name="Saḩāb" latitude="31.87032" longitude="36.00479" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="247176" name="Şabḩā" latitude="32.32696" longitude="36.50159" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="247273" name="Rujm ash Shāmī al Gharbī" latitude="31.83693" longitude="36.00492" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="247336" name="Rehab" latitude="32.32341" longitude="36.09087" country.iso2="JO" feature_code="PPLH" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="247340" name="Raymūn" latitude="32.28202" longitude="35.82779" country.iso2="JO" feature_code="PPL" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="247363" name="Rāsūn" latitude="32.39982" longitude="35.75971" country.iso2="JO" feature_code="PPL" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="247496" name="Qumaym" latitude="32.57174" longitude="35.73452" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="247601" name="Qaşr al Ḩallābāt" latitude="32.0955" longitude="36.33232" country.iso2="JO" feature_code="PPL" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="247659" name="Qafqafā" latitude="32.34851" longitude="35.93864" country.iso2="JO" feature_code="PPL" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="247724" name="Nā‘ūr" latitude="31.87436" longitude="35.82467" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="247916" name="Mulayḩ" latitude="31.58517" longitude="35.80716" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="247969" name="Al Mughayyir" latitude="31.40634" longitude="35.77083" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="248250" name="Malkā" latitude="32.67645" longitude="35.74851" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248293" name="Mā‘īn" latitude="31.68002" longitude="35.732" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="248299" name="Māḩiş" latitude="31.98646" longitude="35.76987" country.iso2="JO" feature_code="PPL" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="248370" name="Mādabā" latitude="31.71599" longitude="35.79392" country.iso2="JO" feature_code="PPLA" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="248382" name="Ma'an" latitude="30.19624" longitude="35.73405" country.iso2="JO" feature_code="PPLA" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="248414" name="Kurayyimah" latitude="32.27639" longitude="35.59938" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248420" name="Kufrinjah" latitude="32.29755" longitude="35.70212" country.iso2="JO" feature_code="PPLA2" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="248424" name="Al Fayşalīyah" latitude="31.74909" longitude="35.76922" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="248434" name="Kitim" latitude="32.43834" longitude="35.89677" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248460" name="Khuraybat as Sūq" latitude="31.87913" longitude="35.92098" country.iso2="JO" feature_code="PPL" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="248525" name="Bīrayn" latitude="32.09943" longitude="35.95783" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="248549" name="Al Murayghah" latitude="30.09526" longitude="35.52314" country.iso2="JO" feature_code="PPLA3" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="248583" name="Ḩayy Khildā" latitude="31.99202" longitude="35.84002" country.iso2="JO" feature_code="PPLX" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="248627" name="Kharjā" latitude="32.65988" longitude="35.88782" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248719" name="Kafr Sawm" latitude="32.68527" longitude="35.80102" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248734" name="Kafr Asad" latitude="32.598" longitude="35.71266" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248738" name="Kafr Abīl" latitude="32.41752" longitude="35.66305" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248774" name="Juraynah" latitude="31.76" longitude="35.79466" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="248803" name="Judita" latitude="32.40792" longitude="35.70802" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="248843" name="Jāwā" latitude="31.85247" longitude="35.93928" country.iso2="JO" feature_code="PPL" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="248875" name="Jarash" latitude="32.28082" longitude="35.89929" country.iso2="JO" feature_code="PPLA" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="248923" name="‘Izrā" latitude="31.15889" longitude="35.69278" country.iso2="JO" feature_code="PPL" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="248940" name="‘Irjān" latitude="32.39447" longitude="35.73345" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="248946" name="Irbid" latitude="32.55556" longitude="35.85" country.iso2="JO" feature_code="PPLA" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="249095" name="Ḩisbān" latitude="31.79819" longitude="35.80986" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="249153" name="Ḩawshā" latitude="32.45144" longitude="36.09903" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="249184" name="Ḩātim" latitude="32.64492" longitude="35.77771" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="249310" name="Ḩalāwah" latitude="32.38433" longitude="35.66167" country.iso2="JO" feature_code="PPL" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="249318" name="Ḩakamā" latitude="32.59354" longitude="35.8832" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="249481" name="Fuqū‘" latitude="31.36805" longitude="35.7022" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="249664" name="Dhībān" latitude="31.49889" longitude="35.78287" country.iso2="JO" feature_code="PPLA2" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="249676" name="Dayr Yūsuf" latitude="32.48701" longitude="35.79635" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="249693" name="Dayr ‘Allā" latitude="32.19571" longitude="35.62161" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="249699" name="Dayr Abū Sa‘īd" latitude="32.49816" longitude="35.68671" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="249842" name="Buşayrā" latitude="30.73256" longitude="35.60943" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250199" timezone="Asia/Amman" />
+  <City geoname_id="249849" name="Burmā" latitude="32.2193" longitude="35.78507" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="249930" name="Bayt Yāfā" latitude="32.52253" longitude="35.78618" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="249933" name="Bayt Īdis" latitude="32.43775" longitude="35.69765" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250052" name="Balīlā" latitude="32.39109" longitude="35.93832" country.iso2="JO" feature_code="PPL" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="250057" name="Bal‘amā" latitude="32.23649" longitude="36.08811" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="250090" name="Zarqa" latitude="32.07275" longitude="36.08796" country.iso2="JO" feature_code="PPLA" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="250094" name="Muthallath al Azraq" latitude="31.83269" longitude="36.81487" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="250095" name="Al Azraq ash Shamālī" latitude="31.88209" longitude="36.83017" country.iso2="JO" feature_code="PPL" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="250106" name="‘Ayy" latitude="31.13371" longitude="35.64375" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250124" name="‘Ayn Jannā" latitude="32.33466" longitude="35.7637" country.iso2="JO" feature_code="PPL" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="250142" name="‘Ayn al Bāshā" latitude="32.05726" longitude="35.83109" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="250151" name="Ayl" latitude="30.20588" longitude="35.53627" country.iso2="JO" feature_code="PPLA3" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="250152" name="Aydūn" latitude="32.50528" longitude="35.85809" country.iso2="JO" feature_code="PPLX" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250179" name="Aţ Ţurrah" latitude="32.63979" longitude="35.98943" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250186" name="Aţ Ţayyibah" latitude="32.54304" longitude="35.71756" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250187" name="Al Khinzīrah" latitude="31.05056" longitude="35.60606" country.iso2="JO" feature_code="PPL" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250188" name="At-Taybeh" latitude="30.25125" longitude="35.4657" country.iso2="JO" feature_code="PPL" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="250198" name="Aţ Ţafīlah" latitude="30.83752" longitude="35.60442" country.iso2="JO" feature_code="PPLA" state.geoname_id="250199" timezone="Asia/Amman" />
+  <City geoname_id="250235" name="Aş Şubayḩī" latitude="32.14844" longitude="35.70535" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="250258" name="As Salţ" latitude="32.03917" longitude="35.72722" country.iso2="JO" feature_code="PPLA" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="250267" name="Safi" latitude="31.03608" longitude="35.46544" country.iso2="JO" feature_code="PPL" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250278" name="Ash Shūnah ash Shamālīyah" latitude="32.62023" longitude="35.61451" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250290" name="Ash Shawbak" latitude="30.52134" longitude="35.57135" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="250294" name="Ash Shajarah" latitude="32.64391" longitude="35.94175" country.iso2="JO" feature_code="PPL" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250317" name="Ar Ruwayshid" latitude="32.50152" longitude="38.20405" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="250321" name="Ar Ruşayfah" latitude="32.01727" longitude="36.03271" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="250336" name="Ar Ramthā" latitude="32.55873" longitude="36.00816" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250345" name="Ar Rabbah" latitude="31.26923" longitude="35.73829" country.iso2="JO" feature_code="PPL" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250420" name="‘Anjarah" latitude="32.30667" longitude="35.75443" country.iso2="JO" feature_code="PPL" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="250441" name="Amman" latitude="31.95522" longitude="35.94503" country.iso2="JO" feature_code="PPLC" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="250461" name="Ḩayy al Quwaysimah" latitude="31.91037" longitude="35.94975" country.iso2="JO" feature_code="PPLX" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="250462" name="Al Quwayrah" latitude="29.80045" longitude="35.3116" country.iso2="JO" feature_code="PPL" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="250480" name="Al Qaţrānah" latitude="31.25083" longitude="36.04932" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250487" name="Al Qaşr" latitude="31.31407" longitude="35.74393" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250534" name="Ghawr al Mazra‘ah" latitude="31.26586" longitude="35.51674" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250538" name="Al Mazār ash Shamālī" latitude="32.47041" longitude="35.79693" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250540" name="Al Mazār al Janūbī" latitude="31.06722" longitude="35.69486" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250544" name="Al Maşţabah" latitude="32.18434" longitude="35.85588" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="250567" name="Manshīyat Banī Ḩasan" latitude="32.37066" longitude="36.07933" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="250582" name="Mafraq" latitude="32.34289" longitude="36.20804" country.iso2="JO" feature_code="PPLA" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="250596" name="‘Allān" latitude="32.11815" longitude="35.74351" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="250603" name="Al Kittah" latitude="32.27685" longitude="35.84114" country.iso2="JO" feature_code="PPL" state.geoname_id="443121" timezone="Asia/Amman" />
+  <City geoname_id="250623" name="Al Karāmah" latitude="31.95439" longitude="35.58033" country.iso2="JO" feature_code="PPL" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="250624" name="Qīr Moāv" latitude="31.18248" longitude="35.69999" country.iso2="JO" feature_code="PPL" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="250628" name="Al Juwayyidah" latitude="31.88715" longitude="35.93144" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="250637" name="Al Jubayhah" latitude="32.01071" longitude="35.89802" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="250639" name="Al Jīzah" latitude="31.69893" longitude="35.9553" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="250649" name="Al Jafr" latitude="30.3184" longitude="36.17775" country.iso2="JO" feature_code="PPLA3" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="250662" name="Al Ḩusaynīyah" latitude="31.02606" longitude="35.72294" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="250675" name="Al Ḩişn" latitude="32.48454" longitude="35.88406" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248944" timezone="Asia/Amman" />
+  <City geoname_id="250686" name="Al Hāshimīyah" latitude="32.12901" longitude="36.1213" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="250688" name="Al Ḩasā" latitude="30.82131" longitude="35.97499" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250199" timezone="Asia/Amman" />
+  <City geoname_id="250697" name="Al Ḩamrā’" latitude="32.44017" longitude="36.15265" country.iso2="JO" feature_code="PPL" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="250718" name="Al Fuḩayş" latitude="32.00468" longitude="35.78088" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="250738" name="Ḩayy al Bunayyāt" latitude="31.89603" longitude="35.88465" country.iso2="JO" feature_code="PPLX" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="250767" name="Al ‘Arīḑ" latitude="31.55839" longitude="35.65736" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443123" timezone="Asia/Amman" />
+  <City geoname_id="250774" name="Aqaba" latitude="29.52667" longitude="35.00778" country.iso2="JO" feature_code="PPLA" state.geoname_id="443122" timezone="Asia/Amman" />
+  <City geoname_id="250799" name="‘Ajlūn" latitude="32.33326" longitude="35.75279" country.iso2="JO" feature_code="PPLA" state.geoname_id="443120" timezone="Asia/Amman" />
+  <City geoname_id="250821" name="Adir" latitude="31.20217" longitude="35.76155" country.iso2="JO" feature_code="PPL" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="251005" name="Al Khālidīyah" latitude="32.179" longitude="36.30326" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="385027" name="Ar Rīshah" latitude="30.22435" longitude="35.21671" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443122" timezone="Asia/Amman" />
+  <City geoname_id="407169" name="Al Muwaqqar" latitude="31.81473" longitude="36.10879" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="6946409" name="Karak City" latitude="31.16368" longitude="35.76204" country.iso2="JO" feature_code="PPLA" state.geoname_id="250625" timezone="Asia/Amman" />
+  <City geoname_id="7015781" name="Al Ḩusaynīyah" latitude="30.59545" longitude="35.79701" country.iso2="JO" feature_code="PPLA2" state.geoname_id="248380" timezone="Asia/Amman" />
+  <City geoname_id="7031363" name="Ad Dīsah" latitude="29.65284" longitude="35.51123" country.iso2="JO" feature_code="PPLA3" state.geoname_id="443122" timezone="Asia/Amman" />
+  <City geoname_id="7838895" name="Russeifa" latitude="32.01778" longitude="36.04639" country.iso2="JO" feature_code="PPL" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="10640344" name="Muthallath Şabḩā" latitude="32.26011" longitude="36.4678" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="10793675" name="Tala Bay" latitude="29.40842" longitude="34.97918" country.iso2="JO" feature_code="PPL" state.geoname_id="443122" timezone="Asia/Amman" />
+  <City geoname_id="10861483" name="Muthallath Jāmi‘at Āl al Bayt" latitude="32.34592" longitude="36.23352" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="10861986" name="Az̧ Z̧ulayl" latitude="32.1208" longitude="36.28008" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250092" timezone="Asia/Amman" />
+  <City geoname_id="10862121" name="Al ‘Abdallī" latitude="31.96501" longitude="35.90821" country.iso2="JO" feature_code="PPLA2" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="10943439" name="Dayr al Kahf" latitude="32.27535" longitude="36.83949" country.iso2="JO" feature_code="PPLA3" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="11352362" name="Ruwaished" latitude="32.5041" longitude="38.2011" country.iso2="JO" feature_code="PPL" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="11428685" name="Rukban" latitude="33.31405" longitude="38.70342" country.iso2="JO" feature_code="PPL" state.geoname_id="250583" timezone="Asia/Amman" />
+  <City geoname_id="13286467" name="Ṣuwayliḥ" latitude="32.0221" longitude="35.84394" country.iso2="JO" feature_code="PPL" state.geoname_id="250751" timezone="Asia/Amman" />
+  <City geoname_id="13308287" name="Marj Al Hamam" latitude="31.90274" longitude="35.84645" country.iso2="JO" feature_code="PPL" state.geoname_id="250439" timezone="Asia/Amman" />
+  <City geoname_id="13353995" name="Ash-Shūbak" latitude="30.51909" longitude="35.55773" country.iso2="JO" feature_code="PPL" state.geoname_id="248380" timezone="Asia/Amman" />
+</SeedData>

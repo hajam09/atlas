@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GBP" name="Pound Sterling" />
+  <Country geoname_id="3474415" name="South Georgia and the South Sandwich Islands" iso2="GS" iso3="SGS" numeric_code="239" currency.code="GBP" capital="Grytviken" continent="AN" languages="en" timezones="Atlantic/South_Georgia" />
+  <City geoname_id="3426466" name="Grytviken" latitude="-54.28111" longitude="-36.5092" country.iso2="GS" feature_code="PPLC" timezone="Atlantic/South_Georgia" />
+</SeedData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="OMR" name="Rial Omani" />
+  <Country geoname_id="286963" name="Oman" iso2="OM" iso3="OMN" numeric_code="512" currency.code="OMR" capital="Muscat" continent="AS" dialling_code="968" languages="ar-OM,en,bal,ur" timezones="Asia/Muscat" neighbours.iso2="SA,YE,AE" latitude="21" longitude="57" />
+  <State geoname_id="411735" name="Ad Dakhiliyah" country.iso2="OM" code="OM.01" type="ADM1" latitude="22.5" longitude="57.33333" />
+  <State geoname_id="411736" name="Al Batinah South" country.iso2="OM" code="OM.02" type="ADM1" latitude="23.45" longitude="57.7" />
+  <State geoname_id="411737" name="Al Wusta Governorate" country.iso2="OM" code="OM.03" type="ADM1" latitude="20.16667" longitude="56.61667" />
+  <State geoname_id="411738" name="Southeastern Governorate" country.iso2="OM" code="OM.04" type="ADM1" latitude="21.65" longitude="59.1" />
+  <State geoname_id="411739" name="Ad Dhahirah" country.iso2="OM" code="OM.09" type="ADM1" latitude="22.9" longitude="55.95" />
+  <State geoname_id="411740" name="Muscat" country.iso2="OM" code="OM.06" type="ADM1" latitude="23.5835" longitude="58.40366" />
+  <State geoname_id="411741" name="Musandam Governorate" country.iso2="OM" code="OM.07" type="ADM1" latitude="26.03333" longitude="56.3" />
+  <State geoname_id="411742" name="Dhofar" country.iso2="OM" code="OM.08" type="ADM1" latitude="18.48333" longitude="54.18333" />
+  <State geoname_id="7110710" name="Al Buraimi" country.iso2="OM" code="OM.10" type="ADM1" latitude="24.21667" longitude="56.11667" />
+  <State geoname_id="8394433" name="Northeastern Governorate" country.iso2="OM" code="OM.12" type="ADM1" latitude="22.1" longitude="58.43333" />
+  <State geoname_id="8394434" name="Al Batinah North" country.iso2="OM" code="OM.11" type="ADM1" latitude="24" longitude="56.75" />
+  <City geoname_id="286140" name="Thamarīt" latitude="17.67" longitude="54.03333" country.iso2="OM" feature_code="PPL" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="286188" name="Ţāqah" latitude="17.04826" longitude="54.39063" country.iso2="OM" feature_code="PPL" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="286245" name="Sur" latitude="22.56667" longitude="59.52889" country.iso2="OM" feature_code="PPLA" state.geoname_id="411738" timezone="Asia/Muscat" />
+  <City geoname_id="286282" name="Sohar" latitude="24.34745" longitude="56.70937" country.iso2="OM" feature_code="PPLA" state.geoname_id="8394434" timezone="Asia/Muscat" />
+  <City geoname_id="286293" name="Sufālat Samā’il" latitude="23.31667" longitude="58.01667" country.iso2="OM" feature_code="PPL" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="286402" name="Shināş" latitude="24.7426" longitude="56.46698" country.iso2="OM" feature_code="PPL" state.geoname_id="8394434" timezone="Asia/Muscat" />
+  <City geoname_id="286590" name="Samā’il" latitude="23.29838" longitude="57.9531" country.iso2="OM" feature_code="PPL" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="286621" name="Şalālah" latitude="17.01505" longitude="54.09237" country.iso2="OM" feature_code="PPLA" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="286647" name="Şaḩam" latitude="24.17222" longitude="56.88861" country.iso2="OM" feature_code="PPL" state.geoname_id="8394434" timezone="Asia/Muscat" />
+  <City geoname_id="286839" name="Qurayyāt" latitude="23.26298" longitude="58.92014" country.iso2="OM" feature_code="PPL" state.geoname_id="411740" timezone="Asia/Muscat" />
+  <City geoname_id="286987" name="Nizwá" latitude="22.93333" longitude="57.53333" country.iso2="OM" feature_code="PPLA" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="287286" name="Muscat" latitude="23.58413" longitude="58.40778" country.iso2="OM" feature_code="PPLC" state.geoname_id="411740" timezone="Asia/Muscat" />
+  <City geoname_id="287480" name="Līmā’" latitude="25.94205" longitude="56.42419" country.iso2="OM" feature_code="PPL" state.geoname_id="411741" timezone="Asia/Muscat" />
+  <City geoname_id="287614" name="Khasab" latitude="26.17993" longitude="56.24774" country.iso2="OM" feature_code="PPLA" state.geoname_id="411741" timezone="Asia/Muscat" />
+  <City geoname_id="287756" name="Jibjāt" latitude="17.24763" longitude="54.498" country.iso2="OM" feature_code="PPL" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="287814" name="Izkī" latitude="22.93333" longitude="57.76667" country.iso2="OM" feature_code="PPL" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="287830" name="‘Ibrī" latitude="23.22573" longitude="56.51572" country.iso2="OM" feature_code="PPL" state.geoname_id="411739" timezone="Asia/Muscat" />
+  <City geoname_id="287832" name="Ibrā’" latitude="22.69057" longitude="58.53337" country.iso2="OM" feature_code="PPLA" state.geoname_id="8394433" timezone="Asia/Muscat" />
+  <City geoname_id="287939" name="Haymā’" latitude="19.95931" longitude="56.27575" country.iso2="OM" feature_code="PPLA" state.geoname_id="411737" timezone="Asia/Muscat" />
+  <City geoname_id="288507" name="Dib Dibba" latitude="26.19778" longitude="56.25778" country.iso2="OM" feature_code="PPL" state.geoname_id="411741" timezone="Asia/Muscat" />
+  <City geoname_id="288721" name="Bidbid" latitude="23.40787" longitude="58.1283" country.iso2="OM" feature_code="PPL" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="288764" name="Bawshar" latitude="23.57769" longitude="58.39982" country.iso2="OM" feature_code="PPL" state.geoname_id="411740" timezone="Asia/Muscat" />
+  <City geoname_id="288789" name="Barkā’" latitude="23.67872" longitude="57.88605" country.iso2="OM" feature_code="PPLX" state.geoname_id="411736" timezone="Asia/Muscat" />
+  <City geoname_id="288899" name="Bahlā’" latitude="22.97886" longitude="57.3047" country.iso2="OM" feature_code="PPL" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="288902" name="Badīyah" latitude="22.45" longitude="58.8" country.iso2="OM" feature_code="PPL" state.geoname_id="8394433" timezone="Asia/Muscat" />
+  <City geoname_id="288955" name="As Suwayq" latitude="23.84944" longitude="57.43861" country.iso2="OM" feature_code="PPL" state.geoname_id="8394434" timezone="Asia/Muscat" />
+  <City geoname_id="288967" name="Seeb" latitude="23.67027" longitude="58.18911" country.iso2="OM" feature_code="PPL" state.geoname_id="411740" timezone="Asia/Muscat" />
+  <City geoname_id="289011" name="Rustaq" latitude="23.39083" longitude="57.42444" country.iso2="OM" feature_code="PPL" state.geoname_id="411736" timezone="Asia/Muscat" />
+  <City geoname_id="289142" name="Al Qābil" latitude="22.571" longitude="58.69472" country.iso2="OM" feature_code="PPL" state.geoname_id="8394433" timezone="Asia/Muscat" />
+  <City geoname_id="289162" name="Al Māzim" latitude="23.40194" longitude="56.28306" country.iso2="OM" feature_code="PPL" state.geoname_id="411739" timezone="Asia/Muscat" />
+  <City geoname_id="289174" name="Liwá" latitude="24.53077" longitude="56.563" country.iso2="OM" feature_code="PPL" state.geoname_id="8394434" timezone="Asia/Muscat" />
+  <City geoname_id="289199" name="Al Khābūrah" latitude="23.97144" longitude="57.09313" country.iso2="OM" feature_code="PPL" state.geoname_id="8394434" timezone="Asia/Muscat" />
+  <City geoname_id="289317" name="Al Buraymī" latitude="24.25088" longitude="55.79312" country.iso2="OM" feature_code="PPLA" state.geoname_id="7110710" timezone="Asia/Muscat" />
+  <City geoname_id="289433" name="Adam" latitude="22.37934" longitude="57.52718" country.iso2="OM" feature_code="PPL" state.geoname_id="411735" timezone="Asia/Muscat" />
+  <City geoname_id="291586" name="Madḩā’ al Jadīdah" latitude="25.28345" longitude="56.3328" country.iso2="OM" feature_code="PPL" state.geoname_id="411741" timezone="Asia/Muscat" />
+  <City geoname_id="409540" name="An Najdah" latitude="20.85002" longitude="58.71789" country.iso2="OM" feature_code="PPL" state.geoname_id="411738" timezone="Asia/Muscat" />
+  <City geoname_id="409611" name="Ḩilf" latitude="20.66178" longitude="58.87408" country.iso2="OM" feature_code="PPLX" state.geoname_id="411738" timezone="Asia/Muscat" />
+  <City geoname_id="411849" name="Yanqul" latitude="23.58645" longitude="56.53969" country.iso2="OM" feature_code="PPL" state.geoname_id="411739" timezone="Asia/Muscat" />
+  <City geoname_id="412084" name="Bayt al ‘Awābī" latitude="23.30324" longitude="57.52459" country.iso2="OM" feature_code="PPLX" state.geoname_id="411736" timezone="Asia/Muscat" />
+  <City geoname_id="8549596" name="Al Mazyūnah" latitude="17.83836" longitude="52.66042" country.iso2="OM" feature_code="PPLA2" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="8558710" name="Madīnat al Ḩaqq" latitude="17.17763" longitude="54.38622" country.iso2="OM" feature_code="PPL" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="11764763" name="Mīnā’ Dabā" latitude="25.65056" longitude="56.26516" country.iso2="OM" feature_code="PPL" state.geoname_id="411741" timezone="Asia/Muscat" />
+  <City geoname_id="11813787" name="Mazāri‘ al ‘Uqdah" latitude="24.24111" longitude="55.84238" country.iso2="OM" feature_code="PPL" state.geoname_id="7110710" timezone="Asia/Muscat" />
+  <City geoname_id="11814212" name="Maşīrah" latitude="20.65063" longitude="58.87277" country.iso2="OM" feature_code="PPL" state.geoname_id="411738" timezone="Asia/Muscat" />
+  <City geoname_id="11913793" name="Faqītī" latitude="17.14698" longitude="54.42631" country.iso2="OM" feature_code="PPL" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="11950485" name="Anjartī" latitude="17.09486" longitude="54.19611" country.iso2="OM" feature_code="PPL" state.geoname_id="411742" timezone="Asia/Muscat" />
+  <City geoname_id="12470176" name="Al Wadan" latitude="23.6237" longitude="55.56348" country.iso2="OM" feature_code="PPL" state.geoname_id="7110710" timezone="Asia/Dubai" />
+  <City geoname_id="13440142" name="Madḩā’" latitude="25.28357" longitude="56.33196" country.iso2="OM" feature_code="PPL" state.geoname_id="411741" timezone="Asia/Muscat" />
+</SeedData>

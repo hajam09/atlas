@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="VUV" name="Vatu" />
+  <Country geoname_id="2134431" name="Vanuatu" iso2="VU" iso3="VUT" numeric_code="548" currency.code="VUV" capital="Port Vila" continent="OC" dialling_code="678" languages="bi,en-VU,fr-VU" timezones="Pacific/Efate" latitude="-16.3333" longitude="167.5" />
+  <State geoname_id="2134739" name="Tafea" country.iso2="VU" code="VU.15" type="ADM1" latitude="-19.50948" longitude="169.34849" />
+  <State geoname_id="2134898" name="Sanma" country.iso2="VU" code="VU.13" type="ADM1" latitude="-15.33333" longitude="166.75" />
+  <State geoname_id="2137421" name="Torba" country.iso2="VU" code="VU.07" type="ADM1" latitude="-13.75" longitude="167.5" />
+  <State geoname_id="2208265" name="Malampa" country.iso2="VU" code="VU.16" type="ADM1" latitude="-16.31196" longitude="167.58577" />
+  <State geoname_id="2208266" name="Penama" country.iso2="VU" code="VU.17" type="ADM1" latitude="-15.39742" longitude="167.80449" />
+  <State geoname_id="2208267" name="Shefa" country.iso2="VU" code="VU.18" type="ADM1" latitude="-17.5894" longitude="168.36731" />
+  <City geoname_id="2134814" name="Sola" latitude="-13.87611" longitude="167.55167" country.iso2="VU" feature_code="PPLA" state.geoname_id="2137421" timezone="Pacific/Efate" />
+  <City geoname_id="2135171" name="Port-Vila" latitude="-17.73648" longitude="168.31366" country.iso2="VU" feature_code="PPLC" state.geoname_id="2208267" timezone="Pacific/Efate" />
+  <City geoname_id="2135175" name="Port-Olry" latitude="-15.04175" longitude="167.07265" country.iso2="VU" feature_code="PPL" state.geoname_id="2134898" timezone="Pacific/Efate" />
+  <City geoname_id="2135349" name="Pango" latitude="-17.78333" longitude="168.28333" country.iso2="VU" feature_code="PPL" state.geoname_id="2208267" timezone="Pacific/Efate" />
+  <City geoname_id="2135517" name="Norsup" latitude="-16.06536" longitude="167.39714" country.iso2="VU" feature_code="PPL" state.geoname_id="2208265" timezone="Pacific/Efate" />
+  <City geoname_id="2135948" name="Mele" latitude="-17.68891" longitude="168.27113" country.iso2="VU" feature_code="PPL" state.geoname_id="2208267" timezone="Pacific/Efate" />
+  <City geoname_id="2136150" name="Luganville" latitude="-15.51989" longitude="167.16235" country.iso2="VU" feature_code="PPLA" state.geoname_id="2134898" timezone="Pacific/Efate" />
+  <City geoname_id="2136697" name="Lakatoro" latitude="-16.09992" longitude="167.41636" country.iso2="VU" feature_code="PPLA" state.geoname_id="2208265" timezone="Pacific/Efate" />
+  <City geoname_id="2136825" name="Isangel" latitude="-19.54167" longitude="169.28167" country.iso2="VU" feature_code="PPLA" state.geoname_id="2134739" timezone="Pacific/Efate" />
+  <City geoname_id="2136919" name="Hog Harbour" latitude="-15.13333" longitude="167.1" country.iso2="VU" feature_code="PPL" state.geoname_id="2134898" timezone="Pacific/Efate" />
+  <City geoname_id="2137061" name="Eton" latitude="-17.75" longitude="168.55" country.iso2="VU" feature_code="PPL" state.geoname_id="2208267" timezone="Pacific/Efate" />
+  <City geoname_id="8581458" name="Saratamata" latitude="-15.28625" longitude="167.99125" country.iso2="VU" feature_code="PPLA" state.geoname_id="2208266" timezone="Pacific/Efate" />
+  <City geoname_id="11185863" name="Eratap" latitude="-17.78555" longitude="168.3635" country.iso2="VU" feature_code="PPL" state.geoname_id="2208267" timezone="Pacific/Efate" />
+</SeedData>

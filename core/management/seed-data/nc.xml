@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XPF" name="CFP Franc" />
+  <Country geoname_id="2139685" name="New Caledonia" iso2="NC" iso3="NCL" numeric_code="540" currency.code="XPF" capital="Noumea" continent="OC" dialling_code="687" languages="fr-NC" timezones="Pacific/Noumea" />
+  <State geoname_id="2140464" name="South Province" country.iso2="NC" code="NC.02" type="ADM1" latitude="-21.75" longitude="165.83333" />
+  <State geoname_id="2140685" name="North Province" country.iso2="NC" code="NC.01" type="ADM1" latitude="-21.05" longitude="164.9" />
+  <State geoname_id="7521415" name="Loyalty Islands" country.iso2="NC" code="NC.03" type="ADM1" latitude="-20.91911" longitude="167.26135" />
+  <City geoname_id="2137644" name="Yaté-Barrage" latitude="-22.15" longitude="166.88333" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2137690" name="Wé" latitude="-20.91687" longitude="167.26461" country.iso2="NC" feature_code="PPLA" state.geoname_id="7521415" timezone="Pacific/Noumea" />
+  <City geoname_id="2137713" name="Wala" latitude="-19.71161" longitude="163.64702" country.iso2="NC" feature_code="PPLA2" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2137748" name="Voh" latitude="-20.96667" longitude="164.7" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2137773" name="Vao" latitude="-22.66645" longitude="167.49627" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2137776" name="Vallée du Tir" latitude="-22.2609" longitude="166.44715" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2137873" name="Touho" latitude="-20.79094" longitude="165.24987" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138103" name="Thio" latitude="-21.61667" longitude="166.21667" country.iso2="NC" feature_code="PPLA2" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2138285" name="Tadine" latitude="-21.54751" longitude="167.88019" country.iso2="NC" feature_code="PPL" state.geoname_id="7521415" timezone="Pacific/Noumea" />
+  <City geoname_id="2138356" name="Sarraméa" latitude="-21.65" longitude="165.85" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2138522" name="Poya" latitude="-21.35" longitude="165.15" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138555" name="Poum" latitude="-20.23333" longitude="164.01667" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138592" name="Pouembout" latitude="-21.13333" longitude="164.9" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138607" name="Pouébo" latitude="-20.39201" longitude="164.57931" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138687" name="Ponérihouen" latitude="-21.08333" longitude="165.4" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138717" name="Poindimié" latitude="-20.93714" longitude="165.33121" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2138981" name="Païta" latitude="-22.13105" longitude="166.35717" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2139259" name="Ouégoa" latitude="-20.35" longitude="164.43333" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2139508" name="Nouville" latitude="-22.26024" longitude="166.40225" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2139521" name="Nouméa" latitude="-22.27407" longitude="166.44884" country.iso2="NC" feature_code="PPLC" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2139544" name="Normandie" latitude="-22.2225" longitude="166.48007" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2140066" name="Mont-Dore" latitude="-22.26257" longitude="166.56621" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2140110" name="Moindou" latitude="-21.7" longitude="165.68333" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2140450" name="La Roche" latitude="-21.47799" longitude="168.02593" country.iso2="NC" feature_code="PPL" state.geoname_id="7521415" timezone="Pacific/Noumea" />
+  <City geoname_id="2140466" name="La Foa" latitude="-21.71079" longitude="165.82764" country.iso2="NC" feature_code="PPLA" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2140558" name="Koumac" latitude="-20.56667" longitude="164.28333" country.iso2="NC" feature_code="PPLA2" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2140691" name="Koné" latitude="-21.05951" longitude="164.86582" country.iso2="NC" feature_code="PPLA" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2140915" name="Kaala-Gomén" latitude="-20.66667" longitude="164.4" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2141006" name="Houaïlou" latitude="-21.28333" longitude="165.61667" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2141050" name="Hienghène" latitude="-20.68333" longitude="164.93333" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2141305" name="Ouvéa" latitude="-20.65284" longitude="166.53641" country.iso2="NC" feature_code="PPL" state.geoname_id="7521415" timezone="Pacific/Noumea" />
+  <City geoname_id="2141394" name="Dumbéa" latitude="-22.15757" longitude="166.4572" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2141658" name="Canala" latitude="-21.52393" longitude="165.97097" country.iso2="NC" feature_code="PPL" state.geoname_id="2140685" timezone="Pacific/Noumea" />
+  <City geoname_id="2141714" name="Bourail" latitude="-21.5669" longitude="165.49736" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2141722" name="Bouloupari" latitude="-21.86226" longitude="166.05122" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="2141894" name="Faubourg Blanchot" latitude="-22.28186" longitude="166.4541" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="10227143" name="Receiving" latitude="-22.29227" longitude="166.4427" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="10227145" name="Baie Des Citrons" latitude="-22.29072" longitude="166.43639" country.iso2="NC" feature_code="PPLX" timezone="Pacific/Noumea" />
+  <City geoname_id="10861676" name="Anse-Vata" latitude="-22.30037" longitude="166.44347" country.iso2="NC" feature_code="PPL" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="10861677" name="N'Géa" latitude="-22.28953" longitude="166.45411" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="10861871" name="Artillerie" latitude="-22.27972" longitude="166.43897" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11103495" name="Tindu" latitude="-22.23119" longitude="166.42004" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11103499" name="Logicoop" latitude="-22.23528" longitude="166.43455" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11185983" name="Montravel" latitude="-22.25165" longitude="166.45467" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11185984" name="Portes de Fer" latitude="-22.25796" longitude="166.46081" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11185986" name="Kaméré" latitude="-22.23" longitude="166.43244" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956101" name="Rivière-Salée" latitude="-22.23144" longitude="166.46421" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956105" name="Ouémo" latitude="-22.27441" longitude="166.4766" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956106" name="Magenta" latitude="-22.26867" longitude="166.47122" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956109" name="Val Plaisance" latitude="-22.30048" longitude="166.45469" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956110" name="Trianon" latitude="-22.2871" longitude="166.44913" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956111" name="Orphelinat" latitude="-22.28238" longitude="166.44437" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956113" name="Quartier Latin" latitude="-22.27538" longitude="166.44651" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956114" name="Vallée du Génie" latitude="-22.27065" longitude="166.44113" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956119" name="Tina" latitude="-22.23437" longitude="166.49631" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956193" name="Quatrième Kilomètre" latitude="-22.24616" longitude="166.46159" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956194" name="Sixième Kilomètre" latitude="-22.24626" longitude="166.47204" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956196" name="Septième Kilomètre" latitude="-22.23135" longitude="166.48082" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="11956197" name="Vallée des Colons" latitude="-22.27727" longitude="166.45803" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="13526991" name="Haut-Magenta" latitude="-22.2632" longitude="166.45863" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="13526992" name="Aérodrome" latitude="-22.25496" longitude="166.47022" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="13526993" name="Zone industriel Ducos" latitude="-22.2393" longitude="166.44686" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+  <City geoname_id="13526994" name="Ducos" latitude="-22.2415" longitude="166.4234" country.iso2="NC" feature_code="PPLX" state.geoname_id="2140464" timezone="Pacific/Noumea" />
+</SeedData>

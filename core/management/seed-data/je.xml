@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GBP" name="Pound Sterling" />
+  <Country geoname_id="3042142" name="Jersey" iso2="JE" iso3="JEY" numeric_code="832" currency.code="GBP" capital="Saint Helier" continent="EU" dialling_code="+44-1534" languages="en,fr,nrf" timezones="Europe/Jersey" />
+  <State geoname_id="3237072" name="St Clement" country.iso2="JE" code="JE.3237072" type="ADM1" latitude="49.16565" longitude="-2.07659" />
+  <State geoname_id="3237073" name="St Saviour" country.iso2="JE" code="JE.3237073" type="ADM1" latitude="49.19517" longitude="-2.09238" />
+  <State geoname_id="3237200" name="St. Brelade" country.iso2="JE" code="JE.3237200" type="ADM1" latitude="49.19056" longitude="-2.20056" />
+  <State geoname_id="3237203" name="Grouville" country.iso2="JE" code="JE.3237203" type="ADM1" latitude="49.18472" longitude="-2.04917" />
+  <State geoname_id="3237212" name="St Mary" country.iso2="JE" code="JE.3237212" type="ADM1" latitude="49.23583" longitude="-2.17222" />
+  <State geoname_id="3237214" name="St Lawrence" country.iso2="JE" code="JE.3237214" type="ADM1" latitude="49.21528" longitude="-2.14" />
+  <State geoname_id="3237221" name="St Peter" country.iso2="JE" code="JE.3237221" type="ADM1" latitude="49.21333" longitude="-2.18194" />
+  <State geoname_id="3237229" name="St Ouen" country.iso2="JE" code="JE.3237229" type="ADM1" latitude="49.22667" longitude="-2.20556" />
+  <State geoname_id="3237497" name="St John" country.iso2="JE" code="JE.3237497" type="ADM1" latitude="49.24694" longitude="-2.1375" />
+  <State geoname_id="3237530" name="Trinity" country.iso2="JE" code="JE.3237530" type="ADM1" latitude="49.23472" longitude="-2.09" />
+  <State geoname_id="3237716" name="St Martîn" country.iso2="JE" code="JE.3237716" type="ADM1" latitude="49.21944" longitude="-2.04972" />
+  <State geoname_id="3237864" name="St Helier" country.iso2="JE" code="JE.3237864" type="ADM1" latitude="49.18333" longitude="-2.1" />
+  <City geoname_id="3042089" name="Saint John" latitude="49.24556" longitude="-2.13861" country.iso2="JE" feature_code="PPL" state.geoname_id="3237497" timezone="Europe/Jersey" />
+  <City geoname_id="3042091" name="Saint Helier" latitude="49.18804" longitude="-2.10491" country.iso2="JE" feature_code="PPLC" state.geoname_id="3237864" timezone="Europe/Jersey" />
+  <City geoname_id="6947753" name="Trinity" latitude="49.23408" longitude="-2.09272" country.iso2="JE" feature_code="PPL" state.geoname_id="3237530" timezone="Europe/Jersey" />
+  <City geoname_id="6950957" name="St Lawrence" latitude="49.21583" longitude="-2.14139" country.iso2="JE" feature_code="PPL" timezone="Europe/Jersey" />
+  <City geoname_id="8199130" name="St Martin" latitude="49.22006" longitude="-2.05127" country.iso2="JE" feature_code="PPL" state.geoname_id="3237716" timezone="Europe/Jersey" />
+  <City geoname_id="10942508" name="Le Hocq" latitude="49.16823" longitude="-2.06178" country.iso2="JE" feature_code="PPLA" state.geoname_id="3237072" timezone="Europe/Jersey" />
+</SeedData>

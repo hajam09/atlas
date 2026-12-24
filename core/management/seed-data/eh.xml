@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MAD" name="Moroccan Dirham" />
+  <Country geoname_id="2461445" name="Western Sahara" iso2="EH" iso3="ESH" numeric_code="732" currency.code="MAD" capital="El-Aaiun" continent="AF" dialling_code="212" languages="ar,mey" timezones="Africa/El_Aaiun" neighbours.iso2="DZ,MR,MA" />
+  <City geoname_id="2461423" name="Zug" latitude="21.56523" longitude="-14.10388" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2461667" name="Tifariti" latitude="26.1579" longitude="-10.55889" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2461677" name="Tichla" latitude="21.5837" longitude="-14.97222" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2461993" name="El Marsa" latitude="27.09611" longitude="-13.41583" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462123" name="Al Mahbas" latitude="27.41434" longitude="-9.04785" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462188" name="Lemsid" latitude="26.53914" longitude="-13.83876" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462651" name="La Güera" latitude="20.83228" longitude="-17.08988" country.iso2="EH" feature_code="PPLQ" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462653" name="Hasi Gueleita" latitude="24.99528" longitude="-12.33694" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462879" name="El Aargub" latitude="23.60882" longitude="-15.86726" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462881" name="Laayoune" latitude="27.1418" longitude="-13.18797" country.iso2="EH" feature_code="PPLA" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462900" name="Dchira" latitude="27.02611" longitude="-13.05194" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2462955" name="Uad Damran" latitude="27.4625" longitude="-12.99222" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2463029" name="Boujdour" latitude="26.13073" longitude="-14.48513" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2463090" name="Bu Craa" latitude="26.35389" longitude="-12.78389" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2463112" name="Bir Ganduz" latitude="21.60336" longitude="-16.45018" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2463113" name="Bir Anzarane" latitude="23.89" longitude="-14.53603" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="2463447" name="Dakhla" latitude="23.68477" longitude="-15.95798" country.iso2="EH" feature_code="PPLA" timezone="Africa/El_Aaiun" />
+  <City geoname_id="8300874" name="Mijek" latitude="23.44905" longitude="-12.82542" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="8504646" name="Foum el Oued" latitude="27.17357" longitude="-13.39886" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="9645564" name="Daoura" latitude="27.46175" longitude="-12.99412" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13526712" name="Bir Lehlou" latitude="26.34994" longitude="-9.57685" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13608327" name="Amgala" latitude="26.28729" longitude="-11.13547" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13608362" name="Agti el Ghazi" latitude="26.4155" longitude="-14.184" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13608365" name="Haouza" latitude="27.10048" longitude="-11.00976" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13608369" name="Meharrize" latitude="26.14763" longitude="-11.0693" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13608370" name="Oum Dreyga" latitude="24.10094" longitude="-13.2965" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13608373" name="Jraifia" latitude="24.91219" longitude="-14.82118" country.iso2="EH" feature_code="PPL" timezone="Africa/El_Aaiun" />
+  <City geoname_id="13645465" name="Bir Ghandouz" latitude="22.05318" longitude="-16.74836" country.iso2="EH" feature_code="PPLA2" timezone="Africa/Casablanca" />
+</SeedData>

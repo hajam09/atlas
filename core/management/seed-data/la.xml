@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="LAK" name="Lao Kip" />
+  <Country geoname_id="1655842" name="Laos" iso2="LA" iso3="LAO" numeric_code="418" currency.code="LAK" capital="Vientiane" continent="AS" dialling_code="856" languages="lo,fr,en" timezones="Asia/Vientiane" neighbours.iso2="CN,MM,KH,TH,VN" latitude="18" longitude="105" />
+  <State geoname_id="1652077" name="Xiangkhoang" country.iso2="LA" code="LA.14" type="ADM1" latitude="19.46667" longitude="103.5" />
+  <State geoname_id="1652210" name="Xiagnabouli" country.iso2="LA" code="LA.13" type="ADM1" latitude="18.5" longitude="101.5" />
+  <State geoname_id="1652238" name="Vientiane" country.iso2="LA" code="LA.27" type="ADM1" latitude="18.75" longitude="102.41667" />
+  <State geoname_id="1653315" name="Savannakhet Province" country.iso2="LA" code="LA.20" type="ADM1" latitude="16.5" longitude="105.75" />
+  <State geoname_id="1653333" name="Salavan Province" country.iso2="LA" code="LA.19" type="ADM1" latitude="15.75" longitude="106.25" />
+  <State geoname_id="1653893" name="Phôngsali" country.iso2="LA" code="LA.18" type="ADM1" latitude="21.75" longitude="102.33333" />
+  <State geoname_id="1654491" name="Oudômxai" country.iso2="LA" code="LA.07" type="ADM1" latitude="20.16667" longitude="101.5" />
+  <State geoname_id="1655558" name="Luang Prabang Province" country.iso2="LA" code="LA.17" type="ADM1" latitude="20.25" longitude="102.66667" />
+  <State geoname_id="1655561" name="Loungnamtha" country.iso2="LA" code="LA.16" type="ADM1" latitude="20.91667" longitude="101.33333" />
+  <State geoname_id="1656538" name="Khammouane Province" country.iso2="LA" code="LA.15" type="ADM1" latitude="17.5" longitude="105.33333" />
+  <State geoname_id="1657114" name="Houaphan" country.iso2="LA" code="LA.03" type="ADM1" latitude="20.5" longitude="104" />
+  <State geoname_id="1657818" name="Champasak Province" country.iso2="LA" code="LA.02" type="ADM1" latitude="14.75" longitude="106" />
+  <State geoname_id="1665045" name="Attapu" country.iso2="LA" code="LA.01" type="ADM1" latitude="14.66667" longitude="107" />
+  <State geoname_id="1904615" name="Xékong" country.iso2="LA" code="LA.26" type="ADM1" latitude="15.5" longitude="107" />
+  <State geoname_id="1904616" name="Bokeo" country.iso2="LA" code="LA.22" type="ADM1" latitude="20.5" longitude="100.5" />
+  <State geoname_id="1904617" name="Bolikhamsai" country.iso2="LA" code="LA.23" type="ADM1" latitude="18.5" longitude="104.33333" />
+  <State geoname_id="1904618" name="Vientiane Prefecture" country.iso2="LA" code="LA.24" type="ADM1" latitude="18.08333" longitude="102.66667" />
+  <State geoname_id="11395958" name="Xaisomboun" country.iso2="LA" code="LA.28" type="ADM1" latitude="18.90271" longitude="103.09467" />
+  <City geoname_id="1651944" name="Vientiane" latitude="17.96667" longitude="102.6" country.iso2="LA" feature_code="PPLC" state.geoname_id="1904618" timezone="Asia/Vientiane" />
+  <City geoname_id="1652200" name="Ban Xamtai" latitude="19.99" longitude="104.6347" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1652203" name="Xam Nua" latitude="20.4164" longitude="104.045" country.iso2="LA" feature_code="PPLA" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1653063" name="Ban Sôp-Hao" latitude="20.56241" longitude="104.44789" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1653316" name="Savannakhet" latitude="16.5703" longitude="104.7622" country.iso2="LA" feature_code="PPLA" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1653334" name="Salavan" latitude="15.71652" longitude="106.41744" country.iso2="LA" feature_code="PPLA" state.geoname_id="1653333" timezone="Asia/Vientiane" />
+  <City geoname_id="1653894" name="Phôngsali" latitude="21.6808" longitude="102.1003" country.iso2="LA" feature_code="PPLA" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1654379" name="Pakse" latitude="15.12022" longitude="105.79898" country.iso2="LA" feature_code="PPLA" state.geoname_id="1657818" timezone="Asia/Vientiane" />
+  <City geoname_id="1654401" name="Pakkading" latitude="18.32459" longitude="103.99378" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1654498" name="Ban Lixingxô" latitude="21.36792" longitude="102.20047" country.iso2="LA" feature_code="PPL" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1654757" name="Ban Khangviang" latitude="19.58574" longitude="103.30132" country.iso2="LA" feature_code="PPL" state.geoname_id="1652077" timezone="Asia/Vientiane" />
+  <City geoname_id="1655053" name="Ban Muang-Èt" latitude="20.81496" longitude="104.00448" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1655068" name="Ban Muanggnut" latitude="20.4031" longitude="103.75377" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1655072" name="Muang Xon" latitude="20.46126" longitude="103.3469" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1655073" name="Ban Xiang-Ngeun" latitude="19.75859" longitude="102.18232" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1655558" timezone="Asia/Vientiane" />
+  <City geoname_id="1655076" name="Ban Xèpôn" latitude="16.68083" longitude="106.23896" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1655078" name="Muang Xay" latitude="20.69229" longitude="101.98368" country.iso2="LA" feature_code="PPLA" state.geoname_id="1654491" timezone="Asia/Vientiane" />
+  <City geoname_id="1655084" name="Sainyabuli" latitude="19.25756" longitude="101.71032" country.iso2="LA" feature_code="PPLA" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1655087" name="Vang Vieng" latitude="18.9235" longitude="102.44784" country.iso2="LA" feature_code="PPL" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="1655094" name="Ban Thatèng" latitude="15.43317" longitude="106.38272" country.iso2="LA" feature_code="PPL" state.geoname_id="1904615" timezone="Asia/Vientiane" />
+  <City geoname_id="1655107" name="Muang Sing" latitude="21.19206" longitude="101.14789" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1655561" timezone="Asia/Vientiane" />
+  <City geoname_id="1655112" name="Muang Sanakham" latitude="17.91006" longitude="101.67348" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="1655122" name="Phônthong" latitude="15.10116" longitude="105.65416" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657818" timezone="Asia/Vientiane" />
+  <City geoname_id="1655123" name="Muang Phônsavan" latitude="19.4494" longitude="103.1917" country.iso2="LA" feature_code="PPLA" state.geoname_id="1652077" timezone="Asia/Vientiane" />
+  <City geoname_id="1655124" name="Muang Phôn-Hông" latitude="18.4953" longitude="102.4153" country.iso2="LA" feature_code="PPLA" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="1655126" name="Muang Phin" latitude="16.53399" longitude="106.02401" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1655139" name="Pakxong" latitude="15.18154" longitude="106.23038" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657818" timezone="Asia/Vientiane" />
+  <City geoname_id="1655140" name="Pakxan" latitude="18.3942" longitude="103.6611" country.iso2="LA" feature_code="PPLA" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1655165" name="Ban Muang-Nan" latitude="19.49767" longitude="101.87979" country.iso2="LA" feature_code="PPL" state.geoname_id="1655558" timezone="Asia/Vientiane" />
+  <City geoname_id="1655168" name="Muang Mok" latitude="18.90997" longitude="104.00626" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1652077" timezone="Asia/Vientiane" />
+  <City geoname_id="1655177" name="Muang Long" latitude="20.96504" longitude="100.82074" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1655561" timezone="Asia/Vientiane" />
+  <City geoname_id="1655186" name="Ban Pakla" latitude="20.8694" longitude="102.11153" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1654491" timezone="Asia/Vientiane" />
+  <City geoname_id="1655189" name="Khoa" latitude="21.07833" longitude="102.50608" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1655192" name="Muang Không" latitude="14.11785" longitude="105.85469" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657818" timezone="Asia/Vientiane" />
+  <City geoname_id="1655199" name="Thakhèk" latitude="17.41027" longitude="104.83068" country.iso2="LA" feature_code="PPLA" state.geoname_id="1656538" timezone="Asia/Vientiane" />
+  <City geoname_id="1655201" name="Muang Kènthao" latitude="17.73289" longitude="101.39815" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1655203" name="Muang Kasi" latitude="19.22926" longitude="102.25319" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="1655210" name="Muang Hôngsa" latitude="19.7025" longitude="101.33972" country.iso2="LA" feature_code="PPL" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1655212" name="Muang Hinboun" latitude="17.591" longitude="104.60388" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1656538" timezone="Asia/Vientiane" />
+  <City geoname_id="1655493" name="Ban Mahaxai" latitude="17.41659" longitude="105.19815" country.iso2="LA" feature_code="PPL" state.geoname_id="1656538" timezone="Asia/Vientiane" />
+  <City geoname_id="1655559" name="Luang Prabang" latitude="19.8933" longitude="102.1525" country.iso2="LA" feature_code="PPLA" state.geoname_id="1655558" timezone="Asia/Vientiane" />
+  <City geoname_id="1655562" name="Luang Namtha" latitude="20.9486" longitude="101.40188" country.iso2="LA" feature_code="PPLA" state.geoname_id="1655561" timezone="Asia/Vientiane" />
+  <City geoname_id="1656547" name="Muang Khamkeut" latitude="18.22572" longitude="104.73119" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1657022" name="Houay Nga Na Song" latitude="21.15" longitude="102.71667" country.iso2="LA" feature_code="PPL" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1657314" name="Ban Hatxao" latitude="20.57084" longitude="102.61119" country.iso2="LA" feature_code="PPL" state.geoname_id="1655558" timezone="Asia/Vientiane" />
+  <City geoname_id="1657529" name="Ban Dônghén" latitude="16.70297" longitude="105.28211" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1657819" name="Champasak" latitude="14.89204" longitude="105.87787" country.iso2="LA" feature_code="PPL" state.geoname_id="1657818" timezone="Asia/Vientiane" />
+  <City geoname_id="1657871" name="Ban Boun-Nua" latitude="21.63556" longitude="101.90325" country.iso2="LA" feature_code="PPL" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1657897" name="Borikhan" latitude="18.56286" longitude="103.72671" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1658073" name="Ban Xénô" latitude="16.6759" longitude="104.98798" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1658219" name="Ban Vangthoum" latitude="18.24836" longitude="101.35257" country.iso2="LA" feature_code="PPL" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1658268" name="Ban Vangluang" latitude="18.57218" longitude="103.03484" country.iso2="LA" feature_code="PPL" state.geoname_id="11395958" timezone="Asia/Vientiane" />
+  <City geoname_id="1658311" name="Ban Vang-An" latitude="18.93665" longitude="103.68231" country.iso2="LA" feature_code="PPL" state.geoname_id="11395958" timezone="Asia/Vientiane" />
+  <City geoname_id="1658714" name="Ban Thakho" latitude="16.88262" longitude="104.75968" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1658723" name="Ban Thakham" latitude="16.90012" longitude="104.78748" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1659674" name="Ban Pông" latitude="16.94002" longitude="104.74819" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1659990" name="Lamam" latitude="15.41705" longitude="106.69461" country.iso2="LA" feature_code="PPL" state.geoname_id="1904615" timezone="Asia/Vientiane" />
+  <City geoname_id="1660557" name="Ban Pahang" latitude="20.72349" longitude="104.4871" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1660849" name="Ban Nongdeun" latitude="16.6183" longitude="104.77653" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1661175" name="Ban Nasang" latitude="16.90398" longitude="104.76726" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1661283" name="Ban Napè" latitude="18.3053" longitude="105.0718" country.iso2="LA" feature_code="PPL" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1661383" name="Ban Namuang" latitude="18.23269" longitude="105.17101" country.iso2="LA" feature_code="PPL" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1661607" name="Ban Nambak" latitude="20.62666" longitude="102.45255" country.iso2="LA" feature_code="PPL" state.geoname_id="1655558" timezone="Asia/Vientiane" />
+  <City geoname_id="1661674" name="Ban Nalaotay" latitude="16.5732" longitude="104.76732" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1661853" name="Ban Nakay-Tai" latitude="17.75088" longitude="105.12707" country.iso2="LA" feature_code="PPL" state.geoname_id="1656538" timezone="Asia/Vientiane" />
+  <City geoname_id="1661950" name="Ban Nahin" latitude="18.24253" longitude="104.21281" country.iso2="LA" feature_code="PPL" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1662589" name="Ban Laongam" latitude="15.46549" longitude="106.16682" country.iso2="LA" feature_code="PPL" state.geoname_id="1653333" timezone="Asia/Vientiane" />
+  <City geoname_id="1662662" name="Ban Lak Xao" latitude="18.19381" longitude="104.97127" country.iso2="LA" feature_code="PPL" state.geoname_id="1904617" timezone="Asia/Vientiane" />
+  <City geoname_id="1662912" name="Ban Khonxana" latitude="18.92666" longitude="103.70068" country.iso2="LA" feature_code="PPL" state.geoname_id="11395958" timezone="Asia/Vientiane" />
+  <City geoname_id="1663246" name="Ban Kèngkok" latitude="16.44369" longitude="105.19798" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1663466" name="Ban Inthi" latitude="14.75002" longitude="106.6871" country.iso2="LA" feature_code="PPL" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="1663526" name="Ban Houayxay" latitude="20.27" longitude="100.4178" country.iso2="LA" feature_code="PPLA" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="1664177" name="Ban Hatgnao" latitude="14.6803" longitude="106.58212" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="1664334" name="Ban Fangdèng" latitude="14.8132" longitude="106.93434" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="1664861" name="Ban Bouakhai" latitude="16.92269" longitude="104.75476" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="1664870" name="Ban Botèn" latitude="21.17642" longitude="101.66563" country.iso2="LA" feature_code="PPL" state.geoname_id="1655561" timezone="Asia/Vientiane" />
+  <City geoname_id="1665046" name="Attapeu" latitude="14.81071" longitude="106.83184" country.iso2="LA" feature_code="PPLA" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="1665136" name="Ban Adon" latitude="15.91421" longitude="106.95215" country.iso2="LA" feature_code="PPL" state.geoname_id="1904615" timezone="Asia/Vientiane" />
+  <City geoname_id="1665140" name="Ban Acholaosa" latitude="21.31944" longitude="102.16148" country.iso2="LA" feature_code="PPL" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1665142" name="Ban Achung" latitude="16.28339" longitude="106.89321" country.iso2="LA" feature_code="PPL" state.geoname_id="1653333" timezone="Asia/Vientiane" />
+  <City geoname_id="1665144" name="Achiang (1)" latitude="16.28333" longitude="106.91667" country.iso2="LA" feature_code="PPL" state.geoname_id="1653333" timezone="Asia/Vientiane" />
+  <City geoname_id="1904386" name="Ban Simuangngam" latitude="20.30724" longitude="100.16975" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="1904390" name="Ban Donsavan" latitude="20.26965" longitude="100.09527" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="1904391" name="Ban Houakhoua" latitude="20.2467" longitude="100.45401" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="1941916" name="Ban Siphôm" latitude="19.56271" longitude="100.77419" country.iso2="LA" feature_code="PPL" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1954356" name="Ban Vanghoua" latitude="19.34206" longitude="101.61217" country.iso2="LA" feature_code="PPL" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1954376" name="Ban Vanghin" latitude="19.34049" longitude="101.76477" country.iso2="LA" feature_code="PPL" state.geoname_id="1652210" timezone="Asia/Vientiane" />
+  <City geoname_id="1955258" name="Ban Namnga" latitude="21.17193" longitude="102.72562" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1653893" timezone="Asia/Vientiane" />
+  <City geoname_id="1955334" name="Viangxai" latitude="20.40677" longitude="104.22379" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="1955962" name="Ban Vangtat-Kang" latitude="15.04082" longitude="107.39387" country.iso2="LA" feature_code="PPL" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="1956083" name="Ban Yangmôn" latitude="20.8169" longitude="101.95103" country.iso2="LA" feature_code="PPL" state.geoname_id="1654491" timezone="Asia/Vientiane" />
+  <City geoname_id="1956309" name="Muang Nalè" latitude="20.53212" longitude="101.44678" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1655561" timezone="Asia/Vientiane" />
+  <City geoname_id="7648072" name="Dak Cheung" latitude="15.46667" longitude="107.26667" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1904615" timezone="Asia/Vientiane" />
+  <City geoname_id="7648299" name="Sanaxy" latitude="15.02207" longitude="107.26016" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="7648310" name="Huameung" latitude="20.14895" longitude="103.85895" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="7648323" name="Viengxay" latitude="20.34222" longitude="104.34464" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="7648328" name="Xamtay" latitude="19.94515" longitude="104.51722" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="7648330" name="Viengthong" latitude="20.32792" longitude="103.40856" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="8739775" name="Xaysetha" latitude="14.81444" longitude="106.93444" country.iso2="LA" feature_code="PPLA2" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="8740896" name="Ban Deer" latitude="20.29946" longitude="104.60814" country.iso2="LA" feature_code="PPL" state.geoname_id="1657114" timezone="Asia/Vientiane" />
+  <City geoname_id="9948272" name="Sekong" latitude="15.34582" longitude="106.72368" country.iso2="LA" feature_code="PPLA" state.geoname_id="1904615" timezone="Asia/Vientiane" />
+  <City geoname_id="11200060" name="Ban Ôkat-Noy" latitude="15.49515" longitude="105.77328" country.iso2="LA" feature_code="PPL" state.geoname_id="1653333" timezone="Asia/Vientiane" />
+  <City geoname_id="11201527" name="Ban Inthi-Gnai" latitude="14.7419" longitude="106.6705" country.iso2="LA" feature_code="PPL" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="11201538" name="Ban Ôpphagnôpxouakhao" latitude="14.82261" longitude="106.83414" country.iso2="LA" feature_code="PPL" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="11201982" name="Ban Antoum" latitude="14.7462" longitude="107.27129" country.iso2="LA" feature_code="PPL" state.geoname_id="1665045" timezone="Asia/Vientiane" />
+  <City geoname_id="11203124" name="Ban Bachiang" latitude="15.25312" longitude="105.93162" country.iso2="LA" feature_code="PPL" state.geoname_id="1657818" timezone="Asia/Vientiane" />
+  <City geoname_id="11231981" name="Ban Dansavan" latitude="18.44075" longitude="102.5596" country.iso2="LA" feature_code="PPL" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="11235851" name="Ban Phônsavang-Nua" latitude="16.58502" longitude="104.76452" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="11244751" name="Ban Simuang" latitude="20.36191" longitude="100.09203" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="11244752" name="Ban Khoan" latitude="20.35008" longitude="100.09022" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="13546106" name="Ban Dansavan" latitude="16.62478" longitude="106.57752" country.iso2="LA" feature_code="PPL" state.geoname_id="1653315" timezone="Asia/Vientiane" />
+  <City geoname_id="13631617" name="Donethat" latitude="20.25805" longitude="100.16258" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="13631618" name="Homyen" latitude="20.25304" longitude="100.13805" country.iso2="LA" feature_code="PPL" state.geoname_id="1904616" timezone="Asia/Vientiane" />
+  <City geoname_id="13631621" name="Dark Man" latitude="15.44909" longitude="107.36552" country.iso2="LA" feature_code="PPL" state.geoname_id="1904615" timezone="Asia/Vientiane" />
+  <City geoname_id="13631631" name="Mai" latitude="18.48445" longitude="102.68038" country.iso2="LA" feature_code="PPL" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="13631632" name="Donesayoudoom" latitude="18.62171" longitude="102.64191" country.iso2="LA" feature_code="PPL" state.geoname_id="1652238" timezone="Asia/Vientiane" />
+  <City geoname_id="13631657" name="Oudomsouk" latitude="17.71406" longitude="105.15049" country.iso2="LA" feature_code="PPL" state.geoname_id="1656538" timezone="Asia/Vientiane" />
+</SeedData>

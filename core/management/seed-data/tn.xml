@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TND" name="Tunisian Dinar" />
+  <Country geoname_id="2464461" name="Tunisia" iso2="TN" iso3="TUN" numeric_code="788" currency.code="TND" capital="Tunis" continent="AF" dialling_code="216" languages="ar-TN,fr" timezones="Africa/Tunis" neighbours.iso2="DZ,LY" latitude="34" longitude="9" />
+  <State geoname_id="2464038" name="Zaghouan Governorate" country.iso2="TN" code="TN.37" type="ADM1" latitude="36.33333" longitude="10" />
+  <State geoname_id="2464464" name="Tunis Governorate" country.iso2="TN" code="TN.36" type="ADM1" latitude="36.78633" longitude="10.18484" />
+  <State geoname_id="2464645" name="Tozeur Governorate" country.iso2="TN" code="TN.35" type="ADM1" latitude="34" longitude="8.08333" />
+  <State geoname_id="2464698" name="Tataouine" country.iso2="TN" code="TN.34" type="ADM1" latitude="32" longitude="10" />
+  <State geoname_id="2464912" name="Sousse Governorate" country.iso2="TN" code="TN.23" type="ADM1" latitude="35.91667" longitude="10.41667" />
+  <State geoname_id="2465027" name="Siliana Governorate" country.iso2="TN" code="TN.22" type="ADM1" latitude="36" longitude="9.33333" />
+  <State geoname_id="2465837" name="Sidi Bouzid Governorate" country.iso2="TN" code="TN.33" type="ADM1" latitude="34.83333" longitude="9.5" />
+  <State geoname_id="2467450" name="Sfax Governorate" country.iso2="TN" code="TN.32" type="ADM1" latitude="34.75" longitude="10.41667" />
+  <State geoname_id="2468014" name="Kebili Governorate" country.iso2="TN" code="TN.31" type="ADM1" latitude="33.5" longitude="8.83333" />
+  <State geoname_id="2468351" name="Gafsa" country.iso2="TN" code="TN.30" type="ADM1" latitude="34.5" longitude="9" />
+  <State geoname_id="2468365" name="Gabès Governorate" country.iso2="TN" code="TN.29" type="ADM1" latitude="33.83333" longitude="9.75" />
+  <State geoname_id="2468576" name="Nabeul Governorate" country.iso2="TN" code="TN.19" type="ADM1" latitude="36.66667" longitude="10.66667" />
+  <State geoname_id="2469470" name="Medenine Governorate" country.iso2="TN" code="TN.28" type="ADM1" latitude="33.33333" longitude="11" />
+  <State geoname_id="2470085" name="Jendouba Governorate" country.iso2="TN" code="TN.06" type="ADM1" latitude="36.66667" longitude="8.75" />
+  <State geoname_id="2472477" name="Ben Arous Governorate" country.iso2="TN" code="TN.27" type="ADM1" latitude="36.72127" longitude="10.32303" />
+  <State geoname_id="2472699" name="Bizerte Governorate" country.iso2="TN" code="TN.18" type="ADM1" latitude="37.08333" longitude="9.58333" />
+  <State geoname_id="2472770" name="Béja Governorate" country.iso2="TN" code="TN.17" type="ADM1" latitude="36.66667" longitude="9.25" />
+  <State geoname_id="2473245" name="Ariana Governorate" country.iso2="TN" code="TN.38" type="ADM1" latitude="36.98333" longitude="10.11667" />
+  <State geoname_id="2473451" name="Kairouan" country.iso2="TN" code="TN.03" type="ADM1" latitude="35.58333" longitude="9.83333" />
+  <State geoname_id="2473460" name="Kasserine Governorate" country.iso2="TN" code="TN.02" type="ADM1" latitude="35.25" longitude="8.78333" />
+  <State geoname_id="2473495" name="Monastir Governorate" country.iso2="TN" code="TN.16" type="ADM1" latitude="35.61667" longitude="10.75" />
+  <State geoname_id="2473574" name="Mahdia Governorate" country.iso2="TN" code="TN.15" type="ADM1" latitude="35.33333" longitude="10.58333" />
+  <State geoname_id="2473637" name="Kef Governorate" country.iso2="TN" code="TN.14" type="ADM1" latitude="36.08333" longitude="8.75" />
+  <State geoname_id="6201192" name="Manouba" country.iso2="TN" code="TN.39" type="ADM1" latitude="36.83333" longitude="9.83333" />
+  <City geoname_id="2463810" name="Matmata" latitude="33.54445" longitude="9.97157" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2463941" name="Zaouiet Sousse" latitude="35.78553" longitude="10.62725" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2463945" name="Zaouiet Kountech" latitude="35.63333" longitude="10.76667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2463946" name="Zaouiet Medien" latitude="36.76767" longitude="9.08894" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2463948" name="Zaouiet Azmour" latitude="36.92441" longitude="11.0078" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2463951" name="Zaouiat Djedidi" latitude="36.64375" longitude="10.57428" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2463988" name="Zriba-Village" latitude="36.34265" longitude="10.24905" country.iso2="TN" feature_code="PPL" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2464020" name="Souassi" latitude="35.34325" longitude="10.54745" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2464037" name="Zahānah" latitude="37.03959" longitude="10.03876" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2464041" name="Zaghouan" latitude="36.40291" longitude="10.14292" country.iso2="TN" feature_code="PPLA" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2464050" name="Zaafrane" latitude="33.44269" longitude="8.92065" country.iso2="TN" feature_code="PPL" state.geoname_id="2468014" timezone="Africa/Tunis" />
+  <City geoname_id="2464157" name="Wadi Maliz" latitude="36.46813" longitude="8.54951" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2464168" name="Oued Lill" latitude="36.83408" longitude="10.04057" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2464179" name="Wadhraf" latitude="33.98332" longitude="9.97044" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2464378" name="Moularès" latitude="34.4888" longitude="8.26874" country.iso2="TN" feature_code="PPL" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2464427" name="Touza" latitude="35.63544" longitude="10.82732" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2464455" name="Tourki" latitude="36.57666" longitude="10.51632" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2464470" name="Tunis" latitude="36.81897" longitude="10.16579" country.iso2="TN" feature_code="PPLC" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2464522" name="Tinja" latitude="37.15964" longitude="9.7606" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2464569" name="Thelepte" latitude="34.97776" longitude="8.59264" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2464637" name="Tazarka" latitude="36.55367" longitude="10.83868" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2464648" name="Tozeur" latitude="33.91968" longitude="8.13352" country.iso2="TN" feature_code="PPLA" state.geoname_id="2464645" timezone="Africa/Tunis" />
+  <City geoname_id="2464701" name="Tataouine" latitude="32.92967" longitude="10.45177" country.iso2="TN" feature_code="PPLA" state.geoname_id="2464698" timezone="Africa/Tunis" />
+  <City geoname_id="2464704" name="Testour" latitude="36.5513" longitude="9.44307" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2464770" name="Tamaghzah" latitude="34.38849" longitude="7.94313" country.iso2="TN" feature_code="PPL" state.geoname_id="2464645" timezone="Africa/Tunis" />
+  <City geoname_id="2464795" name="Thala" latitude="35.57244" longitude="8.67031" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2464804" name="Takelsa" latitude="36.78333" longitude="10.63333" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2464809" name="Tajerouine" latitude="35.89174" longitude="8.55276" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2464855" name="Tabursuq" latitude="36.45692" longitude="9.24751" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2464858" name="Tebourba" latitude="36.82933" longitude="9.83935" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2464860" name="Teboulbou" latitude="33.8455" longitude="10.11423" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2464861" name="Teboulba" latitude="35.64018" longitude="10.96731" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2464871" name="Tabarka" latitude="36.95442" longitude="8.75801" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2464915" name="Sousse" latitude="35.82539" longitude="10.63699" country.iso2="TN" feature_code="PPLA" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2464953" name="Soliman" latitude="36.69639" longitude="10.49167" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2464960" name="Sukrah" latitude="36.87744" longitude="10.2468" country.iso2="TN" feature_code="PPL" state.geoname_id="2473245" timezone="Africa/Tunis" />
+  <City geoname_id="2464979" name="Sbeitla" latitude="35.23151" longitude="9.12321" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2465030" name="Siliana" latitude="36.08497" longitude="9.37082" country.iso2="TN" feature_code="PPLA" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2465108" name="Sidi Amor Bou Hajela" latitude="35.39742" longitude="10.0477" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2465138" name="Sidi Alouane" latitude="35.37505" longitude="10.93899" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2465146" name="Sidi Tabet" latitude="36.9099" longitude="10.04222" country.iso2="TN" feature_code="PPL" state.geoname_id="2473245" timezone="Africa/Tunis" />
+  <City geoname_id="2465840" name="Sidi Bouzid" latitude="35.03823" longitude="9.48494" country.iso2="TN" feature_code="PPLA" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2465879" name="Sidi Bou Rouis" latitude="36.17665" longitude="9.1235" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2466034" name="Sidi Bou Ali" latitude="35.95667" longitude="10.47306" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2466075" name="Sidi Ben Nour" latitude="35.53333" longitude="10.91667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2466294" name="Sidi Ameur" latitude="35.75" longitude="10.7" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2466499" name="Sidi el Hani" latitude="35.67139" longitude="10.31583" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2466688" name="Sidi Bou Said" latitude="36.8687" longitude="10.34174" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2466698" name="Sidi Abid" latitude="34.69999" longitude="10.69501" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2466897" name="Chorbane" latitude="35.28581" longitude="10.3858" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2466936" name="Cheylus" latitude="36.55722" longitude="10.06" country.iso2="TN" feature_code="PPL" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2467077" name="Chebika" latitude="34.31909" longitude="7.93519" country.iso2="TN" feature_code="PPL" state.geoname_id="2464645" timezone="Africa/Tunis" />
+  <City geoname_id="2467239" name="Sakiet Sidi Youssef" latitude="36.22292" longitude="8.35547" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2467242" name="Sakiet ez Zit" latitude="34.80194" longitude="10.76361" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2467243" name="Sakiet ed Daier" latitude="34.79435" longitude="10.80617" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2467246" name="Skanes" latitude="35.7749" longitude="10.79464" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2467341" name="Salakta" latitude="35.39444" longitude="11.04361" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2467368" name="Sejenane" latitude="37.05722" longitude="9.23806" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2467454" name="Sfax" latitude="34.74056" longitude="10.76028" country.iso2="TN" feature_code="PPLA" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2467506" name="Sbiba" latitude="35.54332" longitude="9.0737" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2467521" name="La Sebala du Mornag" latitude="36.67931" longitude="10.29195" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2467732" name="Rass el Djebel" latitude="37.21572" longitude="10.1253" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2467783" name="Remada" latitude="32.31662" longitude="10.39551" country.iso2="TN" feature_code="PPL" state.geoname_id="2464698" timezone="Africa/Tunis" />
+  <City geoname_id="2467813" name="Rafrāf" latitude="37.19043" longitude="10.18365" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2467815" name="Radès" latitude="36.76946" longitude="10.27468" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2467820" name="Robâa Ouled Yahia" latitude="36.09399" longitude="9.56736" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2467856" name="Ksour Essaf" latitude="35.41808" longitude="10.99475" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2467889" name="Ksiba" latitude="35.76972" longitude="10.62806" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2467890" name="Ksibet el Mediouni" latitude="35.68561" longitude="10.84256" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2467898" name="Grombalia" latitude="36.59894" longitude="10.50032" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2467914" name="Korbous" latitude="36.81668" longitude="10.56865" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2467920" name="Korba" latitude="36.57861" longitude="10.85861" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2467959" name="Kélibia" latitude="36.84757" longitude="11.09386" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2467980" name="Goubellat" latitude="36.54178" longitude="9.66334" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2468018" name="Kebili" latitude="33.70439" longitude="8.96903" country.iso2="TN" feature_code="PPLA" state.geoname_id="2468014" timezone="Africa/Tunis" />
+  <City geoname_id="2468106" name="Ksar Hellal" latitude="35.64773" longitude="10.89046" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2468187" name="Bir Lahmar" latitude="33.15" longitude="10.36667" country.iso2="TN" feature_code="PPL" state.geoname_id="2464698" timezone="Africa/Tunis" />
+  <City geoname_id="2468245" name="Carthage" latitude="36.86108" longitude="10.33161" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2468285" name="El Fahs" latitude="36.37419" longitude="9.90651" country.iso2="TN" feature_code="PPL" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2468328" name="Kalaat es Senam" latitude="35.76819" longitude="8.34234" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2468329" name="Galaat el Andeless" latitude="37.0629" longitude="10.11829" country.iso2="TN" feature_code="PPL" state.geoname_id="2473245" timezone="Africa/Tunis" />
+  <City geoname_id="2468349" name="Gafour" latitude="36.32045" longitude="9.32424" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2468353" name="Gafsa" latitude="34.425" longitude="8.78417" country.iso2="TN" feature_code="PPLA" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2468369" name="Gabès" latitude="33.88146" longitude="10.0982" country.iso2="TN" feature_code="PPLA" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2468459" name="Nibbar" latitude="36.29411" longitude="8.76657" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2468561" name="Nefta" latitude="33.87309" longitude="7.87765" country.iso2="TN" feature_code="PPL" state.geoname_id="2464645" timezone="Africa/Tunis" />
+  <City geoname_id="2468579" name="Nabeul" latitude="36.45606" longitude="10.73763" country.iso2="TN" feature_code="PPLA" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2468685" name="Moghrane" latitude="36.42148" longitude="10.08998" country.iso2="TN" feature_code="PPL" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2468925" name="Midoun" latitude="33.80813" longitude="10.99228" country.iso2="TN" feature_code="PPLA2" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2469081" name="Maatmeur" latitude="35.75167" longitude="10.69083" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2469088" name="Mateur" latitude="37.04045" longitude="9.66557" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2469101" name="Mastouta" latitude="36.6239" longitude="9.19952" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2469140" name="Msaken" latitude="35.72917" longitude="10.58082" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2469174" name="Mareth" latitude="33.61794" longitude="10.28536" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2469230" name="Mégrine" latitude="36.76917" longitude="10.23639" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2469250" name="Menzel Temime" latitude="36.78222" longitude="10.9875" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2469251" name="Menzel Chaker" latitude="34.96472" longitude="10.36944" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2469252" name="Menzel Salem" latitude="35.85673" longitude="8.47654" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2469255" name="Menzel Kamel" latitude="35.62477" longitude="10.66727" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2469256" name="Menzel Jemil" latitude="37.23618" longitude="9.91448" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2469258" name="Menzel Heurr" latitude="36.72818" longitude="10.95757" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2469262" name="Mennzel Bou Zelfa" latitude="36.68312" longitude="10.58431" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2469264" name="Menzel Bourguiba" latitude="37.15368" longitude="9.78594" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2469268" name="Menzel Abderhaman" latitude="37.23737" longitude="9.86313" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2469274" name="Manouba" latitude="36.81006" longitude="10.09557" country.iso2="TN" feature_code="PPLA" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2469321" name="Melloulèche" latitude="35.16617" longitude="11.03504" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2469341" name="Maktar" latitude="35.85798" longitude="9.20072" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2469386" name="Medjez el Bab" latitude="36.64964" longitude="9.61231" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2469473" name="Medenine" latitude="33.35495" longitude="10.50548" country.iso2="TN" feature_code="PPLA" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2469571" name="Lemta" latitude="35.66667" longitude="10.88333" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2469744" name="Kesra" latitude="35.81363" longitude="9.36434" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2469766" name="Khunays" latitude="35.71667" longitude="10.81667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2470028" name="Kalaat Khasba" latitude="35.66259" longitude="8.58577" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2470088" name="Jendouba" latitude="36.50114" longitude="8.78024" country.iso2="TN" feature_code="PPLA" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2470120" name="Jilma" latitude="35.27311" longitude="9.42385" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2470146" name="Jerissa" latitude="35.84509" longitude="8.63028" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2470173" name="Zarzis" latitude="33.50398" longitude="11.11215" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2470189" name="Jemna" latitude="33.57778" longitude="9.01472" country.iso2="TN" feature_code="PPL" state.geoname_id="2468014" timezone="Africa/Tunis" />
+  <City geoname_id="2470191" name="Djemmal" latitude="35.62231" longitude="10.75696" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2470260" name="Djebeniana" latitude="35.035" longitude="10.90809" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2470384" name="Houmt Souk" latitude="33.87576" longitude="10.85745" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2470483" name="Harqalah" latitude="36.03027" longitude="10.50904" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2470506" name="Hennchir Ksar Rhaleb" latitude="36.98333" longitude="11.05" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2470578" name="El-Hamma-Djerid" latitude="34.01152" longitude="8.15308" country.iso2="TN" feature_code="PPL" state.geoname_id="2464645" timezone="Africa/Tunis" />
+  <City geoname_id="2470579" name="Hammam Sousse" latitude="35.8609" longitude="10.60313" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2470586" name="Hammam el Rhezez" latitude="36.87483" longitude="11.10837" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2470588" name="Hammam-Lif" latitude="36.72866" longitude="10.34163" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2470649" name="Hamadet el Kebalou" latitude="35.5" longitude="10.86667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2470656" name="La Goulette" latitude="36.81919" longitude="10.30646" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2470789" name="Haïdra" latitude="35.56626" longitude="8.44412" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2470800" name="Haffouz" latitude="35.63235" longitude="9.67624" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2470927" name="Ghomrassen" latitude="33.05936" longitude="10.33712" country.iso2="TN" feature_code="PPL" state.geoname_id="2464698" timezone="Africa/Tunis" />
+  <City geoname_id="2470996" name="Rhar el Melah" latitude="37.16939" longitude="10.19064" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2471003" name="Ghardimaou" latitude="36.44788" longitude="8.4413" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2471012" name="Rhennouch" latitude="33.94055" longitude="10.06439" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2471055" name="Fouchana" latitude="36.70048" longitude="10.1685" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2471059" name="Feriana" latitude="34.94529" longitude="8.56789" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2471287" name="Douz" latitude="33.46632" longitude="9.0203" country.iso2="TN" feature_code="PPL" state.geoname_id="2468014" timezone="Africa/Tunis" />
+  <City geoname_id="2471454" name="Degache" latitude="33.97606" longitude="8.2081" country.iso2="TN" feature_code="PPL" state.geoname_id="2464645" timezone="Africa/Tunis" />
+  <City geoname_id="2471475" name="Douar Tindja" latitude="37.16667" longitude="9.75" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2471575" name="Douar Dahmani" latitude="37.09556" longitude="9.8075" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2471637" name="Dar Chabanne" latitude="36.46798" longitude="10.75167" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2471700" name="Dar Ouled Khalifa" latitude="35.35" longitude="8.61667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2471726" name="Dar Ali Ben Hassene" latitude="35.5" longitude="10.7" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2471788" name="Dahmani" latitude="35.94388" longitude="8.82778" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2471915" name="Bou Arkoub" latitude="36.53853" longitude="10.55093" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2471944" name="Bou Chemma" latitude="33.90248" longitude="10.05976" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2471956" name="Bou Salem" latitude="36.60732" longitude="8.96981" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2471992" name="Borj Mejen Bel Abbès" latitude="34.7501" longitude="8.51976" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2472119" name="Bou Merdès" latitude="35.45716" longitude="10.72809" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2472196" name="Bou Hadjar" latitude="35.68333" longitude="10.86667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2472213" name="Bou Ficha" latitude="36.30031" longitude="10.4548" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2472247" name="Bou Attouche" latitude="33.89927" longitude="9.78496" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2472261" name="Bou Arada" latitude="36.35251" longitude="9.62175" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2472350" name="Bir Challouf" latitude="36.45" longitude="10.71667" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2472375" name="Bir M’cherga" latitude="36.51815" longitude="9.95792" country.iso2="TN" feature_code="PPL" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2472379" name="Bir Ali Ben Khalifa" latitude="34.73592" longitude="10.0924" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2472380" name="Bir el Hafey" latitude="34.93212" longitude="9.19321" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2472431" name="Ben Gardane" latitude="33.13783" longitude="11.21965" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2472439" name="Ben Metir" latitude="36.75444" longitude="8.75139" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2472479" name="Ben Arous" latitude="36.75452" longitude="10.22167" country.iso2="TN" feature_code="PPLA" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2472675" name="Le Bardo" latitude="36.81058" longitude="10.13481" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2472706" name="Bizerte" latitude="37.27442" longitude="9.87391" country.iso2="TN" feature_code="PPLA" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2472722" name="Beni Khiar" latitude="36.46917" longitude="10.78222" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2472724" name="Beni Khalled" latitude="36.65038" longitude="10.59004" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2472726" name="Beni Kheddache" latitude="33.25279" longitude="10.19883" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2472732" name="Beni Hassane" latitude="35.5672" longitude="10.80869" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2472744" name="Banbalah" latitude="35.7" longitude="10.8" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2472774" name="Béja" latitude="36.72564" longitude="9.18169" country.iso2="TN" feature_code="PPLA" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2472833" name="Zouila" latitude="35.50056" longitude="11.06056" country.iso2="TN" feature_code="PPLX" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2472837" name="Zarat" latitude="33.66655" longitude="10.34896" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2472838" name="Zeramedine" latitude="35.57525" longitude="10.73456" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2472888" name="Ain Jaloulah" latitude="35.79972" longitude="9.80477" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2472913" name="Aïne Draham" latitude="36.77873" longitude="8.68735" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2473161" name="Skhira" latitude="34.2992" longitude="10.06999" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473163" name="Sbikha" latitude="35.93325" longitude="10.02081" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2473164" name="Sīdī Ḥusayn" latitude="36.75583" longitude="10.11833" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2473169" name="Seïada" latitude="35.66887" longitude="10.89246" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473172" name="Es Somaa" latitude="36.54364" longitude="10.78065" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2473173" name="Es Souda" latitude="35.10107" longitude="9.53446" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2473177" name="As Sars" latitude="36.0764" longitude="9.02117" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2473183" name="As Sanad" latitude="34.4628" longitude="9.26404" country.iso2="TN" feature_code="PPL" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2473184" name="Slouguia" latitude="36.58045" longitude="9.5124" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2473190" name="Sahline" latitude="35.75166" longitude="10.71109" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473229" name="Chebba" latitude="35.23722" longitude="11.115" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2473247" name="Aryanah" latitude="36.86012" longitude="10.19337" country.iso2="TN" feature_code="PPLA" state.geoname_id="2473245" timezone="Africa/Tunis" />
+  <City geoname_id="2473257" name="Ar Rudayyif" latitude="34.3827" longitude="8.15549" country.iso2="TN" feature_code="PPL" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2473258" name="Er Regueb" latitude="34.85932" longitude="9.78654" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2473264" name="Rohia" latitude="35.65129" longitude="9.05306" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2473274" name="Rejiche" latitude="35.46665" longitude="11.03848" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2473358" name="Enfidha" latitude="36.13528" longitude="10.38083" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2473417" name="Ousseltia" latitude="35.84778" longitude="9.58944" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2473420" name="Ouardenine" latitude="35.70915" longitude="10.67397" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473439" name="El Ksour" latitude="35.89607" longitude="8.88493" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2473449" name="Kairouan" latitude="35.6781" longitude="10.09633" country.iso2="TN" feature_code="PPLA" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2473454" name="El Guetar" latitude="34.33628" longitude="8.94964" country.iso2="TN" feature_code="PPL" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2473457" name="Kasserine" latitude="35.16758" longitude="8.83651" country.iso2="TN" feature_code="PPLA" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="2473466" name="El Ksar" latitude="34.3992" longitude="8.80399" country.iso2="TN" feature_code="PPLX" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2473470" name="Gremda" latitude="34.79075" longitude="10.72059" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473481" name="Kalaa Srira" latitude="35.82244" longitude="10.55739" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2473483" name="Kelaa Kebira" latitude="35.87278" longitude="10.53722" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2473486" name="El Golaa" latitude="33.48485" longitude="9.00678" country.iso2="TN" feature_code="PPL" state.geoname_id="2468014" timezone="Africa/Tunis" />
+  <City geoname_id="2473489" name="La Mornaghia" latitude="36.75898" longitude="10.01704" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2473493" name="Monastir" latitude="35.77799" longitude="10.82617" country.iso2="TN" feature_code="PPLA" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473496" name="Moknine" latitude="35.63333" longitude="10.9" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473499" name="La Mohammedia" latitude="36.67446" longitude="10.15633" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2473513" name="El Maknassi" latitude="34.60433" longitude="9.60815" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2473514" name="El Mida" latitude="36.72556" longitude="10.85528" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2473517" name="Metlaoui" latitude="34.32081" longitude="8.40157" country.iso2="TN" feature_code="PPL" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2473525" name="Mezzouna" latitude="34.57758" longitude="9.84193" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2473531" name="Métouia" latitude="33.95918" longitude="9.99619" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2473533" name="Al Matlīn" latitude="37.24516" longitude="10.05" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2473537" name="El Masdour" latitude="35.68206" longitude="10.72746" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473538" name="Messadine" latitude="35.76444" longitude="10.59694" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2473540" name="La Marsa" latitude="36.87818" longitude="10.32466" country.iso2="TN" feature_code="PPLA2" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2473551" name="El Mgarsa" latitude="33.81682" longitude="10.9923" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2473558" name="El Maamoura" latitude="36.46499" longitude="10.80612" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2473570" name="Mahires" latitude="34.5275" longitude="10.50083" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473572" name="Mahdia" latitude="35.50472" longitude="11.06222" country.iso2="TN" feature_code="PPLA" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2473578" name="M’dhilla" latitude="34.25101" longitude="8.74704" country.iso2="TN" feature_code="PPL" state.geoname_id="2468351" timezone="Africa/Tunis" />
+  <City geoname_id="2473608" name="Khledia" latitude="36.64609" longitude="10.19343" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2473626" name="Le Kram" latitude="36.83578" longitude="10.31641" country.iso2="TN" feature_code="PPL" state.geoname_id="2464464" timezone="Africa/Tunis" />
+  <City geoname_id="2473628" name="Le Krib" latitude="36.32802" longitude="9.13613" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2473633" name="Kellabine" latitude="34.70882" longitude="11.2147" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473634" name="El Kef" latitude="36.17424" longitude="8.70486" country.iso2="TN" feature_code="PPLA" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="2473639" name="Jedeïda" latitude="36.83111" longitude="9.92417" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2473643" name="Djebibina" latitude="36.11667" longitude="10.1" country.iso2="TN" feature_code="PPL" state.geoname_id="2464038" timezone="Africa/Tunis" />
+  <City geoname_id="2473654" name="El Jem" latitude="35.3" longitude="10.71667" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2473662" name="Djebel Abiod" latitude="36.97616" longitude="9.07845" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="2473716" name="El Haouaria" latitude="37.05002" longitude="11.01442" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2473738" name="Erriadh" latitude="33.82063" longitude="10.85394" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2473742" name="Hencha" latitude="35.12226" longitude="10.74219" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473744" name="Hammamet" latitude="36.4" longitude="10.61667" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2473747" name="El Hamma" latitude="33.89152" longitude="9.79629" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="2473776" name="Ghraiba" latitude="34.49555" longitude="10.21113" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473788" name="Fernana" latitude="36.65547" longitude="8.69602" country.iso2="TN" feature_code="PPL" state.geoname_id="2470085" timezone="Africa/Tunis" />
+  <City geoname_id="2473803" name="El Borma" latitude="31.69172" longitude="9.2062" country.iso2="TN" feature_code="PPL" state.geoname_id="2464698" timezone="Africa/Tunis" />
+  <City geoname_id="2473811" name="El Bahira" latitude="35.33333" longitude="11" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="2473823" name="El Battan" latitude="36.80368" longitude="9.84424" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2473826" name="Bekalta" latitude="35.61739" longitude="10.99466" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="2473835" name="El Ain" latitude="34.8" longitude="10.78333" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473851" name="El Aroussa" latitude="36.38333" longitude="9.45" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="2473859" name="Agareb" latitude="34.74059" longitude="10.52527" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2473876" name="El Alia" latitude="37.16911" longitude="10.03478" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="2473883" name="El Ala" latitude="35.61384" longitude="9.56256" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2473900" name="El Abadlia" latitude="35.1399" longitude="9.85316" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="2473913" name="Akouda" latitude="35.8691" longitude="10.5653" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="2473937" name="Ajim" latitude="33.72638" longitude="10.75664" country.iso2="TN" feature_code="PPL" state.geoname_id="2469470" timezone="Africa/Tunis" />
+  <City geoname_id="2474031" name="Dehiba" latitude="32.00799" longitude="10.70135" country.iso2="TN" feature_code="PPL" state.geoname_id="2464698" timezone="Africa/Tunis" />
+  <City geoname_id="2571434" name="Dar Haj Ahmed Ben Ameur" latitude="35.66564" longitude="9.96665" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2581754" name="Douane" latitude="36.44766" longitude="10.7557" country.iso2="TN" feature_code="PPL" state.geoname_id="2468576" timezone="Africa/Tunis" />
+  <City geoname_id="2582623" name="Nefza" latitude="37.10639" longitude="9.03194" country.iso2="TN" feature_code="PPLA2" timezone="Africa/Tunis" />
+  <City geoname_id="2584420" name="Dar el Haj Taïeb" latitude="34.78444" longitude="10.74389" country.iso2="TN" feature_code="PPL" state.geoname_id="2467450" timezone="Africa/Tunis" />
+  <City geoname_id="2584860" name="Borj el Amri" latitude="36.71309" longitude="9.88246" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="2585234" name="Hajeb el Aïoun" latitude="35.39564" longitude="9.5438" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2586370" name="Ez Zahra" latitude="36.74611" longitude="10.30833" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="2586938" name="Ailet Jridani" latitude="35.10051" longitude="10.03425" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="2587782" name="Menzel M’heri" latitude="35.42031" longitude="9.84899" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="6355180" name="Port el Kantaoui" latitude="35.89239" longitude="10.59434" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="6692494" name="Borj Cedria" latitude="36.69705" longitude="10.38654" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="7870034" name="Jedelienne" latitude="35.59316" longitude="9.05987" country.iso2="TN" feature_code="PPL" state.geoname_id="2473460" timezone="Africa/Tunis" />
+  <City geoname_id="7870035" name="Rouhia" latitude="35.69778" longitude="9.14561" country.iso2="TN" feature_code="PPL" state.geoname_id="2465027" timezone="Africa/Tunis" />
+  <City geoname_id="7870038" name="Nasrallah" latitude="35.35609" longitude="9.83071" country.iso2="TN" feature_code="PPL" state.geoname_id="2473451" timezone="Africa/Tunis" />
+  <City geoname_id="7870039" name="Ouerdanine" latitude="35.69006" longitude="10.67598" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="7870240" name="Rawad" latitude="36.89479" longitude="10.18604" country.iso2="TN" feature_code="PPL" state.geoname_id="2473245" timezone="Africa/Tunis" />
+  <City geoname_id="8335221" name="Aousja" latitude="37.1413" longitude="10.10174" country.iso2="TN" feature_code="PPL" state.geoname_id="2472699" timezone="Africa/Tunis" />
+  <City geoname_id="11204409" name="Chehimet Nord" latitude="35.43405" longitude="10.39448" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="11204413" name="El Mourouj" latitude="36.71364" longitude="10.2096" country.iso2="TN" feature_code="PPL" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="11204573" name="Ezzouhour" latitude="35.79014" longitude="10.58264" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="11239116" name="Nouvelle Matmata" latitude="33.63" longitude="10.06" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="11778224" name="Maagoula" latitude="36.70903" longitude="9.21195" country.iso2="TN" feature_code="PPL" state.geoname_id="2472770" timezone="Africa/Tunis" />
+  <City geoname_id="11821621" name="Kondhar" latitude="35.93265" longitude="10.30234" country.iso2="TN" feature_code="PPL" state.geoname_id="2464912" timezone="Africa/Tunis" />
+  <City geoname_id="11862748" name="Ben Aoun" latitude="34.85261" longitude="9.14391" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="11862814" name="El Amra" latitude="35.14795" longitude="9.28111" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="11862824" name="Souk Lahad" latitude="33.77579" longitude="8.85992" country.iso2="TN" feature_code="PPL" state.geoname_id="2468014" timezone="Africa/Tunis" />
+  <City geoname_id="12037388" name="Den Den" latitude="36.80753" longitude="10.11061" country.iso2="TN" feature_code="PPLX" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="12037507" name="Boumhel El Bassatine" latitude="36.72506" longitude="10.23499" country.iso2="TN" feature_code="PPLX" state.geoname_id="2472477" timezone="Africa/Tunis" />
+  <City geoname_id="13132694" name="Touiref" latitude="36.34058" longitude="8.58696" country.iso2="TN" feature_code="PPL" state.geoname_id="2473637" timezone="Africa/Tunis" />
+  <City geoname_id="13132695" name="Hebira" latitude="35.16815" longitude="10.22933" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="13132696" name="Menzel Fersi" latitude="35.5515" longitude="10.86952" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132698" name="Amiret El Fhoul" latitude="35.44446" longitude="10.82765" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132700" name="Amiret Touazra" latitude="35.48639" longitude="10.76283" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132701" name="Menzel Bouzaiane" latitude="34.5732" longitude="9.42567" country.iso2="TN" feature_code="PPL" state.geoname_id="2465837" timezone="Africa/Tunis" />
+  <City geoname_id="13132702" name="Kerker" latitude="35.4816" longitude="10.64215" country.iso2="TN" feature_code="PPL" state.geoname_id="2473574" timezone="Africa/Tunis" />
+  <City geoname_id="13132703" name="Amiret Hajjaj" latitude="35.50128" longitude="10.82032" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132705" name="Menzel Ennour" latitude="35.66872" longitude="10.78085" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132706" name="Menzel Hayet" latitude="35.54206" longitude="10.57436" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132707" name="Bennane Bodheur" latitude="35.67534" longitude="10.83579" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132708" name="Bembla et Mnara" latitude="35.6991" longitude="10.7952" country.iso2="TN" feature_code="PPL" state.geoname_id="2473495" timezone="Africa/Tunis" />
+  <City geoname_id="13132709" name="Chenini Nahal" latitude="33.87223" longitude="10.05521" country.iso2="TN" feature_code="PPL" state.geoname_id="2468365" timezone="Africa/Tunis" />
+  <City geoname_id="13132710" name="Mnihla" latitude="36.84774" longitude="10.11083" country.iso2="TN" feature_code="PPL" state.geoname_id="2473245" timezone="Africa/Tunis" />
+  <City geoname_id="13132711" name="Douar Hicher" latitude="36.82657" longitude="10.08974" country.iso2="TN" feature_code="PPL" state.geoname_id="6201192" timezone="Africa/Tunis" />
+  <City geoname_id="13132712" name="Ettadhamen" latitude="36.83246" longitude="10.10995" country.iso2="TN" feature_code="PPL" state.geoname_id="2473245" timezone="Africa/Tunis" />
+</SeedData>

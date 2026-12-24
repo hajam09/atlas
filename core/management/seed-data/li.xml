@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="CHF" name="Swiss Franc" />
+  <Country geoname_id="3042058" name="Liechtenstein" iso2="LI" iso3="LIE" numeric_code="438" currency.code="CHF" capital="Vaduz" continent="EU" dialling_code="423" languages="de-LI" timezones="Europe/Vaduz" neighbours.iso2="CH,AT" latitude="47.16667" longitude="9.53333" />
+  <State geoname_id="3042031" name="Vaduz" country.iso2="LI" code="LI.11" type="ADM1" latitude="47.14539" longitude="9.52655" />
+  <State geoname_id="3042034" name="Triesenberg" country.iso2="LI" code="LI.10" type="ADM1" latitude="47.12663" longitude="9.55962" />
+  <State geoname_id="3042036" name="Triesen" country.iso2="LI" code="LI.09" type="ADM1" latitude="47.08381" longitude="9.55517" />
+  <State geoname_id="3042038" name="Schellenberg" country.iso2="LI" code="LI.08" type="ADM1" latitude="47.23431" longitude="9.55103" />
+  <State geoname_id="3042042" name="Schaan" country.iso2="LI" code="LI.07" type="ADM1" latitude="47.17433" longitude="9.52401" />
+  <State geoname_id="3042047" name="Ruggell" country.iso2="LI" code="LI.06" type="ADM1" latitude="47.24502" longitude="9.53323" />
+  <State geoname_id="3042050" name="Planken" country.iso2="LI" code="LI.05" type="ADM1" latitude="47.18015" longitude="9.55994" />
+  <State geoname_id="3042056" name="Mauren" country.iso2="LI" code="LI.04" type="ADM1" latitude="47.21513" longitude="9.55898" />
+  <State geoname_id="3042063" name="Gamprin" country.iso2="LI" code="LI.03" type="ADM1" latitude="47.21986" longitude="9.50995" />
+  <State geoname_id="3042069" name="Eschen" country.iso2="LI" code="LI.02" type="ADM1" latitude="47.20178" longitude="9.53588" />
+  <State geoname_id="3042074" name="Balzers" country.iso2="LI" code="LI.01" type="ADM1" latitude="47.0677" longitude="9.50408" />
+  <City geoname_id="3042030" name="Vaduz" latitude="47.14151" longitude="9.52154" country.iso2="LI" feature_code="PPLC" state.geoname_id="3042031" timezone="Europe/Vaduz" />
+  <City geoname_id="3042033" name="Triesenberg" latitude="47.11815" longitude="9.54197" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042034" timezone="Europe/Vaduz" />
+  <City geoname_id="3042035" name="Triesen" latitude="47.10752" longitude="9.52815" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042036" timezone="Europe/Vaduz" />
+  <City geoname_id="3042037" name="Schellenberg" latitude="47.23123" longitude="9.54678" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042038" timezone="Europe/Vaduz" />
+  <City geoname_id="3042041" name="Schaan" latitude="47.16498" longitude="9.50867" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042042" timezone="Europe/Vaduz" />
+  <City geoname_id="3042046" name="Ruggell" latitude="47.23799" longitude="9.5254" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042047" timezone="Europe/Vaduz" />
+  <City geoname_id="3042049" name="Planken" latitude="47.18516" longitude="9.54437" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042050" timezone="Europe/Vaduz" />
+  <City geoname_id="3042052" name="Nendeln" latitude="47.19846" longitude="9.543" country.iso2="LI" feature_code="PPL" state.geoname_id="3042069" timezone="Europe/Vaduz" />
+  <City geoname_id="3042055" name="Mauren" latitude="47.21805" longitude="9.5442" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042056" timezone="Europe/Vaduz" />
+  <City geoname_id="3042062" name="Gamprin" latitude="47.22038" longitude="9.50935" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042063" timezone="Europe/Vaduz" />
+  <City geoname_id="3042068" name="Eschen" latitude="47.21071" longitude="9.52223" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042069" timezone="Europe/Vaduz" />
+  <City geoname_id="3042072" name="Bendern" latitude="47.21199" longitude="9.50678" country.iso2="LI" feature_code="PPL" state.geoname_id="3042063" timezone="Europe/Vaduz" />
+  <City geoname_id="3042073" name="Balzers" latitude="47.06661" longitude="9.50355" country.iso2="LI" feature_code="PPLA" state.geoname_id="3042074" timezone="Europe/Vaduz" />
+  <City geoname_id="3315349" name="Mäls" latitude="47.06105" longitude="9.49568" country.iso2="LI" feature_code="PPL" state.geoname_id="3042074" timezone="Europe/Vaduz" />
+</SeedData>

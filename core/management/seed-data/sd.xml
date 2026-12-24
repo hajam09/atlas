@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="SDG" name="Sudanese Pound" />
+  <Country geoname_id="366755" name="Sudan" iso2="SD" iso3="SDN" numeric_code="729" currency.code="SDG" capital="Khartoum" continent="AF" dialling_code="249" languages="ar-SD,en,fia" timezones="Africa/Khartoum" neighbours.iso2="SS,TD,EG,ET,ER,LY,CF" latitude="16" longitude="30" />
+  <State geoname_id="378389" name="Northern State" country.iso2="SD" code="SD.43" type="ADM1" latitude="19.3" longitude="29.5" />
+  <State geoname_id="379253" name="Khartoum" country.iso2="SD" code="SD.29" type="ADM1" latitude="15.8" longitude="33" />
+  <State geoname_id="408646" name="Red Sea" country.iso2="SD" code="SD.36" type="ADM1" latitude="19.96667" longitude="35.66667" />
+  <State geoname_id="408648" name="Al Jazirah" country.iso2="SD" code="SD.38" type="ADM1" latitude="14.6" longitude="33.35" />
+  <State geoname_id="408649" name="Al Qaḑārif" country.iso2="SD" code="SD.39" type="ADM1" latitude="14.05" longitude="35.35" />
+  <State geoname_id="408653" name="White Nile" country.iso2="SD" code="SD.41" type="ADM1" latitude="13.5" longitude="32.4" />
+  <State geoname_id="408654" name="Blue Nile" country.iso2="SD" code="SD.42" type="ADM1" latitude="11.15" longitude="34.1" />
+  <State geoname_id="408658" name="Western Darfur" country.iso2="SD" code="SD.47" type="ADM1" latitude="13.41667" longitude="22.66667" />
+  <State geoname_id="408659" name="West Kordofan" country.iso2="SD" code="SD.62" type="ADM1" latitude="11.83333" longitude="28.31667" />
+  <State geoname_id="408660" name="Southern Darfur" country.iso2="SD" code="SD.49" type="ADM1" latitude="11.5" longitude="24.66667" />
+  <State geoname_id="408661" name="Southern Kordofan" country.iso2="SD" code="SD.50" type="ADM1" latitude="11.26667" longitude="30.83333" />
+  <State geoname_id="408663" name="Kassala" country.iso2="SD" code="SD.52" type="ADM1" latitude="15.9" longitude="35.65" />
+  <State geoname_id="408664" name="River Nile" country.iso2="SD" code="SD.53" type="ADM1" latitude="19" longitude="33.2" />
+  <State geoname_id="408666" name="Northern Darfur" country.iso2="SD" code="SD.55" type="ADM1" latitude="16" longitude="25.5" />
+  <State geoname_id="408667" name="North Kordofan" country.iso2="SD" code="SD.56" type="ADM1" latitude="14.68333" longitude="29.93333" />
+  <State geoname_id="408669" name="Sennar" country.iso2="SD" code="SD.58" type="ADM1" latitude="13" longitude="34" />
+  <State geoname_id="8394435" name="Eastern Darfur" country.iso2="SD" code="SD.60" type="ADM1" latitude="11.16667" longitude="26.5" />
+  <State geoname_id="8394436" name="Central Darfur" country.iso2="SD" code="SD.61" type="ADM1" latitude="12.38333" longitude="23.3" />
+  <City geoname_id="363417" name="Dongola" latitude="19.18163" longitude="30.47689" country.iso2="SD" feature_code="PPLA" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="363533" name="Zalinjay" latitude="12.90918" longitude="23.47058" country.iso2="SD" feature_code="PPLA" state.geoname_id="8394436" timezone="Africa/Khartoum" />
+  <City geoname_id="364027" name="Wagar" latitude="16.1525" longitude="36.2032" country.iso2="SD" feature_code="PPL" state.geoname_id="408663" timezone="Africa/Khartoum" />
+  <City geoname_id="364071" name="Wad Rāwah" latitude="15.16028" longitude="33.13972" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="364103" name="Wad Medani" latitude="14.40118" longitude="33.51989" country.iso2="SD" feature_code="PPLA" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="364132" name="Wadi Halfa" latitude="21.79577" longitude="31.37129" country.iso2="SD" feature_code="PPL" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="364216" name="Wad az Zāki" latitude="14.4619" longitude="32.2065" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="364621" name="Umm Shawkah" latitude="13.31667" longitude="33.76667" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="364706" name="Umm Ruwaba" latitude="12.9061" longitude="31.2158" country.iso2="SD" feature_code="PPL" state.geoname_id="408667" timezone="Africa/Khartoum" />
+  <City geoname_id="364933" name="Umm Kaddadah" latitude="13.60169" longitude="26.68759" country.iso2="SD" feature_code="PPL" state.geoname_id="408666" timezone="Africa/Khartoum" />
+  <City geoname_id="364949" name="Um Jar Al Gharbiyya" latitude="13.8013" longitude="32.4078" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="365137" name="Omdurman" latitude="15.64453" longitude="32.47773" country.iso2="SD" feature_code="PPL" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="365390" name="Umm Dafog" latitude="10.46339" longitude="23.31748" country.iso2="SD" feature_code="PPL" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="365641" name="Tullus" latitude="11.0904" longitude="24.53015" country.iso2="SD" feature_code="PPL" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="366323" name="Tokār" latitude="18.4254" longitude="37.729" country.iso2="SD" feature_code="PPL" state.geoname_id="408646" timezone="Africa/Khartoum" />
+  <City geoname_id="366426" name="Tandaltī" latitude="13.01667" longitude="31.86667" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="366487" name="Talodi" latitude="10.63246" longitude="30.3797" country.iso2="SD" feature_code="PPL" state.geoname_id="408661" timezone="Africa/Khartoum" />
+  <City geoname_id="366846" name="Sinkat" latitude="18.8405" longitude="36.8351" country.iso2="SD" feature_code="PPL" state.geoname_id="408646" timezone="Africa/Khartoum" />
+  <City geoname_id="366847" name="Singa" latitude="13.1483" longitude="33.93117" country.iso2="SD" feature_code="PPLA" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="367308" name="Shendi" latitude="16.6915" longitude="33.4341" country.iso2="SD" feature_code="PPL" state.geoname_id="408664" timezone="Africa/Khartoum" />
+  <City geoname_id="367544" name="Suakin" latitude="19.1059" longitude="37.3321" country.iso2="SD" feature_code="PPL" state.geoname_id="408646" timezone="Africa/Khartoum" />
+  <City geoname_id="367644" name="Sennar" latitude="13.56907" longitude="33.56718" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="367972" name="Rufā‘a" latitude="14.75969" longitude="33.36754" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="368230" name="Rahad al Bardi" latitude="11.3" longitude="23.88333" country.iso2="SD" feature_code="PPL" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="368277" name="Rabak" latitude="13.18087" longitude="32.73999" country.iso2="SD" feature_code="PPLA" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="369004" name="Nyala" latitude="12.04888" longitude="24.88069" country.iso2="SD" feature_code="PPLA" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="370181" name="Mellit" latitude="14.13333" longitude="25.55" country.iso2="SD" feature_code="PPL" state.geoname_id="408666" timezone="Africa/Khartoum" />
+  <City geoname_id="370481" name="Merowe" latitude="18.47036" longitude="31.81126" country.iso2="SD" feature_code="PPL" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="370510" name="Marabba" latitude="12.35" longitude="32.18333" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="370838" name="Maiurno" latitude="13.41667" longitude="33.66667" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="371745" name="Kutum" latitude="14.2" longitude="24.66667" country.iso2="SD" feature_code="PPL" state.geoname_id="408666" timezone="Africa/Khartoum" />
+  <City geoname_id="371760" name="Kosti" latitude="13.1629" longitude="32.66347" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="371827" name="Kurmuk" latitude="10.557" longitude="34.287" country.iso2="SD" feature_code="PPL" state.geoname_id="408654" timezone="Africa/Khartoum" />
+  <City geoname_id="371870" name="Kuraymah" latitude="18.55" longitude="31.85" country.iso2="SD" feature_code="PPL" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="372386" name="Kināna" latitude="14.0361" longitude="33.1712" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="372527" name="Khashm al Qirbah" latitude="14.96667" longitude="35.91667" country.iso2="SD" feature_code="PPL" state.geoname_id="408649" timezone="Africa/Khartoum" />
+  <City geoname_id="372753" name="Kassala" latitude="15.45099" longitude="36.39998" country.iso2="SD" feature_code="PPLA" state.geoname_id="408663" timezone="Africa/Khartoum" />
+  <City geoname_id="372773" name="Kas" latitude="12.50974" longitude="24.28519" country.iso2="SD" feature_code="PPL" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="372801" name="Karmah an Nuzul" latitude="19.63333" longitude="30.41667" country.iso2="SD" feature_code="PPL" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="373141" name="Kadugli" latitude="11.01111" longitude="29.71833" country.iso2="SD" feature_code="PPLA" state.geoname_id="408661" timezone="Africa/Khartoum" />
+  <City geoname_id="373198" name="Kabkābīyah" latitude="13.65" longitude="24.08333" country.iso2="SD" feature_code="PPL" state.geoname_id="408666" timezone="Africa/Khartoum" />
+  <City geoname_id="373296" name="Jubayt" latitude="18.9533" longitude="36.8336" country.iso2="SD" feature_code="PPL" state.geoname_id="408646" timezone="Africa/Khartoum" />
+  <City geoname_id="374272" name="New Halfa" latitude="15.33021" longitude="35.59854" country.iso2="SD" feature_code="PPL" state.geoname_id="408663" timezone="Africa/Khartoum" />
+  <City geoname_id="374866" name="Ghubaysh" latitude="12.15" longitude="27.35" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="375046" name="Gebeit" latitude="21.06667" longitude="36.31667" country.iso2="SD" feature_code="PPL" state.geoname_id="408646" timezone="Africa/Khartoum" />
+  <City geoname_id="375192" name="Jalqani" latitude="12.4486" longitude="34.2186" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="376332" name="Doka" latitude="13.51667" longitude="35.76667" country.iso2="SD" feature_code="PPL" state.geoname_id="408649" timezone="Africa/Khartoum" />
+  <City geoname_id="376450" name="Dilling" latitude="12.05" longitude="29.65" country.iso2="SD" feature_code="PPL" state.geoname_id="408661" timezone="Africa/Khartoum" />
+  <City geoname_id="377039" name="Port Sudan" latitude="19.61745" longitude="37.21644" country.iso2="SD" feature_code="PPLA" state.geoname_id="408646" timezone="Africa/Khartoum" />
+  <City geoname_id="377045" name="Burri Al Drayssah" latitude="15.6037" longitude="32.5668" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="377108" name="Burām" latitude="10.85826" longitude="25.15921" country.iso2="SD" feature_code="PPL" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="377690" name="Berber" latitude="18.02158" longitude="33.98299" country.iso2="SD" feature_code="PPL" state.geoname_id="408664" timezone="Africa/Khartoum" />
+  <City geoname_id="377724" name="Bārah" latitude="13.7" longitude="30.36667" country.iso2="SD" feature_code="PPLA2" state.geoname_id="408667" timezone="Africa/Khartoum" />
+  <City geoname_id="377962" name="Babanūsah" latitude="11.33333" longitude="27.8" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="378231" name="Atbara" latitude="17.70217" longitude="33.98638" country.iso2="SD" feature_code="PPL" state.geoname_id="408664" timezone="Africa/Khartoum" />
+  <City geoname_id="378271" name="As Sūkī" latitude="13.31667" longitude="33.88333" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="378391" name="Ash Shallāl" latitude="11.8" longitude="34.4" country.iso2="SD" feature_code="PPL" state.geoname_id="408654" timezone="Africa/Khartoum" />
+  <City geoname_id="378459" name="Er Roseires" latitude="11.8659" longitude="34.3869" country.iso2="SD" feature_code="PPL" state.geoname_id="408654" timezone="Africa/Khartoum" />
+  <City geoname_id="378493" name="Ar Rahad" latitude="12.71667" longitude="30.65" country.iso2="SD" feature_code="PPL" state.geoname_id="408667" timezone="Africa/Khartoum" />
+  <City geoname_id="378502" name="Aroma" latitude="15.81667" longitude="36.13333" country.iso2="SD" feature_code="PPL" state.geoname_id="408663" timezone="Africa/Khartoum" />
+  <City geoname_id="378543" name="Argo" latitude="19.51667" longitude="30.41667" country.iso2="SD" feature_code="PPL" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="378699" name="An Nuhūd" latitude="12.7" longitude="28.43333" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="379003" name="El Obeid" latitude="13.18421" longitude="30.21669" country.iso2="SD" feature_code="PPLA" state.geoname_id="408667" timezone="Africa/Khartoum" />
+  <City geoname_id="379014" name="Al Qiţena" latitude="14.8648" longitude="32.3668" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="379062" name="Al Qadarif" latitude="14.03493" longitude="35.38344" country.iso2="SD" feature_code="PPLA" state.geoname_id="408649" timezone="Africa/Khartoum" />
+  <City geoname_id="379080" name="Al Masallamiyya" latitude="14.5748" longitude="33.3373" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="379102" name="Al Mijlad" latitude="11.03333" longitude="27.73333" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="379127" name="El Matama" latitude="16.7095" longitude="33.3565" country.iso2="SD" feature_code="PPL" state.geoname_id="408664" timezone="Africa/Khartoum" />
+  <City geoname_id="379149" name="Al Manāqil" latitude="14.2459" longitude="32.9891" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="379198" name="Al Lagowa" latitude="11.4" longitude="29.13333" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="379251" name="Khartoum North" latitude="15.64925" longitude="32.53458" country.iso2="SD" feature_code="PPL" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="379252" name="Khartoum" latitude="15.55177" longitude="32.53241" country.iso2="SD" feature_code="PPLC" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="379261" name="Al Kiremit al ‘Arakiyyīn" latitude="14.3476" longitude="32.9437" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="379272" name="Al Kawa" latitude="13.7463" longitude="32.4996" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="379302" name="El Geneina Fort" latitude="13.47481" longitude="22.45744" country.iso2="SD" feature_code="PPL" state.geoname_id="408658" timezone="Africa/Khartoum" />
+  <City geoname_id="379303" name="Al-Junaynah" latitude="13.45262" longitude="22.44725" country.iso2="SD" feature_code="PPLA" state.geoname_id="408658" timezone="Africa/Khartoum" />
+  <City geoname_id="379406" name="Al Hilāliyya" latitude="14.9398" longitude="33.234" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="379416" name="Al Ḩawātah" latitude="13.41667" longitude="34.63333" country.iso2="SD" feature_code="PPL" state.geoname_id="408649" timezone="Africa/Khartoum" />
+  <City geoname_id="379427" name="Al Hasaheisa" latitude="14.75264" longitude="33.29836" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="379535" name="Al Fūlah" latitude="11.73292" longitude="28.35786" country.iso2="SD" feature_code="PPL" state.geoname_id="408661" timezone="Africa/Khartoum" />
+  <City geoname_id="379555" name="El Fasher" latitude="13.62793" longitude="25.34936" country.iso2="SD" feature_code="PPLA" state.geoname_id="408666" timezone="Africa/Khartoum" />
+  <City geoname_id="379630" name="El Bauga" latitude="18.26197" longitude="33.90812" country.iso2="SD" feature_code="PPL" state.geoname_id="408664" timezone="Africa/Khartoum" />
+  <City geoname_id="380129" name="Ad Douiem" latitude="14.0012" longitude="32.3116" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="380148" name="El Daein" latitude="11.46186" longitude="26.12583" country.iso2="SD" feature_code="PPLA" state.geoname_id="8394435" timezone="Africa/Khartoum" />
+  <City geoname_id="380151" name="Ad Dindar" latitude="13.2" longitude="34.16667" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="380173" name="Ad-Damir" latitude="17.59898" longitude="33.97205" country.iso2="SD" feature_code="PPLA" state.geoname_id="408664" timezone="Africa/Khartoum" />
+  <City geoname_id="380174" name="Ad-Damazin" latitude="11.7891" longitude="34.3592" country.iso2="SD" feature_code="PPLA" state.geoname_id="408654" timezone="Africa/Khartoum" />
+  <City geoname_id="380186" name="Ad Dabbah" latitude="18.05" longitude="30.95" country.iso2="SD" feature_code="PPL" state.geoname_id="378389" timezone="Africa/Khartoum" />
+  <City geoname_id="380308" name="Abyei" latitude="9.59525" longitude="28.43493" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="380348" name="Abū Zabad" latitude="12.35" longitude="29.25" country.iso2="SD" feature_code="PPL" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="380757" name="Abu Jibeha" latitude="11.4562" longitude="31.2285" country.iso2="SD" feature_code="PPL" state.geoname_id="408661" timezone="Africa/Khartoum" />
+  <City geoname_id="6992529" name="Burri Al Shreef" latitude="15.6041" longitude="32.5813" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="6992531" name="Nasir Extension" latitude="15.5939" longitude="32.5647" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="6992533" name="Al Manshiya" latitude="15.5942" longitude="32.5795" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="6992535" name="Al Giref Gharb" latitude="15.5672" longitude="32.5832" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="7026103" name="Najaru" latitude="14.472" longitude="33.2479" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="8504621" name="Gereida" latitude="11.27543" longitude="25.14026" country.iso2="SD" feature_code="PPL" state.geoname_id="408660" timezone="Africa/Khartoum" />
+  <City geoname_id="10242960" name="Burri Al Lamab" latitude="15.60121" longitude="32.57514" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="11003055" name="Al-Fulah" latitude="11.71195" longitude="28.3462" country.iso2="SD" feature_code="PPLA" state.geoname_id="408659" timezone="Africa/Khartoum" />
+  <City geoname_id="11205130" name="Burri Al Mahas" latitude="15.6061" longitude="32.5597" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="12104575" name="Nagaro" latitude="14.4741" longitude="33.24919" country.iso2="SD" feature_code="PPL" state.geoname_id="408648" timezone="Africa/Khartoum" />
+  <City geoname_id="12324108" name="Riyadh" latitude="15.5834" longitude="32.5677" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="12324109" name="ِAl Taif" latitude="15.5662" longitude="32.5708" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="12324110" name="Garden City" latitude="15.6108" longitude="32.5653" country.iso2="SD" feature_code="PPLA3" state.geoname_id="379253" timezone="Africa/Khartoum" />
+  <City geoname_id="12493849" name="Al Jazeera Aba" latitude="13.31926" longitude="32.61316" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="12809070" name="ALdinigila wad dhahi" latitude="13.88232" longitude="32.37714" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="13132448" name="Ad-Dindar" latitude="13.334" longitude="34.09268" country.iso2="SD" feature_code="PPL" state.geoname_id="408669" timezone="Africa/Khartoum" />
+  <City geoname_id="13132449" name="Al-Fashaqah" latitude="14.39729" longitude="35.86668" country.iso2="SD" feature_code="PPL" state.geoname_id="408649" timezone="Africa/Khartoum" />
+  <City geoname_id="13132450" name="Al-Fāw" latitude="14.10776" longitude="34.09197" country.iso2="SD" feature_code="PPL" state.geoname_id="408649" timezone="Africa/Khartoum" />
+  <City geoname_id="13132451" name="Al-Quṭaynah" latitude="14.72775" longitude="32.26928" country.iso2="SD" feature_code="PPL" state.geoname_id="408653" timezone="Africa/Khartoum" />
+  <City geoname_id="13132452" name="'Ārdamatā" latitude="13.47546" longitude="22.48531" country.iso2="SD" feature_code="PPL" state.geoname_id="408658" timezone="Africa/Khartoum" />
+  <City geoname_id="13132453" name="Sh'īarīah" latitude="12.43883" longitude="25.58112" country.iso2="SD" feature_code="PPL" state.geoname_id="8394435" timezone="Africa/Khartoum" />
+</SeedData>

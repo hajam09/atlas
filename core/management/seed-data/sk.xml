@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3057568" name="Slovakia" iso2="SK" iso3="SVK" numeric_code="703" currency.code="EUR" capital="Bratislava" continent="EU" dialling_code="421" languages="sk,hu" timezones="Europe/Bratislava" neighbours.iso2="PL,HU,CZ,UA,AT" latitude="48.66667" longitude="19.5" />
+  <State geoname_id="865084" name="Košice Region" country.iso2="SK" code="SK.03" type="ADM1" latitude="48.66667" longitude="21.33333" />
+  <State geoname_id="865085" name="Prešov Region" country.iso2="SK" code="SK.05" type="ADM1" latitude="49.16667" longitude="21.25" />
+  <State geoname_id="3056506" name="Žilina Region" country.iso2="SK" code="SK.08" type="ADM1" latitude="49.16667" longitude="19.16667" />
+  <State geoname_id="3343954" name="Banská Bystrica Region" country.iso2="SK" code="SK.01" type="ADM1" latitude="48.5" longitude="19.5" />
+  <State geoname_id="3343955" name="Bratislava Region" country.iso2="SK" code="SK.02" type="ADM1" latitude="48.33333" longitude="17.16667" />
+  <State geoname_id="3343956" name="Nitra Region" country.iso2="SK" code="SK.04" type="ADM1" latitude="48.16667" longitude="18.33333" />
+  <State geoname_id="3343957" name="Trenčín Region" country.iso2="SK" code="SK.06" type="ADM1" latitude="48.83333" longitude="18.25" />
+  <State geoname_id="3343958" name="Trnava Region" country.iso2="SK" code="SK.07" type="ADM1" latitude="48.41667" longitude="17.66667" />
+  <City geoname_id="723049" name="Župčany" latitude="49.01205" longitude="21.15874" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723056" name="Zlaté" latitude="49.33984" longitude="21.20115" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723066" name="Zemplínsky Branč" latitude="48.54341" longitude="21.72023" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723068" name="Zemplínska Teplica" latitude="48.64661" longitude="21.57211" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723077" name="Žehra" latitude="48.9796" longitude="20.7917" country.iso2="SK" feature_code="PPLA3" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723082" name="Ždiar" latitude="49.271" longitude="20.26239" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723087" name="Zbudské Dlhé" latitude="49.07693" longitude="21.96024" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723090" name="Zborov" latitude="49.36871" longitude="21.308" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723096" name="Závadka" latitude="48.92817" longitude="21.84674" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723104" name="Zámutov" latitude="48.90144" longitude="21.55698" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723107" name="Zálesie" latitude="49.32607" longitude="20.38744" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723111" name="Záhor" latitude="48.62488" longitude="22.20496" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723119" name="Vysoké Tatry" latitude="49.13637" longitude="20.24386" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723121" name="Vysoká nad Uhom" latitude="48.62609" longitude="22.09133" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723130" name="Vyšný Medzev" latitude="48.71395" longitude="20.90288" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723135" name="Vyšný Hrušov" latitude="48.99387" longitude="22.01314" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723143" name="Vyšné Ružbachy" latitude="49.30387" longitude="20.56558" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723144" name="Veľké Revištia" latitude="48.73333" longitude="22.1" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723186" name="Výborná" latitude="49.23431" longitude="20.39806" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723191" name="Vrbov" latitude="49.08764" longitude="20.4253" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723195" name="Vranov nad Topľou" latitude="48.88836" longitude="21.68479" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723224" name="Vinné" latitude="48.80965" longitude="21.96757" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723246" name="Veľký Šariš" latitude="49.04114" longitude="21.1993" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723265" name="Veľké Kapušany" latitude="48.55197" longitude="22.08036" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723271" name="Gemerská Poloma" latitude="48.71667" longitude="20.48333" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723274" name="Veľká Lomnica" latitude="49.11253" longitude="20.36007" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723279" name="Veľká Ida" latitude="48.59595" longitude="21.16795" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723292" name="Vechec" latitude="48.87295" longitude="21.63012" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723307" name="Valaliky" latitude="48.63575" longitude="21.29876" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723318" name="Ulič" latitude="48.95881" longitude="22.42807" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723324" name="Udavské" latitude="48.97559" longitude="21.96514" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723327" name="Úbrež" latitude="48.78628" longitude="22.13247" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723328" name="Ubľa" latitude="48.89937" longitude="22.39271" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723334" name="Turňa nad Bodvou" latitude="48.59999" longitude="20.88093" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723349" name="Trnava pri Laborci" latitude="48.81793" longitude="21.93193" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723353" name="Trhovište" latitude="48.69822" longitude="21.80465" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723358" name="Trebišov" latitude="48.62858" longitude="21.71954" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723365" name="Tornaľa" latitude="48.41915" longitude="20.32566" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="723368" name="Topoľovka" latitude="48.92485" longitude="21.80964" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723378" name="Tibava" latitude="48.73765" longitude="22.21282" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723393" name="Telgárt" latitude="48.85156" longitude="20.18849" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="723397" name="Tatranská Lomnica" latitude="49.16616" longitude="20.28128" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723411" name="Svit" latitude="49.06014" longitude="20.20695" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723417" name="Svidník" latitude="49.30819" longitude="21.5703" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723423" name="Sveržov" latitude="49.33483" longitude="21.16113" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723426" name="Kráľ" latitude="48.32835" longitude="20.34312" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="723432" name="Svätá Mária" latitude="48.43326" longitude="21.83903" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723441" name="Šumiac" latitude="48.84009" longitude="20.1297" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="723451" name="Stuľany" latitude="49.14313" longitude="21.40376" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723455" name="Stropkov" latitude="49.20211" longitude="21.65216" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723468" name="Štrba" latitude="49.05913" longitude="20.07975" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723470" name="Strážske" latitude="48.8735" longitude="21.83668" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723496" name="Starý Smokovec" latitude="49.13905" longitude="20.22034" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723505" name="Stará Ľubovňa" latitude="49.29859" longitude="20.6862" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723510" name="Stakčín" latitude="49.00167" longitude="22.22963" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723514" name="Spišský Štiavnik" latitude="48.99373" longitude="20.35852" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723517" name="Spišské Vlachy" latitude="48.94746" longitude="20.79574" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723519" name="Spišské Podhradie" latitude="49.00088" longitude="20.75307" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723520" name="Spišské Hanušovce" latitude="49.33101" longitude="20.34476" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723523" name="Spišská Stará Ves" latitude="49.38297" longitude="20.35959" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723526" name="Spišská Nová Ves" latitude="48.94464" longitude="20.56153" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723529" name="Spišská Belá" latitude="49.18725" longitude="20.45948" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723554" name="Sobrance" latitude="48.74455" longitude="22.18136" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723559" name="Snina" latitude="48.98857" longitude="22.15099" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723560" name="Snakov" latitude="49.32469" longitude="21.05373" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723566" name="Smižany" latitude="48.95446" longitude="20.52341" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723568" name="Smilno" latitude="49.38577" longitude="21.35251" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723575" name="Slovenské Nové Mesto" latitude="48.40105" longitude="21.66719" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723577" name="Slovenská Volová" latitude="48.98065" longitude="21.83995" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723578" name="Slovenská Ves" latitude="49.22481" longitude="20.42511" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723624" name="Šiba" latitude="49.23235" longitude="21.22841" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723637" name="Sečovce" latitude="48.70074" longitude="21.66104" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723674" name="Sabinov" latitude="49.10309" longitude="21.0988" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723705" name="Rudňany" latitude="48.8816" longitude="20.68015" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723713" name="Rožňava" latitude="48.66009" longitude="20.53758" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723727" name="Rokytov" latitude="49.31815" longitude="21.19011" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723736" name="Rimavská Sobota" latitude="48.38284" longitude="20.02239" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="723743" name="Richvald" latitude="49.27558" longitude="21.19076" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723744" name="Richnava" latitude="48.92653" longitude="20.92146" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723747" name="Revúca" latitude="48.68346" longitude="20.11734" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="723757" name="Remetské Hámre" latitude="48.84971" longitude="22.18371" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723775" name="Rakúsy" latitude="49.18844" longitude="20.38181" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723804" name="Ptičie" latitude="48.9053" longitude="21.95903" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723819" name="Prešov" latitude="48.99923" longitude="21.2355" country.iso2="SK" feature_code="PPLA" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723823" name="Prakovce" latitude="48.81588" longitude="20.89607" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723835" name="Poruba pod Vihorlátom" latitude="48.82603" longitude="22.13725" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723840" name="Poproč" latitude="48.71169" longitude="20.97524" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723846" name="Poprad" latitude="49.06144" longitude="20.29798" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723866" name="Podolínec" latitude="49.25869" longitude="20.536" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723872" name="Podhorany" latitude="49.23973" longitude="20.4801" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723879" name="Plešivec" latitude="48.5458" longitude="20.40218" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723903" name="Petrova" latitude="49.3875" longitude="21.11971" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723915" name="Pavlovce nad Uhom" latitude="48.61092" longitude="22.06902" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="723932" name="Papín" latitude="49.09385" longitude="22.06009" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="723959" name="Osikov" latitude="49.17463" longitude="21.26211" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724006" name="Ohradzany" latitude="48.99532" longitude="21.8451" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724025" name="Nová ľubovňa" latitude="49.27024" longitude="20.68352" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724026" name="Nová Lesná" latitude="49.12253" longitude="20.26737" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724030" name="Nižný Tvarožec" latitude="49.36066" longitude="21.18611" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724080" name="Nálepkovo" latitude="48.84236" longitude="20.62032" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724086" name="Myslina" latitude="48.94772" longitude="21.85543" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724111" name="Moldava nad Bodvou" latitude="48.61428" longitude="20.99957" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724112" name="Mokroluh" latitude="49.3089" longitude="21.21249" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724116" name="Modra nad CIrochou" latitude="48.94356" longitude="22.04275" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724122" name="Mníšek nad Hnilcom" latitude="48.80409" longitude="20.80476" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724144" name="Michalovce" latitude="48.75434" longitude="21.9195" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724156" name="Medzilaborce" latitude="49.27195" longitude="21.90073" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724159" name="Medzev" latitude="48.70041" longitude="20.89367" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724177" name="Markušovce" latitude="48.91193" longitude="20.6307" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724181" name="Marhaň" latitude="49.17047" longitude="21.44933" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724182" name="Margecany" latitude="48.89245" longitude="21.01197" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724204" name="Malcov" latitude="49.30469" longitude="21.05964" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724243" name="Lukov" latitude="49.29335" longitude="21.07829" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724261" name="Ľubotice" latitude="49.0116" longitude="21.27366" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724262" name="Ľubiša" latitude="49.00583" longitude="21.94758" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724265" name="Ľubica" latitude="49.11667" longitude="20.45" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724272" name="Lomnička" latitude="49.24972" longitude="20.56955" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724286" name="Lipany" latitude="49.15376" longitude="20.96382" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724291" name="Ličartovce" latitude="48.8761" longitude="21.2467" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724294" name="Levoča" latitude="49.02173" longitude="20.59212" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724301" name="Lendak" latitude="49.23441" longitude="20.35646" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724302" name="Lenartovce" latitude="48.29794" longitude="20.31005" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="724303" name="Lenartov" latitude="49.31043" longitude="21.02144" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724306" name="Lekárovce" latitude="48.60316" longitude="22.15601" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724319" name="Lascov" latitude="49.15723" longitude="21.47558" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724331" name="Lada" latitude="49.04346" longitude="21.35908" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724333" name="Lackovce" latitude="48.94057" longitude="21.95628" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724349" name="Kurov" latitude="49.34152" longitude="21.1359" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724353" name="Kurima" latitude="49.22631" longitude="21.45361" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724375" name="Kružlov" latitude="49.30854" longitude="21.13376" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724377" name="Krompachy" latitude="48.91447" longitude="20.87514" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724381" name="Krížová Ves" latitude="49.18983" longitude="20.48649" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724407" name="Krásnohorské Podhradie" latitude="48.65292" longitude="20.59866" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724411" name="Kráľovský Chlmec" latitude="48.42336" longitude="21.97944" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724419" name="Krajná Bystrá" latitude="49.38566" longitude="21.67463" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724435" name="Koškovce" latitude="49.04726" longitude="21.95472" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724443" name="Košice" latitude="48.71441" longitude="21.25802" country.iso2="SK" feature_code="PPLA" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724444" name="Košarovce" latitude="49.04239" longitude="21.78097" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724452" name="Koprivnica" latitude="49.15667" longitude="21.39428" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724480" name="Kochanovce" latitude="48.95293" longitude="21.94228" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724483" name="Kobyly" latitude="49.21477" longitude="21.298" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724490" name="Kľušov" latitude="49.24533" longitude="21.25913" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724493" name="Klokočov" latitude="48.81358" longitude="22.02985" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724503" name="Kežmarok" latitude="49.13571" longitude="20.43352" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724516" name="Kavečany" latitude="48.77592" longitude="21.20587" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724523" name="Maťovské Vojkovce" latitude="48.56642" longitude="22.14056" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724533" name="Kamienka" latitude="48.90622" longitude="22.00095" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724535" name="Kamenica nad Cirochou" latitude="48.93144" longitude="21.99701" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724550" name="Jurské" latitude="49.20247" longitude="20.52544" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724561" name="Jelšava" latitude="48.62908" longitude="20.24141" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="724574" name="Jasov" latitude="48.68259" longitude="20.97566" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724579" name="Jarovnice" latitude="49.05801" longitude="21.05806" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724623" name="Huncovce" latitude="49.11501" longitude="20.37672" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724627" name="Humenné" latitude="48.93707" longitude="21.91625" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724649" name="Hranovnica" latitude="48.98947" longitude="20.30903" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724661" name="Hrabskě" latitude="49.34028" longitude="21.07265" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724662" name="Hrabovec nad Laborcom" latitude="49.09684" longitude="21.93754" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724663" name="Hrabovec" latitude="49.27229" longitude="21.37897" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724713" name="Hervartov" latitude="49.24667" longitude="21.20546" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724714" name="Hertník" latitude="49.20715" longitude="21.2376" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724729" name="Hažlín" latitude="49.3012" longitude="21.42006" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724730" name="Hažín nad Cirochou" latitude="48.92981" longitude="21.96048" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724740" name="Harichovce" latitude="48.96187" longitude="20.58259" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724743" name="Hanušovce nad Topľou" latitude="49.02691" longitude="21.50414" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724745" name="Hankovce" latitude="49.02606" longitude="21.94688" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724747" name="Haniska" latitude="48.95436" longitude="21.23893" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724761" name="Gyňov" latitude="48.58862" longitude="21.30368" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724771" name="Gregorovce" latitude="48.45209" longitude="20.18767" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="724773" name="Granč-Petrovce" latitude="48.99646" longitude="20.80466" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724784" name="Giraltovce" latitude="49.11398" longitude="21.51731" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724787" name="Gerlachov" latitude="49.31963" longitude="21.11582" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724788" name="Gerlachov" latitude="49.09871" longitude="20.20643" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724795" name="Gemerská Panica" latitude="48.47258" longitude="20.35042" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724796" name="Gemerská Hôrka" latitude="48.53499" longitude="20.37822" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724798" name="Gemer" latitude="48.44963" longitude="20.31576" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="724800" name="Gelnica" latitude="48.85584" longitude="20.93713" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724801" name="Geča" latitude="48.62785" longitude="21.30991" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724802" name="Gánovce" latitude="49.03011" longitude="20.32751" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724805" name="Gaboltov" latitude="49.36684" longitude="21.14063" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724808" name="Fričovce" latitude="49.0167" longitude="20.96302" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724809" name="Fričkovce" latitude="49.18527" longitude="21.23908" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724862" name="Družstevná pri Hornáde" latitude="48.79221" longitude="21.24084" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724893" name="Dobšiná" latitude="48.82073" longitude="20.36988" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724931" name="Čirč" latitude="49.2787" longitude="20.92419" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724935" name="Cigelka" latitude="49.40883" longitude="21.1476" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724955" name="Chrasť nad Hornádom" latitude="48.92662" longitude="20.69523" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724960" name="Choňkovce" latitude="48.77899" longitude="22.23951" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="724963" name="Chminianska Nová Ves" latitude="49.00332" longitude="21.08251" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724969" name="Chlmec" latitude="48.88628" longitude="21.9393" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="724977" name="Červenica pri Sabinove" latitude="49.1359" longitude="21.02324" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725010" name="Čečejovce" latitude="48.59499" longitude="21.06514" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725017" name="Čaňa" latitude="48.60994" longitude="21.32622" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725028" name="Bystrany" latitude="48.9487" longitude="20.75976" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725079" name="Brestov" latitude="48.96407" longitude="21.88939" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725081" name="Brekov" latitude="48.90641" longitude="21.83606" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725119" name="Blatné Remety" latitude="48.7081" longitude="22.10409" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725124" name="Bijacovce" latitude="49.02378" longitude="20.7994" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725129" name="Bežovce" latitude="48.62875" longitude="22.15354" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725130" name="Betliar" latitude="48.70275" longitude="20.50805" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725147" name="Beloveža" latitude="49.296" longitude="21.3683" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725154" name="Belá nad Cirochou" latitude="48.97496" longitude="22.10759" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725164" name="Bartošovce" latitude="49.19536" longitude="21.27696" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725168" name="Bardejov" latitude="49.29175" longitude="21.27271" country.iso2="SK" feature_code="PPLA2" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725198" name="Arnutovce" latitude="48.97892" longitude="20.49465" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="725208" name="Abranovce" latitude="48.93176" longitude="21.34528" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="725211" name="Abovce" latitude="48.31869" longitude="20.33647" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056455" name="Zvončín" latitude="48.4007" longitude="17.50648" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056456" name="Nemce" latitude="48.76222" longitude="19.18532" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056459" name="Zvolen" latitude="48.57442" longitude="19.15324" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056462" name="Župkov" latitude="48.52542" longitude="18.62974" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056464" name="Zubrohlava" latitude="49.44544" longitude="19.5117" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056467" name="Zuberec" latitude="49.26164" longitude="19.61473" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056469" name="Zubák" latitude="49.14973" longitude="18.216" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056482" name="Žlkovce" latitude="48.46095" longitude="17.71796" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056485" name="Zliechov" latitude="48.95243" longitude="18.43475" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056491" name="Zlatníky" latitude="48.71318" longitude="18.12349" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056495" name="Zlaté Moravce" latitude="48.38553" longitude="18.40063" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056504" name="Žirany" latitude="48.37766" longitude="18.17514" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056508" name="Žilina" latitude="49.22315" longitude="18.73941" country.iso2="SK" feature_code="PPLA" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056509" name="Žikava" latitude="48.44398" longitude="18.3824" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056511" name="Žihárec" latitude="48.07231" longitude="17.88674" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056523" name="Žiar nad Hronom" latitude="48.59184" longitude="18.84958" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056529" name="Zemné" latitude="47.9836" longitude="17.99492" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056534" name="Zemianske Podhradie" latitude="48.84001" longitude="17.83346" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056537" name="Zemianske Kostoľany" latitude="48.68761" longitude="18.52677" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056539" name="Zemianska Olča" latitude="47.80808" longitude="17.86652" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056547" name="Želiezovce" latitude="48.05075" longitude="18.65421" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056552" name="Zeleneč" latitude="48.32897" longitude="17.59535" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056560" name="Zborov nad Bystricou" latitude="49.37967" longitude="18.88661" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056563" name="Zbehy" latitude="48.36558" longitude="18.01814" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056570" name="Závod" latitude="48.54494" longitude="17.03028" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056572" name="Zavar" latitude="48.35277" longitude="17.67377" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056589" name="Žarnovica" latitude="48.48123" longitude="18.71565" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056592" name="Zariečie" latitude="49.18387" longitude="18.24331" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056600" name="Zamarovce" latitude="48.91092" longitude="18.04977" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056607" name="Zákopčie" latitude="49.40728" longitude="18.73178" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056610" name="Zákamenné" latitude="49.38859" longitude="19.29294" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056642" name="Vysoká nad Kysucou" latitude="49.37852" longitude="18.54408" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056674" name="Vydrany" latitude="48.01806" longitude="17.58588" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056677" name="Výčapy-Opatovce" latitude="48.41149" longitude="18.08223" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056683" name="Vrútky" latitude="49.11328" longitude="18.91714" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056697" name="Vrbové" latitude="48.61973" longitude="17.7226" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056699" name="Vrbovce" latitude="48.79949" longitude="17.46898" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056708" name="Vrakuňa" latitude="48.1383" longitude="17.20866" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056709" name="Vrakúň" latitude="47.94293" longitude="17.60113" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056710" name="Vrádište" latitude="48.82361" longitude="17.19093" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056711" name="Vráble" latitude="48.24371" longitude="18.30846" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056713" name="Vozokany" latitude="48.56562" longitude="17.99455" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056715" name="Voznica" latitude="48.46054" longitude="18.6992" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056720" name="Volkovce" latitude="48.33994" longitude="18.4575" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056725" name="Bátorove Kosihy" latitude="47.8294" longitude="18.42016" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056728" name="Voderady" latitude="48.27701" longitude="17.5594" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056733" name="Vlkanová" latitude="48.67129" longitude="19.14607" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056740" name="Vlčany" latitude="48.03097" longitude="17.95214" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056751" name="Vištuk" latitude="48.33343" longitude="17.39945" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056752" name="Visolaje" latitude="49.06744" longitude="18.36273" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056754" name="Višňové" latitude="49.16083" longitude="18.78427" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056763" name="Viničné" latitude="48.27188" longitude="17.30227" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056795" name="Veselé" latitude="48.54973" longitude="17.73434" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056816" name="Veľký Meder" latitude="47.85798" longitude="17.76884" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056822" name="Veľký Lapáš" latitude="48.29105" longitude="18.181" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056823" name="Veľký Kýr" latitude="48.18245" longitude="18.15733" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056825" name="Veľký Krtíš" latitude="48.21059" longitude="19.35043" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056841" name="Veľký Cetín" latitude="48.22033" longitude="18.19087" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056845" name="Veľký Biel" latitude="48.21335" longitude="17.3608" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056848" name="Veľké Zálužie" latitude="48.30841" longitude="17.93874" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056853" name="Veľké Úľany" latitude="48.16647" longitude="17.57519" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056862" name="Veľké Rovné" latitude="49.29127" longitude="18.58427" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056866" name="Veľké Orvište" latitude="48.61883" longitude="17.78833" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056868" name="Veľké Ludince" latitude="47.96271" longitude="18.5114" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056870" name="Veľké Leváre" latitude="48.50403" longitude="17.00358" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056875" name="Veľké Kostoľany" latitude="48.50989" longitude="17.72189" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056879" name="Veľké Janíkovce" latitude="48.28462" longitude="18.13862" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056881" name="Veľké Dvorníky" latitude="48.00112" longitude="17.65634" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056889" name="Šenkvice" latitude="48.29817" longitude="17.34959" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3056893" name="Veľké Blahovo" latitude="48.00371" longitude="17.57641" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056894" name="Veľké Bierovce" latitude="48.85243" longitude="17.98303" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056912" name="Veľká Mača" latitude="48.24146" longitude="17.68991" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3056916" name="Veľká Lehôtka" latitude="48.75496" longitude="18.66697" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056917" name="Lehota pod Vtáčnikom" latitude="48.69138" longitude="18.59944" country.iso2="SK" feature_code="PPLA3" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056924" name="Veľká Hradná" latitude="48.76849" longitude="18.14224" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056928" name="Veľká Dolina" latitude="48.1851" longitude="18.03013" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056933" name="Chocholná-Velčice" latitude="48.87083" longitude="17.94807" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056934" name="Veľká Čausa" latitude="48.7777" longitude="18.69603" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3056943" name="Velčice" latitude="48.41432" longitude="18.30393" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3056959" name="Varín" latitude="49.20229" longitude="18.87073" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3056980" name="Valaská" latitude="48.80756" longitude="19.57096" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3056998" name="Utekáč" latitude="48.60499" longitude="19.80413" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057023" name="Unín" latitude="48.72525" longitude="17.21452" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057062" name="Tvrdošovce" latitude="48.0945" longitude="18.06686" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057063" name="Tvrdošín" latitude="49.337" longitude="19.556" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057068" name="Tužina" latitude="48.89491" longitude="18.61566" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057069" name="Turzovka" latitude="49.40429" longitude="18.62258" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057082" name="Tureň" latitude="48.19126" longitude="17.38941" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057086" name="Turčianske Teplice" latitude="48.86225" longitude="18.86048" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057087" name="Turčianske Kľačany" latitude="49.11627" longitude="18.94921" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057089" name="Turany" latitude="49.11754" longitude="19.04029" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057096" name="Tuchyňa" latitude="49.04136" longitude="18.21787" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057102" name="Trstín" latitude="48.52684" longitude="17.4657" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057105" name="Trstice" latitude="48.01446" longitude="17.80843" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057108" name="Trstená" latitude="49.36101" longitude="19.61249" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057113" name="Trnovec nad Váhom" latitude="48.1493" longitude="17.93104" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057120" name="Trnávka" latitude="48.01377" longitude="17.40475" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057124" name="Trnava" latitude="48.37773" longitude="17.58603" country.iso2="SK" feature_code="PPLA" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057137" name="Trhová Hradská" latitude="47.98995" longitude="17.76109" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057140" name="Trenčín" latitude="48.89452" longitude="18.04436" country.iso2="SK" feature_code="PPLA" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057141" name="Trenčianske Teplice" latitude="48.91063" longitude="18.16691" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057142" name="Trenčianske Jastrabie" latitude="48.80129" longitude="18.10852" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057145" name="Trenčianska Turná" latitude="48.85141" longitude="18.01974" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057157" name="Trebatice" latitude="48.59654" longitude="17.75154" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057170" name="Topoľníky" latitude="47.96748" longitude="17.79016" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057172" name="Topoľčianky" latitude="48.41615" longitude="18.41282" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057174" name="Topoľčany" latitude="48.56361" longitude="18.16712" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057182" name="Tomášov" latitude="48.14249" longitude="17.33565" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057183" name="Tomášikovo" latitude="48.08442" longitude="17.69149" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057191" name="Tlmače" latitude="48.28926" longitude="18.53152" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057197" name="Tisovec" latitude="48.67738" longitude="19.94364" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057205" name="Tešedíkovo" latitude="48.10609" longitude="17.8519" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057212" name="Terchová" latitude="49.25895" longitude="19.02935" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057217" name="Teplička nad Váhom" latitude="49.22435" longitude="18.79995" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057232" name="Tekovské Nemce" latitude="48.3561" longitude="18.53014" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057234" name="Tekovské Lužany" latitude="48.09865" longitude="18.53787" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057252" name="Tajov" latitude="48.74568" longitude="19.07034" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057269" name="Svrčinovec" latitude="49.48091" longitude="18.79623" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057273" name="Svodín" latitude="47.91054" longitude="18.49967" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057278" name="Svinná" latitude="48.78782" longitude="18.16372" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057286" name="Svederník" latitude="49.26527" longitude="18.6467" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057294" name="Svätý Peter" latitude="47.84151" longitude="18.25413" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057298" name="Michal na Ostrove" latitude="48.01667" longitude="17.51667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057299" name="Martin nad Žitavou" latitude="48.39427" longitude="18.35702" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057301" name="Svätý Kríž" latitude="49.05" longitude="19.53333" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057304" name="Svätý Jur" latitude="48.25216" longitude="17.21539" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057311" name="Svätý Anton" latitude="48.41923" longitude="18.9401" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057314" name="Svätoplukovo" latitude="48.22817" longitude="18.05582" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057338" name="Šurianky" latitude="48.42194" longitude="18.02305" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057339" name="Šurany" latitude="48.08613" longitude="18.18447" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057341" name="Súľov-Hradná" latitude="49.1483" longitude="18.59018" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057349" name="Hruboňovo" latitude="48.44289" longitude="18.02587" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057365" name="Suchá nad Parnou" latitude="48.41104" longitude="17.48696" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057374" name="Sučany" latitude="49.09988" longitude="18.99073" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057376" name="Štvrtok na Ostrove" latitude="48.09924" longitude="17.35395" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057379" name="Štúrovo" latitude="47.79495" longitude="18.7175" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057384" name="Stupava" latitude="48.27474" longitude="17.03173" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057387" name="Studienka" latitude="48.52647" longitude="17.13733" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057400" name="Streženice" latitude="49.1078" longitude="18.30581" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057401" name="Strelníky" latitude="48.72293" longitude="19.39223" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057403" name="Strekov" latitude="47.9042" longitude="18.41652" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057422" name="Stráža" latitude="49.22578" longitude="18.90782" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057441" name="Štiavnik" latitude="49.23838" longitude="18.46714" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057443" name="Štiavnické Bane" latitude="48.43935" longitude="18.85553" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057458" name="Štefanov" latitude="48.67918" longitude="17.20105" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057465" name="Staškov" latitude="49.421" longitude="18.68694" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057478" name="Staré Mesto" latitude="48.15039" longitude="17.09002" country.iso2="SK" feature_code="PPLX" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057479" name="Staré Hory" latitude="48.83907" longitude="19.11475" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057480" name="Stará Turá" latitude="48.77721" longitude="17.69433" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057492" name="Stará Bystrica" latitude="49.3474" longitude="18.94906" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057506" name="Špačince" latitude="48.44019" longitude="17.60735" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057514" name="Šoporňa" latitude="48.2537" longitude="17.81659" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057518" name="Sološnica" latitude="48.46521" longitude="17.23073" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057525" name="Sokolníky" latitude="48.38308" longitude="18.10901" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057529" name="Sokolce" latitude="47.8517" longitude="17.82763" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057534" name="Sobotište" latitude="48.73511" longitude="17.40732" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057535" name="Soblahov" latitude="48.8644" longitude="18.07262" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057539" name="Snežnica" latitude="49.26535" longitude="18.7872" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057548" name="Smrdáky" latitude="48.72234" longitude="17.30235" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057550" name="Smolinské" latitude="48.67525" longitude="17.13024" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057552" name="Smolenice" latitude="48.50478" longitude="17.43067" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057559" name="Slovenský Grob" latitude="48.2576" longitude="17.27428" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057562" name="Slovenské Ďarmoty" latitude="48.0907" longitude="19.29607" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057564" name="Slovenská Nová Ves" latitude="48.29216" longitude="17.53384" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057565" name="Slovenská Ľupča" latitude="48.76532" longitude="19.27549" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057574" name="Liptovské Sliače" latitude="49.06299" longitude="19.39236" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057576" name="Sliač" latitude="48.61668" longitude="19.13715" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057579" name="Slepčany" latitude="48.31038" longitude="18.33964" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057583" name="Slavnica" latitude="48.99874" longitude="18.17916" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057602" name="Sládkovičovo" latitude="48.20137" longitude="17.63852" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057603" name="Skýcov" latitude="48.50289" longitude="18.42078" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057622" name="Skalka nad Váhom" latitude="48.92635" longitude="18.07039" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057627" name="Skalité" latitude="49.49664" longitude="18.89706" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057630" name="Skalica" latitude="48.8449" longitude="17.22635" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057660" name="Šintava" latitude="48.28364" longitude="17.75827" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057668" name="Siladice" latitude="48.35809" longitude="17.74253" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057680" name="Šíd" latitude="48.27532" longitude="19.87937" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057685" name="Sereď" latitude="48.29117" longitude="17.73331" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057691" name="Senica" latitude="48.67922" longitude="17.36697" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057692" name="Senec" latitude="48.21951" longitude="17.40043" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057695" name="Šelpice" latitude="48.43118" longitude="17.53131" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057698" name="Selice" latitude="48.09584" longitude="17.9643" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057699" name="Selec" latitude="48.784" longitude="17.99082" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057700" name="Selce" latitude="48.76263" longitude="19.20302" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057707" name="Sekule" latitude="48.601" longitude="17.00379" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057723" name="Sebedražie" latitude="48.72947" longitude="18.62257" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057736" name="Sasinkovo" latitude="48.37119" longitude="17.84934" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057757" name="Šamorín" latitude="48.03015" longitude="17.30972" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057769" name="Šaľa" latitude="48.15127" longitude="17.88062" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057770" name="Šajdíkove Humence" latitude="48.65425" longitude="17.26762" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057772" name="Šahy" latitude="48.07408" longitude="18.94946" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057789" name="Ružomberok" latitude="49.0748" longitude="19.30751" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057790" name="Ružindol" latitude="48.37177" longitude="17.49113" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057792" name="Rusovce" latitude="48.05495" longitude="17.14457" country.iso2="SK" feature_code="PPLX" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057797" name="Rumanová" latitude="48.32974" longitude="17.87146" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057805" name="Rudinská" latitude="49.31496" longitude="18.71762" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057807" name="Rudina" latitude="49.2888" longitude="18.73545" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057831" name="Rovinka" latitude="48.09783" longitude="17.23632" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057837" name="Rosina" latitude="49.18333" longitude="18.76667" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057841" name="Rohožník" latitude="48.45682" longitude="17.16763" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057845" name="Rohovce" latitude="47.99612" longitude="17.41142" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057848" name="Rišňovce" latitude="48.36857" longitude="17.89328" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3057862" name="Riečka" latitude="48.75619" longitude="19.07678" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3057877" name="Reca" latitude="48.2311" longitude="17.45399" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3057884" name="Ráztočno" latitude="48.76941" longitude="18.75913" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057889" name="Zlaté Klasy" latitude="48.11667" longitude="17.41667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057890" name="Maršová-Rašov" latitude="49.18127" longitude="18.51205" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057899" name="Rakovice" latitude="48.55788" longitude="17.739" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057903" name="Raková" latitude="49.44481" longitude="18.73792" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057908" name="Rajecké Teplice" latitude="49.12716" longitude="18.68653" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057910" name="Rajec" latitude="49.08899" longitude="18.64007" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057918" name="Radôstka" latitude="49.31916" longitude="18.93949" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057919" name="Radošovce" latitude="48.77189" longitude="17.28118" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057924" name="Radoľa" latitude="49.2942" longitude="18.79244" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057928" name="Radimov" latitude="48.75141" longitude="17.19576" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057934" name="Rabča" latitude="49.48602" longitude="19.47618" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3057937" name="Pusté Úľany" latitude="48.23151" longitude="17.57389" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3057963" name="Púchov" latitude="49.12494" longitude="18.32597" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057969" name="Pružina" latitude="49.01633" longitude="18.47997" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3057971" name="Pruské" latitude="49.02636" longitude="18.21257" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058000" name="Prievidza" latitude="48.77446" longitude="18.6275" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058001" name="Prievaly" latitude="48.55682" longitude="17.34924" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058010" name="Priechod" latitude="48.78308" longitude="19.23543" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058012" name="Pribylina" latitude="49.0995" longitude="19.79427" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058018" name="Pribeta" latitude="47.89977" longitude="18.31505" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058023" name="Prenčov" latitude="48.35816" longitude="18.9247" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058031" name="Predmier" latitude="49.19855" longitude="18.53274" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058040" name="Pravenec" latitude="48.85613" longitude="18.64901" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058054" name="Povina" latitude="49.31173" longitude="18.81" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058060" name="Považská Bystrica" latitude="49.12153" longitude="18.42169" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058071" name="Poruba" latitude="48.83218" longitude="18.5913" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058076" name="Poniky" latitude="48.71239" longitude="19.29275" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058083" name="Poltár" latitude="48.43094" longitude="19.79408" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058085" name="Polomka" latitude="48.85229" longitude="19.85247" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058090" name="Poľný Kesov" latitude="48.16511" longitude="18.06686" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058106" name="Pohronský Ruskov" latitude="47.97364" longitude="18.6563" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058109" name="Pohranice" latitude="48.33095" longitude="18.17912" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058114" name="Podvysoká" latitude="49.41269" longitude="18.66458" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058117" name="Podunajské Biskupice" latitude="48.13246" longitude="17.20963" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058137" name="Podkonice" latitude="48.79994" longitude="19.25753" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058155" name="Podbrezová" latitude="48.80928" longitude="19.52596" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058166" name="Pobedim" latitude="48.64982" longitude="17.80139" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058180" name="Plavecký Svätý Peter" latitude="48.53597" longitude="17.32512" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058181" name="Plavecký Mikuláš" latitude="48.50893" longitude="17.30471" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058182" name="Plavecký Štvrtok" latitude="48.37512" longitude="16.99863" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058183" name="Plavecké Podhradie" latitude="48.48601" longitude="17.25729" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058202" name="Piešťany" latitude="48.59479" longitude="17.82591" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058210" name="Pezinok" latitude="48.28986" longitude="17.26664" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058213" name="Petržalka" latitude="48.12331" longitude="17.12866" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058217" name="Petrovice" latitude="49.25787" longitude="18.52349" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058218" name="Petrova Ves" latitude="48.71943" longitude="17.1619" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058226" name="Pernek" latitude="48.36689" longitude="17.14417" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058245" name="Pečeňady" latitude="48.48487" longitude="17.72021" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058253" name="Pavlice" latitude="48.2579" longitude="17.57661" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058261" name="Pataš" latitude="47.87541" longitude="17.65234" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058262" name="Pata" latitude="48.27746" longitude="17.82298" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058268" name="Partizánske" latitude="48.62861" longitude="18.38455" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058271" name="Párnica" latitude="49.19416" longitude="19.19761" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058278" name="Papradno" latitude="49.22972" longitude="18.41152" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058300" name="Palárikovo" latitude="48.04366" longitude="18.07199" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058317" name="Osuské" latitude="48.62422" longitude="17.44003" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058328" name="Ostrov" latitude="48.62725" longitude="17.76863" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058354" name="Oščadnica" latitude="49.43572" longitude="18.8819" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058367" name="Orechová Potôň" latitude="48.01708" longitude="17.53806" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058368" name="Oravský Podzámok" latitude="49.25939" longitude="19.3569" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058370" name="Oravské Veselé" latitude="49.46601" longitude="19.38338" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058372" name="Oravská Polhora" latitude="49.52721" longitude="19.44069" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058374" name="Oravská Lesná" latitude="49.36753" longitude="19.18416" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058382" name="Opoj" latitude="48.30207" longitude="17.6438" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058390" name="Opatovce nad Nitrou" latitude="48.76448" longitude="18.57169" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058399" name="Omšenie" latitude="48.90071" longitude="18.22555" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058407" name="Olešná" latitude="49.4236" longitude="18.67624" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058413" name="Okoličná na Ostrove" latitude="47.80382" longitude="17.92093" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058414" name="Okoč" latitude="47.88757" longitude="17.80867" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058416" name="Ohrady" latitude="47.98333" longitude="17.7" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058421" name="Ochodnica" latitude="49.34891" longitude="18.78962" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058424" name="Obyce" latitude="48.42738" longitude="18.45632" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058429" name="Obid" latitude="47.77804" longitude="18.6471" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058468" name="Novoť" latitude="49.42853" longitude="19.26542" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058472" name="Nové Zámky" latitude="47.98544" longitude="18.16195" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058473" name="Nové Sady" latitude="48.41725" longitude="17.98191" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058477" name="Nové Mesto nad Váhom" latitude="48.75763" longitude="17.8309" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058482" name="Nová Dedinka" latitude="48.1861" longitude="17.35629" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058483" name="Nová Ves nad Žitavou" latitude="48.2903" longitude="18.32306" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058493" name="Nováky" latitude="48.71106" longitude="18.53389" country.iso2="SK" feature_code="PPLA3" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058496" name="Nová Dubnica" latitude="48.93479" longitude="18.14632" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058497" name="Nová Bystrica" latitude="49.34496" longitude="19.01446" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058498" name="Nová Baňa" latitude="48.42305" longitude="18.64037" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058515" name="Nižná" latitude="49.31046" longitude="19.52428" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058516" name="Nižná" latitude="48.5329" longitude="17.65043" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058524" name="Nitrianske Pravno" latitude="48.86839" longitude="18.63364" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058525" name="Nitrianske Hrnčiarovce" latitude="48.33277" longitude="18.12835" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058531" name="Nitra" latitude="48.30763" longitude="18.08453" country.iso2="SK" feature_code="PPLA" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058532" name="Nimnica" latitude="49.1396" longitude="18.35663" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058538" name="Nevidzany" latitude="48.2846" longitude="18.3776" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058539" name="Neverice" latitude="48.36662" longitude="18.27458" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058540" name="Nesvady" latitude="47.92819" longitude="18.12675" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058542" name="Nesluša" latitude="49.3177" longitude="18.74154" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058546" name="Nemšová" latitude="48.96702" longitude="18.11892" country.iso2="SK" feature_code="PPLA3" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058551" name="Nemecká" latitude="48.81253" longitude="19.41485" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058555" name="Nemčiňany" latitude="48.30867" longitude="18.45145" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058561" name="Nedožery-Brezany" latitude="48.82429" longitude="18.64458" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058564" name="Neded" latitude="48.02116" longitude="17.96175" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058573" name="Na Starom Majeri" latitude="49.13333" longitude="18.18333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058574" name="Ňárad" latitude="47.83365" longitude="17.61248" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058578" name="Nána" latitude="47.81357" longitude="18.69646" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058579" name="Námestovo" latitude="49.4079" longitude="19.48032" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058604" name="Mýto pod Ďumbierom" latitude="48.85171" longitude="19.63247" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058611" name="Myjava" latitude="48.75876" longitude="17.56866" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058613" name="Mužla" latitude="47.79302" longitude="18.59931" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058615" name="Mútne" latitude="49.46231" longitude="19.31964" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058632" name="Most pri Bratislave" latitude="48.14204" longitude="17.27085" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058637" name="Mošovce" latitude="48.90944" longitude="18.88484" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058641" name="Moravský Svätý Ján" latitude="48.59158" longitude="17.00223" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058642" name="Moravské Lieskové" latitude="48.81931" longitude="17.79533" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058646" name="Mokrý Háj" latitude="48.81284" longitude="17.24421" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058649" name="Mojzesovo" latitude="48.13333" longitude="18.23333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058653" name="Mojmírovce" latitude="48.20735" longitude="18.06581" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058657" name="Modrý Kameň" latitude="48.2413" longitude="19.33495" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058661" name="Modrany" latitude="47.82356" longitude="18.35201" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058663" name="Modra" latitude="48.33397" longitude="17.30711" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058668" name="Popudinské Močidľany" latitude="48.77922" longitude="17.21566" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058674" name="Močenok" latitude="48.22774" longitude="17.93075" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058676" name="Moča" latitude="47.76095" longitude="18.40786" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058678" name="Mnichova Lehota" latitude="48.83565" longitude="18.06074" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058684" name="Tesárske Mlyňany" latitude="48.33405" longitude="18.35358" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058703" name="Miloslavov" latitude="48.10585" longitude="17.29997" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058706" name="Mikušovce" latitude="49.06356" longitude="18.20655" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058730" name="Mestečko" latitude="49.17288" longitude="18.25995" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058746" name="Medzibrod" latitude="48.7943" longitude="19.35372" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058749" name="Medveďov" latitude="47.80027" longitude="17.66509" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058753" name="Medné" latitude="49.08558" longitude="18.28899" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058760" name="Boldog" latitude="48.23806" longitude="17.42864" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058780" name="Martin" latitude="49.06651" longitude="18.92399" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058786" name="Marianka" latitude="48.24903" longitude="17.064" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058792" name="Marcelová" latitude="47.7879" longitude="18.28262" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058794" name="Mankovce" latitude="48.42753" longitude="18.32686" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058804" name="Malý Lapáš" latitude="48.30022" longitude="18.18195" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058826" name="Malinovo" latitude="48.15446" longitude="17.29677" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058828" name="Malinová" latitude="48.85433" longitude="18.61416" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058829" name="Málinec" latitude="48.49797" longitude="19.6818" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058853" name="Košecké Podhradie" latitude="48.97266" longitude="18.30632" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058884" name="Malá Maňa" latitude="48.1452" longitude="18.26453" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058886" name="Malá Mača" latitude="48.22221" longitude="17.63942" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058897" name="Malacky" latitude="48.43604" longitude="17.02188" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3058900" name="Malachov" latitude="48.71025" longitude="19.08969" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058901" name="Malá Čausa" latitude="48.79984" longitude="18.70212" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058909" name="Makov" latitude="49.37053" longitude="18.48044" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058916" name="Majcichov" latitude="48.28462" longitude="17.63032" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3058941" name="Machulince" latitude="48.41182" longitude="18.43223" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058950" name="Lysá pod Makytou" latitude="49.19713" longitude="18.19636" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058952" name="Lužianky" latitude="48.34908" longitude="18.029" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058966" name="Lúky" latitude="49.18978" longitude="18.22775" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3058973" name="Lukáčovce" latitude="48.39552" longitude="17.93784" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3058981" name="Lúčky" latitude="49.12944" longitude="19.40228" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3058986" name="Lučenec" latitude="48.33249" longitude="19.66708" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058988" name="Lučatín" latitude="48.78277" longitude="19.32004" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3058999" name="Lubina" latitude="48.78446" longitude="17.73561" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059000" name="Ľubietová" latitude="48.74531" longitude="19.36101" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059005" name="Lozorno" latitude="48.33364" longitude="17.04322" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059008" name="Lovce" latitude="48.44461" longitude="18.36332" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059010" name="Lošonec" latitude="48.48204" longitude="17.39896" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059033" name="Lodno" latitude="49.33462" longitude="18.86783" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059046" name="Liptovský Trnovec" latitude="49.12038" longitude="19.54709" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059050" name="Liptovský Mikuláš" latitude="49.08061" longitude="19.62218" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059053" name="Liptovský Hrádok" latitude="49.03962" longitude="19.72335" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059062" name="Liptovská Sielnica" latitude="49.14309" longitude="19.51421" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059073" name="Lipovec" latitude="49.12889" longitude="18.92715" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059074" name="Lipník" latitude="48.78008" longitude="18.71104" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059080" name="Likavka" latitude="49.09256" longitude="19.31162" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059086" name="Lietava" latitude="49.16981" longitude="18.67509" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059096" name="Liesek" latitude="49.36122" longitude="19.67491" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059101" name="Levice" latitude="48.21563" longitude="18.60705" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059111" name="Leopoldov" latitude="48.44575" longitude="17.76458" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059125" name="Lehota" latitude="48.31157" longitude="17.98948" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059127" name="Lehnice" latitude="48.05577" longitude="17.46337" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059129" name="Lednické Rovne" latitude="49.0665" longitude="18.28479" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059132" name="Lednica" latitude="49.10615" longitude="18.21592" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059134" name="Lazy pod Makytou" latitude="49.22537" longitude="18.21391" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059144" name="Lazany" latitude="48.82076" longitude="18.61946" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059151" name="Látky" latitude="48.57975" longitude="19.63556" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059163" name="Lamač" latitude="48.19298" longitude="17.05078" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059165" name="Lakšárska Nová Ves" latitude="48.57692" longitude="17.1854" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059171" name="Ladice" latitude="48.39556" longitude="18.26196" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059172" name="Ladce" latitude="49.04002" longitude="18.28746" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059177" name="Kysucký Lieskovec" latitude="49.33884" longitude="18.81608" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059179" name="Kysucké Nové Mesto" latitude="49.3" longitude="18.78333" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059197" name="Kvetoslavov" latitude="48.05516" longitude="17.33816" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059199" name="Kvašov" latitude="49.07007" longitude="18.22668" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059204" name="Kúty" latitude="48.66" longitude="17.02819" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059206" name="Kútniky" latitude="47.96667" longitude="17.66667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059222" name="Kuklov" latitude="48.63901" longitude="17.07258" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059224" name="Kuchyňa" latitude="48.406" longitude="17.15727" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059241" name="Krušetnica" latitude="49.37523" longitude="19.33876" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059244" name="Krupina" latitude="48.3554" longitude="19.06474" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059258" name="Krížovany nad Dudváhom" latitude="48.33333" longitude="17.66667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059282" name="Kremnica" latitude="48.70519" longitude="18.91834" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059284" name="Kravany nad Dunajom" latitude="47.76335" longitude="18.48324" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059289" name="Krásno nad Kysucou" latitude="49.39572" longitude="18.83431" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059292" name="Krasňany" latitude="49.21491" longitude="18.88718" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059300" name="Kráľovičove Kračany" latitude="47.98532" longitude="17.55063" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059305" name="Kráľová nad Váhom" latitude="48.16923" longitude="17.84221" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059313" name="Králiky" latitude="48.7348" longitude="19.03708" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059315" name="Krakovany" latitude="48.61198" longitude="17.7523" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059337" name="Koválov" latitude="48.70412" longitude="17.2818" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059340" name="Kováčová" latitude="48.60148" longitude="19.10252" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059346" name="Kotešová" latitude="49.24141" longitude="18.59911" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059356" name="Kostolné Kračany" latitude="47.98258" longitude="17.57607" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059361" name="Kostolná pri Dunaji" latitude="48.18536" longitude="17.43556" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059371" name="Košolná" latitude="48.42459" longitude="17.46476" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059376" name="Košeca" latitude="49.00888" longitude="18.26061" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059381" name="Koš" latitude="48.74142" longitude="18.58611" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059400" name="Kopčany" latitude="48.78718" longitude="17.11347" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059429" name="Komjatná" latitude="49.14694" longitude="19.24355" country.iso2="SK" feature_code="PPLL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059430" name="Komjatice" latitude="48.15704" longitude="18.17027" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059435" name="Komárno" latitude="48.11667" longitude="18.31667" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059436" name="Komárno" latitude="47.76356" longitude="18.12263" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059438" name="Kolta" latitude="48.01742" longitude="18.41244" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059442" name="Kolíňany" latitude="48.36059" longitude="18.19693" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059448" name="Kolárovo" latitude="47.92294" longitude="17.98467" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059449" name="Kolárovice" latitude="49.2723" longitude="18.53329" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059457" name="Kocurany" latitude="48.77166" longitude="18.54394" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059465" name="Adamovské Kochanovce" latitude="48.85314" longitude="17.92587" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059487" name="Klubina" latitude="49.35437" longitude="18.89354" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059503" name="Klenovec" latitude="48.59564" longitude="19.89073" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059511" name="Klasov" latitude="48.27625" longitude="18.25937" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059519" name="Kľačno" latitude="48.91582" longitude="18.659" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059551" name="Kátov" latitude="48.83028" longitude="17.16988" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059552" name="Kátlovce" latitude="48.5243" longitude="17.60985" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059564" name="Karlova Ves" latitude="48.15344" longitude="17.05522" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059569" name="Kaplna" latitude="48.29249" longitude="17.45751" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059573" name="Kanianka" latitude="48.8164" longitude="18.58541" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059575" name="Kamenný Most" latitude="47.85124" longitude="18.65639" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059582" name="Kamenín" latitude="47.88844" longitude="18.64313" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059583" name="Kameničná" latitude="47.81886" longitude="18.03861" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059585" name="Kameničcany" latitude="48.99113" longitude="18.17039" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059600" name="Kálna" latitude="48.19784" longitude="18.51976" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059605" name="Kalinkovo" latitude="48.0598" longitude="17.25353" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059644" name="Jelšovce" latitude="48.38233" longitude="18.05795" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059646" name="Jelka" latitude="48.14545" longitude="17.51126" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059652" name="Jelenec" latitude="48.37844" longitude="18.22351" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059656" name="Jedľové Kostoľany" latitude="48.46939" longitude="18.49762" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059687" name="Jaslovské Bohunice" latitude="48.47553" longitude="17.64736" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059704" name="Jarovce" latitude="48.06498" longitude="17.11303" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059706" name="Jarok" latitude="48.27541" longitude="17.95913" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059725" name="Janíky" latitude="48.13983" longitude="17.39757" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059737" name="Jalovec" latitude="48.77093" longitude="18.74241" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059751" name="Jablonové" latitude="48.34752" longitude="17.09949" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059754" name="Jablonica" latitude="48.60604" longitude="17.42172" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059755" name="Jablonec" latitude="48.33204" longitude="17.44789" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059760" name="Iža" latitude="47.75198" longitude="18.22763" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059764" name="Ivanovce" latitude="48.83008" longitude="17.90749" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059766" name="Ivanka pri Nitre" latitude="48.24295" longitude="18.11617" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059767" name="Ivanka pri Dunaji" latitude="48.18675" longitude="17.2554" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059787" name="Imeľ" latitude="47.90403" longitude="18.14169" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059796" name="Ilava" latitude="48.99769" longitude="18.2353" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059802" name="Igram" latitude="48.28544" longitude="17.46235" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059803" name="Hybe" latitude="49.04439" longitude="19.82895" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059805" name="Hvozdnica" latitude="49.2104" longitude="18.48942" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059806" name="Hviezdoslavov" latitude="48.0679" longitude="17.34787" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059821" name="Hurbanovo" latitude="47.86984" longitude="18.19233" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059823" name="Hurbanova Ves" latitude="48.15287" longitude="17.4414" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059835" name="Hruštín" latitude="49.32393" longitude="19.34695" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059844" name="Hrubý Šúr" latitude="48.17041" longitude="17.42086" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059848" name="Hrubá Borša" latitude="48.18135" longitude="17.48266" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3059857" name="Hronsek" latitude="48.65248" longitude="19.15682" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059865" name="Hrochoť" latitude="48.65567" longitude="19.31284" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059867" name="Hrnčiarovce nad Parnou" latitude="48.34261" longitude="17.56767" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059870" name="Hriňová" latitude="48.57787" longitude="19.52574" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3059887" name="Hradište pod Vrátnom" latitude="48.627" longitude="17.48756" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059893" name="Hradec" latitude="48.76266" longitude="18.68465" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059907" name="Hosťovce" latitude="48.41764" longitude="18.35817" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059911" name="Hostie" latitude="48.45289" longitude="18.43826" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059917" name="Horovce" latitude="49.04651" longitude="18.25825" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059921" name="Horný Vadičov" latitude="49.27501" longitude="18.89366" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3059934" name="Horný Lieskov" latitude="49.06485" longitude="18.43605" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059952" name="Horný Bar" latitude="47.94834" longitude="17.46275" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059968" name="Horné Srnie" latitude="48.99183" longitude="18.10012" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059969" name="Sl’ažany" latitude="48.39487" longitude="18.32848" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3059972" name="Horné Saliby" latitude="48.12311" longitude="17.7589" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059981" name="Horné Orešany" latitude="48.46738" longitude="17.44101" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3059986" name="Motešice" latitude="48.8284" longitude="18.1857" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3059991" name="Horné Lefantovce" latitude="48.42399" longitude="18.14354" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060003" name="Horné Dubové" latitude="48.51927" longitude="17.56378" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060016" name="Horná Súča" latitude="48.97289" longitude="17.97706" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060028" name="Horná Potôň" latitude="48.0389" longitude="17.49038" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060029" name="Horná Poruba" latitude="48.94147" longitude="18.30497" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060034" name="Horná Mičiná" latitude="48.6989" longitude="19.21437" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060041" name="Horná Kráľová" latitude="48.24531" longitude="17.91311" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060074" name="Holice" latitude="47.99305" longitude="17.48179" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060077" name="Holíč" latitude="48.81105" longitude="17.16238" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060089" name="Hnúšťa" latitude="48.57257" longitude="19.95395" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060095" name="Hlohovec" latitude="48.43174" longitude="17.8031" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060101" name="Limbach" latitude="48.2897" longitude="17.22344" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060117" name="Hiadeľ" latitude="48.81053" longitude="19.31561" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060120" name="Heľpa" latitude="48.86099" longitude="19.9692" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060139" name="Handlová" latitude="48.7276" longitude="18.76012" country.iso2="SK" feature_code="PPLA3" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060142" name="Hamuliakovo" latitude="48.03809" longitude="17.25031" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060186" name="Gôtovany" latitude="49.06025" longitude="19.50435" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060193" name="Golianovo" latitude="48.27189" longitude="18.19185" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060201" name="Zálesie" latitude="48.16614" longitude="17.27497" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060204" name="Gemerský Jablonec" latitude="48.19446" longitude="19.97611" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060208" name="Gbely" latitude="48.718" longitude="17.11628" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060209" name="Gbelce" latitude="47.85185" longitude="18.51277" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060210" name="Gbelany" latitude="49.21216" longitude="18.84453" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060215" name="Gáň" latitude="48.22914" longitude="17.71888" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060219" name="Galanta" latitude="48.19001" longitude="17.72747" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060224" name="Gabčíkovo" latitude="47.89211" longitude="17.57884" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060240" name="Fiľakovské Kováče" latitude="48.29208" longitude="19.77623" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060242" name="Fiľakovo" latitude="48.26757" longitude="19.82473" country.iso2="SK" feature_code="PPLA3" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060250" name="Farná" latitude="48.00577" longitude="18.5112" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060257" name="Fačkov" latitude="49.01061" longitude="18.60257" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060267" name="Dvory nad Žitavou" latitude="47.98946" longitude="18.26717" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060280" name="Bratislava - Vajnory" latitude="48.20563" longitude="17.20759" country.iso2="SK" feature_code="PPLX" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060291" name="Chorvátsky Grob - Čierna Voda" latitude="48.2249" longitude="17.2324" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060295" name="Hájske" latitude="48.25" longitude="17.86667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060306" name="Dunajský Klátov" latitude="48.03306" longitude="17.69565" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060308" name="Dunajská Streda" latitude="47.99268" longitude="17.61211" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060309" name="Dunajov" latitude="49.36196" longitude="18.82135" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060313" name="Dulovce" latitude="47.86915" longitude="18.27284" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060314" name="Dulov" latitude="49.03938" longitude="18.25662" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060317" name="Dudince" latitude="48.17135" longitude="18.88782" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060322" name="Dúbravka" latitude="48.18872" longitude="17.03521" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060336" name="Dubovany" latitude="48.52811" longitude="17.73311" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060339" name="Dubová" latitude="48.36676" longitude="17.33965" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060340" name="Dubodiel" latitude="48.76124" longitude="18.11126" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060346" name="Dubnica nad Váhom" latitude="48.95981" longitude="18.16634" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060356" name="Drietoma" latitude="48.89421" longitude="17.95205" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060359" name="Plevník-Drienové" latitude="49.16667" longitude="18.5" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060381" name="Domaša" latitude="48.00632" longitude="18.65904" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060390" name="Dolný Vadičov" latitude="49.27015" longitude="18.84615" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060394" name="Dolný Štál" latitude="47.93333" longitude="17.71667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060402" name="Dolný Lopašov" latitude="48.57406" longitude="17.64634" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060405" name="Dolný Kubín" latitude="49.20983" longitude="19.30341" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060408" name="Kamenec pod Vtáčnikom" latitude="48.67334" longitude="18.55072" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060430" name="Dolné Vestenice" latitude="48.70344" longitude="18.39708" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060435" name="Štitáre" latitude="48.3505" longitude="18.15968" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060437" name="Dolné Srnie" latitude="48.80216" longitude="17.82057" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060453" name="Dolné Orešany" latitude="48.43966" longitude="17.42942" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060455" name="Dolné Obdokovce" latitude="48.31325" longitude="18.21048" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060461" name="Dolné Lefantovce" latitude="48.42492" longitude="18.12494" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060467" name="Dolné Kočkovce" latitude="49.09435" longitude="18.32528" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060485" name="Dolná Súča" latitude="48.96079" longitude="18.03202" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060489" name="Dolná Streda" latitude="48.26914" longitude="17.74994" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060495" name="Dolná Poruba" latitude="48.91212" longitude="18.29711" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060506" name="Dolná Krupá" latitude="48.48266" longitude="17.55112" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060512" name="Dolná Breznica" latitude="49.08058" longitude="18.26083" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060525" name="Doľany" latitude="48.41611" longitude="17.3757" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060527" name="Dojč" latitude="48.6775" longitude="17.25432" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060530" name="Dohňany" latitude="49.14867" longitude="18.28571" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060544" name="Dobrá Voda" latitude="48.59723" longitude="17.53847" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060557" name="Dlhá nad Váhom" latitude="48.17186" longitude="17.86432" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060564" name="Divín" latitude="48.4499" longitude="19.53528" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060579" name="Diakovce" latitude="48.1345" longitude="17.842" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060589" name="Detva" latitude="48.56082" longitude="19.41954" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060603" name="Dedinka pri Dunaji" latitude="48.18215" longitude="17.35207" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060606" name="Dechtice" latitude="48.54687" longitude="17.59666" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060646" name="Čilizská Radvaň" latitude="47.83447" longitude="17.69614" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060653" name="Cigeľ" latitude="48.71382" longitude="18.63997" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060654" name="Cífer" latitude="48.3175" longitude="17.48987" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060665" name="Čierny Balog" latitude="48.74722" longitude="19.65125" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060670" name="Čierne" latitude="49.49361" longitude="18.81954" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060674" name="Čierna Voda" latitude="48.12902" longitude="17.65145" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060679" name="Číčov" latitude="47.7712" longitude="17.77305" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060694" name="Chtelnica" latitude="48.56914" longitude="17.62311" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060702" name="Chrenovec-Brusno" latitude="48.77869" longitude="18.72674" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060715" name="Chorvátsky Grob" latitude="48.22787" longitude="17.29094" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060750" name="Červený Kameň" latitude="49.09027" longitude="18.17738" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060773" name="Cerová" latitude="48.587" longitude="17.38077" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060774" name="Cerová" latitude="48.56997" longitude="18.52066" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060783" name="Čereňany" latitude="48.64477" longitude="18.48735" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060786" name="Čenkovce" latitude="48.10616" longitude="17.43007" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060796" name="Čeľadice" latitude="48.32918" longitude="18.23903" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060801" name="Čechynce" latitude="48.25489" longitude="18.15958" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060808" name="Čataj" latitude="48.27049" longitude="17.47873" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060809" name="Čata" latitude="47.95357" longitude="18.65147" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060811" name="Častkov" latitude="48.74826" longitude="17.35281" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060812" name="Častá" latitude="48.3992" longitude="17.36349" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060813" name="Čáry" latitude="48.6551" longitude="17.09134" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060814" name="Čaradice" latitude="48.35895" longitude="18.50876" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060822" name="Čalovec" latitude="47.81707" longitude="17.98771" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060824" name="Čakany" latitude="48.118" longitude="17.36617" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060826" name="Čakajovce" latitude="48.37164" longitude="18.03829" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060835" name="Čadca" latitude="49.43503" longitude="18.78895" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060839" name="Čachtice" latitude="48.71226" longitude="17.78704" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060842" name="Cabaj-Čápor" latitude="48.24445" longitude="18.02899" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060843" name="Čab" latitude="48.40854" longitude="17.98831" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060847" name="Bzince pod Javorinou" latitude="48.78843" longitude="17.77449" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060852" name="Bytča" latitude="49.22404" longitude="18.55878" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060861" name="Bystričany" latitude="48.65967" longitude="18.51533" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060890" name="Buková" latitude="48.54321" longitude="17.39696" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060893" name="Budmerice" latitude="48.35756" longitude="17.40715" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060917" name="Brusno" latitude="48.79237" longitude="19.38219" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060918" name="Brusno" latitude="48.77214" longitude="18.72464" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060928" name="Brodské" latitude="48.69089" longitude="17.01448" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060942" name="Brezová pod Bradlom" latitude="48.66349" longitude="17.53905" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060950" name="Brezno" latitude="48.80431" longitude="19.63631" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3060959" name="Breza" latitude="49.38761" longitude="19.38435" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3060972" name="Bratislava" latitude="48.14816" longitude="17.10674" country.iso2="SK" feature_code="PPLC" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3060976" name="Branč" latitude="48.21869" longitude="18.14423" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3060986" name="Bošany" latitude="48.57883" longitude="18.24864" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060988" name="Bošáca" latitude="48.82901" longitude="17.84037" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3060991" name="Borský Mikuláš" latitude="48.6309" longitude="17.21448" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060992" name="Borský Svätý Jur" latitude="48.61366" longitude="17.04658" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3060996" name="Borovce" latitude="48.5725" longitude="17.74556" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3061001" name="Borinka" latitude="48.26206" longitude="17.0858" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3061003" name="Borčice" latitude="48.97815" longitude="18.14148" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061010" name="Bolešov" latitude="48.9873" longitude="18.15509" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061011" name="Boleráz" latitude="48.46808" longitude="17.49478" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3061015" name="Bojnice" latitude="48.78511" longitude="18.5864" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061018" name="Bohunice" latitude="49.01942" longitude="18.19574" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061022" name="Bohdanovce nad Trnavou" latitude="48.42996" longitude="17.5447" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3061040" name="Bobot" latitude="48.80602" longitude="18.19137" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061059" name="Blatné" latitude="48.2666" longitude="17.41919" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3061071" name="Bíňa" latitude="47.92238" longitude="18.64157" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061082" name="Biely Kostol" latitude="48.36755" longitude="17.53036" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3061104" name="Bešeňová" latitude="49.10021" longitude="19.43472" country.iso2="SK" feature_code="PPL" state.geoname_id="3056506" timezone="Europe/Bratislava" />
+  <City geoname_id="3061107" name="Bernolákovo" latitude="48.20068" longitude="17.30186" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3061130" name="Beluša" latitude="49.0649" longitude="18.32685" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061144" name="Beladice" latitude="48.34408" longitude="18.28988" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061184" name="Banská Štiavnica" latitude="48.44858" longitude="18.91003" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3061186" name="Banská Bystrica" latitude="48.73947" longitude="19.14932" country.iso2="SK" feature_code="PPLA" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3061187" name="Banská Belá" latitude="48.47466" longitude="18.93367" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3061188" name="Bánovce nad Bebravou" latitude="48.7213" longitude="18.25754" country.iso2="SK" feature_code="PPLA2" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="3061192" name="Bánov" latitude="48.04662" longitude="18.18813" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061208" name="Bajč" latitude="47.92624" longitude="18.20744" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061209" name="Báhoň" latitude="48.30944" longitude="17.44519" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3061212" name="Badín" latitude="48.66375" longitude="19.12319" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3061232" name="Babindol" latitude="48.28918" longitude="18.23809" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061241" name="Báb" latitude="48.30995" longitude="17.86665" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061255" name="Andovce" latitude="47.99337" longitude="18.10513" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061265" name="Alekšince" latitude="48.36641" longitude="17.9479" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="3061277" name="Abraham" latitude="48.51527" longitude="18.6194" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="3061278" name="Abrahám" latitude="48.24838" longitude="17.61882" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3061282" name="Ňárad" latitude="47.83333" longitude="17.61667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="3061339" name="Zohor" latitude="48.31667" longitude="16.98333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3062010" name="Záhorská Ves" latitude="48.38071" longitude="16.84882" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3062226" name="Vysoká pri Morave" latitude="48.32944" longitude="16.91191" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3064737" name="Suchohrad" latitude="48.4" longitude="16.86667" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3071173" name="Malé Leváre" latitude="48.5" longitude="16.98333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3072376" name="Láb" latitude="48.36667" longitude="16.98333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3073127" name="Kostolište" latitude="48.45" longitude="16.98333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3074571" name="Jakubov" latitude="48.41667" longitude="16.93333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3076110" name="Gajary" latitude="48.46667" longitude="16.93333" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3077170" name="Devínska Nová Ves" latitude="48.20711" longitude="16.9786" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="3077172" name="Devín" latitude="48.17444" longitude="16.98418" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="6640415" name="Kráľová pri Senci" latitude="48.19621" longitude="17.45019" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="6690447" name="Vágfüzes" latitude="47.85141" longitude="18.052" country.iso2="SK" feature_code="PPL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="7645843" name="Spisska Sobota" latitude="49.06487" longitude="20.31784" country.iso2="SK" feature_code="PPLX" state.geoname_id="865085" timezone="Europe/Bratislava" />
+  <City geoname_id="7798681" name="Brestovec" latitude="48.79409" longitude="17.56628" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="7798682" name="Stará Myjava" latitude="48.79318" longitude="17.58877" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="8436244" name="Dunajská Lužná" latitude="48.08347" longitude="17.26072" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="11054693" name="Šaštín-Stráže" latitude="48.63721" longitude="17.1453" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="11903690" name="Vinosady" latitude="48.31142" longitude="17.29042" country.iso2="SK" feature_code="PPL" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="13118651" name="Dlhé diely" latitude="48.15454" longitude="17.04607" country.iso2="SK" feature_code="PPLX" state.geoname_id="3343955" timezone="Europe/Bratislava" />
+  <City geoname_id="13535633" name="Čierne Kľačany" latitude="48.3517" longitude="18.41827" country.iso2="SK" feature_code="PPLL" state.geoname_id="3343956" timezone="Europe/Bratislava" />
+  <City geoname_id="13562497" name="Kostolná-Záriečie" latitude="48.8768" longitude="17.96902" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="13562498" name="Trenčianske Stankovce" latitude="48.83976" longitude="17.98513" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="13580293" name="Kecerovce" latitude="48.82523" longitude="21.41483" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Prague" />
+  <City geoname_id="13589058" name="Harmanec" latitude="48.79405" longitude="19.08068" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="13645448" name="Zemplínska Široká" latitude="48.69252" longitude="21.97695" country.iso2="SK" feature_code="PPL" state.geoname_id="865084" timezone="Europe/Bratislava" />
+  <City geoname_id="13680743" name="Gemerská Ves" latitude="48.47662" longitude="20.27331" country.iso2="SK" feature_code="PPL" state.geoname_id="3343954" timezone="Europe/Bratislava" />
+  <City geoname_id="13680771" name="Prietržka" latitude="48.80476" longitude="17.1971" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="13680777" name="Dubovce" latitude="48.77378" longitude="17.24547" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="13680779" name="Nový Život" latitude="48.1127" longitude="17.46893" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="13697036" name="Kočín-Lančár" latitude="48.59502" longitude="17.65112" country.iso2="SK" feature_code="PPL" state.geoname_id="3343958" timezone="Europe/Bratislava" />
+  <City geoname_id="13697042" name="Nová Bošáca" latitude="48.87801" longitude="17.79545" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="13697043" name="Melčice-Lieskové" latitude="48.84078" longitude="17.91078" country.iso2="SK" feature_code="PPL" state.geoname_id="3343957" timezone="Europe/Bratislava" />
+  <City geoname_id="13697053" name="Ihľany" latitude="49.18123" longitude="20.54084" country.iso2="SK" feature_code="PPL" state.geoname_id="865085" timezone="Europe/Bratislava" />
+</SeedData>

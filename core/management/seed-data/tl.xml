@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="1966436" name="Timor Leste" iso2="TL" iso3="TLS" numeric_code="626" currency.code="USD" capital="Dili" continent="OC" dialling_code="670" languages="tet,pt-TL,id,en" timezones="Asia/Dili" neighbours.iso2="ID" latitude="-8.83333" longitude="125.75" />
+  <State geoname_id="1622470" name="Viqueque" country.iso2="TL" code="TL.VI" type="ADM1" latitude="-8.78722" longitude="126.36" />
+  <State geoname_id="1636309" name="Manufahi" country.iso2="TL" code="TL.MF" type="ADM1" latitude="-8.99861" longitude="125.77778" />
+  <State geoname_id="1636525" name="Manatuto" country.iso2="TL" code="TL.MT" type="ADM1" latitude="-8.71667" longitude="125.95" />
+  <State geoname_id="1637729" name="Liquiçá" country.iso2="TL" code="TL.LI" type="ADM1" latitude="-8.65" longitude="125.31667" />
+  <State geoname_id="1638294" name="Lautém" country.iso2="TL" code="TL.LA" type="ADM1" latitude="-8.51472" longitude="126.97" />
+  <State geoname_id="1639462" name="Cova Lima" country.iso2="TL" code="TL.CO" type="ADM1" latitude="-9.26667" longitude="125.25" />
+  <State geoname_id="1644865" name="Ermera" country.iso2="TL" code="TL.ER" type="ADM1" latitude="-8.83028" longitude="125.38778" />
+  <State geoname_id="1645456" name="Dili Municipality" country.iso2="TL" code="TL.DI" type="ADM1" latitude="-8.55" longitude="125.66667" />
+  <State geoname_id="1648513" name="Bobonaro" country.iso2="TL" code="TL.BO" type="ADM1" latitude="-8.95" longitude="125.21667" />
+  <State geoname_id="1649538" name="Baucau" country.iso2="TL" code="TL.BA" type="ADM1" latitude="-8.54167" longitude="126.475" />
+  <State geoname_id="1651539" name="Oecusse" country.iso2="TL" code="TL.OE" type="ADM1" latitude="-9.31361" longitude="124.29306" />
+  <State geoname_id="1651809" name="Ainaro" country.iso2="TL" code="TL.AN" type="ADM1" latitude="-9.025" longitude="125.525" />
+  <State geoname_id="1651815" name="Aileu" country.iso2="TL" code="TL.AL" type="ADM1" latitude="-8.69167" longitude="125.6375" />
+  <City geoname_id="1622471" name="Viqueque" latitude="-8.8575" longitude="126.36472" country.iso2="TL" feature_code="PPLA" state.geoname_id="1622470" timezone="Asia/Dili" />
+  <City geoname_id="1623886" name="Tilomar" latitude="-9.34001" longitude="125.11278" country.iso2="TL" feature_code="PPL" state.geoname_id="1639462" timezone="Asia/Dili" />
+  <City geoname_id="1626459" name="Suai" latitude="-9.31286" longitude="125.25648" country.iso2="TL" feature_code="PPLA" state.geoname_id="1639462" timezone="Asia/Dili" />
+  <City geoname_id="1628926" name="Same" latitude="-9.00417" longitude="125.64861" country.iso2="TL" feature_code="PPLA" state.geoname_id="1636309" timezone="Asia/Dili" />
+  <City geoname_id="1632533" name="Pante Makasar" latitude="-9.2" longitude="124.38333" country.iso2="TL" feature_code="PPLA" state.geoname_id="1651539" timezone="Asia/Dili" />
+  <City geoname_id="1635288" name="Metinaro" latitude="-8.53007" longitude="125.74163" country.iso2="TL" feature_code="PPL" state.geoname_id="1645456" timezone="Asia/Dili" />
+  <City geoname_id="1635814" name="Atauro" latitude="-8.26667" longitude="125.60139" country.iso2="TL" feature_code="PPL" state.geoname_id="1645456" timezone="Asia/Dili" />
+  <City geoname_id="1635826" name="Maubara" latitude="-8.61194" longitude="125.20611" country.iso2="TL" feature_code="PPL" state.geoname_id="1637729" timezone="Asia/Dili" />
+  <City geoname_id="1636526" name="Manatutu" latitude="-8.51139" longitude="126.01306" country.iso2="TL" feature_code="PPLA" state.geoname_id="1636525" timezone="Asia/Dili" />
+  <City geoname_id="1636670" name="Maliana" latitude="-8.99167" longitude="125.21972" country.iso2="TL" feature_code="PPLA" state.geoname_id="1648513" timezone="Asia/Dili" />
+  <City geoname_id="1637730" name="Likisá" latitude="-8.5875" longitude="125.34194" country.iso2="TL" feature_code="PPLA" state.geoname_id="1637729" timezone="Asia/Dili" />
+  <City geoname_id="1637754" name="Lifau" latitude="-9.20279" longitude="124.30879" country.iso2="TL" feature_code="PPL" state.geoname_id="1651539" timezone="Asia/Dili" />
+  <City geoname_id="1638295" name="Lautem" latitude="-8.36423" longitude="126.90438" country.iso2="TL" feature_code="PPL" state.geoname_id="1638294" timezone="Asia/Dili" />
+  <City geoname_id="1643272" name="Hatoudo" latitude="-9.11946" longitude="125.59183" country.iso2="TL" feature_code="PPL" state.geoname_id="1651809" timezone="Asia/Dili" />
+  <City geoname_id="1645457" name="Dili" latitude="-8.55861" longitude="125.57361" country.iso2="TL" feature_code="PPLC" state.geoname_id="1645456" timezone="Asia/Dili" />
+  <City geoname_id="1649539" name="Baukau" latitude="-8.47572" longitude="126.45633" country.iso2="TL" feature_code="PPLA" state.geoname_id="1649538" timezone="Asia/Dili" />
+  <City geoname_id="1649996" name="Barique" latitude="-8.83333" longitude="126.06667" country.iso2="TL" feature_code="PPL" state.geoname_id="1636525" timezone="Asia/Dili" />
+  <City geoname_id="1651079" name="Atsabe" latitude="-8.925" longitude="125.39806" country.iso2="TL" feature_code="PPL" state.geoname_id="1644865" timezone="Asia/Dili" />
+  <City geoname_id="1651810" name="Ainaro" latitude="-8.99241" longitude="125.50816" country.iso2="TL" feature_code="PPLA" state.geoname_id="1651809" timezone="Asia/Dili" />
+  <City geoname_id="1651816" name="Aileu" latitude="-8.72806" longitude="125.56639" country.iso2="TL" feature_code="PPLA" state.geoname_id="1651815" timezone="Asia/Dili" />
+  <City geoname_id="1937274" name="Lospalos" latitude="-8.52167" longitude="126.99833" country.iso2="TL" feature_code="PPLA" state.geoname_id="1638294" timezone="Asia/Dili" />
+  <City geoname_id="1942811" name="Gleno" latitude="-8.72389" longitude="125.43611" country.iso2="TL" feature_code="PPL" state.geoname_id="1644865" timezone="Asia/Dili" />
+  <City geoname_id="1942993" name="Tutuala" latitude="-8.3938" longitude="127.25544" country.iso2="TL" feature_code="PPL" state.geoname_id="1638294" timezone="Asia/Dili" />
+  <City geoname_id="1943145" name="Aissirimou" latitude="-8.72607" longitude="125.57146" country.iso2="TL" feature_code="PPL" state.geoname_id="1651815" timezone="Asia/Dili" />
+  <City geoname_id="1943194" name="Dare" latitude="-8.59273" longitude="125.571" country.iso2="TL" feature_code="PPL" state.geoname_id="1645456" timezone="Asia/Dili" />
+  <City geoname_id="1943235" name="Venilale" latitude="-8.64306" longitude="126.37833" country.iso2="TL" feature_code="PPL" state.geoname_id="1649538" timezone="Asia/Dili" />
+  <City geoname_id="1944181" name="Fohorem" latitude="-9.28361" longitude="125.08944" country.iso2="TL" feature_code="PPL" state.geoname_id="1639462" timezone="Asia/Dili" />
+  <City geoname_id="1945206" name="Bobonaro" latitude="-9.03194" longitude="125.325" country.iso2="TL" feature_code="PPL" state.geoname_id="1648513" timezone="Asia/Dili" />
+  <City geoname_id="1945361" name="Luro" latitude="-8.54333" longitude="126.83306" country.iso2="TL" feature_code="PPL" state.geoname_id="1638294" timezone="Asia/Dili" />
+  <City geoname_id="8629783" name="Abo" latitude="-8.63333" longitude="126.56667" country.iso2="TL" feature_code="PPL" state.geoname_id="1649538" timezone="Asia/Dili" />
+  <City geoname_id="8629790" name="Lifau" latitude="-9.20418" longitude="124.31447" country.iso2="TL" feature_code="PPL" state.geoname_id="1651539" timezone="Asia/Dili" />
+  <City geoname_id="8643023" name="Irabin de Baixo" latitude="-8.74861" longitude="126.69694" country.iso2="TL" feature_code="PPL" state.geoname_id="1622470" timezone="Asia/Dili" />
+</SeedData>

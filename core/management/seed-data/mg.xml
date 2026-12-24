@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MGA" name="Malagasy Ariary" />
+  <Country geoname_id="1062947" name="Madagascar" iso2="MG" iso3="MDG" numeric_code="450" currency.code="MGA" capital="Antananarivo" continent="AF" dialling_code="261" languages="fr-MG,mg" timezones="Indian/Antananarivo" latitude="-20" longitude="47" />
+  <State geoname_id="7670842" name="Diana" country.iso2="MG" code="MG.71" type="ADM1" latitude="-13.5" longitude="49" />
+  <State geoname_id="7670846" name="Sava" country.iso2="MG" code="MG.72" type="ADM1" latitude="-14.2" longitude="49.8" />
+  <State geoname_id="7670847" name="Sofia" country.iso2="MG" code="MG.42" type="ADM1" latitude="-15.2" longitude="48.4" />
+  <State geoname_id="7670848" name="Analanjirofo" country.iso2="MG" code="MG.32" type="ADM1" latitude="-16.5" longitude="49.5" />
+  <State geoname_id="7670849" name="Boeny" country.iso2="MG" code="MG.41" type="ADM1" latitude="-16.3" longitude="46.1" />
+  <State geoname_id="7670850" name="Betsiboka" country.iso2="MG" code="MG.43" type="ADM1" latitude="-17.2" longitude="47.1" />
+  <State geoname_id="7670851" name="Alaotra Mangoro" country.iso2="MG" code="MG.33" type="ADM1" latitude="-17.9" longitude="48.4" />
+  <State geoname_id="7670852" name="Melaky" country.iso2="MG" code="MG.44" type="ADM1" latitude="-17.6" longitude="44.8" />
+  <State geoname_id="7670853" name="Bongolava" country.iso2="MG" code="MG.14" type="ADM1" latitude="-18.5" longitude="46.1" />
+  <State geoname_id="7670854" name="Vakinankaratra" country.iso2="MG" code="MG.12" type="ADM1" latitude="-19.7" longitude="46.9" />
+  <State geoname_id="7670855" name="Itasy" country.iso2="MG" code="MG.13" type="ADM1" latitude="-18.95" longitude="46.95" />
+  <State geoname_id="7670856" name="Analamanga" country.iso2="MG" code="MG.11" type="ADM1" latitude="-18.45" longitude="47.5" />
+  <State geoname_id="7670857" name="Atsinanana" country.iso2="MG" code="MG.31" type="ADM1" latitude="-19" longitude="48.9" />
+  <State geoname_id="7670902" name="Menabe" country.iso2="MG" code="MG.54" type="ADM1" latitude="-20.2" longitude="45.07" />
+  <State geoname_id="7670904" name="Amoron'i Mania" country.iso2="MG" code="MG.22" type="ADM1" latitude="-20.5" longitude="46.7" />
+  <State geoname_id="7670905" name="Upper Matsiatra" country.iso2="MG" code="MG.21" type="ADM1" latitude="-21.37" longitude="46.5" />
+  <State geoname_id="7670907" name="Ihorombe" country.iso2="MG" code="MG.24" type="ADM1" latitude="-22.3" longitude="46.2" />
+  <State geoname_id="7670908" name="Atsimo-Atsinanana" country.iso2="MG" code="MG.25" type="ADM1" latitude="-23.2" longitude="47.4" />
+  <State geoname_id="7670910" name="Anosy" country.iso2="MG" code="MG.53" type="ADM1" latitude="-24.1" longitude="46.3" />
+  <State geoname_id="7670911" name="Androy" country.iso2="MG" code="MG.52" type="ADM1" latitude="-24.75" longitude="45.5" />
+  <State geoname_id="7670913" name="Atsimo-Andrefana" country.iso2="MG" code="MG.51" type="ADM1" latitude="-23.2" longitude="44.4" />
+  <State geoname_id="12494965" name="Fitovinany Region" country.iso2="MG" code="MG.26" type="ADM1" latitude="-21.87699" longitude="47.82259" />
+  <State geoname_id="12494968" name="Vatovavy Region" country.iso2="MG" code="MG.27" type="ADM1" latitude="-20.78219" longitude="48.00162" />
+  <City geoname_id="1053384" name="Toamasina" latitude="-18.1492" longitude="49.40234" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1053507" name="Vondrozo" latitude="-22.81667" longitude="47.28333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670908" timezone="Indian/Antananarivo" />
+  <City geoname_id="1053765" name="Vohipeno" latitude="-22.35" longitude="47.83333" country.iso2="MG" feature_code="PPL" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1053778" name="Vohipaho" latitude="-23.55" longitude="47.5" country.iso2="MG" feature_code="PPL" state.geoname_id="7670908" timezone="Indian/Antananarivo" />
+  <City geoname_id="1053900" name="Vohimanitra" latitude="-21.7" longitude="47.7" country.iso2="MG" feature_code="PPL" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1054035" name="Vohibinany" latitude="-17.35" longitude="49.03333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1054192" name="Vavatenina" latitude="-17.46667" longitude="49.2" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1054257" name="Vatomandry" latitude="-19.33018" longitude="48.97791" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1054329" name="Vangaindrano" latitude="-23.35" longitude="47.6" country.iso2="MG" feature_code="PPL" state.geoname_id="7670908" timezone="Indian/Antananarivo" />
+  <City geoname_id="1054463" name="Tsiroanomandidy" latitude="-18.76969" longitude="46.04653" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670853" timezone="Indian/Antananarivo" />
+  <City geoname_id="1054500" name="Tsiombe" latitude="-25.3" longitude="45.48333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1055059" name="Tsaratanana" latitude="-16.79706" longitude="47.65165" country.iso2="MG" feature_code="PPL" state.geoname_id="7670850" timezone="Indian/Antananarivo" />
+  <City geoname_id="1055317" name="Tranovaho" latitude="-25.3" longitude="44.96667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1055429" name="Toliara" latitude="-23.35" longitude="43.66667" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1055433" name="Tôlanaro" latitude="-25.03249" longitude="46.98329" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670910" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056151" name="Soavinandriana" latitude="-19.16667" longitude="46.73333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670855" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056381" name="Soanindrariny" latitude="-19.9" longitude="47.23333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056386" name="Soanierana Ivongo" latitude="-16.91667" longitude="49.58333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056487" name="Soalala" latitude="-16.1" longitude="45.31667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670849" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056531" name="Sitampiky" latitude="-16.66667" longitude="46.1" country.iso2="MG" feature_code="PPL" state.geoname_id="7670849" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056629" name="Savana" latitude="-22.38333" longitude="47.9" country.iso2="MG" feature_code="PPL" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056899" name="Sambava" latitude="-14.26667" longitude="50.16667" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670846" timezone="Indian/Antananarivo" />
+  <City geoname_id="1056922" name="Sambaina" latitude="-18.9" longitude="47.78333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057095" name="Sakaraha" latitude="-22.9" longitude="44.53333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057277" name="Sahavato" latitude="-20.6" longitude="48.33333" country.iso2="MG" feature_code="PPL" state.geoname_id="12494968" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057330" name="Sahatavy" latitude="-17.45" longitude="49" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057681" name="Sadjoavato" latitude="-12.61667" longitude="49.35" country.iso2="MG" feature_code="PPL" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057688" name="Sadabe" latitude="-18.63333" longitude="47.7" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057922" name="Ranohira" latitude="-22.48333" longitude="45.4" country.iso2="MG" feature_code="PPL" state.geoname_id="7670907" timezone="Indian/Antananarivo" />
+  <City geoname_id="1057996" name="Boriziny" latitude="-15.55" longitude="47.66667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1058080" name="Nosy Varika" latitude="-20.58333" longitude="48.53333" country.iso2="MG" feature_code="PPL" state.geoname_id="12494968" timezone="Indian/Antananarivo" />
+  <City geoname_id="1058242" name="Nandihizana" latitude="-18.9" longitude="47.71667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1058381" name="Morondava" latitude="-20.29182" longitude="44.27609" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670902" timezone="Indian/Antananarivo" />
+  <City geoname_id="1058390" name="Morombe" latitude="-21.74499" longitude="43.36055" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1058532" name="Moramanga" latitude="-18.94948" longitude="48.23007" country.iso2="MG" feature_code="PPL" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059011" name="Miarinarivo" latitude="-18.95873" longitude="46.90553" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670855" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059051" name="Miandrivazo" latitude="-19.52905" longitude="45.45559" country.iso2="MG" feature_code="PPL" state.geoname_id="7670902" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059059" name="Miandrarivo" latitude="-19.43333" longitude="46.75" country.iso2="MG" feature_code="PPL" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059098" name="Miadanandriana" latitude="-19.03333" longitude="47.78333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059136" name="Merikanjaka" latitude="-19.13333" longitude="47.85" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059507" name="Marovoay" latitude="-16.11064" longitude="46.64383" country.iso2="MG" feature_code="PPL" state.geoname_id="7670849" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059556" name="Marovatolena" latitude="-15.18333" longitude="47.65" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059628" name="Marovantaza" latitude="-15.38333" longitude="47.66667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1059949" name="Maromandia" latitude="-14.21667" longitude="48.08333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1060007" name="Marolambo" latitude="-20.05" longitude="48.11667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1060283" name="Maroantsetra" latitude="-15.43527" longitude="49.73794" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1060527" name="Mantasoa" latitude="-19.01667" longitude="47.83333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1060673" name="Manjakandriana" latitude="-18.91667" longitude="47.8" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1060682" name="Manja" latitude="-21.43333" longitude="44.33333" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670902" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061028" name="Mandritsara" latitude="-15.85744" longitude="48.82824" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061216" name="Manato" latitude="-22.4" longitude="47.48333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670908" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061335" name="Mananjary" latitude="-21.23034" longitude="48.34173" country.iso2="MG" feature_code="PPL" state.geoname_id="12494968" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061412" name="Mananara" latitude="-16.16864" longitude="49.76622" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061605" name="Manakara" latitude="-22.14862" longitude="48.01055" country.iso2="MG" feature_code="PPLA" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061700" name="Mampikony" latitude="-16.092" longitude="47.647" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1061912" name="Maintirano" latitude="-18.06354" longitude="44.02951" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670852" timezone="Indian/Antananarivo" />
+  <City geoname_id="1062146" name="Mahavelona" latitude="-17.68475" longitude="49.50869" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1062553" name="Mahanoro" latitude="-19.9" longitude="48.8" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1062626" name="Mahalina" latitude="-12.53333" longitude="48.81667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1062663" name="Mahajanga" latitude="-15.71667" longitude="46.31667" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670849" timezone="Indian/Antananarivo" />
+  <City geoname_id="1062818" name="Mahabe" latitude="-17.08333" longitude="45.33333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670852" timezone="Indian/Antananarivo" />
+  <City geoname_id="1062842" name="Maevatanana" latitude="-16.95" longitude="46.83333" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670850" timezone="Indian/Antananarivo" />
+  <City geoname_id="1063368" name="Kopoky" latitude="-25.2" longitude="45.2" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1063782" name="Jafaro" latitude="-24.91667" longitude="45.51667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1063835" name="Ivohibe" latitude="-22.48333" longitude="46.88333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670907" timezone="Indian/Antananarivo" />
+  <City geoname_id="1063852" name="Ivato" latitude="-22.41667" longitude="47.26667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670908" timezone="Indian/Antananarivo" />
+  <City geoname_id="1063858" name="Ivato" latitude="-18.8" longitude="47.48333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1063930" name="Itampolo" latitude="-24.68333" longitude="43.95" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064121" name="Imerintsiatosika" latitude="-18.98333" longitude="47.31667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670855" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064131" name="Imerimandroso" latitude="-17.43333" longitude="48.58333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064234" name="Ikongo" latitude="-21.88333" longitude="47.43333" country.iso2="MG" feature_code="PPL" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064258" name="Ikalamavony" latitude="-21.15" longitude="46.58333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670905" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064275" name="Ihosy" latitude="-22.40293" longitude="46.12576" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670907" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064311" name="Iharan̈a" latitude="-13.35" longitude="50" country.iso2="MG" feature_code="PPL" state.geoname_id="7670846" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064334" name="Ifatsy" latitude="-22.4" longitude="47.75" country.iso2="MG" feature_code="PPL" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064366" name="Ifanadiana" latitude="-21.3" longitude="47.63333" country.iso2="MG" feature_code="PPL" state.geoname_id="12494968" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064890" name="Fianarantsoa" latitude="-21.45267" longitude="47.08569" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670905" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064978" name="Fenoarivo Be" latitude="-18.43333" longitude="46.56667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670853" timezone="Indian/Antananarivo" />
+  <City geoname_id="1064980" name="Fenoarivo Atsinanana" latitude="-17.38095" longitude="49.40826" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1065140" name="Faratsiho" latitude="-19.4" longitude="46.95" country.iso2="MG" feature_code="PPL" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1065158" name="Farafangana" latitude="-22.82223" longitude="47.82615" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670908" timezone="Indian/Antananarivo" />
+  <City geoname_id="1065222" name="Fandriana" latitude="-20.23333" longitude="47.38333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670904" timezone="Indian/Antananarivo" />
+  <City geoname_id="1065230" name="Fandrandava" latitude="-21.51667" longitude="47.25" country.iso2="MG" feature_code="PPL" state.geoname_id="7670905" timezone="Indian/Antananarivo" />
+  <City geoname_id="1065531" name="Didy" latitude="-18.11667" longitude="48.53333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1066248" name="Betroka" latitude="-23.26667" longitude="46.08333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670910" timezone="Indian/Antananarivo" />
+  <City geoname_id="1066310" name="Betioky" latitude="-23.72065" longitude="44.38069" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1066317" name="Beteza" latitude="-24.45" longitude="45.11667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1066514" name="Betafo" latitude="-19.83333" longitude="46.85" country.iso2="MG" feature_code="PPL" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1066702" name="Besalampy" latitude="-16.75" longitude="44.48333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670852" timezone="Indian/Antananarivo" />
+  <City geoname_id="1066831" name="Beroroha" latitude="-21.66667" longitude="45.16667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1067487" name="Bemaitso" latitude="-17.06667" longitude="48.5" country.iso2="MG" feature_code="PPL" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1067531" name="Belo sur Tsiribihina" latitude="-19.69787" longitude="44.54587" country.iso2="MG" feature_code="PPL" state.geoname_id="7670902" timezone="Indian/Antananarivo" />
+  <City geoname_id="1067565" name="Beloha" latitude="-25.16667" longitude="45.05" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1067982" name="Bekily" latitude="-24.21667" longitude="45.31667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1068130" name="Behompy" latitude="-23.25" longitude="43.85" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1068387" name="Befandriana" latitude="-15.2567" longitude="48.54249" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1068670" name="Bealanana" latitude="-14.54329" longitude="48.74981" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1068865" name="Arivonimamo" latitude="-19.01667" longitude="47.18333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670855" timezone="Indian/Antananarivo" />
+  <City geoname_id="1068955" name="Antsohimbondrona" latitude="-13.08333" longitude="48.85" country.iso2="MG" feature_code="PPL" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1068971" name="Antsohihy" latitude="-14.87959" longitude="47.98751" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1069129" name="Antsiranana" latitude="-12.31732" longitude="49.29188" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1069164" name="Antsirabe Afovoany" latitude="-15.95" longitude="48.96667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1069166" name="Antsirabe" latitude="-19.86586" longitude="47.03333" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1069579" name="Antsalova" latitude="-18.66667" longitude="44.61667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670852" timezone="Indian/Antananarivo" />
+  <City geoname_id="1070523" name="Antanimena" latitude="-23.55" longitude="44.1" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1070661" name="Antanifotsy" latitude="-19.65" longitude="47.31667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1070895" name="Antanandava" latitude="-19.08333" longitude="47.95" country.iso2="MG" feature_code="PPL" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1070940" name="Antananarivo" latitude="-18.91368" longitude="47.53613" country.iso2="MG" feature_code="PPLC" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1071296" name="Antalaha" latitude="-14.90033" longitude="50.27876" country.iso2="MG" feature_code="PPL" state.geoname_id="7670846" timezone="Indian/Antananarivo" />
+  <City geoname_id="1071299" name="Antakotako" latitude="-15.31667" longitude="49.8" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1072711" name="Ankazondandy" latitude="-18.7" longitude="47.78333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1072849" name="Ankazobe" latitude="-18.31667" longitude="47.11667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1072879" name="Ankazoabo" latitude="-22.28333" longitude="44.51667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1073482" name="Anjozorobe" latitude="-18.4" longitude="47.86667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1073665" name="Anjepy" latitude="-18.85" longitude="47.71667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1075592" name="Andramasina" latitude="-19.18785" longitude="47.59016" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1076105" name="Hell-Ville" latitude="-13.39718" longitude="48.26663" country.iso2="MG" feature_code="PPL" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1076194" name="Andilamena" latitude="-17.01009" longitude="48.57313" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1076227" name="Andovoranto" latitude="-18.95443" longitude="49.1094" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1076454" name="Andapa" latitude="-14.65" longitude="49.65" country.iso2="MG" feature_code="PPL" state.geoname_id="7670846" timezone="Indian/Antananarivo" />
+  <City geoname_id="1076833" name="Anandravy" latitude="-22.9" longitude="47.36667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670905" timezone="Indian/Antananarivo" />
+  <City geoname_id="1077222" name="Analalava" latitude="-14.63333" longitude="47.75" country.iso2="MG" feature_code="PPL" state.geoname_id="7670847" timezone="Indian/Antananarivo" />
+  <City geoname_id="1077349" name="Anakao" latitude="-23.66667" longitude="43.65" country.iso2="MG" feature_code="PPL" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1078171" name="Ampasimanolotra" latitude="-18.81667" longitude="49.06667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670857" timezone="Indian/Antananarivo" />
+  <City geoname_id="1078446" name="Amparafaravola" latitude="-17.5876" longitude="48.22391" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1078553" name="Ampanihy" latitude="-24.6937" longitude="44.74581" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670913" timezone="Indian/Antananarivo" />
+  <City geoname_id="1078966" name="Ampahana" latitude="-14.75" longitude="50.21667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670846" timezone="Indian/Antananarivo" />
+  <City geoname_id="1079048" name="Ambovombe" latitude="-25.17838" longitude="46.08722" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670911" timezone="Indian/Antananarivo" />
+  <City geoname_id="1079088" name="Ambositra" latitude="-20.53034" longitude="47.24344" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670904" timezone="Indian/Antananarivo" />
+  <City geoname_id="1079681" name="Ambohitseheno" latitude="-18.78333" longitude="47.8" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1079777" name="Ambohitrolomahitsy" latitude="-18.7" longitude="47.68333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1079846" name="Ambohitrandriamanitra" latitude="-19.08333" longitude="47.78333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1080438" name="Ambohimahasoa" latitude="-21.11667" longitude="47.21667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670905" timezone="Indian/Antananarivo" />
+  <City geoname_id="1080522" name="Ambohidratrimo" latitude="-18.818" longitude="47.43382" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1080809" name="Ambodivoara" latitude="-14.33333" longitude="49.98333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670846" timezone="Indian/Antananarivo" />
+  <City geoname_id="1081199" name="Ambodimanga II" latitude="-17.26667" longitude="49.16667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1081530" name="Ambodifotatra" latitude="-16.98333" longitude="49.85" country.iso2="MG" feature_code="PPL" state.geoname_id="7670848" timezone="Indian/Antananarivo" />
+  <City geoname_id="1081790" name="Amboasary" latitude="-25.03333" longitude="46.38333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670910" timezone="Indian/Antananarivo" />
+  <City geoname_id="1081798" name="Amboasary" latitude="-24.33333" longitude="45.95" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670910" timezone="Indian/Antananarivo" />
+  <City geoname_id="1081863" name="Amboanjo" latitude="-22" longitude="47.85" country.iso2="MG" feature_code="PPL" state.geoname_id="12494965" timezone="Indian/Antananarivo" />
+  <City geoname_id="1082243" name="Ambilobe" latitude="-13.2" longitude="49.05" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1082639" name="Ambatondrazaka" latitude="-17.83333" longitude="48.41667" country.iso2="MG" feature_code="PPLA" state.geoname_id="7670851" timezone="Indian/Antananarivo" />
+  <City geoname_id="1082973" name="Ambatolaona" latitude="-18.93333" longitude="47.9" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="1082992" name="Ambatolampy" latitude="-19.38333" longitude="47.41667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+  <City geoname_id="1083239" name="Ambatofinandrahana" latitude="-20.55284" longitude="46.80365" country.iso2="MG" feature_code="PPLA2" state.geoname_id="7670904" timezone="Indian/Antananarivo" />
+  <City geoname_id="1083257" name="Ambato Boeny" latitude="-16.46667" longitude="46.71667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670849" timezone="Indian/Antananarivo" />
+  <City geoname_id="1083676" name="Ambarakaraka" latitude="-13.5" longitude="48.86667" country.iso2="MG" feature_code="PPL" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1083724" name="Ambanja" latitude="-13.669" longitude="48.453" country.iso2="MG" feature_code="PPL" state.geoname_id="7670842" timezone="Indian/Antananarivo" />
+  <City geoname_id="1083968" name="Ambalavao" latitude="-21.83333" longitude="46.93333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670905" timezone="Indian/Antananarivo" />
+  <City geoname_id="1084071" name="Ambalasoa" latitude="-23.11667" longitude="46" country.iso2="MG" feature_code="PPL" state.geoname_id="7670910" timezone="Indian/Antananarivo" />
+  <City geoname_id="1084740" name="Alarobia" latitude="-18.96667" longitude="47.73333" country.iso2="MG" feature_code="PPL" state.geoname_id="7670856" timezone="Indian/Antananarivo" />
+  <City geoname_id="11887900" name="Antsampanimahazo" latitude="-19.63988" longitude="47.1565" country.iso2="MG" feature_code="PPLA3" state.geoname_id="7670854" timezone="Indian/Antananarivo" />
+</SeedData>

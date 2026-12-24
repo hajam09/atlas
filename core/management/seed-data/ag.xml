@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="XCD" name="East Caribbean Dollar" />
+  <Country geoname_id="3576396" name="Antigua and Barbuda" iso2="AG" iso3="ATG" numeric_code="028" currency.code="XCD" capital="St. John's" continent="NA" dialling_code="+1-268" languages="en-AG" timezones="America/Antigua" latitude="17.05" longitude="-61.8" />
+  <State geoname_id="3576015" name="Saint Philip Parish" country.iso2="AG" code="AG.08" type="ADM1" latitude="17.05" longitude="-61.71667" />
+  <State geoname_id="3576016" name="Saint Peter Parish" country.iso2="AG" code="AG.07" type="ADM1" latitude="17.08925" longitude="-61.74819" />
+  <State geoname_id="3576017" name="Saint Paul Parish" country.iso2="AG" code="AG.06" type="ADM1" latitude="17.03333" longitude="-61.76667" />
+  <State geoname_id="3576018" name="Saint Mary Parish" country.iso2="AG" code="AG.05" type="ADM1" latitude="17.05" longitude="-61.85" />
+  <State geoname_id="3576023" name="Saint John Parish" country.iso2="AG" code="AG.04" type="ADM1" latitude="17.1" longitude="-61.85" />
+  <State geoname_id="3576024" name="Saint George Parish" country.iso2="AG" code="AG.03" type="ADM1" latitude="17.1227" longitude="-61.79679" />
+  <State geoname_id="3576037" name="Redonda" country.iso2="AG" code="AG.09" type="ADM1" latitude="16.93889" longitude="-62.34556" />
+  <State geoname_id="3576390" name="Barbuda" country.iso2="AG" code="AG.01" type="ADM1" latitude="17.63333" longitude="-61.8" />
+  <City geoname_id="3575940" name="Willikies" latitude="17.08684" longitude="-61.7093" country.iso2="AG" feature_code="PPL" state.geoname_id="3576015" timezone="America/Antigua" />
+  <City geoname_id="3575952" name="Vernons" latitude="17.09192" longitude="-61.77132" country.iso2="AG" feature_code="PPL" state.geoname_id="3576016" timezone="America/Antigua" />
+  <City geoname_id="3575956" name="Urlings" latitude="17.02687" longitude="-61.87618" country.iso2="AG" feature_code="PPL" state.geoname_id="3576018" timezone="America/Antigua" />
+  <City geoname_id="3575962" name="Tomlinson" latitude="17.11327" longitude="-61.80808" country.iso2="AG" feature_code="PPLL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3575975" name="Swetes" latitude="17.05037" longitude="-61.80091" country.iso2="AG" feature_code="PPL" state.geoname_id="3576017" timezone="America/Antigua" />
+  <City geoname_id="3576004" name="Sea View Farm" latitude="17.08809" longitude="-61.80281" country.iso2="AG" feature_code="PPL" state.geoname_id="3576024" timezone="America/Antigua" />
+  <City geoname_id="3576020" name="Saint Johnston Village" latitude="17.11861" longitude="-61.827" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576022" name="Saint John’s" latitude="17.12096" longitude="-61.84329" country.iso2="AG" feature_code="PPLC" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576050" name="Potters Village" latitude="17.11337" longitude="-61.81962" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576057" name="Piggotts" latitude="17.11667" longitude="-61.8" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576024" timezone="America/Antigua" />
+  <City geoname_id="3576074" name="Parham" latitude="17.09682" longitude="-61.77046" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576016" timezone="America/Antigua" />
+  <City geoname_id="3576075" name="Pares" latitude="17.08493" longitude="-61.75445" country.iso2="AG" feature_code="PPL" state.geoname_id="3576016" timezone="America/Antigua" />
+  <City geoname_id="3576085" name="Old Road" latitude="17.01682" longitude="-61.83579" country.iso2="AG" feature_code="PPL" state.geoname_id="3576018" timezone="America/Antigua" />
+  <City geoname_id="3576094" name="New Winthorpes" latitude="17.14575" longitude="-61.81344" country.iso2="AG" feature_code="PPL" state.geoname_id="3576024" timezone="America/Antigua" />
+  <City geoname_id="3576144" name="Liberta" latitude="17.04141" longitude="-61.79052" country.iso2="AG" feature_code="PPL" state.geoname_id="3576017" timezone="America/Antigua" />
+  <City geoname_id="3576160" name="Jennings" latitude="17.07779" longitude="-61.86582" country.iso2="AG" feature_code="PPL" state.geoname_id="3576015" timezone="America/Antigua" />
+  <City geoname_id="3576184" name="Herberts" latitude="17.094" longitude="-61.81403" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576214" name="Grays Hill" latitude="17.10579" longitude="-61.84737" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576236" name="Freetown" latitude="17.04791" longitude="-61.70332" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576015" timezone="America/Antigua" />
+  <City geoname_id="3576238" name="Freemans" latitude="17.07917" longitude="-61.7857" country.iso2="AG" feature_code="PPL" state.geoname_id="3576016" timezone="America/Antigua" />
+  <City geoname_id="3576260" name="Falmouth" latitude="17.02741" longitude="-61.78136" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576017" timezone="America/Antigua" />
+  <City geoname_id="3576264" name="English Harbour Town" latitude="17.01637" longitude="-61.7674" country.iso2="AG" feature_code="PPL" state.geoname_id="3576017" timezone="America/Antigua" />
+  <City geoname_id="3576290" name="Crosbies" latitude="17.16569" longitude="-61.82367" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576311" name="Codrington" latitude="17.6394" longitude="-61.82437" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576390" timezone="America/Antigua" />
+  <City geoname_id="3576338" name="Cedar Grove" latitude="17.16225" longitude="-61.8178" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576344" name="Carlisle" latitude="17.13226" longitude="-61.80356" country.iso2="AG" feature_code="PPL" state.geoname_id="3576024" timezone="America/Antigua" />
+  <City geoname_id="3576353" name="Buckleys" latitude="17.07221" longitude="-61.81337" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576361" name="Bolands" latitude="17.06565" longitude="-61.87466" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576018" timezone="America/Antigua" />
+  <City geoname_id="3576378" name="Bendals" latitude="17.06807" longitude="-61.83604" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="3576386" name="Barnes Hill" latitude="17.14227" longitude="-61.80788" country.iso2="AG" feature_code="PPL" state.geoname_id="3576024" timezone="America/Antigua" />
+  <City geoname_id="3576397" name="All Saints" latitude="17.06671" longitude="-61.79303" country.iso2="AG" feature_code="PPL" state.geoname_id="3576016" timezone="America/Antigua" />
+  <City geoname_id="6695166" name="Jolly Harbour" latitude="17.06622" longitude="-61.88646" country.iso2="AG" feature_code="PPL" state.geoname_id="3576018" timezone="America/Antigua" />
+  <City geoname_id="13442096" name="Saint Clare" latitude="17.0847" longitude="-61.82318" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="13561025" name="Sugar Factory" latitude="17.08837" longitude="-61.81752" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="13561026" name="Jacks Hill" latitude="17.10929" longitude="-61.86328" country.iso2="AG" feature_code="PPL" state.geoname_id="3576023" timezone="America/Antigua" />
+  <City geoname_id="13590582" name="St. Paul Parish" latitude="17.0234" longitude="-61.76928" country.iso2="AG" feature_code="PPLA" state.geoname_id="3576017" timezone="America/Antigua" />
+  <City geoname_id="13590583" name="Barbuda Parish" latitude="17.62403" longitude="-61.77651" country.iso2="AG" feature_code="PPL" state.geoname_id="3576390" timezone="America/Antigua" />
+  <City geoname_id="13590584" name="St. George Parish" latitude="17.11692" longitude="-61.79561" country.iso2="AG" feature_code="PPL" state.geoname_id="3576024" timezone="America/Antigua" />
+  <City geoname_id="13590585" name="St. Peter Parish" latitude="17.08487" longitude="-61.71223" country.iso2="AG" feature_code="PPL" state.geoname_id="3576015" timezone="America/Antigua" />
+  <City geoname_id="13590586" name="St. Mary Parish" latitude="17.07223" longitude="-61.87441" country.iso2="AG" feature_code="PPL" state.geoname_id="3576018" timezone="America/Antigua" />
+  <City geoname_id="13590587" name="St. Philip Parish" latitude="17.05426" longitude="-61.72716" country.iso2="AG" feature_code="PPL" state.geoname_id="3576015" timezone="America/Antigua" />
+</SeedData>

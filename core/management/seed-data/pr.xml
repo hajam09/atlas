@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="4566966" name="Puerto Rico" iso2="PR" iso3="PRI" numeric_code="630" currency.code="USD" capital="San Juan" continent="NA" dialling_code="+1-787 and 1-939" languages="en-PR,es-PR" timezones="America/Puerto_Rico" />
+  <State geoname_id="4562487" name="Adjuntas" country.iso2="PR" code="PR.001" type="ADM1" latitude="18.16274" longitude="-66.72212" />
+  <State geoname_id="4562503" name="Aguada" country.iso2="PR" code="PR.003" type="ADM1" latitude="18.3605" longitude="-67.17463" />
+  <State geoname_id="4562512" name="Aguadilla" country.iso2="PR" code="PR.005" type="ADM1" latitude="18.42745" longitude="-67.15407" />
+  <State geoname_id="4562516" name="Aguas Buenas" country.iso2="PR" code="PR.007" type="ADM1" latitude="18.2569" longitude="-66.10294" />
+  <State geoname_id="4562531" name="Aibonito" country.iso2="PR" code="PR.009" type="ADM1" latitude="18.13996" longitude="-66.266" />
+  <State geoname_id="4562605" name="Añasco" country.iso2="PR" code="PR.011" type="ADM1" latitude="18.28134" longitude="-67.1274" />
+  <State geoname_id="4562640" name="Arecibo" country.iso2="PR" code="PR.013" type="ADM1" latitude="18.40411" longitude="-66.67462" />
+  <State geoname_id="4562682" name="Arroyo" country.iso2="PR" code="PR.015" type="ADM1" latitude="18.0008" longitude="-66.05794" />
+  <State geoname_id="4562771" name="Barceloneta" country.iso2="PR" code="PR.017" type="ADM1" latitude="18.45633" longitude="-66.54128" />
+  <State geoname_id="4562779" name="Barranquitas" country.iso2="PR" code="PR.019" type="ADM1" latitude="18.20357" longitude="-66.31211" />
+  <State geoname_id="4562837" name="Bayamón" country.iso2="PR" code="PR.021" type="ADM1" latitude="18.35217" longitude="-66.17044" />
+  <State geoname_id="4562997" name="Cabo Rojo" country.iso2="PR" code="PR.023" type="ADM1" latitude="18.05635" longitude="-67.14685" />
+  <State geoname_id="4563011" name="Caguas" country.iso2="PR" code="PR.025" type="ADM1" latitude="18.21329" longitude="-66.04961" />
+  <State geoname_id="4563065" name="Camuy" country.iso2="PR" code="PR.027" type="ADM1" latitude="18.42578" longitude="-66.85934" />
+  <State geoname_id="4563169" name="Canóvanas" country.iso2="PR" code="PR.029" type="ADM1" latitude="18.33828" longitude="-65.88711" />
+  <State geoname_id="4563244" name="Carolina" country.iso2="PR" code="PR.031" type="ADM1" latitude="18.37578" longitude="-65.95794" />
+  <State geoname_id="4563299" name="Cataño" country.iso2="PR" code="PR.033" type="ADM1" latitude="18.4355" longitude="-66.13711" />
+  <State geoname_id="4563309" name="Cayey" country.iso2="PR" code="PR.035" type="ADM1" latitude="18.10357" longitude="-66.15378" />
+  <State geoname_id="4563380" name="Ceiba" country.iso2="PR" code="PR.037" type="ADM1" latitude="18.26051" longitude="-65.67183" />
+  <State geoname_id="4563774" name="Ciales" country.iso2="PR" code="PR.039" type="ADM1" latitude="18.29162" longitude="-66.51628" />
+  <State geoname_id="4563778" name="Cidra" country.iso2="PR" code="PR.041" type="ADM1" latitude="18.17579" longitude="-66.16211" />
+  <State geoname_id="4563812" name="Coamo" country.iso2="PR" code="PR.043" type="ADM1" latitude="18.09802" longitude="-66.36211" />
+  <State geoname_id="4563921" name="Comerío" country.iso2="PR" code="PR.045" type="ADM1" latitude="18.22718" longitude="-66.22183" />
+  <State geoname_id="4564004" name="Corozal" country.iso2="PR" code="PR.047" type="ADM1" latitude="18.30912" longitude="-66.326" />
+  <State geoname_id="4564071" name="Culebra" country.iso2="PR" code="PR.049" type="ADM1" latitude="18.31884" longitude="-65.2871" />
+  <State geoname_id="4564134" name="Dorado" country.iso2="PR" code="PR.051" type="ADM1" latitude="18.43967" longitude="-66.28295" />
+  <State geoname_id="4564949" name="Fajardo" country.iso2="PR" code="PR.053" type="ADM1" latitude="18.31051" longitude="-65.676" />
+  <State geoname_id="4564993" name="Florida" country.iso2="PR" code="PR.054" type="ADM1" latitude="18.36051" longitude="-66.56212" />
+  <State geoname_id="4565091" name="Guánica" country.iso2="PR" code="PR.055" type="ADM1" latitude="17.9883" longitude="-66.91212" />
+  <State geoname_id="4565107" name="Guayama" country.iso2="PR" code="PR.057" type="ADM1" latitude="18.01663" longitude="-66.13072" />
+  <State geoname_id="4565112" name="Guayanilla" country.iso2="PR" code="PR.059" type="ADM1" latitude="18.05413" longitude="-66.7899" />
+  <State geoname_id="4565120" name="Guaynabo" country.iso2="PR" code="PR.061" type="ADM1" latitude="18.34106" longitude="-66.11628" />
+  <State geoname_id="4565126" name="Gurabo" country.iso2="PR" code="PR.063" type="ADM1" latitude="18.27162" longitude="-65.97183" />
+  <State geoname_id="4565348" name="Hatillo" country.iso2="PR" code="PR.065" type="ADM1" latitude="18.40773" longitude="-66.79323" />
+  <State geoname_id="4565381" name="Hormigueros" country.iso2="PR" code="PR.067" type="ADM1" latitude="18.14162" longitude="-67.11629" />
+  <State geoname_id="4565449" name="Humacao" country.iso2="PR" code="PR.069" type="ADM1" latitude="18.14802" longitude="-65.81211" />
+  <State geoname_id="4565581" name="Isabela" country.iso2="PR" code="PR.071" type="ADM1" latitude="18.50078" longitude="-67.02435" />
+  <State geoname_id="4565684" name="Jayuya" country.iso2="PR" code="PR.073" type="ADM1" latitude="18.21857" longitude="-66.59156" />
+  <State geoname_id="4565713" name="Juana Díaz" country.iso2="PR" code="PR.075" type="ADM1" latitude="18.04802" longitude="-66.49267" />
+  <State geoname_id="4565720" name="Juncos" country.iso2="PR" code="PR.077" type="ADM1" latitude="18.22746" longitude="-65.921" />
+  <State geoname_id="4565900" name="Lajas" country.iso2="PR" code="PR.079" type="ADM1" latitude="18.0133" longitude="-67.0399" />
+  <State geoname_id="4565910" name="Lares" country.iso2="PR" code="PR.081" type="ADM1" latitude="18.27023" longitude="-66.86907" />
+  <State geoname_id="4565961" name="Las Marías" country.iso2="PR" code="PR.083" type="ADM1" latitude="18.25087" longitude="-66.9924" />
+  <State geoname_id="4565981" name="Las Piedras" country.iso2="PR" code="PR.085" type="ADM1" latitude="18.18829" longitude="-65.87044" />
+  <State geoname_id="4566025" name="Loíza" country.iso2="PR" code="PR.087" type="ADM1" latitude="18.43411" longitude="-65.89266" />
+  <State geoname_id="4566106" name="Luquillo" country.iso2="PR" code="PR.089" type="ADM1" latitude="18.33967" longitude="-65.72461" />
+  <State geoname_id="4566138" name="Manatí" country.iso2="PR" code="PR.091" type="ADM1" latitude="18.41884" longitude="-66.49267" />
+  <State geoname_id="4566180" name="Maricao" country.iso2="PR" code="PR.093" type="ADM1" latitude="18.17301" longitude="-66.94546" />
+  <State geoname_id="4566209" name="Maunabo" country.iso2="PR" code="PR.095" type="ADM1" latitude="18.01691" longitude="-65.92738" />
+  <State geoname_id="4566217" name="Mayagüez" country.iso2="PR" code="PR.097" type="ADM1" latitude="18.20496" longitude="-67.1024" />
+  <State geoname_id="4566272" name="Moca" country.iso2="PR" code="PR.099" type="ADM1" latitude="18.3855" longitude="-67.08435" />
+  <State geoname_id="4566334" name="Morovis" country.iso2="PR" code="PR.101" type="ADM1" latitude="18.31884" longitude="-66.41767" />
+  <State geoname_id="4566397" name="Naguabo" country.iso2="PR" code="PR.103" type="ADM1" latitude="18.23135" longitude="-65.75988" />
+  <State geoname_id="4566403" name="Naranjito" country.iso2="PR" code="PR.105" type="ADM1" latitude="18.28968" longitude="-66.25517" />
+  <State geoname_id="4566456" name="Orocovis" country.iso2="PR" code="PR.107" type="ADM1" latitude="18.21885" longitude="-66.43712" />
+  <State geoname_id="4566654" name="Patillas" country.iso2="PR" code="PR.109" type="ADM1" latitude="18.04163" longitude="-66.01766" />
+  <State geoname_id="4566689" name="Peñuelas" country.iso2="PR" code="PR.111" type="ADM1" latitude="18.07024" longitude="-66.71767" />
+  <State geoname_id="4566886" name="Ponce" country.iso2="PR" code="PR.113" type="ADM1" latitude="18.07302" longitude="-66.61851" />
+  <State geoname_id="4567727" name="Rincón" country.iso2="PR" code="PR.117" type="ADM1" latitude="18.33967" longitude="-67.23713" />
+  <State geoname_id="4567734" name="Quebradillas" country.iso2="PR" code="PR.115" type="ADM1" latitude="18.43967" longitude="-66.92462" />
+  <State geoname_id="4567823" name="Río Grande" country.iso2="PR" code="PR.119" type="ADM1" latitude="18.34162" longitude="-65.81766" />
+  <State geoname_id="4568015" name="Sabana Grande" country.iso2="PR" code="PR.121" type="ADM1" latitude="18.09385" longitude="-66.94962" />
+  <State geoname_id="4568043" name="Salinas" country.iso2="PR" code="PR.123" type="ADM1" latitude="18.01746" longitude="-66.25378" />
+  <State geoname_id="4568105" name="San Germán" country.iso2="PR" code="PR.125" type="ADM1" latitude="18.11468" longitude="-67.03573" />
+  <State geoname_id="4568138" name="San Juan" country.iso2="PR" code="PR.127" type="ADM1" latitude="18.45095" longitude="-66.09169" />
+  <State geoname_id="4568150" name="San Lorenzo" country.iso2="PR" code="PR.129" type="ADM1" latitude="18.15496" longitude="-65.97461" />
+  <State geoname_id="4568177" name="San Sebastián" country.iso2="PR" code="PR.131" type="ADM1" latitude="18.32912" longitude="-66.97462" />
+  <State geoname_id="4568213" name="Santa Isabel" country.iso2="PR" code="PR.133" type="ADM1" latitude="17.99663" longitude="-66.38711" />
+  <State geoname_id="4568404" name="Toa Alta" country.iso2="PR" code="PR.135" type="ADM1" latitude="18.36606" longitude="-66.25378" />
+  <State geoname_id="4568408" name="Toa Baja" country.iso2="PR" code="PR.137" type="ADM1" latitude="18.43176" longitude="-66.21291" />
+  <State geoname_id="4568452" name="Trujillo Alto" country.iso2="PR" code="PR.139" type="ADM1" latitude="18.34162" longitude="-66.00517" />
+  <State geoname_id="4568491" name="Utuado" country.iso2="PR" code="PR.141" type="ADM1" latitude="18.27301" longitude="-66.69962" />
+  <State geoname_id="4568529" name="Vega Alta" country.iso2="PR" code="PR.143" type="ADM1" latitude="18.4105" longitude="-66.33295" />
+  <State geoname_id="4568534" name="Vega Baja" country.iso2="PR" code="PR.145" type="ADM1" latitude="18.42578" longitude="-66.39961" />
+  <State geoname_id="4568684" name="Villalba" country.iso2="PR" code="PR.149" type="ADM1" latitude="18.12913" longitude="-66.47739" />
+  <State geoname_id="4568909" name="Yabucoa" country.iso2="PR" code="PR.151" type="ADM1" latitude="18.07302" longitude="-65.88711" />
+  <State geoname_id="4568918" name="Yauco" country.iso2="PR" code="PR.153" type="ADM1" latitude="18.07857" longitude="-66.85518" />
+  <State geoname_id="4568924" name="Vieques" country.iso2="PR" code="PR.147" type="ADM1" latitude="18.12913" longitude="-65.4371" />
+  <City geoname_id="4562483" name="Aceitunas" latitude="18.44328" longitude="-67.0649" country.iso2="PR" feature_code="PPL" state.geoname_id="4566272" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562485" name="Adjuntas" latitude="18.16274" longitude="-66.72212" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562487" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562502" name="Aguada" latitude="18.37939" longitude="-67.18824" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562503" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562506" name="Aguadilla" latitude="18.42745" longitude="-67.15407" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562512" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562513" name="Aguas Buenas" latitude="18.2569" longitude="-66.10294" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562516" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562517" name="Aguas Claras" latitude="18.25273" longitude="-65.6535" country.iso2="PR" feature_code="PPL" state.geoname_id="4563380" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562524" name="Aguilita" latitude="18.0233" longitude="-66.53462" country.iso2="PR" feature_code="PPL" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562529" name="Aibonito" latitude="18.13996" longitude="-66.266" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562531" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562600" name="Añasco" latitude="18.28273" longitude="-67.13962" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562605" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562615" name="Animas" latitude="18.4455" longitude="-66.6349" country.iso2="PR" feature_code="PPL" state.geoname_id="4562640" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562623" name="Antón Ruiz" latitude="18.18524" longitude="-65.8085" country.iso2="PR" feature_code="PPL" state.geoname_id="4565449" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562635" name="Arecibo" latitude="18.47245" longitude="-66.71573" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562640" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562681" name="Arroyo" latitude="17.9658" longitude="-66.06128" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562682" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562705" name="Bairoa" latitude="18.25912" longitude="-66.04044" country.iso2="PR" feature_code="PPL" state.geoname_id="4563011" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562709" name="Bajadero" latitude="18.42661" longitude="-66.68323" country.iso2="PR" feature_code="PPL" state.geoname_id="4562640" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562710" name="Bajandas" latitude="18.15774" longitude="-65.78155" country.iso2="PR" feature_code="PPL" state.geoname_id="4565449" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562765" name="Barahona" latitude="18.35134" longitude="-66.44545" country.iso2="PR" feature_code="PPL" state.geoname_id="4566334" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562768" name="Barceloneta" latitude="18.4505" longitude="-66.53851" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562771" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562778" name="Barranquitas" latitude="18.18662" longitude="-66.30628" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562779" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562812" name="Bartolo" latitude="18.36134" longitude="-65.8385" country.iso2="PR" feature_code="PPL" state.geoname_id="4567823" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562831" name="Bayamón" latitude="18.39856" longitude="-66.15572" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562837" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562832" name="Bayamon" latitude="18.17774" longitude="-66.11322" country.iso2="PR" feature_code="PPL" state.geoname_id="4563778" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562860" name="Benitez" latitude="18.27357" longitude="-65.87905" country.iso2="PR" feature_code="PPL" state.geoname_id="4563169" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562866" name="Betances" latitude="18.03" longitude="-67.135" country.iso2="PR" feature_code="PPL" state.geoname_id="4562997" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562903" name="Boquerón" latitude="18.02691" longitude="-67.16907" country.iso2="PR" feature_code="PPL" state.geoname_id="4562997" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562905" name="Boqueron" latitude="18.20746" longitude="-65.8485" country.iso2="PR" feature_code="PPL" state.geoname_id="4565981" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562955" name="Brenas" latitude="18.46717" longitude="-66.341" country.iso2="PR" feature_code="PPL" state.geoname_id="4568529" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562972" name="Buena Vista" latitude="17.99635" longitude="-66.05183" country.iso2="PR" feature_code="PPL" state.geoname_id="4562682" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562983" name="Bufalo" latitude="18.41828" longitude="-66.57323" country.iso2="PR" feature_code="PPL" state.geoname_id="4562771" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562989" name="Caban" latitude="18.44328" longitude="-67.13601" country.iso2="PR" feature_code="PPL" state.geoname_id="4562512" timezone="America/Puerto_Rico" />
+  <City geoname_id="4562996" name="Cabo Rojo" latitude="18.08663" longitude="-67.14573" country.iso2="PR" feature_code="PPLA" state.geoname_id="4562997" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563003" name="Cacao" latitude="18.43661" longitude="-66.93712" country.iso2="PR" feature_code="PPL" state.geoname_id="4567734" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563008" name="Caguas" latitude="18.23412" longitude="-66.0485" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563011" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563053" name="Campanilla" latitude="18.42134" longitude="-66.23683" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563059" name="Campo Rico" latitude="18.33717" longitude="-65.89794" country.iso2="PR" feature_code="PPL" state.geoname_id="4563169" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563064" name="Camuy" latitude="18.48383" longitude="-66.8449" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563065" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563122" name="Candelaria" latitude="18.40411" longitude="-66.20878" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563123" name="Candelaria Arenas" latitude="18.41717" longitude="-66.21739" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563124" name="Candelero Arriba" latitude="18.10191" longitude="-65.83683" country.iso2="PR" feature_code="PPL" state.geoname_id="4565449" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563168" name="Canovanas" latitude="18.3751" longitude="-65.89934" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563169" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563220" name="Capitanejo" latitude="18.01454" longitude="-66.53372" country.iso2="PR" feature_code="PPL" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563243" name="Carolina" latitude="18.38078" longitude="-65.95739" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563244" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563249" name="Carrizales" latitude="18.48189" longitude="-66.7899" country.iso2="PR" feature_code="PPL" state.geoname_id="4565348" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563298" name="Cataño" latitude="18.44134" longitude="-66.11822" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563299" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563308" name="Cayey" latitude="18.11191" longitude="-66.166" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563309" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563376" name="Cayuco" latitude="18.29106" longitude="-66.73934" country.iso2="PR" feature_code="PPL" state.geoname_id="4568491" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563378" name="Ceiba" latitude="18.26412" longitude="-65.6485" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563380" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563379" name="Ceiba" latitude="18.44634" longitude="-66.35073" country.iso2="PR" feature_code="PPL" state.geoname_id="4568529" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563382" name="Celada" latitude="18.27162" longitude="-65.966" country.iso2="PR" feature_code="PPL" state.geoname_id="4565126" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563411" name="Central Aguirre" latitude="17.95358" longitude="-66.22294" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563773" name="Ciales" latitude="18.33606" longitude="-66.46878" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563774" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563777" name="Cidra" latitude="18.17579" longitude="-66.16128" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563778" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563811" name="Coamo" latitude="18.07996" longitude="-66.35795" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563812" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563816" name="Coco" latitude="18.00719" longitude="-66.25933" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563919" name="Comerío" latitude="18.21801" longitude="-66.226" country.iso2="PR" feature_code="PPLA" state.geoname_id="4563921" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563939" name="Comunas" latitude="18.08719" longitude="-65.84377" country.iso2="PR" feature_code="PPL" state.geoname_id="4568909" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563988" name="Coquí" latitude="17.97413" longitude="-66.22711" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563990" name="Corazón" latitude="17.99274" longitude="-66.08489" country.iso2="PR" feature_code="PPL" state.geoname_id="4565107" timezone="America/Puerto_Rico" />
+  <City geoname_id="4563994" name="Corcovado" latitude="18.45856" longitude="-66.77629" country.iso2="PR" feature_code="PPL" state.geoname_id="4565348" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564003" name="Corozal" latitude="18.34106" longitude="-66.31684" country.iso2="PR" feature_code="PPLA" state.geoname_id="4564004" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564026" name="Coto Laurel" latitude="18.04969" longitude="-66.55128" country.iso2="PR" feature_code="PPL" state.geoname_id="4566886" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564028" name="Coto Norte" latitude="18.431" longitude="-66.442" country.iso2="PR" feature_code="PPL" state.geoname_id="4568534" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564070" name="Culebra" latitude="18.30301" longitude="-65.30099" country.iso2="PR" feature_code="PPLA" state.geoname_id="4564071" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564085" name="Daguao" latitude="18.22635" longitude="-65.68322" country.iso2="PR" feature_code="PPL" state.geoname_id="4566397" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564133" name="Dorado" latitude="18.45883" longitude="-66.26767" country.iso2="PR" feature_code="PPLA" state.geoname_id="4564134" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564149" name="Duque" latitude="18.23669" longitude="-65.74172" country.iso2="PR" feature_code="PPL" state.geoname_id="4566397" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564206" name="El Mangó" latitude="18.23412" longitude="-65.87961" country.iso2="PR" feature_code="PPL" state.geoname_id="4565720" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564214" name="El Negro" latitude="18.03747" longitude="-65.85127" country.iso2="PR" feature_code="PPL" state.geoname_id="4568909" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564216" name="El Ojo" latitude="18.00385" longitude="-66.39156" country.iso2="PR" feature_code="PPL" state.geoname_id="4568213" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564253" name="Eleanor Roosevelt" latitude="18.41634" longitude="-66.06405" country.iso2="PR" feature_code="PPL" state.geoname_id="4568138" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564256" name="Emajagua" latitude="18.00052" longitude="-65.88266" country.iso2="PR" feature_code="PPL" state.geoname_id="4566209" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564861" name="Esperanza" latitude="18.09719" longitude="-65.47071" country.iso2="PR" feature_code="PPL" state.geoname_id="4568924" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564862" name="Espino" latitude="18.27634" longitude="-67.11935" country.iso2="PR" feature_code="PPL" state.geoname_id="4562605" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564901" name="Estancias de Florida" latitude="18.36662" longitude="-66.56962" country.iso2="PR" feature_code="PPL" state.geoname_id="4564993" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564946" name="Fajardo" latitude="18.32579" longitude="-65.65238" country.iso2="PR" feature_code="PPLA" state.geoname_id="4564949" timezone="America/Puerto_Rico" />
+  <City geoname_id="4564991" name="Florida" latitude="18.36245" longitude="-66.56128" country.iso2="PR" feature_code="PPLA" state.geoname_id="4564993" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565018" name="Franquez" latitude="18.34023" longitude="-66.42767" country.iso2="PR" feature_code="PPL" state.geoname_id="4566334" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565031" name="Fuig" latitude="17.98774" longitude="-66.91601" country.iso2="PR" feature_code="PPL" state.geoname_id="4565091" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565032" name="G. L. Garcia" latitude="18.12746" longitude="-66.10405" country.iso2="PR" feature_code="PPL" state.geoname_id="4563309" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565033" name="Galateo" latitude="18.36245" longitude="-66.25878" country.iso2="PR" feature_code="PPL" state.geoname_id="4568404" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565049" name="Garrochales" latitude="18.45356" longitude="-66.56628" country.iso2="PR" feature_code="PPL" state.geoname_id="4562771" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565090" name="Guánica" latitude="17.97163" longitude="-66.90795" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565091" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565101" name="Guayabal" latitude="18.08135" longitude="-66.50128" country.iso2="PR" feature_code="PPL" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565105" name="Guayama" latitude="17.98413" longitude="-66.11378" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565107" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565111" name="Guayanilla" latitude="18.01913" longitude="-66.79184" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565112" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565119" name="Guaynabo" latitude="18.35745" longitude="-66.111" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565120" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565125" name="Gurabo" latitude="18.2544" longitude="-65.97294" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565126" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565130" name="H. Rivera Colon" latitude="18.34773" longitude="-66.27378" country.iso2="PR" feature_code="PPL" state.geoname_id="4568404" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565346" name="Hatillo" latitude="18.48633" longitude="-66.82545" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565348" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565352" name="Hato Arriba" latitude="18.35578" longitude="-67.03407" country.iso2="PR" feature_code="PPL" state.geoname_id="4568177" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565353" name="Hato Candal" latitude="18.37439" longitude="-65.78711" country.iso2="PR" feature_code="PPL" state.geoname_id="4567823" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565380" name="Hormigueros" latitude="18.13968" longitude="-67.1274" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565381" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565540" name="Imbery" latitude="18.43689" longitude="-66.55239" country.iso2="PR" feature_code="PPL" state.geoname_id="4562771" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565544" name="Indios" latitude="17.99413" longitude="-66.81934" country.iso2="PR" feature_code="PPL" state.geoname_id="4565112" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565551" name="Ingenio" latitude="18.44217" longitude="-66.226" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565564" name="Humacao" latitude="18.14968" longitude="-65.82738" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565449" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565575" name="Isabel Segunda" latitude="18.14913" longitude="-65.44266" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568924" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565577" name="Isabela" latitude="18.50078" longitude="-67.02435" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565581" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565621" name="Jagual" latitude="18.16163" longitude="-65.99544" country.iso2="PR" feature_code="PPL" state.geoname_id="4568150" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565676" name="Jauca" latitude="17.96913" longitude="-66.36572" country.iso2="PR" feature_code="PPL" state.geoname_id="4568213" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565679" name="Jayuya" latitude="18.21857" longitude="-66.59156" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565684" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565689" name="Jobos" latitude="17.95524" longitude="-66.16544" country.iso2="PR" feature_code="PPL" state.geoname_id="4565107" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565712" name="Juana Díaz" latitude="18.05246" longitude="-66.50656" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565717" name="Juncal" latitude="18.31384" longitude="-66.91907" country.iso2="PR" feature_code="PPL" state.geoname_id="4568177" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565718" name="Juncos" latitude="18.22746" longitude="-65.921" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565720" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565731" name="La Alianza" latitude="18.39745" longitude="-66.6024" country.iso2="PR" feature_code="PPL" state.geoname_id="4562640" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565755" name="La Dolores" latitude="18.3755" longitude="-65.85572" country.iso2="PR" feature_code="PPL" state.geoname_id="4567823" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565760" name="La Fermina" latitude="18.17551" longitude="-65.8535" country.iso2="PR" feature_code="PPL" state.geoname_id="4565981" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565780" name="La Luisa" latitude="18.44884" longitude="-66.50989" country.iso2="PR" feature_code="PPL" state.geoname_id="4566138" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565796" name="La Parguera" latitude="17.97497" longitude="-67.04657" country.iso2="PR" feature_code="PPL" state.geoname_id="4565900" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565804" name="La Playa" latitude="18.28745" longitude="-67.18685" country.iso2="PR" feature_code="PPL" state.geoname_id="4562605" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565807" name="La Plena" latitude="18.04663" longitude="-66.20461" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565898" name="Lajas" latitude="18.04996" longitude="-67.05934" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565900" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565904" name="Lamboglia" latitude="17.98136" longitude="-65.98572" country.iso2="PR" feature_code="PPL" state.geoname_id="4566654" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565908" name="Lares" latitude="18.29467" longitude="-66.87712" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565910" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565956" name="Las Marias" latitude="18.29328" longitude="-67.14629" country.iso2="PR" feature_code="PPL" state.geoname_id="4562605" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565958" name="Las Marías" latitude="18.2519" longitude="-66.99212" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565961" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565972" name="Las Ochenta" latitude="17.98469" longitude="-66.31795" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565973" name="Las Ollas" latitude="18.014" longitude="-66.421" country.iso2="PR" feature_code="PPL" state.geoname_id="4568213" timezone="America/Puerto_Rico" />
+  <City geoname_id="4565980" name="Las Piedras" latitude="18.18301" longitude="-65.86627" country.iso2="PR" feature_code="PPLA" state.geoname_id="4565981" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566002" name="Levittown" latitude="18.44995" longitude="-66.18156" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566004" name="Liborio Negron Torres" latitude="18.04302" longitude="-66.9424" country.iso2="PR" feature_code="PPL" state.geoname_id="4568015" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566021" name="Lluveras" latitude="18.0383" longitude="-66.90462" country.iso2="PR" feature_code="PPL" state.geoname_id="4568015" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566022" name="Loíza" latitude="18.43134" longitude="-65.88016" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566025" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566035" name="Lomas" latitude="18.26857" longitude="-65.90878" country.iso2="PR" feature_code="PPL" state.geoname_id="4563169" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566068" name="Los Llanos" latitude="18.05524" longitude="-66.40573" country.iso2="PR" feature_code="PPL" state.geoname_id="4563812" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566096" name="Luis Llorens Torres" latitude="18.05691" longitude="-66.52684" country.iso2="PR" feature_code="PPL" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566098" name="Luis M. Cintron" latitude="18.29968" longitude="-65.63849" country.iso2="PR" feature_code="PPL" state.geoname_id="4564949" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566103" name="Luquillo" latitude="18.37245" longitude="-65.71655" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566106" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566110" name="Luyando" latitude="18.36439" longitude="-67.1574" country.iso2="PR" feature_code="PPL" state.geoname_id="4562503" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566119" name="Magas Arriba" latitude="18.01746" longitude="-66.76906" country.iso2="PR" feature_code="PPL" state.geoname_id="4565112" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566137" name="Manatí" latitude="18.42745" longitude="-66.49212" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566138" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566171" name="Maria Antonia" latitude="17.9783" longitude="-66.88934" country.iso2="PR" feature_code="PPL" state.geoname_id="4565091" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566177" name="Mariano Colón" latitude="18.0233" longitude="-66.33239" country.iso2="PR" feature_code="PPL" state.geoname_id="4563812" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566178" name="Maricao" latitude="18.18079" longitude="-66.9799" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566180" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566198" name="Martorell" latitude="18.07607" longitude="-65.89822" country.iso2="PR" feature_code="PPL" state.geoname_id="4568909" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566199" name="Marueño" latitude="18.05772" longitude="-66.65603" country.iso2="PR" feature_code="PPL" state.geoname_id="4566886" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566208" name="Maunabo" latitude="18.00719" longitude="-65.89933" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566209" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566267" name="Miranda" latitude="18.38662" longitude="-66.38378" country.iso2="PR" feature_code="PPL" state.geoname_id="4568534" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566270" name="Moca" latitude="18.39467" longitude="-67.11324" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566272" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566285" name="Monserrate" latitude="18.43661" longitude="-66.35961" country.iso2="PR" feature_code="PPL" state.geoname_id="4568534" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566305" name="Monte Grande" latitude="18.08746" longitude="-67.1074" country.iso2="PR" feature_code="PPL" state.geoname_id="4562997" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566330" name="Mora" latitude="18.463" longitude="-67.03268" country.iso2="PR" feature_code="PPL" state.geoname_id="4565581" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566333" name="Morovis" latitude="18.32578" longitude="-66.40656" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566334" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566346" name="Mucarabones" latitude="18.39078" longitude="-66.216" country.iso2="PR" feature_code="PPL" state.geoname_id="4568404" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566385" name="Mayagüez" latitude="18.20107" longitude="-67.13962" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566217" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566396" name="Naguabo" latitude="18.21162" longitude="-65.73488" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566397" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566402" name="Naranjito" latitude="18.30079" longitude="-66.24489" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566403" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566447" name="Olimpo" latitude="18.00191" longitude="-66.10822" country.iso2="PR" feature_code="PPL" state.geoname_id="4565107" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566454" name="Orocovis" latitude="18.2269" longitude="-66.391" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566456" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566470" name="Pájaros" latitude="18.36856" longitude="-66.21683" country.iso2="PR" feature_code="PPL" state.geoname_id="4568404" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566472" name="Pajonal" latitude="18.38217" longitude="-66.55573" country.iso2="PR" feature_code="PPL" state.geoname_id="4564993" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566475" name="Palmarejo" latitude="18.06802" longitude="-66.32545" country.iso2="PR" feature_code="PPL" state.geoname_id="4563812" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566477" name="Palmarejo" latitude="18.04024" longitude="-67.07685" country.iso2="PR" feature_code="PPL" state.geoname_id="4565900" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566481" name="Palmas" latitude="17.98719" longitude="-66.02544" country.iso2="PR" feature_code="PPL" state.geoname_id="4562682" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566485" name="Palmer" latitude="18.37051" longitude="-65.77405" country.iso2="PR" feature_code="PPL" state.geoname_id="4567823" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566492" name="Palo Seco" latitude="18.00747" longitude="-65.93683" country.iso2="PR" feature_code="PPL" state.geoname_id="4566209" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566497" name="Palomas" latitude="18.23246" longitude="-66.25628" country.iso2="PR" feature_code="PPL" state.geoname_id="4563921" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566498" name="Palomas" latitude="18.01358" longitude="-66.87323" country.iso2="PR" feature_code="PPL" state.geoname_id="4568918" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566509" name="Parcelas La Milagrosa" latitude="18.17079" longitude="-66.18822" country.iso2="PR" feature_code="PPL" state.geoname_id="4563778" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566512" name="Parcelas Nuevas" latitude="18.14024" longitude="-66.17239" country.iso2="PR" feature_code="PPL" state.geoname_id="4563778" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566513" name="Parcelas Peñuelas" latitude="17.99885" longitude="-66.34128" country.iso2="PR" feature_code="PPL" state.geoname_id="4568213" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566650" name="Pastos" latitude="18.11774" longitude="-66.25878" country.iso2="PR" feature_code="PPL" state.geoname_id="4562531" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566652" name="Patillas" latitude="18.00635" longitude="-66.01572" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566654" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566674" name="Peña Pobre" latitude="18.21551" longitude="-65.82211" country.iso2="PR" feature_code="PPL" state.geoname_id="4566397" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566687" name="Peñuelas" latitude="18.05635" longitude="-66.72156" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566689" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566723" name="Piedra Gorda" latitude="18.43" longitude="-66.888" country.iso2="PR" feature_code="PPL" state.geoname_id="4563065" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566767" name="Playa Fortuna" latitude="18.37967" longitude="-65.74516" country.iso2="PR" feature_code="PPL" state.geoname_id="4566106" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566812" name="Playita" latitude="17.96052" longitude="-66.28961" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566813" name="Playita" latitude="18.04469" longitude="-65.90738" country.iso2="PR" feature_code="PPL" state.geoname_id="4568909" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566814" name="Playita Cortada" latitude="17.98497" longitude="-66.43906" country.iso2="PR" feature_code="PPL" state.geoname_id="4568213" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566877" name="Pole Ojea" latitude="17.97496" longitude="-67.18518" country.iso2="PR" feature_code="PPL" state.geoname_id="4562997" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566880" name="Ponce" latitude="18.01031" longitude="-66.62398" country.iso2="PR" feature_code="PPLA" state.geoname_id="4566886" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566900" name="Potala Pastillo" latitude="17.99135" longitude="-66.49656" country.iso2="PR" feature_code="PPL" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566913" name="Pueblito del Rio" latitude="18.22801" longitude="-65.86294" country.iso2="PR" feature_code="PPL" state.geoname_id="4565981" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566955" name="Puerto Real" latitude="18.07496" longitude="-67.18712" country.iso2="PR" feature_code="PPL" state.geoname_id="4562997" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566992" name="Punta Santiago" latitude="18.16635" longitude="-65.74822" country.iso2="PR" feature_code="PPL" state.geoname_id="4565449" timezone="America/Puerto_Rico" />
+  <City geoname_id="4566997" name="Quebrada" latitude="18.35662" longitude="-66.83212" country.iso2="PR" feature_code="PPL" state.geoname_id="4563065" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567552" name="Quebradillas" latitude="18.47383" longitude="-66.93851" country.iso2="PR" feature_code="PPLA" state.geoname_id="4567734" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567573" name="Rafael Capo" latitude="18.40717" longitude="-66.78212" country.iso2="PR" feature_code="PPL" state.geoname_id="4565348" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567574" name="Rafael Gonzalez" latitude="18.42745" longitude="-66.78684" country.iso2="PR" feature_code="PPL" state.geoname_id="4565348" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567575" name="Rafael Hernandez" latitude="18.47133" longitude="-67.07907" country.iso2="PR" feature_code="PPL" state.geoname_id="4562512" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567586" name="Ramos" latitude="18.33967" longitude="-65.71266" country.iso2="PR" feature_code="PPL" state.geoname_id="4566106" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567723" name="Rincón" latitude="18.34023" longitude="-67.2499" country.iso2="PR" feature_code="PPLA" state.geoname_id="4567727" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567745" name="Río Blanco" latitude="18.21829" longitude="-65.7885" country.iso2="PR" feature_code="PPL" state.geoname_id="4566397" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567769" name="Río Cañas Abajo" latitude="18.0383" longitude="-66.46767" country.iso2="PR" feature_code="PPL" state.geoname_id="4565713" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567817" name="Río Grande" latitude="18.38023" longitude="-65.83127" country.iso2="PR" feature_code="PPLA" state.geoname_id="4567823" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567865" name="Río Lajas" latitude="18.39467" longitude="-66.26767" country.iso2="PR" feature_code="PPL" state.geoname_id="4564134" timezone="America/Puerto_Rico" />
+  <City geoname_id="4567995" name="Rosa Sanchez" latitude="18.06163" longitude="-65.9135" country.iso2="PR" feature_code="PPL" state.geoname_id="4568909" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568009" name="Sabana" latitude="18.46078" longitude="-66.3585" country.iso2="PR" feature_code="PPL" state.geoname_id="4568534" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568012" name="Sabana Eneas" latitude="18.08607" longitude="-67.08101" country.iso2="PR" feature_code="PPL" state.geoname_id="4568105" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568014" name="Sabana Grande" latitude="18.07774" longitude="-66.96045" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568015" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568017" name="Sabana Hoyos" latitude="18.43384" longitude="-66.61378" country.iso2="PR" feature_code="PPL" state.geoname_id="4562640" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568023" name="Sabana Seca" latitude="18.42689" longitude="-66.18461" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568040" name="Salinas" latitude="17.97747" longitude="-66.29795" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568069" name="San Antonio" latitude="18.49217" longitude="-67.09851" country.iso2="PR" feature_code="PPL" state.geoname_id="4562512" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568074" name="San Antonio" latitude="18.44884" longitude="-66.30267" country.iso2="PR" feature_code="PPL" state.geoname_id="4564134" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568077" name="San Antonio" latitude="18.43961" longitude="-66.93149" country.iso2="PR" feature_code="PPL" state.geoname_id="4567734" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568104" name="San Germán" latitude="18.08163" longitude="-67.0449" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568105" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568109" name="San Isidro" latitude="18.39217" longitude="-65.88544" country.iso2="PR" feature_code="PPL" state.geoname_id="4563169" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568122" name="San José" latitude="18.39828" longitude="-66.25572" country.iso2="PR" feature_code="PPL" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568127" name="San Juan" latitude="18.46633" longitude="-66.10572" country.iso2="PR" feature_code="PPLC" state.geoname_id="4568138" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568149" name="San Lorenzo" latitude="18.1894" longitude="-65.961" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568150" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568175" name="San Sebastián" latitude="18.33662" longitude="-66.99018" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568177" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568194" name="Santa Barbara" latitude="18.39356" longitude="-65.91878" country.iso2="PR" feature_code="PPL" state.geoname_id="4563169" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568200" name="Santa Clara" latitude="18.21461" longitude="-66.13201" country.iso2="PR" feature_code="PPL" state.geoname_id="4562516" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568212" name="Santa Isabel" latitude="17.96608" longitude="-66.40489" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568213" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568253" name="Santo Domingo" latitude="18.0633" longitude="-66.7524" country.iso2="PR" feature_code="PPL" state.geoname_id="4566689" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568347" name="Stella" latitude="18.32189" longitude="-67.24685" country.iso2="PR" feature_code="PPL" state.geoname_id="4567727" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568350" name="Suárez" latitude="18.43022" longitude="-65.8535" country.iso2="PR" feature_code="PPL" state.geoname_id="4566025" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568353" name="Sumidero" latitude="18.21857" longitude="-66.12878" country.iso2="PR" feature_code="PPL" state.geoname_id="4562516" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568367" name="Tallaboa" latitude="17.99497" longitude="-66.71629" country.iso2="PR" feature_code="PPL" state.geoname_id="4566689" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568368" name="Tallaboa Alta" latitude="18.05107" longitude="-66.70017" country.iso2="PR" feature_code="PPL" state.geoname_id="4566689" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568395" name="Tiburones" latitude="18.43161" longitude="-66.58073" country.iso2="PR" feature_code="PPL" state.geoname_id="4562771" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568399" name="Tierras Nuevas Poniente" latitude="18.46189" longitude="-66.4885" country.iso2="PR" feature_code="PPL" state.geoname_id="4566138" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568403" name="Toa Alta" latitude="18.38828" longitude="-66.24822" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568404" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568407" name="Toa Baja" latitude="18.44384" longitude="-66.25961" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568408" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568451" name="Trujillo Alto" latitude="18.35467" longitude="-66.00739" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568452" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568490" name="Utuado" latitude="18.26551" longitude="-66.70045" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568491" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568527" name="Vázquez" latitude="18.0658" longitude="-66.2385" country.iso2="PR" feature_code="PPL" state.geoname_id="4568043" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568528" name="Vega Alta" latitude="18.41217" longitude="-66.33128" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568529" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568533" name="Vega Baja" latitude="18.44439" longitude="-66.38767" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568534" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568570" name="Vieques" latitude="18.42495" longitude="-65.83294" country.iso2="PR" feature_code="PPL" state.geoname_id="4566025" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568683" name="Villalba" latitude="18.12718" longitude="-66.49212" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568684" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568908" name="Yabucoa" latitude="18.05052" longitude="-65.87933" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568909" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568917" name="Yauco" latitude="18.03496" longitude="-66.8499" country.iso2="PR" feature_code="PPLA" state.geoname_id="4568918" timezone="America/Puerto_Rico" />
+  <City geoname_id="4568957" name="Yaurel" latitude="18.02691" longitude="-66.05711" country.iso2="PR" feature_code="PPL" state.geoname_id="4562682" timezone="America/Puerto_Rico" />
+</SeedData>

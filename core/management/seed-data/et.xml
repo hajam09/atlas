@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ETB" name="Ethiopian Birr" />
+  <Country geoname_id="337996" name="Ethiopia" iso2="ET" iso3="ETH" numeric_code="231" currency.code="ETB" capital="Addis Ababa" continent="AF" dialling_code="251" languages="am,en-ET,om-ET,ti-ET,so-ET,sid" timezones="Africa/Addis_Ababa" neighbours.iso2="ER,KE,SD,SS,SO,DJ" latitude="9" longitude="39.5" />
+  <State geoname_id="444178" name="Addis Ababa" country.iso2="ET" code="ET.44" type="ADM1" latitude="9" longitude="38.75" />
+  <State geoname_id="444179" name="Āfar" country.iso2="ET" code="ET.45" type="ADM1" latitude="12" longitude="41.5" />
+  <State geoname_id="444180" name="Amhara" country.iso2="ET" code="ET.46" type="ADM1" latitude="11.5" longitude="38.5" />
+  <State geoname_id="444181" name="Bīnshangul Gumuz" country.iso2="ET" code="ET.47" type="ADM1" latitude="11" longitude="35.5" />
+  <State geoname_id="444182" name="Dire Dawa" country.iso2="ET" code="ET.48" type="ADM1" latitude="9.567" longitude="42.014" />
+  <State geoname_id="444183" name="Gambela" country.iso2="ET" code="ET.49" type="ADM1" latitude="7.83333" longitude="34.5" />
+  <State geoname_id="444184" name="Harari" country.iso2="ET" code="ET.50" type="ADM1" latitude="9.25" longitude="42.16667" />
+  <State geoname_id="444185" name="Oromiya" country.iso2="ET" code="ET.51" type="ADM1" latitude="8" longitude="39" />
+  <State geoname_id="444186" name="Somali" country.iso2="ET" code="ET.52" type="ADM1" latitude="7" longitude="44" />
+  <State geoname_id="444187" name="Tigray" country.iso2="ET" code="ET.53" type="ADM1" latitude="14.16667" longitude="38.83333" />
+  <State geoname_id="8299784" name="Sidama Region" country.iso2="ET" code="ET.SI" type="ADM1" latitude="6.718" longitude="38.448" />
+  <State geoname_id="12902749" name="Central Ethiopia Regional State" country.iso2="ET" code="ET.55" type="ADM1" latitude="7.55605" longitude="37.82593" />
+  <State geoname_id="12902766" name="South Ethiopia Regional State" country.iso2="ET" code="ET.56" type="ADM1" latitude="6.86327" longitude="37.7351" />
+  <State geoname_id="12902784" name="South West Ethiopia Peoples' Region" country.iso2="ET" code="ET.SW" type="ADM1" latitude="7.26212" longitude="36.23569" />
+  <City geoname_id="53904" name="Waal" latitude="6.88658" longitude="46.21508" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="62780" name="Fadhigaradle" latitude="6.17559" longitude="45.29866" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="325579" name="Ziway" latitude="7.93333" longitude="38.71667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="325779" name="Yirga Ch’efē" latitude="6.16667" longitude="38.2" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="325780" name="Yirga ‘Alem" latitude="6.75" longitude="38.41667" country.iso2="ET" feature_code="PPL" state.geoname_id="8299784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326036" name="Yabēlo" latitude="4.88333" longitude="38.08333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326116" name="Wik’ro" latitude="13.79525" longitude="39.60303" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326206" name="Werota" latitude="11.91667" longitude="37.7" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326259" name="Were Īlu" latitude="10.58964" longitude="39.43767" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326282" name="Warder" latitude="6.97444" longitude="45.34083" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326308" name="Wenjī" latitude="8.45" longitude="39.28333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326321" name="Wendo" latitude="6.6" longitude="38.41667" country.iso2="ET" feature_code="PPL" state.geoname_id="8299784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326333" name="Wenago" latitude="6.31667" longitude="38.26667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326355" name="Welk’īt’ē" latitude="8.28333" longitude="37.78333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326383" name="Welench’ītī" latitude="8.66667" longitude="39.43333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326406" name="Weldiya" latitude="11.8277" longitude="39.59164" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="326669" name="Waka" latitude="7.06667" longitude="37.16667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327162" name="Turmi" latitude="4.96667" longitude="36.48333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327234" name="Tulu Bolo" latitude="8.66667" longitude="38.21667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327472" name="T’īs Isat" latitude="11.48333" longitude="37.58333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327544" name="Tīlīlī" latitude="10.85" longitude="37.01667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327567" name="Tikil Dingay" latitude="12.98417" longitude="37.04417" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327694" name="Tēpī" latitude="7.2" longitude="35.45" country.iso2="ET" feature_code="PPL" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="327913" name="Tarch’a Sodo" latitude="7.15139" longitude="37.17184" country.iso2="ET" feature_code="PPL" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328069" name="Suntu" latitude="8.1" longitude="36.95" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328316" name="Sīrē" latitude="8.31667" longitude="39.48333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328492" name="Shonē" latitude="7.13333" longitude="37.95" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328592" name="Sheraro" latitude="14.40076" longitude="37.93399" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328598" name="Sheno" latitude="9.32936" longitude="39.29337" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328689" name="Shashamane" latitude="7.2" longitude="38.6" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328709" name="Shambu" latitude="9.56667" longitude="37.1" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328716" name="Shakiso" latitude="5.76494" longitude="38.91006" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328880" name="Sendafa" latitude="9.15203" longitude="39.02335" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="328962" name="Sek’ot’a" latitude="12.63056" longitude="39.03472" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="329114" name="Sebeta" latitude="8.91667" longitude="38.61667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="329432" name="Sagurē" latitude="7.75" longitude="39.15" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="329586" name="Robīt" latitude="12.01667" longitude="39.63333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="329592" name="Robit" latitude="9.99461" longitude="39.89693" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="329607" name="Bale Robe" latitude="7.12294" longitude="40.00412" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330118" name="Nek’emtē" latitude="9.08333" longitude="36.55" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330120" name="Nejo" latitude="9.5" longitude="35.5" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330134" name="Negēlē" latitude="5.31667" longitude="39.58333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330158" name="Nefas Mewch’a" latitude="11.73333" longitude="38.46667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330186" name="Nazrēt" latitude="8.55" longitude="39.26667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330425" name="Mot’a" latitude="11.08333" longitude="37.86667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330491" name="Mojo" latitude="8.58679" longitude="39.12111" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330534" name="Mīzan Teferī" latitude="6.99865" longitude="35.58879" country.iso2="ET" feature_code="PPL" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330652" name="Mīlē" latitude="11.42172" longitude="40.76282" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330691" name="Mī’ēso" latitude="9.23478" longitude="40.75593" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330764" name="Metu" latitude="8.3" longitude="35.58333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330789" name="Metemma" latitude="12.95479" longitude="36.15549" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330811" name="Metahāra" latitude="8.9" longitude="39.91667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330874" name="Mertule Maryam" latitude="10.83333" longitude="38.26667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330888" name="Mersa" latitude="11.66667" longitude="39.65" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="330945" name="Mer’āwī" latitude="11.41667" longitude="37.16667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331038" name="Mendī" latitude="9.8" longitude="35.1" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331064" name="Mena" latitude="6.41667" longitude="39.85" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331163" name="Mek’ī" latitude="8.15" longitude="38.81667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331180" name="Mek'ele" latitude="13.49667" longitude="39.47528" country.iso2="ET" feature_code="PPLA" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331226" name="Mehal Mēda" latitude="10.3121" longitude="39.65888" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331259" name="Mēga" latitude="4.05" longitude="38.3" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331416" name="Maych’ew" latitude="12.7875" longitude="39.54222" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331630" name="Mambuk" latitude="11.28333" longitude="36.21667" country.iso2="ET" feature_code="PPL" state.geoname_id="444181" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331671" name="Maksenyit" latitude="12.38333" longitude="37.55" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331872" name="Lumamē" latitude="10.25" longitude="37.93333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331958" name="Logīya" latitude="11.72615" longitude="40.9797" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="331968" name="Lobuni" latitude="4.83333" longitude="36.1" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332129" name="Leku" latitude="6.87309" longitude="38.44425" country.iso2="ET" feature_code="PPL" state.geoname_id="8299784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332288" name="Lalibela" latitude="12.03219" longitude="39.04756" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332372" name="Kuyera" latitude="7.3" longitude="38.65" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332746" name="Korem" latitude="12.50583" longitude="39.52278" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332817" name="Konso" latitude="5.25" longitude="37.48333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332880" name="K’olīto" latitude="7.31667" longitude="38.08333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332896" name="K’ola Diba" latitude="12.42417" longitude="37.325" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="332938" name="Kofelē" latitude="7.06667" longitude="38.78333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333103" name="Kibre Mengist" latitude="5.88333" longitude="38.98333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333356" name="Kemisē" latitude="10.71668" longitude="39.86997" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333373" name="Kombolcha" latitude="11.08155" longitude="39.74339" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333421" name="Kele" latitude="6.08333" longitude="38.03333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333516" name="Kebri Dahar" latitude="6.74" longitude="44.27806" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333598" name="Kara K’orē" latitude="10.42154" longitude="39.93512" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333680" name="Kachīsī" latitude="9.6" longitude="37.83333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333750" name="Jinka" latitude="5.65" longitude="36.65" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333772" name="Jimma" latitude="7.67344" longitude="36.83441" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="333795" name="Jijiga" latitude="9.35" longitude="42.8" country.iso2="ET" feature_code="PPLA" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334043" name="Īteya" latitude="8.13333" longitude="39.23333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334124" name="Intich’o" latitude="14.27889" longitude="39.15" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334137" name="Insēno" latitude="8.06667" longitude="38.46667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334152" name="Injibara" latitude="11" longitude="36.91667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334227" name="Inda Silasē" latitude="14.10307" longitude="38.28289" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334252" name="Indabaguna" latitude="13.94944" longitude="38.18417" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334419" name="Ījajī" latitude="9" longitude="37.31667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334478" name="Idaga Hamus" latitude="14.18722" longitude="39.56389" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334495" name="Ibnat" latitude="12.13333" longitude="38.05" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334529" name="Huruta" latitude="8.15" longitude="39.35" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334609" name="Hosa’ina" latitude="7.54978" longitude="37.85374" country.iso2="ET" feature_code="PPLA" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334700" name="Hīrna" latitude="9.21667" longitude="41.1" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334826" name="Hāyk’" latitude="11.3" longitude="39.68333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="334898" name="Hartīshēk" latitude="9.15722" longitude="43.35417" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335035" name="Harar" latitude="9.31387" longitude="42.11815" country.iso2="ET" feature_code="PPLA" state.geoname_id="444184" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335063" name="Harbu" latitude="10.9202" longitude="39.78714" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335286" name="Hāgere Selam" latitude="6.48333" longitude="38.51667" country.iso2="ET" feature_code="PPL" state.geoname_id="8299784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335288" name="Hāgere Hiywet" latitude="8.98333" longitude="37.85" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335324" name="Hadero" latitude="7.2" longitude="37.66667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335425" name="El Bahay" latitude="6.34656" longitude="45.47811" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335478" name="Gurbetē" latitude="11.35599" longitude="36.95449" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335808" name="Komtikas" latitude="6.95766" longitude="35.55746" country.iso2="ET" feature_code="PPL" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="335943" name="Gorē" latitude="8.15" longitude="35.53333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336014" name="Gonder" latitude="12.6" longitude="37.46667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336259" name="Gode" latitude="5.95056" longitude="43.55186" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336317" name="Gobēsa" latitude="7.61667" longitude="39.5" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336350" name="Goba" latitude="7.01667" longitude="39.98333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336372" name="Waliso" latitude="8.53417" longitude="37.96515" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336454" name="Ghinnir" latitude="7.13952" longitude="40.71083" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336475" name="Gīnch’ī" latitude="9.03333" longitude="38.15" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336481" name="Gimja Bēt Maryam" latitude="10.85" longitude="36.88333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336491" name="Gīmbīcho" latitude="7.45" longitude="37.63333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336496" name="Gimbi" latitude="9.17031" longitude="35.83491" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336511" name="Raqo" latitude="6.41919" longitude="45.85251" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336526" name="Gīdolē" latitude="5.65" longitude="37.36667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336745" name="Gawanē" latitude="10.16658" longitude="40.64689" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336760" name="Gasuba" latitude="6.71667" longitude="37.56667" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="336931" name="Genet" latitude="9.06667" longitude="38.5" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337010" name="Gelemso" latitude="8.81667" longitude="40.51667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337083" name="Gēdo" latitude="9.01667" longitude="37.45" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337114" name="Gedeb" latitude="9.5725" longitude="43.18139" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337152" name="Gebre Guracha" latitude="9.8" longitude="38.4" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337405" name="Gambēla" latitude="8.25" longitude="34.58333" country.iso2="ET" feature_code="PPLA" state.geoname_id="444183" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337614" name="Funyan Bīra" latitude="9.4025" longitude="42.3175" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337712" name="Finote Selam" latitude="10.7" longitude="37.26667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337748" name="Filakit" latitude="11.66667" longitude="38.8" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337771" name="Fichē" latitude="9.8" longitude="38.73333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337853" name="Felege Neway" latitude="6.3" longitude="36.88333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="337864" name="Felana" latitude="9.46498" longitude="42.18447" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338123" name="Golwayn" latitude="6.50727" longitude="45.83493" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338404" name="Duramē" latitude="7.23333" longitude="37.88333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338554" name="Dubti" latitude="11.73292" longitude="41.082" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338670" name="Dolo" latitude="13.49923" longitude="39.63723" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338726" name="Dodola" latitude="6.98333" longitude="39.18333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338832" name="Dire Dawa" latitude="9.59306" longitude="41.86611" country.iso2="ET" feature_code="PPLA" state.geoname_id="444182" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="338998" name="Dīla" latitude="6.41667" longitude="38.31667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339159" name="Dibate" latitude="10.65" longitude="36.21667" country.iso2="ET" feature_code="PPL" state.geoname_id="444181" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339191" name="Dewelē" latitude="11.03472" longitude="42.63139" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339219" name="Dessie" latitude="11.13333" longitude="39.63333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339319" name="Dēra" latitude="8.4" longitude="38.85" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339448" name="Dembī Dolo" latitude="8.53333" longitude="34.8" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339473" name="Dembech’a" latitude="10.55" longitude="37.48333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339551" name="Dejen" latitude="10.16667" longitude="38.13333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339594" name="Degeh Bur" latitude="8.22056" longitude="43.55722" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339629" name="Deder" latitude="9.31168" longitude="41.44301" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339666" name="Bishoftu" latitude="8.75225" longitude="38.97846" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339671" name="Debre Werk’" latitude="10.66667" longitude="38.16667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339686" name="Debre Tabor" latitude="11.85" longitude="38.01667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339692" name="Debre Sīna" latitude="9.84752" longitude="39.76027" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339708" name="Debre Mark’os" latitude="10.35" longitude="37.73333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339734" name="Debre Birhan" latitude="9.67954" longitude="39.53262" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339823" name="Debark’" latitude="13.15611" longitude="37.89806" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="339846" name="Dayē" latitude="9.88333" longitude="38.26667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340008" name="Dangila" latitude="11.26667" longitude="36.83333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340358" name="Dabat" latitude="12.98417" longitude="37.765" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340573" name="Ciro" latitude="7.83333" longitude="38.23333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340754" name="Chinahsen" latitude="9.50619" longitude="42.60938" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340787" name="Ch’iko" latitude="6.58333" longitude="38.33333" country.iso2="ET" feature_code="PPL" state.geoname_id="8299784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340799" name="Sifra" latitude="11.60462" longitude="40.01662" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340897" name="Ch’ench’a" latitude="6.25" longitude="37.56667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="340938" name="Chelenko" latitude="9.39749" longitude="41.56104" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="341297" name="Butajīra" latitude="8.11667" longitude="38.36667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="341397" name="Burē" latitude="10.7" longitude="37.06667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="341742" name="Bonga" latitude="7.28889" longitude="36.24167" country.iso2="ET" feature_code="PPLA" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="341877" name="Bodītī" latitude="6.96667" longitude="37.86667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342190" name="Bichena" latitude="10.45" longitude="38.2" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342445" name="Bale Hawassa" latitude="6.919" longitude="37.529" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342478" name="Bek’ojī" latitude="7.53333" longitude="39.25" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342558" name="Bedēsa" latitude="6.83333" longitude="38.08333" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342559" name="Bedēsa" latitude="8.9" longitude="40.78333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342567" name="Bedelē" latitude="8.456" longitude="36.35302" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342641" name="Batī" latitude="11.19152" longitude="40.01675" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342788" name="Bambesi" latitude="9.75" longitude="34.73333" country.iso2="ET" feature_code="PPL" state.geoname_id="444181" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342856" name="Bako" latitude="5.78333" longitude="36.56667" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342884" name="Bahir Dar" latitude="11.59364" longitude="37.39077" country.iso2="ET" feature_code="PPLA" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="342965" name="Babīlē" latitude="9.22556" longitude="42.33222" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343050" name="Āykel" latitude="12.55" longitude="37.06667" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343081" name="Āyana" latitude="9.88333" longitude="36.61667" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343134" name="Āwash" latitude="8.99364" longitude="40.16637" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343137" name="Awasa" latitude="7.06205" longitude="38.47635" country.iso2="ET" feature_code="PPLA" state.geoname_id="8299784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343244" name="Āt’aye" latitude="10.35028" longitude="39.93626" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343292" name="Āsosa" latitude="10.06667" longitude="34.53333" country.iso2="ET" feature_code="PPLA" state.geoname_id="444181" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343370" name="Āsela" latitude="7.95" longitude="39.13333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343402" name="Āsbe Teferī" latitude="9.08569" longitude="40.86708" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343409" name="Asaita" latitude="11.56838" longitude="41.43869" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343413" name="Āsasa" latitude="7.1" longitude="39.2" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343562" name="Arerti" latitude="13.95" longitude="40.66667" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343593" name="Āreka" latitude="7.06667" longitude="37.7" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343663" name="Arba Minch" latitude="6.03333" longitude="37.55" country.iso2="ET" feature_code="PPL" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343749" name="Ārabī" latitude="9.96278" longitude="42.49278" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="343759" name="Ara Ali" latitude="5.96667" longitude="41.03333" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344102" name="Amba Giorgis" latitude="12.76889" longitude="37.62389" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344267" name="‘Alem T’ēna" latitude="8.3" longitude="38.95" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344272" name="‘Alem Ketema" latitude="10.08333" longitude="39.03333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344282" name="‘Alemaya" latitude="9.39334" longitude="42.00967" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344357" name="Alamata" latitude="12.416" longitude="39.55971" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344420" name="Aksum" latitude="14.12109" longitude="38.72337" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344620" name="Hagere Maryam" latitude="5.63418" longitude="38.23603" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344661" name="Āgaro" latitude="7.85" longitude="36.65" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344797" name="Adwa" latitude="14.16347" longitude="38.89924" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344923" name="Ādīs Zemen" latitude="12.11667" longitude="37.78333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344928" name="Ādīs K’idamē" latitude="11.08333" longitude="36.88333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344976" name="Ādīs ‘Alem" latitude="9.03333" longitude="38.4" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="344979" name="Addis Ababa" latitude="9.02497" longitude="38.74689" country.iso2="ET" feature_code="PPLC" state.geoname_id="444178" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="345149" name="Ādīgrat" latitude="14.277" longitude="39.462" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="345353" name="Ādēt" latitude="11.26667" longitude="37.48333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="345704" name="Abomsa" latitude="9.98333" longitude="39.98333" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="345731" name="Ābīy Ādī" latitude="13.56083" longitude="38.97389" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="345818" name="Ābderafī" latitude="13.73333" longitude="36.45" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="345902" name="Abala" latitude="14.23333" longitude="37" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="444998" name="Qorof" latitude="6.58222" longitude="46.43333" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="6311119" name="Kahandhale" latitude="5.75279" longitude="45.64603" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="6311120" name="Lasoano" latitude="6.25532" longitude="45.3853" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="6311121" name="Neefkuceliye" latitude="6.55459" longitude="45.38992" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="6311122" name="Yamarugley" latitude="6.80768" longitude="46.08482" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="6641073" name="Duuban" latitude="6.67985" longitude="46.06619" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="6913519" name="Samara" latitude="11.79342" longitude="41.00578" country.iso2="ET" feature_code="PPLA" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="7910079" name="Sodo" latitude="6.86" longitude="37.76159" country.iso2="ET" feature_code="PPLA" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="8620932" name="Kobo" latitude="10.02798" longitude="39.8528" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="8643798" name="Arsi Negele" latitude="7.3547" longitude="38.67465" country.iso2="ET" feature_code="PPLA3" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="10239401" name="Digih Habar Es" latitude="6.44258" longitude="45.98329" country.iso2="ET" feature_code="PPL" state.geoname_id="444186" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="11048860" name="Chagni" latitude="10.95627" longitude="36.50456" country.iso2="ET" feature_code="PPLL" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="11048861" name="Shendi" latitude="10.64061" longitude="36.94684" country.iso2="ET" feature_code="PPLL" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640444" name="Burayu" latitude="9.03528" longitude="38.66083" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640445" name="Guder" latitude="8.97054" longitude="37.76117" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640446" name="May Cadera" latitude="14.07294" longitude="36.56828" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640447" name="Mehoni" latitude="12.79881" longitude="39.64448" country.iso2="ET" feature_code="PPL" state.geoname_id="444179" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640449" name="Shinshicho" latitude="7.20556" longitude="37.77778" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640451" name="Wonji" latitude="8.4541" longitude="39.21752" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640452" name="Worabe" latitude="7.85257" longitude="38.18529" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640453" name="Adebaye" latitude="14.20226" longitude="36.75955" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640454" name="Damboya" latitude="7.34813" longitude="37.95063" country.iso2="ET" feature_code="PPL" state.geoname_id="12902749" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640455" name="Ginja Bet" latitude="10.85029" longitude="36.89277" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640456" name="Gutin" latitude="9.56561" longitude="36.63569" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640458" name="Kercha" latitude="5.78009" longitude="38.40887" country.iso2="ET" feature_code="PPL" state.geoname_id="444185" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640459" name="Wacha" latitude="7.15109" longitude="35.81703" country.iso2="ET" feature_code="PPL" state.geoname_id="12902784" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="12640460" name="Wegeda" latitude="11.21566" longitude="38.36452" country.iso2="ET" feature_code="PPL" state.geoname_id="444180" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308373" name="Dimtu" latitude="6.92969" longitude="38.12513" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308374" name="Badessa" latitude="6.8773" longitude="37.93619" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308375" name="Bombe" latitude="7.13799" longitude="37.58195" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308376" name="Gununo" latitude="6.92471" longitude="37.65263" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308378" name="Halale" latitude="6.75249" longitude="37.34174" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308380" name="Baqulo Sanyo" latitude="6.83128" longitude="37.62125" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308381" name="Lasho" latitude="6.78534" longitude="37.47323" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308383" name="Tebela" latitude="6.70608" longitude="37.76966" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308384" name="Paracho" latitude="6.66201" longitude="37.83818" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308386" name="Hobicha Bada" latitude="6.7648" longitude="37.87528" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308387" name="Shanto" latitude="7.02355" longitude="37.86084" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13308391" name="Bitana" latitude="6.96602" longitude="38.03423" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13512920" name="Selamber" latitude="6.47777" longitude="37.46228" country.iso2="ET" feature_code="PPLA3" state.geoname_id="12902766" timezone="Africa/Addis_Ababa" />
+  <City geoname_id="13712885" name="Dedebit" latitude="14.06997" longitude="37.76265" country.iso2="ET" feature_code="PPL" state.geoname_id="444187" timezone="Africa/Addis_Ababa" />
+</SeedData>

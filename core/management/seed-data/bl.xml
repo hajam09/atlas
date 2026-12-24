@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="3578476" name="Saint Barthelemy" iso2="BL" iso3="BLM" numeric_code="652" currency.code="EUR" capital="Gustavia" continent="NA" dialling_code="590" languages="fr" timezones="America/St_Barthelemy" />
+  <City geoname_id="3579132" name="Gustavia" latitude="17.895" longitude="-62.851" country.iso2="BL" feature_code="PPLC" timezone="America/St_Barthelemy" />
+</SeedData>

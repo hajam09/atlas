@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AWG" name="Aruban Florin" />
+  <Country geoname_id="3577279" name="Aruba" iso2="AW" iso3="ABW" numeric_code="533" currency.code="AWG" capital="Oranjestad" continent="NA" dialling_code="297" languages="nl-AW,pap,es,en" timezones="America/Aruba" />
+  <City geoname_id="3577061" name="Washington" latitude="12.55837" longitude="-70.03816" country.iso2="AW" feature_code="PPLX" timezone="America/Aruba" />
+  <City geoname_id="3577072" name="Tanki Leendert" latitude="12.53914" longitude="-70.02004" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577089" name="San Nicolas" latitude="12.43624" longitude="-69.90713" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577102" name="Santa Cruz" latitude="12.50953" longitude="-69.98094" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577107" name="Savaneta" latitude="12.45026" longitude="-69.93811" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577136" name="Pos Chiquito" latitude="12.46497" longitude="-69.96233" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577150" name="Paradera" latitude="12.5351" longitude="-70.00688" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577152" name="Palm Beach" latitude="12.56847" longitude="-70.03887" country.iso2="AW" feature_code="PPLX" timezone="America/Aruba" />
+  <City geoname_id="3577154" name="Oranjestad" latitude="12.52398" longitude="-70.02703" country.iso2="AW" feature_code="PPLC" timezone="America/Aruba" />
+  <City geoname_id="3577159" name="Noord" latitude="12.56596" longitude="-70.03198" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="3577164" name="Moco" latitude="12.55134" longitude="-70.00843" country.iso2="AW" feature_code="PPLX" timezone="America/Aruba" />
+  <City geoname_id="3577256" name="Butucu" latitude="12.47246" longitude="-69.91439" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="9179507" name="Malmok" latitude="12.60087" longitude="-70.05064" country.iso2="AW" feature_code="PPL" timezone="America/Aruba" />
+  <City geoname_id="11972427" name="Alto Vista" latitude="12.5705" longitude="-70.01912" country.iso2="AW" feature_code="PPLX" timezone="America/Aruba" />
+</SeedData>

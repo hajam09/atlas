@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="GBP" name="Pound Sterling" />
+  <Country geoname_id="3042362" name="Guernsey" iso2="GG" iso3="GGY" numeric_code="831" currency.code="GBP" capital="St Peter Port" continent="EU" dialling_code="+44-1481" languages="en,nrf" timezones="Europe/Guernsey" />
+  <State geoname_id="6417213" name="St Pierre du Bois" country.iso2="GG" code="GG.6417213" type="ADM1" latitude="49.44556" longitude="-2.64361" />
+  <State geoname_id="6417214" name="Torteval" country.iso2="GG" code="GG.6417214" type="ADM1" latitude="49.42966" longitude="-2.66565" />
+  <State geoname_id="6417215" name="Saint Saviour" country.iso2="GG" code="GG.6417215" type="ADM1" latitude="49.44972" longitude="-2.62389" />
+  <State geoname_id="6417223" name="Forest" country.iso2="GG" code="GG.6417223" type="ADM1" latitude="49.42583" longitude="-2.59194" />
+  <State geoname_id="6417224" name="St Martin" country.iso2="GG" code="GG.6417224" type="ADM1" latitude="49.43333" longitude="-2.55722" />
+  <State geoname_id="6417226" name="Saint Andrew" country.iso2="GG" code="GG.6417226" type="ADM1" latitude="49.44778" longitude="-2.57361" />
+  <State geoname_id="6417228" name="St Peter Port" country.iso2="GG" code="GG.6417228" type="ADM1" latitude="49.46" longitude="-2.55194" />
+  <State geoname_id="6417229" name="Castel" country.iso2="GG" code="GG.6417229" type="ADM1" latitude="49.465" longitude="-2.59361" />
+  <State geoname_id="6417230" name="Vale" country.iso2="GG" code="GG.6417230" type="ADM1" latitude="49.49361" longitude="-2.52833" />
+  <State geoname_id="6417233" name="St Sampson" country.iso2="GG" code="GG.6417233" type="ADM1" latitude="49.48194" longitude="-2.53722" />
+  <State geoname_id="8989934" name="Alderney" country.iso2="GG" code="GG.8989934" type="ADM1" latitude="49.71677" longitude="-2.19851" />
+  <City geoname_id="3042274" name="Torteval" latitude="49.43333" longitude="-2.65" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417214" timezone="Europe/Guernsey" />
+  <City geoname_id="3042286" name="Saint Sampson" latitude="49.48389" longitude="-2.52333" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417233" timezone="Europe/Guernsey" />
+  <City geoname_id="3042287" name="Saint Peter Port" latitude="49.45981" longitude="-2.53527" country.iso2="GG" feature_code="PPLC" state.geoname_id="6417228" timezone="Europe/Guernsey" />
+  <City geoname_id="3042289" name="St Anne" latitude="49.71549" longitude="-2.20757" country.iso2="GG" feature_code="PPLA" state.geoname_id="8989934" timezone="Europe/Guernsey" />
+  <City geoname_id="6424194" name="Saint Saviour" latitude="49.45694" longitude="-2.63583" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417215" timezone="Europe/Guernsey" />
+  <City geoname_id="6692239" name="Castel" latitude="49.46757" longitude="-2.60015" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417229" timezone="Europe/Guernsey" />
+  <City geoname_id="6692240" name="Saint Andrew" latitude="49.44389" longitude="-2.58018" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417226" timezone="Europe/Guernsey" />
+  <City geoname_id="6696201" name="Sark" latitude="49.43331" longitude="-2.35622" country.iso2="GG" feature_code="PPL" timezone="Europe/Guernsey" />
+  <City geoname_id="6696773" name="St Martin" latitude="49.43713" longitude="-2.55479" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417224" timezone="Europe/Guernsey" />
+  <City geoname_id="13527037" name="Vale Parish" latitude="49.4944" longitude="-2.5179" country.iso2="GG" feature_code="PPLA5" timezone="Europe/Guernsey" />
+  <City geoname_id="13527040" name="Forest Parish" latitude="49.42983" longitude="-2.60168" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417223" timezone="Europe/Guernsey" />
+  <City geoname_id="13527042" name="Saint Pierre du Bois Parish" latitude="49.45399" longitude="-2.63808" country.iso2="GG" feature_code="PPLA" state.geoname_id="6417213" timezone="Europe/Guernsey" />
+</SeedData>

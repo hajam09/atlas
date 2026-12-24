@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="NAD" name="Namibia Dollar" />
+  <Country geoname_id="3355338" name="Namibia" iso2="NA" iso3="NAM" numeric_code="516" currency.code="NAD" capital="Windhoek" continent="AF" dialling_code="264" languages="en-NA,af,de,hz,naq" timezones="Africa/Windhoek" neighbours.iso2="ZA,BW,ZM,AO" latitude="-22" longitude="17" />
+  <State geoname_id="1090052" name="Zambezi Region" country.iso2="NA" code="NA.28" type="ADM1" latitude="-17.83333" longitude="23.75" />
+  <State geoname_id="3352137" name="Khomas Region" country.iso2="NA" code="NA.21" type="ADM1" latitude="-22.75" longitude="17.08333" />
+  <State geoname_id="3371199" name="Erongo Region" country.iso2="NA" code="NA.29" type="ADM1" latitude="-22.08333" longitude="15.33333" />
+  <State geoname_id="3371200" name="Hardap Region" country.iso2="NA" code="NA.30" type="ADM1" latitude="-24.5" longitude="17.25" />
+  <State geoname_id="3371201" name="Karas Region" country.iso2="NA" code="NA.31" type="ADM1" latitude="-27" longitude="17.5" />
+  <State geoname_id="3371202" name="Kunene Region" country.iso2="NA" code="NA.32" type="ADM1" latitude="-19.41667" longitude="13.75" />
+  <State geoname_id="3371203" name="Ohangwena Region" country.iso2="NA" code="NA.33" type="ADM1" latitude="-17.58333" longitude="16.75" />
+  <State geoname_id="3371205" name="Omaheke Region" country.iso2="NA" code="NA.35" type="ADM1" latitude="-21.75" longitude="19.41667" />
+  <State geoname_id="3371206" name="Omusati Region" country.iso2="NA" code="NA.36" type="ADM1" latitude="-18.33333" longitude="14.83333" />
+  <State geoname_id="3371207" name="Oshana Region" country.iso2="NA" code="NA.37" type="ADM1" latitude="-18.5" longitude="15.75" />
+  <State geoname_id="3371208" name="Oshikoto Region" country.iso2="NA" code="NA.38" type="ADM1" latitude="-18.5" longitude="17.08333" />
+  <State geoname_id="3371209" name="Otjozondjupa Region" country.iso2="NA" code="NA.39" type="ADM1" latitude="-20.33333" longitude="18" />
+  <State geoname_id="8693188" name="Kavango East" country.iso2="NA" code="NA.40" type="ADM1" latitude="-18.33333" longitude="20.58333" />
+  <State geoname_id="8693189" name="Kavango West" country.iso2="NA" code="NA.41" type="ADM1" latitude="-18.25" longitude="18.91667" />
+  <City geoname_id="876747" name="Tsumkwe" latitude="-19.59363" longitude="20.50203" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="876961" name="Ndiyona" latitude="-18.03892" longitude="20.70058" country.iso2="NA" feature_code="PPL" state.geoname_id="8693188" timezone="Africa/Windhoek" />
+  <City geoname_id="877130" name="Linyanti" latitude="-18.07229" longitude="24.01566" country.iso2="NA" feature_code="PPL" state.geoname_id="1090052" timezone="Africa/Windhoek" />
+  <City geoname_id="877178" name="Katima Mulilo" latitude="-17.50467" longitude="24.27574" country.iso2="NA" feature_code="PPLA" state.geoname_id="1090052" timezone="Africa/Windhoek" />
+  <City geoname_id="877338" name="Bukalo" latitude="-17.71799" longitude="24.53049" country.iso2="NA" feature_code="PPL" state.geoname_id="1090052" timezone="Africa/Windhoek" />
+  <City geoname_id="877349" name="Bagani" latitude="-18.11065" longitude="21.61645" country.iso2="NA" feature_code="PPL" state.geoname_id="1090052" timezone="Africa/Windhoek" />
+  <City geoname_id="3352083" name="Witvlei" latitude="-22.41039" longitude="18.49359" country.iso2="NA" feature_code="PPL" state.geoname_id="3371205" timezone="Africa/Windhoek" />
+  <City geoname_id="3352136" name="Windhoek" latitude="-22.55941" longitude="17.08323" country.iso2="NA" feature_code="PPLC" state.geoname_id="3352137" timezone="Africa/Windhoek" />
+  <City geoname_id="3352263" name="Warmbad" latitude="-28.44611" longitude="18.73569" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3352461" name="Usakos" latitude="-22.00219" longitude="15.58601" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3352523" name="Uis" latitude="-21.2177" longitude="14.86569" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3352593" name="Tsumeb" latitude="-19.24842" longitude="17.71345" country.iso2="NA" feature_code="PPL" state.geoname_id="3371208" timezone="Africa/Windhoek" />
+  <City geoname_id="3352604" name="Tsintsabis" latitude="-18.76936" longitude="17.9629" country.iso2="NA" feature_code="PPL" state.geoname_id="3371208" timezone="Africa/Windhoek" />
+  <City geoname_id="3352609" name="Tses" latitude="-25.88489" longitude="18.12469" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3352636" name="Tsandi" latitude="-17.74292" longitude="14.88575" country.iso2="NA" feature_code="PPL" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="3352844" name="Swakopmund" latitude="-22.67842" longitude="14.52663" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3352934" name="Stampriet" latitude="-24.34494" longitude="18.40464" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3353172" name="Sesfontein" latitude="-19.12279" longitude="13.6205" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3353231" name="Schlip" latitude="-24.04631" longitude="17.12844" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3353383" name="Rundu" latitude="-17.91796" longitude="19.77314" country.iso2="NA" feature_code="PPLA" state.geoname_id="8693188" timezone="Africa/Windhoek" />
+  <City geoname_id="3353400" name="Ruacana" latitude="-17.42817" longitude="14.41504" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3353540" name="Rehoboth" latitude="-23.317" longitude="17.09" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3353715" name="Outjo" latitude="-20.10691" longitude="16.15415" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3353811" name="Otjiwarongo" latitude="-20.46369" longitude="16.64772" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3353863" name="Otjinene" latitude="-21.13889" longitude="18.7836" country.iso2="NA" feature_code="PPL" state.geoname_id="3371205" timezone="Africa/Windhoek" />
+  <City geoname_id="3353871" name="Otjimbingwe" latitude="-22.35536" longitude="16.12883" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3353934" name="Otavi" latitude="-19.63805" longitude="17.33986" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3353962" name="Oshivelo" latitude="-18.61972" longitude="17.16743" country.iso2="NA" feature_code="PPL" state.geoname_id="3371208" timezone="Africa/Windhoek" />
+  <City geoname_id="3353989" name="Oshikuku" latitude="-17.63584" longitude="15.48173" country.iso2="NA" feature_code="PPL" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="3353996" name="Oshikango" latitude="-17.40161" longitude="15.89077" country.iso2="NA" feature_code="PPL" state.geoname_id="3371203" timezone="Africa/Windhoek" />
+  <City geoname_id="3354021" name="Oshakati" latitude="-17.78833" longitude="15.70436" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371207" timezone="Africa/Windhoek" />
+  <City geoname_id="3354071" name="Oranjemund" latitude="-28.55153" longitude="16.42728" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3354077" name="Opuwo" latitude="-18.06068" longitude="13.83998" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3354130" name="Oniipa" latitude="-17.91667" longitude="16.03333" country.iso2="NA" feature_code="PPL" state.geoname_id="3371208" timezone="Africa/Windhoek" />
+  <City geoname_id="3354147" name="Ongwediva" latitude="-17.77198" longitude="15.76564" country.iso2="NA" feature_code="PPL" state.geoname_id="3371207" timezone="Africa/Windhoek" />
+  <City geoname_id="3354170" name="Ongenga" latitude="-17.44165" longitude="15.67389" country.iso2="NA" feature_code="PPL" state.geoname_id="3371203" timezone="Africa/Windhoek" />
+  <City geoname_id="3354178" name="Ongandjera" latitude="-17.87847" longitude="15.06961" country.iso2="NA" feature_code="PPL" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="3354247" name="Ondangwa" latitude="-17.90824" longitude="15.98037" country.iso2="NA" feature_code="PPL" state.geoname_id="3371207" timezone="Africa/Windhoek" />
+  <City geoname_id="3354367" name="Omuthiya" latitude="-18.36463" longitude="16.58146" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371208" timezone="Africa/Windhoek" />
+  <City geoname_id="3354399" name="Omungwelume" latitude="-17.50684" longitude="15.63421" country.iso2="NA" feature_code="PPL" state.geoname_id="3371203" timezone="Africa/Windhoek" />
+  <City geoname_id="3354445" name="Omitara" latitude="-22.28979" longitude="18.00847" country.iso2="NA" feature_code="PPL" state.geoname_id="3371205" timezone="Africa/Windhoek" />
+  <City geoname_id="3354518" name="Omawewozonyanda" latitude="-21.60065" longitude="19.41752" country.iso2="NA" feature_code="PPL" state.geoname_id="3371205" timezone="Africa/Windhoek" />
+  <City geoname_id="3354540" name="Omaruru" latitude="-21.42403" longitude="15.94611" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3354650" name="Ekongo" latitude="-17.56667" longitude="17.21667" country.iso2="NA" feature_code="PPL" state.geoname_id="3371203" timezone="Africa/Windhoek" />
+  <City geoname_id="3354654" name="Okondjatu" latitude="-20.98168" longitude="18.22422" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3354676" name="Okombahe" latitude="-21.358" longitude="15.37748" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3354850" name="Okalongo" latitude="-17.44006" longitude="15.33234" country.iso2="NA" feature_code="PPL" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="3354876" name="Okakarara" latitude="-20.58755" longitude="17.45942" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3354897" name="Okahao" latitude="-17.88758" longitude="15.06677" country.iso2="NA" feature_code="PPLA2" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="3354898" name="Okahandja" latitude="-21.98141" longitude="16.9029" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3354965" name="Ogongo" latitude="-17.67866" longitude="15.29608" country.iso2="NA" feature_code="PPL" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="3355099" name="Noordoewer" latitude="-28.71817" longitude="17.62147" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3355137" name="Nkurenkuru" latitude="-17.64182" longitude="18.61966" country.iso2="NA" feature_code="PPLA" state.geoname_id="8693189" timezone="Africa/Windhoek" />
+  <City geoname_id="3355595" name="Mariental" latitude="-24.62705" longitude="17.96471" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3355624" name="Maltahöhe" latitude="-24.83923" longitude="16.9859" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3355672" name="Lüderitz" latitude="-26.64807" longitude="15.15383" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3355748" name="Leonardville" latitude="-23.50462" longitude="18.7912" country.iso2="NA" feature_code="PPL" state.geoname_id="3371205" timezone="Africa/Windhoek" />
+  <City geoname_id="3356049" name="Koës" latitude="-25.93091" longitude="19.12814" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3356213" name="Khorixas" latitude="-20.37711" longitude="14.96203" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3356264" name="Keetmanshoop" latitude="-26.57654" longitude="18.13359" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3356294" name="Katutura" latitude="-22.52306" longitude="17.06028" country.iso2="NA" feature_code="PPLX" state.geoname_id="3352137" timezone="Africa/Windhoek" />
+  <City geoname_id="3356332" name="Karibib" latitude="-21.93554" longitude="15.85654" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3356343" name="Karasburg" latitude="-28.01658" longitude="18.74797" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3356469" name="Kamanjab" latitude="-19.62882" longitude="14.8452" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3356477" name="Kalkrand" latitude="-24.07367" longitude="17.58635" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3356487" name="Kalkfeld" latitude="-20.88719" longitude="16.19038" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3356802" name="Hoachanas" latitude="-23.92109" longitude="18.05328" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3356832" name="Henties Bay" latitude="-22.11609" longitude="14.28394" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3357074" name="Grünau" latitude="-27.7337" longitude="18.38012" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3357114" name="Grootfontein" latitude="-19.57328" longitude="18.1003" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="3357124" name="Groot Aub" latitude="-22.9385" longitude="17.19534" country.iso2="NA" feature_code="PPL" state.geoname_id="3352137" timezone="Africa/Windhoek" />
+  <City geoname_id="3357234" name="Gochas" latitude="-24.85762" longitude="18.80137" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3357247" name="Gobabis" latitude="-22.45338" longitude="18.97159" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371205" timezone="Africa/Windhoek" />
+  <City geoname_id="3357293" name="Gibeon" latitude="-25.12213" longitude="17.76935" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3357509" name="Fransfontein" latitude="-20.21234" longitude="15.01473" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="3357804" name="Eenhana" latitude="-17.48535" longitude="16.3294" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371203" timezone="Africa/Windhoek" />
+  <City geoname_id="3358416" name="Bethanie" latitude="-26.49958" longitude="17.1599" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3358422" name="Berseba" latitude="-25.9969" longitude="17.76817" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3358522" name="Aus" latitude="-26.66557" longitude="16.26109" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3358610" name="Aroab" latitude="-26.79744" longitude="19.6527" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3358633" name="Ariamsvlei" latitude="-28.11895" longitude="19.83612" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="3358666" name="Aranos" latitude="-24.14126" longitude="19.11754" country.iso2="NA" feature_code="PPL" state.geoname_id="3371200" timezone="Africa/Windhoek" />
+  <City geoname_id="3358670" name="Arandis" latitude="-22.41749" longitude="14.97385" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3359638" name="Walvis Bay" latitude="-22.9575" longitude="14.50528" country.iso2="NA" feature_code="PPL" state.geoname_id="3371199" timezone="Africa/Windhoek" />
+  <City geoname_id="3371197" name="Outapi" latitude="-17.50375" longitude="14.98383" country.iso2="NA" feature_code="PPLA" state.geoname_id="3371206" timezone="Africa/Windhoek" />
+  <City geoname_id="7116015" name="Rosh Pinah" latitude="-27.96605" longitude="16.76136" country.iso2="NA" feature_code="PPLL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="10175820" name="Okanguati" latitude="-17.43639" longitude="13.27324" country.iso2="NA" feature_code="PPL" state.geoname_id="3371202" timezone="Africa/Windhoek" />
+  <City geoname_id="11048946" name="Divundu" latitude="-18.0973" longitude="21.54752" country.iso2="NA" feature_code="PPLX" state.geoname_id="8693188" timezone="Africa/Windhoek" />
+  <City geoname_id="12718702" name="Aussenkehr" latitude="-28.36274" longitude="17.41272" country.iso2="NA" feature_code="PPL" state.geoname_id="3371201" timezone="Africa/Windhoek" />
+  <City geoname_id="12718704" name="Helao Nafidi" latitude="-17.39321" longitude="15.89107" country.iso2="NA" feature_code="PPL" state.geoname_id="3371203" timezone="Africa/Windhoek" />
+  <City geoname_id="12718705" name="Ondangwa East" latitude="-17.93021" longitude="16.0172" country.iso2="NA" feature_code="PPL" state.geoname_id="3371208" timezone="Africa/Windhoek" />
+  <City geoname_id="12718706" name="Osire" latitude="-21.07391" longitude="17.36599" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+  <City geoname_id="12718707" name="Otjituuo" latitude="-19.6409" longitude="18.59454" country.iso2="NA" feature_code="PPL" state.geoname_id="3371209" timezone="Africa/Windhoek" />
+</SeedData>

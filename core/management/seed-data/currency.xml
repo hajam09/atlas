@@ -1,0 +1,158 @@
+<SeedData>
+    <Currency code="AED" name="UAE Dirham"/>
+    <Currency code="AFN" name="Afghani"/>
+    <Currency code="ALL" name="Lek"/>
+    <Currency code="ANG" name="Guilder"/>
+    <Currency code="AMD" name="Armenian Dram"/>
+    <Currency code="AOA" name="Kwanza"/>
+    <Currency code="ARS" name="Argentine Peso"/>
+    <Currency code="AUD" name="Australian Dollar"/>
+    <Currency code="AWG" name="Aruban Florin"/>
+    <Currency code="AZN" name="Azerbaijan Manat"/>
+    <Currency code="BAM" name="Convertible Mark"/>
+    <Currency code="BBD" name="Barbados Dollar"/>
+    <Currency code="BDT" name="Taka"/>
+    <Currency code="BGN" name="Bulgarian Lev"/>
+    <Currency code="BHD" name="Bahraini Dinar"/>
+    <Currency code="BIF" name="Burundi Franc"/>
+    <Currency code="BMD" name="Bermudian Dollar"/>
+    <Currency code="BND" name="Brunei Dollar"/>
+    <Currency code="BOB" name="Boliviano"/>
+    <Currency code="BRL" name="Brazilian Real"/>
+    <Currency code="BSD" name="Bahamian Dollar"/>
+    <Currency code="BTN" name="Ngultrum"/>
+    <Currency code="BWP" name="Pula"/>
+    <Currency code="BYN" name="Belarusian Ruble"/>
+    <Currency code="BZD" name="Belize Dollar"/>
+    <Currency code="CAD" name="Canadian Dollar"/>
+    <Currency code="CDF" name="Congolese Franc"/>
+    <Currency code="CHF" name="Swiss Franc"/>
+    <Currency code="CLP" name="Chilean Peso"/>
+    <Currency code="CNY" name="Yuan Renminbi"/>
+    <Currency code="COP" name="Colombian Peso"/>
+    <Currency code="CRC" name="Costa Rican Colon"/>
+    <Currency code="CUP" name="Cuban Peso"/>
+    <Currency code="CVE" name="Cabo Verde Escudo"/>
+    <Currency code="CZK" name="Czech Koruna"/>
+    <Currency code="DJF" name="Djibouti Franc"/>
+    <Currency code="DKK" name="Danish Krone"/>
+    <Currency code="DOP" name="Dominican Peso"/>
+    <Currency code="DZD" name="Algerian Dinar"/>
+    <Currency code="EGP" name="Egyptian Pound"/>
+    <Currency code="ERN" name="Nakfa"/>
+    <Currency code="ETB" name="Ethiopian Birr"/>
+    <Currency code="EUR" name="Euro"/>
+    <Currency code="FJD" name="Fiji Dollar"/>
+    <Currency code="FKP" name="Falkland Islands Pound"/>
+    <Currency code="GBP" name="Pound Sterling"/>
+    <Currency code="GEL" name="Lari"/>
+    <Currency code="GHS" name="Ghana Cedi"/>
+    <Currency code="GIP" name="Gibraltar Pound"/>
+    <Currency code="GMD" name="Dalasi"/>
+    <Currency code="GNF" name="Guinean Franc"/>
+    <Currency code="GTQ" name="Quetzal"/>
+    <Currency code="GYD" name="Guyana Dollar"/>
+    <Currency code="HKD" name="Hong Kong Dollar"/>
+    <Currency code="HNL" name="Lempira"/>
+    <Currency code="HTG" name="Gourde"/>
+    <Currency code="HUF" name="Forint"/>
+    <Currency code="IDR" name="Rupiah"/>
+    <Currency code="ILS" name="New Israeli Sheqel"/>
+    <Currency code="INR" name="Indian Rupee"/>
+    <Currency code="IQD" name="Iraqi Dinar"/>
+    <Currency code="IRR" name="Iranian Rial"/>
+    <Currency code="ISK" name="Iceland Krona"/>
+    <Currency code="JMD" name="Jamaican Dollar"/>
+    <Currency code="JOD" name="Jordanian Dinar"/>
+    <Currency code="JPY" name="Yen"/>
+    <Currency code="KES" name="Kenyan Shilling"/>
+    <Currency code="KGS" name="Som"/>
+    <Currency code="KHR" name="Riel"/>
+    <Currency code="KMF" name="Comorian Franc"/>
+    <Currency code="KPW" name="North Korean Won"/>
+    <Currency code="KRW" name="Won"/>
+    <Currency code="KWD" name="Kuwaiti Dinar"/>
+    <Currency code="KYD" name="Cayman Islands Dollar"/>
+    <Currency code="KZT" name="Tenge"/>
+    <Currency code="LAK" name="Lao Kip"/>
+    <Currency code="LBP" name="Lebanese Pound"/>
+    <Currency code="LKR" name="Sri Lanka Rupee"/>
+    <Currency code="LRD" name="Liberian Dollar"/>
+    <Currency code="LSL" name="Loti"/>
+    <Currency code="LYD" name="Libyan Dinar"/>
+    <Currency code="MAD" name="Moroccan Dirham"/>
+    <Currency code="MDL" name="Moldovan Leu"/>
+    <Currency code="MGA" name="Malagasy Ariary"/>
+    <Currency code="MKD" name="Denar"/>
+    <Currency code="MMK" name="Kyat"/>
+    <Currency code="MNT" name="Tugrik"/>
+    <Currency code="MOP" name="Pataca"/>
+    <Currency code="MRU" name="Ouguiya"/>
+    <Currency code="MUR" name="Mauritius Rupee"/>
+    <Currency code="MVR" name="Rufiyaa"/>
+    <Currency code="MWK" name="Malawi Kwacha"/>
+    <Currency code="MXN" name="Mexican Peso"/>
+    <Currency code="MYR" name="Malaysian Ringgit"/>
+    <Currency code="MZN" name="Mozambique Metical"/>
+    <Currency code="NAD" name="Namibia Dollar"/>
+    <Currency code="NGN" name="Naira"/>
+    <Currency code="NIO" name="Cordoba Oro"/>
+    <Currency code="NOK" name="Norwegian Krone"/>
+    <Currency code="NPR" name="Nepalese Rupee"/>
+    <Currency code="NZD" name="New Zealand Dollar"/>
+    <Currency code="OMR" name="Rial Omani"/>
+    <Currency code="PAB" name="Balboa"/>
+    <Currency code="PEN" name="Sol"/>
+    <Currency code="PGK" name="Kina"/>
+    <Currency code="PHP" name="Philippine Peso"/>
+    <Currency code="PKR" name="Pakistan Rupee"/>
+    <Currency code="PLN" name="Zloty"/>
+    <Currency code="PYG" name="Guarani"/>
+    <Currency code="QAR" name="Qatari Rial"/>
+    <Currency code="RON" name="Romanian Leu"/>
+    <Currency code="RSD" name="Serbian Dinar"/>
+    <Currency code="RUB" name="Russian Ruble"/>
+    <Currency code="RWF" name="Rwanda Franc"/>
+    <Currency code="SAR" name="Saudi Riyal"/>
+    <Currency code="SBD" name="Solomon Islands Dollar"/>
+    <Currency code="SCR" name="Seychelles Rupee"/>
+    <Currency code="SDG" name="Sudanese Pound"/>
+    <Currency code="SEK" name="Swedish Krona"/>
+    <Currency code="SGD" name="Singapore Dollar"/>
+    <Currency code="SHP" name="Saint Helena Pound"/>
+    <Currency code="SLE" name="Leone"/>
+    <Currency code="SOS" name="Somali Shilling"/>
+    <Currency code="SRD" name="Surinam Dollar"/>
+    <Currency code="SSP" name="South Sudanese Pound"/>
+    <Currency code="STN" name="Dobra"/>
+    <Currency code="SVC" name="El Salvador Colon"/>
+    <Currency code="SYP" name="Syrian Pound"/>
+    <Currency code="SZL" name="Lilangeni"/>
+    <Currency code="THB" name="Baht"/>
+    <Currency code="TJS" name="Somoni"/>
+    <Currency code="TMT" name="Turkmenistan Manat"/>
+    <Currency code="TND" name="Tunisian Dinar"/>
+    <Currency code="TOP" name="Pa'anga"/>
+    <Currency code="TRY" name="Turkish Lira"/>
+    <Currency code="TTD" name="Trinidad and Tobago Dollar"/>
+    <Currency code="TWD" name="New Taiwan Dollar"/>
+    <Currency code="TZS" name="Tanzanian Shilling"/>
+    <Currency code="UAH" name="Hryvnia"/>
+    <Currency code="UGX" name="Uganda Shilling"/>
+    <Currency code="USD" name="US Dollar"/>
+    <Currency code="UYU" name="Peso Uruguayo"/>
+    <Currency code="UZS" name="Uzbekistan Sum"/>
+    <Currency code="VES" name="Bolívar Soberano"/>
+    <Currency code="VND" name="Dong"/>
+    <Currency code="VUV" name="Vatu"/>
+    <Currency code="WST" name="Tala"/>
+    <Currency code="XAF" name="CFA Franc BEAC"/>
+    <Currency code="XCD" name="East Caribbean Dollar"/>
+    <Currency code="XCG" name="Caribbean Guilder"/>
+    <Currency code="XOF" name="CFA Franc BCEAO"/>
+    <Currency code="XPF" name="CFP Franc"/>
+    <Currency code="YER" name="Yemeni Rial"/>
+    <Currency code="ZAR" name="Rand"/>
+    <Currency code="ZMW" name="Zambian Kwacha"/>
+    <Currency code="ZWG" name="Zimbabwe Gold"/>
+</SeedData>

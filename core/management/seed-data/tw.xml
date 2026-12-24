@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="TWD" name="New Taiwan Dollar" />
+  <Country geoname_id="1668284" name="Taiwan" iso2="TW" iso3="TWN" numeric_code="158" currency.code="TWD" capital="Taipei" continent="AS" dialling_code="886" languages="zh-TW,zh,nan,hak" timezones="Asia/Taipei" latitude="24" longitude="121" />
+  <State geoname_id="7280288" name="Fujian" country.iso2="TW" code="TW.01" type="ADM1" latitude="24.46965" longitude="118.38593" />
+  <State geoname_id="7280289" name="Takao" country.iso2="TW" code="TW.02" type="ADM1" latitude="22.63429" longitude="120.36621" />
+  <State geoname_id="7280290" name="Taipei" country.iso2="TW" code="TW.03" type="ADM1" latitude="24.98473" longitude="121.78432" />
+  <State geoname_id="7280291" name="Taiwan" country.iso2="TW" code="TW.04" type="ADM1" latitude="24.15114" longitude="120.70541" />
+  <City geoname_id="1665196" name="Douliu" latitude="23.70944" longitude="120.54333" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1665221" name="Yongkang" latitude="23.02444" longitude="120.25556" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1665259" name="Yongjing" latitude="23.92148" longitude="120.54594" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1665357" name="Yujing" latitude="23.12493" longitude="120.46138" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1665443" name="Yuanlin" latitude="23.95671" longitude="120.57608" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1665491" name="Yingge" latitude="24.95608" longitude="121.3507" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1665813" name="Wulai" latitude="24.86397" longitude="121.55133" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1665892" name="Wufeng" latitude="24.0637" longitude="120.698" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1666323" name="Citong" latitude="23.75751" longitude="120.49965" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1666476" name="Dongshi" latitude="23.45689" longitude="120.15003" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1666596" name="Donggang" latitude="22.46515" longitude="120.44927" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1666855" name="Caotun" latitude="23.97699" longitude="120.68766" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1667027" name="Toufen" latitude="24.68753" longitude="120.90942" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1667121" name="Tianwei" latitude="23.8927" longitude="120.524" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1667471" name="Tianzhong" latitude="23.85808" longitude="120.5857" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1667982" name="Danshui" latitude="25.17196" longitude="121.4429" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1668295" name="Taitung" latitude="22.75991" longitude="121.14457" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668341" name="Taipei" latitude="25.05306" longitude="121.52639" country.iso2="TW" feature_code="PPLC" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668347" name="Taibao" latitude="23.45944" longitude="120.33222" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668353" name="Xinying" latitude="23.30694" longitude="120.31056" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668355" name="Tainan" latitude="22.99259" longitude="120.20507" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668396" name="Fengyuan" latitude="24.25" longitude="120.71694" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668399" name="Taichung" latitude="24.1469" longitude="120.6839" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668467" name="Daxi" latitude="24.88373" longitude="121.29043" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1668875" name="Shulin" latitude="24.99085" longitude="121.42199" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1669226" name="Shiding" latitude="24.99301" longitude="121.65546" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1669341" name="Shimen" latitude="25.29035" longitude="121.56623" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1669506" name="Shetou" latitude="23.89804" longitude="120.58831" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1669562" name="Shenzhen" latitude="24.95694" longitude="121.01222" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1669792" name="Shanglin" latitude="24.42758" longitude="118.23046" country.iso2="TW" feature_code="PPL" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="1670029" name="Banqiao" latitude="25.01427" longitude="121.46719" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1670106" name="Sanxia" latitude="24.93448" longitude="121.37139" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1670157" name="Sanzhi" latitude="25.25782" longitude="121.50182" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1670264" name="Buzi" latitude="24.21013" longitude="120.5725" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670295" name="Budai" latitude="23.37795" longitude="120.16154" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670310" name="Puli" latitude="23.96639" longitude="120.96952" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670412" name="Pizitou" latitude="23.48556" longitude="120.44472" country.iso2="TW" feature_code="PPLX" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670436" name="Pitou" latitude="23.895" longitude="120.47858" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670481" name="Pingtung" latitude="22.67135" longitude="120.48814" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670516" name="Pinglin" latitude="24.9352" longitude="121.7103" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1670697" name="Beidou" latitude="23.87292" longitude="120.52426" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670826" name="Beigang" latitude="23.5701" longitude="120.30162" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1670909" name="Bade" latitude="24.92981" longitude="121.28372" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1671231" name="Emei" latitude="24.68917" longitude="121.02" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1671444" name="Neili" latitude="24.9725" longitude="121.26139" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1671467" name="Neihu" latitude="25.0815" longitude="121.58809" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1671566" name="Nantou" latitude="23.91566" longitude="120.66387" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1671971" name="Miaoli" latitude="24.56427" longitude="120.82367" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1672228" name="Magong" latitude="23.5654" longitude="119.58627" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1672551" name="Lugu" latitude="23.74639" longitude="120.7525" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1672869" name="Linnei" latitude="23.7615" longitude="120.61885" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1673529" name="Guanshan" latitude="23.04778" longitude="121.16278" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1673816" name="Fengshan" latitude="22.62659" longitude="120.36126" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280289" timezone="Asia/Taipei" />
+  <City geoname_id="1673820" name="Kaohsiung" latitude="22.61626" longitude="120.31333" country.iso2="TW" feature_code="PPLA" state.geoname_id="7280289" timezone="Asia/Taipei" />
+  <City geoname_id="1674199" name="Yilan" latitude="24.757" longitude="121.753" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1674504" name="Hualien City" latitude="23.97694" longitude="121.60444" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1674615" name="Xiulin" latitude="24.12019" longitude="121.6263" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1674828" name="Xindian" latitude="24.96005" longitude="121.53892" country.iso2="TW" feature_code="PPLA3" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1674975" name="Xingang" latitude="23.55736" longitude="120.34603" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1675151" name="Hsinchu" latitude="24.80361" longitude="120.96861" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1675170" name="Jinhu" latitude="24.43944" longitude="118.42111" country.iso2="TW" feature_code="PPL" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="1675232" name="Xiluo" latitude="23.79891" longitude="120.46337" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1675281" name="Xihu" latitude="23.95683" longitude="120.47918" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1675393" name="Xizhi" latitude="25.06615" longitude="121.65985" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1676242" name="Hengchun" latitude="22.00417" longitude="120.74389" country.iso2="TW" feature_code="PPLA3" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1676682" name="Xizhou" latitude="24.27667" longitude="120.68917" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1676888" name="Ershui" latitude="23.80989" longitude="120.61693" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1676909" name="Erlun" latitude="23.77045" longitude="120.4134" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1676914" name="Erlin" latitude="23.90054" longitude="120.3689" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1677053" name="Zhudong" latitude="24.73167" longitude="121.09083" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1677099" name="Zhushan" latitude="23.75551" longitude="120.68203" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1677112" name="Zhubei" latitude="24.83833" longitude="121.00778" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1677183" name="Zhongliao" latitude="24.1139" longitude="120.53944" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1677870" name="Jiufen" latitude="25.10957" longitude="121.84424" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="1678008" name="Jincheng" latitude="24.43415" longitude="118.31712" country.iso2="TW" feature_code="PPLA" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="1678228" name="Keelung" latitude="25.13089" longitude="121.74094" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1678328" name="Chishang" latitude="23.125" longitude="121.21667" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1678576" name="Jieshoucun" latitude="26.15485" longitude="119.95159" country.iso2="TW" feature_code="PPL" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="1678836" name="Chiayi City" latitude="23.47917" longitude="120.44889" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1679047" name="Chaozhou" latitude="22.54987" longitude="120.54067" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1679136" name="Chang-hua" latitude="24.07327" longitude="120.56276" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="1993459" name="Changhua" latitude="24.0692" longitude="120.5512" country.iso2="TW" feature_code="PPL" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="6696918" name="Taoyuan" latitude="24.99368" longitude="121.29696" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="7552914" name="Nangan" latitude="26.15039" longitude="119.93284" country.iso2="TW" feature_code="PPLA2" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="7601921" name="Zhongxing New Village" latitude="23.95908" longitude="120.68516" country.iso2="TW" feature_code="PPLA" state.geoname_id="7280291" timezone="Asia/Taipei" />
+  <City geoname_id="12908892" name="New Taipei City" latitude="25.06199" longitude="121.45703" country.iso2="TW" feature_code="PPL" state.geoname_id="7280290" timezone="Asia/Taipei" />
+  <City geoname_id="13118245" name="Linhu" latitude="24.42739" longitude="118.25121" country.iso2="TW" feature_code="PPLF" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="13118246" name="Shangqi Village" latitude="24.41141" longitude="118.21638" country.iso2="TW" feature_code="PPLF" state.geoname_id="7280288" timezone="Asia/Taipei" />
+  <City geoname_id="13118247" name="Xikou Village" latitude="24.44324" longitude="118.23595" country.iso2="TW" feature_code="PPLF" state.geoname_id="7280288" timezone="Asia/Taipei" />
+</SeedData>

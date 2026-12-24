@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="ILS" name="New Israeli Sheqel" />
+  <Country geoname_id="294640" name="Israel" iso2="IL" iso3="ISR" numeric_code="376" currency.code="ILS" capital="Jerusalem" continent="AS" dialling_code="972" languages="he,ar-IL,en-IL" timezones="Asia/Jerusalem" neighbours.iso2="SY,JO,LB,EG,PS" latitude="31.5" longitude="34.75" />
+  <State geoname_id="293198" name="Jerusalem" country.iso2="IL" code="IL.06" type="ADM1" latitude="31.75" longitude="35" />
+  <State geoname_id="293396" name="Tel Aviv" country.iso2="IL" code="IL.05" type="ADM1" latitude="32.08414" longitude="34.79995" />
+  <State geoname_id="294800" name="Haifa" country.iso2="IL" code="IL.04" type="ADM1" latitude="32.58333" longitude="35" />
+  <State geoname_id="294824" name="Northern District" country.iso2="IL" code="IL.03" type="ADM1" latitude="32.86667" longitude="35.46667" />
+  <State geoname_id="294904" name="Central District" country.iso2="IL" code="IL.02" type="ADM1" latitude="32.08333" longitude="34.91667" />
+  <State geoname_id="294952" name="Southern District" country.iso2="IL" code="IL.01" type="ADM1" latitude="30.66667" longitude="34.83333" />
+  <State geoname_id="11821181" name="Judea and Samaria Area" country.iso2="IL" code="IL.WE" type="ADM1" latitude="32.10578" longitude="35.18635" />
+  <City geoname_id="163684" name="Tel Qatsir" latitude="32.70549" longitude="35.61793" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="167444" name="Majdal Shams" latitude="33.27029" longitude="35.7716" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="170378" name="Fīq" latitude="32.77935" longitude="35.70032" country.iso2="IL" feature_code="PPLA2" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="172119" name="‘Ein Qunīya" latitude="33.2378" longitude="35.73114" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="173550" name="Al Buţayḩah" latitude="32.90871" longitude="35.63199" country.iso2="IL" feature_code="PPLA3" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="173601" name="Al Khushnīyah" latitude="32.99941" longitude="35.81084" country.iso2="IL" feature_code="PPLA3" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="173882" name="Ghajar" latitude="33.27094" longitude="35.62334" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="281184" name="Jerusalem" latitude="31.76904" longitude="35.21633" country.iso2="IL" feature_code="PPLA" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="281187" name="Giv`at H̱ananya" latitude="31.76667" longitude="35.23333" country.iso2="IL" feature_code="PPLX" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="282163" name="Kiryat Netafim" latitude="32.11689" longitude="35.11222" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="282582" name="Har Adar" latitude="31.82754" longitude="35.13093" country.iso2="IL" feature_code="STLMT" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="282597" name="Naẖal Teqoa‘" latitude="31.65406" longitude="35.22822" country.iso2="IL" feature_code="STLMT" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="282727" name="Miẕpé Yeriẖo" latitude="31.81672" longitude="35.39405" country.iso2="IL" feature_code="STLMT" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="282926" name="Modi‘in Makkabbim Re‘ut" latitude="31.89385" longitude="35.01504" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="283047" name="Kokhav HaShaẖar" latitude="31.96028" longitude="35.34923" country.iso2="IL" feature_code="STLMT" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="283989" name="El‘azar" latitude="31.65977" longitude="35.14316" country.iso2="IL" feature_code="STLMT" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293009" name="Be’er Toviyya" latitude="31.73501" longitude="34.72389" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293014" name="Tsur Moshe" latitude="32.29833" longitude="34.91242" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293019" name="Tsuri’el" latitude="33.00681" longitude="35.31361" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293020" name="Tsur Hadassa" latitude="31.71912" longitude="35.09708" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293023" name="Tzova" latitude="31.78377" longitude="35.11926" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293038" name="Tsofit" latitude="32.19389" longitude="34.9205" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293050" name="Ziqim" latitude="31.60681" longitude="34.52154" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293057" name="Tsippori" latitude="32.74535" longitude="35.28003" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293066" name="Zimrat" latitude="31.44784" longitude="34.55401" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293067" name="Zikhron Ya‘aqov" latitude="32.56883" longitude="34.95427" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293078" name="Zetan" latitude="31.97631" longitude="34.88868" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293080" name="Tsrufa" latitude="32.64828" longitude="34.94726" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293092" name="Tselafon" latitude="31.80462" longitude="34.9321" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293093" name="Misgav Dov" latitude="31.81897" longitude="34.74012" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293094" name="Zekharya" latitude="31.70927" longitude="34.94488" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293100" name="Safed" latitude="32.96465" longitude="35.496" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293112" name="Zavdi’él" latitude="31.65837" longitude="34.7612" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293117" name="Zanoaẖ" latitude="31.73236" longitude="34.99967" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293126" name="Zalafa" latitude="32.55109" longitude="35.18653" country.iso2="IL" feature_code="PPLX" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293133" name="Tsafriyya" latitude="32.00371" longitude="34.85573" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293144" name="Yuval" latitude="33.24587" longitude="35.59724" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293148" name="Yotvata" latitude="29.89549" longitude="35.06127" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293153" name="Yoqne‘am ‘Illit" latitude="32.64661" longitude="35.09202" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293166" name="Yizre‘el" latitude="32.56298" longitude="35.32048" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293177" name="Yish‘i" latitude="31.75064" longitude="34.96653" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293181" name="Yirkā" latitude="32.95435" longitude="35.21197" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293182" name="Yinnon" latitude="31.74199" longitude="34.78229" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293186" name="Yiftaẖ" latitude="33.12882" longitude="35.5521" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293187" name="Yif‘at" latitude="32.67683" longitude="35.22346" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293191" name="Yesud HaMa‘ala" latitude="33.05876" longitude="35.60807" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293203" name="Yeroẖam" latitude="30.98822" longitude="34.93176" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293207" name="Yehud Monosson" latitude="32.0325" longitude="34.8884" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293209" name="Yeẖi‘am" latitude="32.99641" longitude="35.22084" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293215" name="Yatsits" latitude="31.86396" longitude="34.8614" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293220" name="Yavne’el" latitude="32.70598" longitude="35.50409" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293222" name="Yavné" latitude="31.87808" longitude="34.73983" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293227" name="Yas‘ur" latitude="32.90038" longitude="35.16578" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293228" name="Yashresh" latitude="31.91517" longitude="34.84825" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293231" name="Yarẖiv" latitude="32.1542" longitude="34.96868" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293233" name="Yaqum" latitude="32.24918" longitude="34.84229" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293235" name="Yanuv" latitude="32.30545" longitude="34.94933" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293242" name="Yakhini" latitude="31.48274" longitude="34.59911" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293243" name="Yājur" latitude="32.7586" longitude="35.05494" country.iso2="IL" feature_code="PPLQ" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293248" name="Yagur" latitude="32.74256" longitude="35.07786" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293249" name="Yagel" latitude="31.9885" longitude="34.87974" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293253" name="Jaffa" latitude="32.05043" longitude="34.75224" country.iso2="IL" feature_code="PPLX" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="293254" name="Yāfā" latitude="32.68923" longitude="35.27832" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293256" name="Yad Rambam" latitude="31.89973" longitude="34.89988" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293258" name="Yad Mordekhay" latitude="31.58902" longitude="34.55815" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293259" name="Yad H̱anna" latitude="32.32701" longitude="35.00522" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293262" name="Yad Binyamin" latitude="31.7974" longitude="34.82083" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293264" name="Ya‘ara" latitude="33.06761" longitude="35.18737" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293273" name="‘Uzayr" latitude="32.79074" longitude="35.3247" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293278" name="Usha" latitude="32.79509" longitude="35.11511" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293279" name="Urim" latitude="31.30433" longitude="34.52328" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293284" name="Umm el Quṭūf" latitude="32.46718" longitude="35.05811" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293286" name="Umm el Faḥm" latitude="32.51758" longitude="35.15397" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293291" name="Udim" latitude="32.26485" longitude="34.84548" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293293" name="Tushiyya" latitude="31.43327" longitude="34.54109" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293298" name="Tūbā Zangarīya" latitude="32.96612" longitude="35.59332" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293305" name="Tirat Yehuda" latitude="32.01425" longitude="34.93394" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293308" name="Tirat Karmel" latitude="32.76025" longitude="34.96874" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293310" name="Timrat" latitude="32.70307" longitude="35.22342" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293317" name="Timmorim" latitude="31.71534" longitude="34.76127" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293319" name="Tifraẖ" latitude="31.32657" longitude="34.67689" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293320" name="Tidhar" latitude="31.37899" longitude="34.62961" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293322" name="Tiberias" latitude="32.79396" longitude="35.53152" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293327" name="Tequma" latitude="31.44984" longitude="34.57816" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293334" name="Tel Yosef" latitude="32.55624" longitude="35.39924" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293336" name="Tel Yitsẖaq" latitude="32.25316" longitude="34.86891" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293354" name="Tel Mond" latitude="32.25318" longitude="34.91817" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293397" name="Tel Aviv" latitude="32.08088" longitude="34.78057" country.iso2="IL" feature_code="PPLA" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="293406" name="Telamim" latitude="31.56471" longitude="34.67177" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293410" name="Tel ‘Adashim" latitude="32.65655" longitude="35.30228" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293419" name="Tarum" latitude="31.78289" longitude="34.98096" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293420" name="maalot Tarshīhā" latitude="33.01667" longitude="35.26667" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293426" name="Tamra" latitude="32.85301" longitude="35.1987" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293431" name="Tal Shaẖar" latitude="31.80466" longitude="34.90271" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293434" name="Talmé Yeẖi’él" latitude="31.7521" longitude="34.76316" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293435" name="Talmé Yafe" latitude="31.61734" longitude="34.61273" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293437" name="Talme El‘azar" latitude="32.4455" longitude="34.97704" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293438" name="Talmé Bilu" latitude="31.43807" longitude="34.64487" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293449" name="Sūlam" latitude="32.60598" longitude="35.33435" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293455" name="Sitriyya" latitude="31.89064" longitude="34.84329" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293464" name="Kfar H̱oshen" latitude="33.01239" longitude="35.438" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293467" name="Shuva" latitude="31.45" longitude="34.546" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293475" name="Shoval" latitude="31.41337" longitude="34.74378" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293476" name="Shoresh" latitude="31.79711" longitude="35.06525" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293480" name="Shoqeda" latitude="31.42218" longitude="34.52392" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293483" name="Sho’eva" latitude="31.79867" longitude="35.07764" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293508" name="Shtulim" latitude="31.77354" longitude="34.68388" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293522" name="Shlomi" latitude="33.07186" longitude="35.14527" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293538" name="Shefayim" latitude="32.21745" longitude="34.82501" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293539" name="Shefar‘am" latitude="32.80583" longitude="35.16895" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293541" name="Shdema" latitude="31.83439" longitude="34.74366" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293542" name="She’ar Yashuv" latitude="33.22957" longitude="35.6484" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293543" name="Shave Tsiyyon" latitude="32.98098" longitude="35.08331" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293548" name="Sharona" latitude="32.72506" longitude="35.46736" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293558" name="Shamir" latitude="33.16596" longitude="35.66022" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293559" name="Shomrat" latitude="32.95155" longitude="35.09497" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293560" name="Shalva" latitude="31.56468" longitude="34.76855" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293571" name="Shaẖar" latitude="31.61923" longitude="34.72416" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293576" name="Shafir" latitude="31.69686" longitude="34.72971" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293577" name="Shadmot Dvora" latitude="32.69771" longitude="35.4366" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293579" name="Sha‘ar Menashe" latitude="32.44955" longitude="35.01503" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293580" name="Bet Yitsẖaq Sha’ar H̱efer" latitude="32.33445" longitude="34.89009" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293581" name="Sha‘ar HaGolan" latitude="32.6867" longitude="35.60386" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293583" name="Sha‘ar Ha‘Amaqim" latitude="32.7231" longitude="35.11121" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293585" name="Sha‘ar Efrayim" latitude="32.28981" longitude="34.99699" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293590" name="Sha‘alvim" latitude="31.86996" longitude="34.98722" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293595" name="Sha‘ab" latitude="32.89014" longitude="35.23885" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293604" name="Segula" latitude="31.6709" longitude="34.77975" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293605" name="‘Atsmon Segev" latitude="32.86594" longitude="35.25227" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293608" name="Sdot Yam" latitude="32.49167" longitude="34.892" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293612" name="Sde Ẕevi" latitude="31.44861" longitude="34.71298" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293613" name="Sde Yo‘av" latitude="31.646" longitude="34.67697" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293614" name="Sde Yiẕẖaq" latitude="32.405" longitude="34.993" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293615" name="Sde Ya‘aqov" latitude="32.698" longitude="35.142" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293616" name="Sde Warburg" latitude="32.20361" longitude="34.90722" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293617" name="Sde ‘Uziyyahu" latitude="31.757" longitude="34.679" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293619" name="Sderot" latitude="31.525" longitude="34.59693" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293620" name="Sde Neẖemya" latitude="33.18791" longitude="35.62423" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293621" name="Sde Naẖum" latitude="32.52676" longitude="35.48162" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293622" name="Sde Moshe" latitude="31.61148" longitude="34.80174" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293623" name="Sde Ilan" latitude="32.74888" longitude="35.42185" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293624" name="Sde H̱emed" latitude="32.15974" longitude="34.94334" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293625" name="Sde Eliyyahu" latitude="32.43946" longitude="35.5127" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293626" name="Sde Eli‘ezer" latitude="33.04606" longitude="35.56466" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293627" name="Sde Dawid" latitude="31.57638" longitude="34.68429" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293633" name="Savyon" latitude="32.04685" longitude="34.8773" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293640" name="Sarid" latitude="32.66323" longitude="35.22499" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293648" name="Ṣandala" latitude="32.52242" longitude="35.32391" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293655" name="Sakhnīn" latitude="32.86506" longitude="35.29771" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293657" name="Sājūr" latitude="32.94285" longitude="35.34161" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293669" name="Sa‘ar" latitude="33.02968" longitude="35.10882" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293672" name="Sa‘ad" latitude="31.47142" longitude="34.53465" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293679" name="Rummāna" latitude="32.78855" longitude="35.311" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293682" name="Ruẖama" latitude="31.49743" longitude="34.70611" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293688" name="Rosh Pinna" latitude="32.96892" longitude="35.54184" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293690" name="Rosh Ha‘Ayin" latitude="32.09547" longitude="34.95444" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293701" name="Rishpon" latitude="32.20068" longitude="34.82413" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293703" name="Rishon LeTsiyyon" latitude="31.97102" longitude="34.78939" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293704" name="Rinnatya" latitude="32.04444" longitude="34.92774" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293706" name="Riẖaniya" latitude="33.04904" longitude="35.48815" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293709" name="Revaẖa" latitude="31.65" longitude="34.73333" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293711" name="Revivim" latitude="31.04395" longitude="34.72183" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293712" name="Revadim" latitude="31.77342" longitude="34.81661" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293718" name="Reshafim" latitude="32.48126" longitude="35.4762" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293721" name="Rekhasim" latitude="32.74958" longitude="35.10057" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293725" name="Reẖovot" latitude="31.89415" longitude="34.8095" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293729" name="Regba" latitude="32.97721" longitude="35.09864" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293751" name="Rannen" latitude="31.33773" longitude="34.60069" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293755" name="Ramot Menashe" latitude="32.59747" longitude="35.05688" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293766" name="Ram On" latitude="32.52797" longitude="35.25933" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293768" name="Ramla" latitude="31.92624" longitude="34.8635" country.iso2="IL" feature_code="PPLA" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293772" name="Ramat Tsvi" latitude="32.59197" longitude="35.4142" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293773" name="Ramat Yishay" latitude="32.70104" longitude="35.16433" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293774" name="Ramat Yoẖanan" latitude="32.79308" longitude="35.12226" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293781" name="Ramat HaShofet" latitude="32.6115" longitude="35.09563" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293783" name="Ramat HaSharon" latitude="32.1459" longitude="34.83859" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="293785" name="Ramat HaKovesh" latitude="32.21745" longitude="34.93803" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293788" name="Ramat Gan" latitude="32.08227" longitude="34.81065" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="293791" name="Ramat David" latitude="32.67897" longitude="35.20225" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293793" name="Rama" latitude="32.93859" longitude="35.36643" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293807" name="Ra'anana" latitude="32.1836" longitude="34.87386" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293821" name="Qiryat Ye‘arim" latitude="31.803" longitude="35.102" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293822" name="Qiryat Yam" latitude="32.84966" longitude="35.06973" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293823" name="Qiryat Tiv‘on" latitude="32.71217" longitude="35.12505" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293825" name="Qiryat Shmona" latitude="33.21204" longitude="35.57044" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293831" name="Qiryat Motsqin" latitude="32.83706" longitude="35.0776" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293835" name="Qiryat Mal’akhi" latitude="31.72888" longitude="34.74632" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293837" name="Qiryat HaYovel" latitude="31.76667" longitude="35.16667" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293842" name="Kiryat Gat" latitude="31.60998" longitude="34.76422" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293844" name="Qiryat Bialik" latitude="32.8275" longitude="35.08583" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293845" name="Qiryat Ata" latitude="32.81149" longitude="35.11323" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293852" name="Qidron" latitude="31.81405" longitude="34.79714" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293857" name="Qvutsat Yavne" latitude="31.81555" longitude="34.7208" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293896" name="Qalansuwa" latitude="32.28493" longitude="34.98106" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293905" name="Poria Illit" latitude="32.7319" longitude="35.54635" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293906" name="Poriyya" latitude="32.74446" longitude="35.53855" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293918" name="Petaẖ Tiqva" latitude="32.0888" longitude="34.88666" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293933" name="Peduyim" latitude="31.32714" longitude="34.61189" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293936" name="Pattish" latitude="31.32794" longitude="34.55906" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293940" name="Parod" latitude="32.93196" longitude="35.43275" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="293942" name="Pardesiya" latitude="32.3071" longitude="34.91086" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293943" name="Pardés H̱anna Karkur" latitude="32.47408" longitude="34.97781" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293951" name="Palmaẖim" latitude="31.93334" longitude="34.70607" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293956" name="Pa‘amé Tashaz" latitude="31.43928" longitude="34.69478" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293957" name="Otsem" latitude="31.63685" longitude="34.70395" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293962" name="Or Yehuda" latitude="32.02936" longitude="34.85281" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="293965" name="Or HaNer" latitude="31.55701" longitude="34.60202" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293969" name="Or Akiva" latitude="32.5064" longitude="34.92087" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="293976" name="Ora" latitude="31.75519" longitude="35.15613" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="293982" name="‘Omer" latitude="31.26489" longitude="34.84766" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="293985" name="‘Olesh" latitude="32.33199" longitude="34.98558" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="293992" name="Ofaqim" latitude="31.3141" longitude="34.62025" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294003" name="Nordiya" latitude="32.31434" longitude="34.89568" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294005" name="Nogah" latitude="31.62485" longitude="34.6949" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294007" name="Nofekh" latitude="32.04382" longitude="34.92067" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294012" name="Nitsane ‘Oz" latitude="32.30596" longitude="35.00394" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294021" name="Nir Tsvi" latitude="31.95279" longitude="34.86319" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294022" name="Nir Yitsẖaq" latitude="31.23739" longitude="34.35743" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294023" name="Nir Yisra’el" latitude="31.6881" longitude="34.6378" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294024" name="Nir Yafe" latitude="32.57005" longitude="35.24573" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294026" name="Nir Moshe" latitude="31.47812" longitude="34.63204" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294028" name="Nir H̱en" latitude="31.60901" longitude="34.71462" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294029" name="Nir Gallim" latitude="31.82542" longitude="34.68282" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294030" name="Nir ‘Etsyon" latitude="32.69854" longitude="34.99128" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294031" name="Nir Eliyahu" latitude="32.19767" longitude="34.94862" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294032" name="Nir David" latitude="32.50413" longitude="35.45656" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294033" name="Nir Banim" latitude="31.67178" longitude="34.75482" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294034" name="Nir ‘Aqiva" latitude="31.46994" longitude="34.64634" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294035" name="Nir‘am" latitude="31.51959" longitude="34.58006" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294043" name="Neve Yaraq" latitude="32.13275" longitude="34.92446" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294044" name="Neve Yamin" latitude="32.17173" longitude="34.93954" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294051" name="Nevve Mikha’el" latitude="31.67298" longitude="35.00876" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294052" name="Neve Mivtaẖ" latitude="31.80591" longitude="34.73961" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294053" name="Neve Ilan" latitude="31.80858" longitude="35.08029" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294063" name="Nevatim" latitude="31.22417" longitude="34.88098" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294068" name="Netivot" latitude="31.42305" longitude="34.58911" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294070" name="Netiv HaLamed He" latitude="31.68755" longitude="34.98272" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294071" name="Netanya" latitude="32.33294" longitude="34.85917" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294074" name="Ness Ziona" latitude="31.92933" longitude="34.79868" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294078" name="Nesher" latitude="32.76622" longitude="35.04425" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294079" name="Nes Harim" latitude="31.74547" longitude="35.0574" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294086" name="Ne’ot Mordekhay" latitude="33.16034" longitude="35.59663" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294089" name="Nayn" latitude="32.63011" longitude="35.34857" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294091" name="Neẖusha" latitude="31.63064" longitude="34.9531" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294092" name="Nehora" latitude="31.62276" longitude="34.70424" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294093" name="Neẖalim" latitude="32.0599" longitude="34.91339" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294095" name="Negba" latitude="31.66237" longitude="34.68324" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294097" name="Naẕerat ‘Illit" latitude="32.70816" longitude="35.32469" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294098" name="Nazareth" latitude="32.70087" longitude="35.29719" country.iso2="IL" feature_code="PPLA" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294099" name="Nā‘ūra" latitude="32.61403" longitude="35.39168" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294111" name="Naẖshon" latitude="31.83117" longitude="34.95548" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294112" name="Naẖsholim" latitude="32.61382" longitude="34.9203" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294114" name="Naḥf" latitude="32.93312" longitude="35.31751" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294117" name="Nahariyya" latitude="33.00892" longitude="35.09814" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294118" name="Naẖam" latitude="31.76658" longitude="35.00371" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294127" name="Nahalal" latitude="32.69029" longitude="35.19639" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294128" name="Naẖala" latitude="31.65883" longitude="34.79382" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294135" name="Na‘an" latitude="31.88282" longitude="34.85832" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294140" name="Muṣmuṣ" latitude="32.5453" longitude="35.15511" country.iso2="IL" feature_code="PPLX" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294142" name="Muqeibila" latitude="32.51423" longitude="35.29622" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294147" name="Motsa ‘Illit" latitude="31.79357" longitude="35.15776" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294164" name="Mizra‘" latitude="32.6505" longitude="35.28557" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294166" name="Mitzpe Ramon" latitude="30.60944" longitude="34.80111" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294177" name="Mishmeret" latitude="32.22676" longitude="34.9186" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294178" name="Mishmarot" latitude="32.48794" longitude="34.98588" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294179" name="Mishmar HaYarden" latitude="33.00516" longitude="35.59951" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294183" name="Mishmar HaSharon" latitude="32.35696" longitude="34.90347" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294184" name="Mishmar HaNegev" latitude="31.36416" longitude="34.7187" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294185" name="Mishmar Ha‘Emeq" latitude="32.60961" longitude="35.14276" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294186" name="Mishmar David" latitude="31.8228" longitude="34.90051" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294187" name="Mishmar Ayyalon" latitude="31.8706" longitude="34.94112" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294204" name="Mikhmoret" latitude="32.40519" longitude="34.87254" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294205" name="Mi‘ilyā" latitude="33.02763" longitude="35.25634" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294210" name="Migdal Ha‘Emeq" latitude="32.67788" longitude="35.24158" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294214" name="Migdal" latitude="32.83931" longitude="35.50206" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294244" name="Mevo Betar" latitude="31.72177" longitude="35.10669" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294245" name="Mevasseret Tsiyyon" latitude="31.80186" longitude="35.15072" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294247" name="Metula" latitude="33.27929" longitude="35.5787" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294252" name="Mesillat Tsiyyon" latitude="31.802" longitude="35.01095" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294256" name="Meshar" latitude="31.81613" longitude="34.75293" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294258" name="Meron" latitude="32.98635" longitude="35.43986" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294260" name="Merẖavya" latitude="32.60531" longitude="35.30705" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294263" name="Me‘ona" latitude="33.01592" longitude="35.26065" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294268" name="Menuẖa" latitude="31.6569" longitude="34.77693" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294273" name="Menaẖemya" latitude="32.66325" longitude="35.55512" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294286" name="Megadim" latitude="32.7265" longitude="34.96151" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294288" name="Mefallesim" latitude="31.50125" longitude="34.5637" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294295" name="Matsuva" latitude="33.06351" longitude="35.15758" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294302" name="Matsliaẖ" latitude="31.90674" longitude="34.87259" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294303" name="Mazkeret Batya" latitude="31.85357" longitude="34.84646" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294306" name="Ma‘yan Tsvi" latitude="32.5686" longitude="34.94063" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294307" name="Ma‘yan Barukh" latitude="33.24055" longitude="35.60802" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294310" name="Matta‘" latitude="31.71811" longitude="35.06141" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294312" name="Massu’ot Yitsẖaq" latitude="31.70297" longitude="34.69129" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294318" name="Maslul" latitude="31.32485" longitude="34.59056" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294322" name="Mash‘én" latitude="31.65791" longitude="34.62309" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294328" name="Mash’abbe Sadé" latitude="31.00343" longitude="34.78646" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294347" name="Ma’or" latitude="32.42426" longitude="35.00632" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294373" name="Majd el Kurūm" latitude="32.92094" longitude="35.25438" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294387" name="Maghār" latitude="32.88888" longitude="35.40831" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294388" name="Maggal" latitude="32.38533" longitude="35.03381" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294392" name="Ma‘galim" latitude="31.39688" longitude="34.5995" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294395" name="Mabbu‘im" latitude="31.44965" longitude="34.65477" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294396" name="Ma‘barot" latitude="32.36437" longitude="34.90506" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294399" name="Midrakh ‘Oz" latitude="32.59576" longitude="35.15944" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294404" name="Ma‘anit" latitude="32.45649" longitude="35.02832" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294406" name="Ma‘alé HaH̱amisha" latitude="31.81812" longitude="35.11109" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294410" name="Ma‘agan Mikha’el" latitude="32.55549" longitude="34.91638" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294421" name="Lod" latitude="31.95257" longitude="34.89167" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294422" name="Li On" latitude="31.67744" longitude="34.93464" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294435" name="Lahavot H̱aviva" latitude="32.39466" longitude="35.0088" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294436" name="Lahavot HaBashan" latitude="33.14082" longitude="35.64717" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294449" name="Kokhav Michael Sobell" latitude="31.62804" longitude="34.66904" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294461" name="Kinneret Moshava" latitude="32.72266" longitude="35.56505" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294462" name="Kinneret Kvutsa" latitude="32.71336" longitude="35.56122" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294470" name="Meisir" latitude="32.44487" longitude="35.04158" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294483" name="Kerem Ben Zimra" latitude="33.03813" longitude="35.46816" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294492" name="Kfar Yona" latitude="32.31517" longitude="34.9357" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294497" name="Kfar Warburg" latitude="31.71945" longitude="34.72405" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294498" name="Kefar Vitqin" latitude="32.38036" longitude="34.87537" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294502" name="Kfar Tavor" latitude="32.68772" longitude="35.41996" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294503" name="Kfar Szold" latitude="33.19524" longitude="35.65761" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294505" name="Kfar Sirkin" latitude="32.07734" longitude="34.9254" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294507" name="Kfar Shmu’el" latitude="31.89034" longitude="34.93158" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294508" name="Kfar Shmaryahu" latitude="32.18529" longitude="34.82082" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="294514" name="Kfar Saba" latitude="32.175" longitude="34.90694" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294516" name="Kfar Ruppin" latitude="32.45834" longitude="35.5564" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294517" name="Kfar Rosh HaNiqra" latitude="33.08571" longitude="35.11588" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294518" name="Kfar Kisch" latitude="32.66709" longitude="35.4485" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294520" name="Kfar Pines" latitude="32.4834" longitude="35.00293" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294521" name="Kfar Netter" latitude="32.27326" longitude="34.8736" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294524" name="Kfar Mordekhay" latitude="31.82997" longitude="34.75713" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294525" name="Kfar Monash" latitude="32.34735" longitude="34.91593" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294526" name="Kfar Menaẖem" latitude="31.73139" longitude="34.83547" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294528" name="Kfar Masaryk" latitude="32.89019" longitude="35.09889" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294532" name="Kfar H̱ittim" latitude="32.8001" longitude="35.50301" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294533" name="Kfar Hess" latitude="32.24714" longitude="34.93562" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294537" name="Kfar HaRo’e" latitude="32.39245" longitude="34.91163" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294539" name="Niẕẕan" latitude="31.73854" longitude="34.62985" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294545" name="Kfar H̱abad" latitude="31.98951" longitude="34.85005" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294547" name="Kfar Gil‘adi" latitude="33.24217" longitude="35.57523" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294552" name="Qiryat ‘Eqron" latitude="31.86119" longitude="34.82275" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294555" name="Kfar Blum" latitude="33.17228" longitude="35.60974" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294557" name="Kfar Bin Nun" latitude="31.86205" longitude="34.94762" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294558" name="Kfar Bilu" latitude="31.87702" longitude="34.82108" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294559" name="Kfar Bialik" latitude="32.82126" longitude="35.08756" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294563" name="Kfar ‘Azza" latitude="31.48406" longitude="34.53306" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294567" name="Kfar Ahim" latitude="31.7448" longitude="34.75681" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294571" name="Kaukab Abū el Hījā" latitude="32.83155" longitude="35.24848" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294576" name="Karmiyya" latitude="31.60439" longitude="34.5426" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294577" name="Karmi’el" latitude="32.90951" longitude="35.29768" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294600" name="Kfar Yasif" latitude="32.95451" longitude="35.1623" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294604" name="Kafr Qāsim" latitude="32.11443" longitude="34.9756" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294605" name="Kafr Qari‘" latitude="32.50527" longitude="35.05215" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294607" name="Kafr Miṣr" latitude="32.64521" longitude="35.42147" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294608" name="Kafr Mandā" latitude="32.81095" longitude="35.26071" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294610" name="Kafr Kannā" latitude="32.7466" longitude="35.34242" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294611" name="Kafr Kammā" latitude="32.72194" longitude="35.44042" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294613" name="Kafr Barā" latitude="32.13118" longitude="34.97056" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294615" name="Kābūl" latitude="32.86856" longitude="35.21171" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294616" name="Kabri" latitude="33.02122" longitude="35.14968" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294620" name="Jūlis" latitude="32.94267" longitude="35.18278" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294622" name="Judeida Makr" latitude="32.9282" longitude="35.15705" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294626" name="Jisr ez Zarqā" latitude="32.53684" longitude="34.9127" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294627" name="Jīsh" latitude="33.02216" longitude="35.44655" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294630" name="Jatt" latitude="32.39805" longitude="35.03804" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294634" name="Jaljūlya" latitude="32.15218" longitude="34.95526" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294642" name="‘Isfiyā" latitude="32.71836" longitude="35.06509" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294654" name="‘Ilūṭ" latitude="32.71763" longitude="35.25986" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294657" name="Ilaniyya" latitude="32.75444" longitude="35.40776" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294658" name="Iksāl" latitude="32.68164" longitude="35.32365" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294661" name="Ibṭīn" latitude="32.7615" longitude="35.11402" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294663" name="I‘billīn" latitude="32.82233" longitude="35.19271" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294666" name="Ḥurfeish" latitude="33.01762" longitude="35.34786" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294670" name="Hukok" latitude="32.87918" longitude="35.49555" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294674" name="H̱ulda" latitude="31.83176" longitude="34.88231" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294675" name="H̱ulata" latitude="33.05132" longitude="35.60942" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294680" name="H̱osen" latitude="32.99874" longitude="35.29808" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294751" name="H̱olon" latitude="32.0122" longitude="34.77826" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="294754" name="H̱ogla" latitude="32.38779" longitude="34.92769" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294757" name="H̱ofit" latitude="32.38573" longitude="34.8743" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294760" name="Hod HaSharon" latitude="32.15912" longitude="34.89277" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294771" name="H̱ibbat Tsiyon" latitude="32.39733" longitude="34.91254" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294778" name="Herzliya" latitude="32.16627" longitude="34.82536" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="294781" name="H̱erut" latitude="32.23978" longitude="34.91481" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294782" name="H̱erev Le’Et" latitude="32.4011" longitude="34.91637" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294785" name="H̱emed" latitude="32.018" longitude="34.84191" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294794" name="H̱eftsi Bah" latitude="32.51784" longitude="35.42611" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294801" name="Haifa" latitude="32.81303" longitude="34.99928" country.iso2="IL" feature_code="PPLA" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294805" name="HaZor‘im" latitude="32.7475" longitude="35.50283" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294806" name="HaZore‘a" latitude="32.64604" longitude="35.11829" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294807" name="H̱atsor Ashdod" latitude="31.77227" longitude="34.72051" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294809" name="H̱atsor HaGlilit" latitude="32.98234" longitude="35.54494" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294814" name="H̱atseva" latitude="30.76873" longitude="35.28025" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294826" name="HaYogev" latitude="32.61161" longitude="35.20398" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294844" name="HaSolelim" latitude="32.7509" longitude="35.23716" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294854" name="H̱arutsim" latitude="32.22771" longitude="34.86461" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294878" name="Ha‘Ogen" latitude="32.36233" longitude="34.92327" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294881" name="H̱anni’el" latitude="32.33278" longitude="34.94861" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294884" name="H̱anita" latitude="33.08732" longitude="35.17372" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294910" name="HaMa‘pil" latitude="32.37852" longitude="34.98281" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294924" name="HaH̱otrim" latitude="32.75194" longitude="34.95692" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294926" name="HaGoshrim" latitude="33.22054" longitude="35.62342" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="294928" name="H̱agor" latitude="32.13898" longitude="34.94891" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294938" name="H̱afets H̱ayyim" latitude="31.78832" longitude="34.80011" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294942" name="H̱adid" latitude="31.96861" longitude="34.93252" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294946" name="Hadera" latitude="32.44192" longitude="34.9039" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294954" name="Hadar ‘Am" latitude="32.35016" longitude="34.90038" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294979" name="Giv‘at Yesha‘yahu" latitude="31.67119" longitude="34.94472" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294980" name="Giv‘at Ye‘arim" latitude="31.78653" longitude="35.09182" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="294981" name="Giv'at Shmuel" latitude="32.07817" longitude="34.84858" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="294989" name="Giv‘at Nili" latitude="32.54803" longitude="35.04081" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="294991" name="Giv‘at Koaẖ" latitude="32.03046" longitude="34.93565" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294992" name="Giv‘ati" latitude="31.733" longitude="34.67995" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="294995" name="Giv‘at H̱ayyim Iẖud" latitude="32.39959" longitude="34.93266" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294997" name="Giv‘at HaShlosha" latitude="32.09846" longitude="34.92112" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294998" name="Giv‘at Brenner" latitude="31.86684" longitude="34.80097" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="294999" name="Givatayim" latitude="32.07225" longitude="34.81253" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="295002" name="Ginnosar" latitude="32.84734" longitude="35.5234" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295004" name="Ginnegar" latitude="32.66373" longitude="35.25802" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295007" name="Gimzo" latitude="31.92776" longitude="34.94045" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295011" name="Gilat" latitude="31.3276" longitude="34.65202" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295031" name="Gevim" latitude="31.50756" longitude="34.59869" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295035" name="Gvat" latitude="32.67605" longitude="35.2117" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295037" name="Geva‘ Karmel" latitude="32.66273" longitude="34.95558" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295038" name="Geva‘" latitude="32.56646" longitude="35.37143" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295040" name="Ge’ulim" latitude="32.29526" longitude="34.94552" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295042" name="Gesher HaZiv" latitude="33.03995" longitude="35.11189" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295055" name="Glil Yam" latitude="32.15758" longitude="34.83074" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="295064" name="Gedera" latitude="31.81456" longitude="34.77998" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295065" name="Ge’alya" latitude="31.88428" longitude="34.76556" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295066" name="Ge’a" latitude="31.62696" longitude="34.60334" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295079" name="Gan Yoshiya" latitude="32.34928" longitude="34.99398" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295080" name="Gan Yavne" latitude="31.78737" longitude="34.70659" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295083" name="Gan Shmu’el" latitude="32.45244" longitude="34.95015" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295084" name="Gan Shlomo" latitude="31.87864" longitude="34.79961" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295085" name="Gannot Hadar" latitude="32.32039" longitude="34.90083" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295089" name="Ganei Tikva" latitude="32.05971" longitude="34.8732" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295102" name="Ga‘ash" latitude="32.2288" longitude="34.82417" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295104" name="Fassūta" latitude="33.04882" longitude="35.30896" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295117" name="Eyal" latitude="32.21166" longitude="34.97955" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295119" name="‘Evron" latitude="32.993" longitude="35.1" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295121" name="Gal‘ed" latitude="32.55743" longitude="35.07635" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295122" name="Even Yehuda" latitude="32.27162" longitude="34.88563" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295123" name="Even Shemu’el" latitude="31.57641" longitude="34.76342" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295124" name="Even Sappir" latitude="31.76319" longitude="35.13422" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295127" name="Eṭ Ṭīra" latitude="32.2341" longitude="34.95023" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295130" name="Eṭ Ṭaiyiba" latitude="32.26616" longitude="35.00893" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295131" name="Taiyiba" latitude="32.60435" longitude="35.44404" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295143" name="Eshta’ol" latitude="31.78072" longitude="35.00994" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295157" name="Esh Sheikh Dannūn" latitude="32.9941" longitude="35.14805" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295171" name="Eshbol" latitude="31.44677" longitude="34.6672" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295174" name="Ar Rayna" latitude="32.7222" longitude="35.3156" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295177" name="Erez" latitude="31.56024" longitude="34.56661" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295178" name="‘En Ẕurim" latitude="31.69464" longitude="34.7194" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295180" name="‘En Yahav" latitude="30.65817" longitude="35.23746" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295181" name="‘En Ya‘aqov" latitude="33.00986" longitude="35.2308" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295182" name="Ein Vered" latitude="32.26667" longitude="34.93333" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295185" name="Ein Sarid" latitude="32.27413" longitude="34.93408" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295203" name="‘En Karmel" latitude="32.67692" longitude="34.95253" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295204" name="‘En ‘Iron" latitude="32.48379" longitude="35.00948" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295205" name="‘En Hod" latitude="32.70002" longitude="34.98263" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295206" name="‘En HaShofet" latitude="32.59533" longitude="35.10002" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295211" name="‘En HaNetsiv" latitude="32.4715" longitude="35.50014" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295212" name="‘En HaMifrats" latitude="32.90308" longitude="35.09619" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295213" name="‘En HaH̱oresh" latitude="32.38605" longitude="34.93964" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295214" name="‘En Ha‘Emeq" latitude="32.6302" longitude="35.08388" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295218" name="‘En Gev" latitude="32.78323" longitude="35.63885" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295220" name="‘En Gedi" latitude="31.45238" longitude="35.38443" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295223" name="‘En Dor" latitude="32.65683" longitude="35.41642" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295224" name="‘En Boqeq" latitude="31.19941" longitude="35.36253" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295225" name="‘En Ayyala" latitude="32.62899" longitude="34.94483" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295226" name="‘Enat" latitude="32.0829" longitude="34.93831" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295228" name="Emunim" latitude="31.74391" longitude="34.6754" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295230" name="Elyashiv" latitude="32.38143" longitude="34.90971" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295232" name="Elyakhin" latitude="32.4081" longitude="34.92499" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295241" name="Elon" latitude="33.06325" longitude="35.22014" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295249" name="El Mazra‘a" latitude="32.98338" longitude="35.09837" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295263" name="Elishama‘" latitude="32.15235" longitude="34.92828" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295265" name="Elifelet" latitude="32.94727" longitude="35.54807" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295269" name="Furaydis" latitude="32.59727" longitude="34.9527" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295277" name="Eilat" latitude="29.55805" longitude="34.94821" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295284" name="‘Ein Rāfa" latitude="31.7902" longitude="35.11528" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295285" name="‘Ein Māhil" latitude="32.72325" longitude="35.35298" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295290" name="‘Ein el Asad" latitude="32.9404" longitude="35.40042" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295291" name="‘Eilabun" latitude="32.83675" longitude="35.40083" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295306" name="Ed Dahī" latitude="32.62119" longitude="35.3444" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295314" name="Dorot" latitude="31.50646" longitude="34.6456" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295328" name="Dimona" latitude="31.07079" longitude="35.03269" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295331" name="Dvira" latitude="31.41222" longitude="34.8254" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295339" name="Deir Ḥannā" latitude="32.86196" longitude="35.36365" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295341" name="Deir el Asad" latitude="32.9362" longitude="35.26383" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295344" name="Deganya Bet" latitude="32.7004" longitude="35.57526" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295345" name="Deganya Alef" latitude="32.70723" longitude="35.57471" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295357" name="Dan" latitude="33.23992" longitude="35.65266" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295360" name="Dalton" latitude="33.0165" longitude="35.48879" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295363" name="Daliyya" latitude="32.58969" longitude="35.07262" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295365" name="Daliyat al Karmel" latitude="32.69383" longitude="35.04686" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295367" name="Dafna" latitude="33.23013" longitude="35.63846" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295370" name="Dabbūrīya" latitude="32.69256" longitude="35.37123" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295372" name="Bustan HaGalil" latitude="32.95119" longitude="35.08298" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295375" name="Burgeta" latitude="32.32399" longitude="34.96229" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295379" name="Buqei‘a" latitude="32.97803" longitude="35.33362" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295380" name="Bu‘eina" latitude="32.80634" longitude="35.36435" country.iso2="IL" feature_code="PPLX" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295395" name="Biẕẕaron" latitude="31.79446" longitude="34.72806" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295398" name="Bitẖa" latitude="31.33431" longitude="34.63371" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295402" name="Biriyya" latitude="32.97832" longitude="35.49973" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295404" name="Bīr el Maksūr" latitude="32.7773" longitude="35.22066" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295410" name="Binyamina-Giv‘at ‘Ada" latitude="32.52305" longitude="34.94487" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295411" name="Al-Bi‘na" latitude="32.93046" longitude="35.27134" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295416" name="Betset" latitude="33.07144" longitude="35.13473" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295419" name="Bet Zera‘" latitude="32.68929" longitude="35.5737" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295421" name="Bet Zayit" latitude="31.78233" longitude="35.16161" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295424" name="Bet Yitsẖaq" latitude="32.32753" longitude="34.89071" country.iso2="IL" feature_code="PPLX" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295425" name="Bet Yehoshua‘" latitude="32.25933" longitude="34.86478" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295427" name="Bet ‘Uzi’él" latitude="31.87039" longitude="34.90483" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295430" name="Bet Shiqma" latitude="31.637" longitude="34.61" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295432" name="Bet Shemesh" latitude="31.73072" longitude="34.99293" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295435" name="Bet She’an" latitude="32.49658" longitude="35.4965" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295437" name="Bet Rabban" latitude="31.81677" longitude="34.72937" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295438" name="Bet Qeshet" latitude="32.71903" longitude="35.3951" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295439" name="Bet Qama" latitude="31.44749" longitude="34.76235" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295442" name="Bet Nir" latitude="31.64747" longitude="34.87382" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295447" name="Bet Neqofa" latitude="31.80452" longitude="35.12595" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295449" name="Bet Me’ir" latitude="31.79393" longitude="35.03689" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295455" name="Bet H̱ilqiyya" latitude="31.79281" longitude="34.81048" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295456" name="Bet Hillel" latitude="33.2086" longitude="35.60674" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295457" name="Beit H̱erut" latitude="32.37623" longitude="34.87357" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295458" name="Bet HaShitta" latitude="32.55189" longitude="35.43889" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295459" name="Bet H̱ananya" latitude="32.52923" longitude="34.92588" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295460" name="Bet H̱anan" latitude="31.93255" longitude="34.77313" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295461" name="Bet HaLevi" latitude="32.35285" longitude="34.93012" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295464" name="Bet HaGaddi" latitude="31.42516" longitude="34.60601" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295467" name="Bet Guvrin" latitude="31.61294" longitude="34.89571" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295470" name="Bet Gamli’él" latitude="31.85555" longitude="34.76249" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295471" name="Bet ‘Ezra" latitude="31.73606" longitude="34.65594" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295473" name="Bet El‘azari" latitude="31.84429" longitude="34.80368" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295475" name="Bet Dagan" latitude="32.001" longitude="34.82974" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295480" name="Bet ‘Arif" latitude="31.99613" longitude="34.93427" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295484" name="Bet Alfa" latitude="32.51609" longitude="35.43068" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295491" name="Berosh" latitude="31.37121" longitude="34.63395" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295492" name="Beror H̱ayil" latitude="31.55764" longitude="34.64664" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295497" name="Berekhya" latitude="31.66895" longitude="34.6258" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295501" name="Beqoa‘" latitude="31.82902" longitude="34.92579" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295504" name="Ben Zakkay" latitude="31.85612" longitude="34.72747" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295508" name="Ben Shemen" latitude="31.95295" longitude="34.92222" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295509" name="Bne Tsiyon" latitude="32.22002" longitude="34.86821" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295510" name="Bne Re’em" latitude="31.77029" longitude="34.79105" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295511" name="Bne Dror" latitude="32.26221" longitude="34.89919" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295512" name="Bne Darom" latitude="31.82034" longitude="34.69235" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295513" name="Moledet" latitude="32.58687" longitude="35.43972" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295514" name="Bnei Brak" latitude="32.08074" longitude="34.8338" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="295515" name="Bnei Ayish" latitude="31.79" longitude="34.759" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295516" name="Bne ‘Atarot" latitude="32.02402" longitude="34.91266" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295518" name="Ben ‘Ammi" latitude="33.00697" longitude="35.12562" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295523" name="Beit Jann" latitude="32.96482" longitude="35.37701" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295525" name="Be’er Ya‘aqov" latitude="31.94433" longitude="34.83902" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295530" name="Beersheba" latitude="31.25181" longitude="34.7913" country.iso2="IL" feature_code="PPLA" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295535" name="Be’erotayim" latitude="32.32131" longitude="34.98268" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295536" name="Be’er Ora" latitude="29.71" longitude="34.987" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295538" name="Be’eri" latitude="31.42426" longitude="34.49163" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295545" name="Batsra" latitude="32.21376" longitude="34.87824" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295548" name="Bat Yam" latitude="32.01798" longitude="34.75003" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="295553" name="Basmat Ṭab‘ūn" latitude="32.73913" longitude="35.15696" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295558" name="Barqay" latitude="32.47583" longitude="35.02978" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295562" name="Bar Giyyora" latitude="31.72973" longitude="35.07296" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295565" name="Bareqet" latitude="32.0169" longitude="34.94375" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295571" name="Bāqa el Gharbīya" latitude="32.42061" longitude="35.04266" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295573" name="Balfouriyya" latitude="32.63035" longitude="35.29651" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295576" name="Baẖan" latitude="32.35171" longitude="35.01924" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295582" name="‘Azriqam" latitude="31.751" longitude="34.695" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295584" name="Azor" latitude="32.02449" longitude="34.80595" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="295587" name="Ayyelet HaShaẖar" latitude="33.02272" longitude="35.57677" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295605" name="Avigdor" latitude="31.71083" longitude="34.7444" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295606" name="Avi‘ezer" latitude="31.68161" longitude="35.01767" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295607" name="Avi’el" latitude="32.53276" longitude="34.99377" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295612" name="‘Avdon" latitude="33.04841" longitude="35.18033" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295613" name="Atlit" latitude="32.68889" longitude="34.94236" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295620" name="Ashkelon" latitude="31.66926" longitude="34.57149" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295624" name="Ashdot Ya‘aqov Me’uẖad" latitude="32.66319" longitude="35.58383" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295625" name="Ashdot Ya‘aqov Iẖud" latitude="32.65829" longitude="35.58138" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295629" name="Ashdod" latitude="31.79213" longitude="34.64966" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295632" name="‘Aseret" latitude="31.82508" longitude="34.74739" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295635" name="‘Arugot" latitude="31.73503" longitude="34.77016" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295655" name="‘Ara-‘Ar‘ara" latitude="32.49565" longitude="35.09261" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="295657" name="Arad" latitude="31.25882" longitude="35.21282" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295696" name="‘Amminadav" latitude="31.751" longitude="35.141" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295700" name="Ami'ad" latitude="32.93035" longitude="35.54052" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295703" name="‘Amir" latitude="33.17944" longitude="35.62066" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295714" name="Allonim" latitude="32.72089" longitude="35.14443" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295716" name="Allone Abba" latitude="32.72936" longitude="35.17057" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295721" name="Acre" latitude="32.92814" longitude="35.07647" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295726" name="Aẖuzzam" latitude="31.55385" longitude="34.77009" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="295727" name="Aẖituv" latitude="32.38718" longitude="34.99072" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295728" name="Aẖisamakh" latitude="31.93545" longitude="34.90844" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295729" name="Aẖihud" latitude="32.90836" longitude="35.17137" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295730" name="Aẖi‘ezer" latitude="31.98231" longitude="34.87107" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295733" name="‘Agur" latitude="31.69772" longitude="34.91235" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295740" name="Afula" latitude="32.60907" longitude="35.2892" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295743" name="Afiqim" latitude="32.68064" longitude="35.57719" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295745" name="Afeq" latitude="32.83889" longitude="35.12781" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295754" name="Adderet" latitude="31.66071" longitude="34.99564" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="295758" name="‘Adanim" latitude="32.13909" longitude="34.90775" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="295765" name="Abū Sinān" latitude="32.95891" longitude="35.17152" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="295772" name="Abū Ghaush" latitude="31.80592" longitude="35.1093" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="385959" name="Magen Sha’ul" latitude="32.52138" longitude="35.308" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386042" name="Shibli" latitude="32.69381" longitude="35.39197" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386169" name="Hosha‘ya" latitude="32.7587" longitude="35.29431" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386194" name="Rumat al-Hayb" latitude="32.77749" longitude="35.30457" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386195" name="Bet Rimmon" latitude="32.78146" longitude="35.32776" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386222" name="Hararit" latitude="32.84572" longitude="35.36823" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386232" name="Shekhanya" latitude="32.8489" longitude="35.24692" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386233" name="Qoranit" latitude="32.84358" longitude="35.25273" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386234" name="Raqqefet" latitude="32.85484" longitude="35.26468" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386251" name="Lotem" latitude="32.88341" longitude="35.35696" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386253" name="Salama" latitude="32.89286" longitude="35.37108" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386264" name="Shorashim" latitude="32.89333" longitude="35.26004" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386266" name="Yuvallim" latitude="32.87756" longitude="35.27031" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386272" name="Eshẖar" latitude="32.8864" longitude="35.30059" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386301" name="Kammon" latitude="32.91215" longitude="35.3605" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386309" name="Mikhmannim" latitude="32.90576" longitude="35.32637" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="386445" name="Kfar Vradim" latitude="32.99385" longitude="35.27793" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="390265" name="Bet H̱ashmonay" latitude="31.88894" longitude="34.91749" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="390289" name="Mazor" latitude="32.05115" longitude="34.92291" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="443084" name="Ramot" latitude="32.85132" longitude="35.66683" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="443088" name="Nov" latitude="32.83256" longitude="35.78339" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="443090" name="H̱ispin" latitude="32.84517" longitude="35.79261" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="443091" name="Ramat Magshimim" latitude="32.84463" longitude="35.80679" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="443092" name="H̱ad Nes" latitude="32.93119" longitude="35.63656" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="443093" name="Katzrin" latitude="32.99194" longitude="35.69139" country.iso2="IL" feature_code="STLMT" timezone="Asia/Jerusalem" />
+  <City geoname_id="443100" name="Mārom Golan" latitude="33.13203" longitude="35.77715" country.iso2="IL" feature_code="STLMT" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="443105" name="Snir" latitude="33.24194" longitude="35.67797" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="6413457" name="Ashalim" latitude="30.96409" longitude="34.69934" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="6413459" name="Telalim" latitude="30.99268" longitude="34.77035" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="6693244" name="Lehavim" latitude="31.37284" longitude="34.81619" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="6929924" name="Midreshet Ben-Gurion" latitude="30.85154" longitude="34.7834" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="7117228" name="Caesarea" latitude="32.51888" longitude="34.90459" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="7498240" name="West Jerusalem" latitude="31.78199" longitude="35.21961" country.iso2="IL" feature_code="PPLX" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="8062538" name="Meitar" latitude="31.32726" longitude="34.93855" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8066329" name="Kelil" latitude="32.985" longitude="35.201" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8066409" name="‘Aramsha" latitude="33.08693" longitude="35.22739" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8068328" name="Yated" latitude="31.20648" longitude="34.32757" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8071775" name="Netiv Ha‘Asara" latitude="31.57201" longitude="34.53955" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8071778" name="Bat Hadar" latitude="31.64773" longitude="34.59661" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8072853" name="Alumma" latitude="31.65177" longitude="34.74338" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8072868" name="Merkaz Shapira" latitude="31.69874" longitude="34.70895" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8072917" name="‘Ézer" latitude="31.737" longitude="34.6714" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8134533" name="Or HaGanuz" latitude="33.00508" longitude="35.44651" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8139973" name="Aẖuzzat Baraq" latitude="32.64335" longitude="35.33828" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8140105" name="Giv‘at Avni" latitude="32.77522" longitude="35.43829" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8140106" name="Mitspe Netofa" latitude="32.80241" longitude="35.38675" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8141161" name="Kokhav Ya’ir" latitude="32.22627" longitude="35.00076" country.iso2="IL" feature_code="PPLX" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8141247" name="Shoshannat Ha‘Amaqim" latitude="32.35418" longitude="34.85705" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8141252" name="Bat H̱efer" latitude="32.33432" longitude="35.01345" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8141842" name="H̱arish" latitude="32.46182" longitude="35.04555" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="8142386" name="Zemer" latitude="32.36488" longitude="35.03782" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8183071" name="Karmé Yosef" latitude="31.84833" longitude="34.92024" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8183198" name="‘Ein Naqūbā" latitude="31.79366" longitude="35.12064" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="8183896" name="Sheqef" latitude="31.51656" longitude="34.93783" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8184212" name="Rahat" latitude="31.39547" longitude="34.75699" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8184241" name="Laqiyya" latitude="31.3185" longitude="34.8589" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8184332" name="Segev Shalom" latitude="31.19918" longitude="34.83956" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199378" name="Modiin Ilit" latitude="31.93221" longitude="35.04416" country.iso2="IL" feature_code="PPL" state.geoname_id="293198" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199379" name="Nof Ayalon" latitude="31.87111" longitude="34.99081" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199381" name="Shilat" latitude="31.91931" longitude="35.01763" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199382" name="Hashmonaim" latitude="31.92973" longitude="35.0215" country.iso2="IL" feature_code="PPL" state.geoname_id="11821181" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199383" name="Lapid" latitude="31.91764" longitude="35.03222" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199384" name="Kfar NaOranim" latitude="31.91982" longitude="35.03669" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199387" name="Beit Horon" latitude="31.87581" longitude="35.12999" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199388" name="Nili" latitude="31.96396" longitude="35.04853" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199389" name="Na'ale" latitude="31.96236" longitude="35.06553" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199390" name="Giv'on HaHadasha" latitude="31.84927" longitude="35.16106" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199391" name="Nahliel" latitude="31.97415" longitude="35.13994" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199392" name="Talmon" latitude="31.93927" longitude="35.13539" country.iso2="IL" feature_code="PPL" state.geoname_id="11821181" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199393" name="Dolev" latitude="31.92609" longitude="35.13393" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199394" name="Ariel" latitude="32.1065" longitude="35.18449" country.iso2="IL" feature_code="PPLA" state.geoname_id="11821181" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199421" name="Nirit" latitude="32.14677" longitude="34.98622" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8199422" name="Revava" latitude="32.11926" longitude="35.12896" country.iso2="IL" feature_code="PPL" timezone="Asia/Jerusalem" />
+  <City geoname_id="8261862" name="Tal El" latitude="32.92825" longitude="35.18128" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8261948" name="Ya‘ad" latitude="32.87878" longitude="35.24216" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8261970" name="Manof" latitude="32.85385" longitude="35.23631" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8262019" name="Moreshet" latitude="32.82548" longitude="35.23238" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8262022" name="Mitspe Aviv" latitude="32.83907" longitude="35.19921" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8264669" name="Zarzir" latitude="32.72754" longitude="35.21381" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8264691" name="Shimshit" latitude="32.73325" longitude="35.24722" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8264692" name="Giv‘at Ela" latitude="32.7232" longitude="35.2449" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8265522" name="Nofit" latitude="32.75995" longitude="35.1475" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="8265524" name="Ka‘abiyya-Tabbash-H̱ajajra" latitude="32.74952" longitude="35.18368" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8265537" name="Harduf" latitude="32.76342" longitude="35.17469" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8265539" name="Allon HaGalil" latitude="32.75758" longitude="35.22142" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8265550" name="‘Adi" latitude="32.78486" longitude="35.17282" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8265835" name="Ras ‘Ali" latitude="32.77274" longitude="35.15521" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8309435" name="Bar Yoẖay" latitude="32.99783" longitude="35.448" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8309927" name="H̱amam" latitude="32.83005" longitude="35.4901" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8309930" name="Karkom" latitude="32.93003" longitude="35.60797" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8310136" name="Tel Sheva‘" latitude="31.24864" longitude="34.86007" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8310823" name="Gilon" latitude="32.90434" longitude="35.2347" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8312758" name="H̱annaton" latitude="32.78387" longitude="35.2443" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8340977" name="Gan Ner" latitude="32.52913" longitude="35.33714" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="8367614" name="Retamim" latitude="31.05464" longitude="34.68969" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8374146" name="Khirbat Abu Tulūl" latitude="31.14229" longitude="34.91424" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8374203" name="‘Ar‘ara BaNegev" latitude="31.16046" longitude="35.02274" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8374209" name="H̱ura" latitude="31.30084" longitude="34.93606" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8374220" name="Kuseifa" latitude="31.24535" longitude="35.0931" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="8428283" name="Shoham" latitude="31.9987" longitude="34.94624" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8428480" name="El‘ad" latitude="32.05108" longitude="34.95704" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8428532" name="Matan" latitude="32.15889" longitude="34.97452" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="8478264" name="Herzliya Pituah" latitude="32.17409" longitude="34.8028" country.iso2="IL" feature_code="PPLX" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="9194273" name="Neve Ziv" latitude="33.02677" longitude="35.18448" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="9618071" name="Ḥuseinīya" latitude="32.90048" longitude="35.3207" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="9618076" name="Kammana" latitude="32.9134" longitude="35.34942" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="9887822" name="Merav" latitude="32.45285" longitude="35.42152" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Hebron" />
+  <City geoname_id="9978429" name="Manshīyet Zabda" latitude="32.70674" longitude="35.19295" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="9997391" name="Ed Dumeidā" latitude="32.81519" longitude="35.22724" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="10227184" name="Yehud-Monosson" latitude="32.0284" longitude="34.8796" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="10247989" name="Giv‘at H̱ayyim Me’uẖad" latitude="32.39176" longitude="34.93005" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="10860931" name="Giv'ot Bar" latitude="31.3565" longitude="34.75525" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="11524864" name="Kadima Zoran" latitude="32.27782" longitude="34.9194" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="11979636" name="Bu'ayna-Nujaydat" latitude="32.80966" longitude="35.36987" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="11979655" name="Yanuah Jat" latitude="32.9798" longitude="35.23806" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="11979661" name="Yoqneam" latitude="32.65497" longitude="35.11381" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="11979665" name="Kisra - Sume'a" latitude="32.97262" longitude="35.29877" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="11979755" name="Maale Iron" latitude="32.55382" longitude="35.18412" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="11979772" name="Tsur Itshak" latitude="32.24047" longitude="34.99788" country.iso2="IL" feature_code="PPL" state.geoname_id="294904" timezone="Asia/Jerusalem" />
+  <City geoname_id="12031827" name="Be'er Ganim" latitude="31.69973" longitude="34.60978" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="12031840" name="Kiryat Ono" latitude="32.06124" longitude="34.85618" country.iso2="IL" feature_code="PPL" state.geoname_id="293396" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156429" name="Umm Batin" latitude="31.27735" longitude="34.88246" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156432" name="AlSayid Tribe" latitude="31.28252" longitude="34.91505" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156436" name="Bir Hadaj" latitude="31.02416" longitude="34.70857" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156557" name="Binyamina-Giv'at Ada" latitude="32.51824" longitude="34.95398" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156602" name="Drijat" latitude="31.30069" longitude="35.07632" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156671" name="Yanuh-Jat" latitude="32.98515" longitude="35.2491" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156768" name="Tirabin al-Sana" latitude="31.34479" longitude="34.73867" country.iso2="IL" feature_code="PPL" state.geoname_id="294952" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156807" name="Shibli–Umm al-Ghanam" latitude="32.691" longitude="35.401" country.iso2="IL" feature_code="PPL" state.geoname_id="294824" timezone="Asia/Jerusalem" />
+  <City geoname_id="12156812" name="Basma" latitude="32.52904" longitude="35.10059" country.iso2="IL" feature_code="PPL" state.geoname_id="294800" timezone="Asia/Jerusalem" />
+</SeedData>

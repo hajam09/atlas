@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="1547314" name="Heard Island and McDonald Islands" iso2="HM" iso3="HMD" numeric_code="334" currency.code="AUD" continent="AN" dialling_code=" " />
+</SeedData>

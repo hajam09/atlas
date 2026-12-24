@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="FJD" name="Fiji Dollar" />
+  <Country geoname_id="2205218" name="Fiji" iso2="FJ" iso3="FJI" numeric_code="242" currency.code="FJD" capital="Suva" continent="OC" dialling_code="679" languages="en-FJ,fj" timezones="Pacific/Fiji" latitude="-18" longitude="178" />
+  <State geoname_id="2194371" name="Western" country.iso2="FJ" code="FJ.05" type="ADM1" latitude="-18" longitude="177.5" />
+  <State geoname_id="2199295" name="Northern" country.iso2="FJ" code="FJ.03" type="ADM1" latitude="-16.5" longitude="179.5" />
+  <State geoname_id="2205272" name="Central" country.iso2="FJ" code="FJ.01" type="ADM1" latitude="-18" longitude="178.33333" />
+  <State geoname_id="4036647" name="Eastern" country.iso2="FJ" code="FJ.02" type="ADM1" latitude="-18.5" longitude="180" />
+  <State geoname_id="6324593" name="Rotuma" country.iso2="FJ" code="FJ.04" type="ADM1" latitude="-12.50798" longitude="177.06596" />
+  <City geoname_id="2197035" name="Vatukoula" latitude="-17.50136" longitude="177.84983" country.iso2="FJ" feature_code="PPL" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="2197277" name="Vaileka" latitude="-17.37894" longitude="178.15329" country.iso2="FJ" feature_code="PPL" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="2197895" name="Tavua" latitude="-17.44221" longitude="177.86221" country.iso2="FJ" feature_code="PPL" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="2198148" name="Suva" latitude="-18.13683" longitude="178.42531" country.iso2="FJ" feature_code="PPLC" state.geoname_id="2205272" timezone="Pacific/Fiji" />
+  <City geoname_id="2198365" name="Sigatoka" latitude="-18.14307" longitude="177.50691" country.iso2="FJ" feature_code="PPL" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="2198520" name="Savusavu" latitude="-16.77942" longitude="179.33564" country.iso2="FJ" feature_code="PPL" state.geoname_id="2199295" timezone="Pacific/Fiji" />
+  <City geoname_id="2200478" name="Navua" latitude="-18.22271" longitude="178.17002" country.iso2="FJ" feature_code="PPL" state.geoname_id="2205272" timezone="Pacific/Fiji" />
+  <City geoname_id="2202064" name="Nadi" latitude="-17.80309" longitude="177.41617" country.iso2="FJ" feature_code="PPL" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="2204417" name="Levuka" latitude="-18.06667" longitude="179.31667" country.iso2="FJ" feature_code="PPLA" state.geoname_id="4036647" timezone="Pacific/Fiji" />
+  <City geoname_id="2204506" name="Lautoka" latitude="-17.61686" longitude="177.45049" country.iso2="FJ" feature_code="PPLA" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="2204575" name="Lami" latitude="-18.11094" longitude="178.40943" country.iso2="FJ" feature_code="PPL" state.geoname_id="2205272" timezone="Pacific/Fiji" />
+  <City geoname_id="2204582" name="Labasa" latitude="-16.4332" longitude="179.36451" country.iso2="FJ" feature_code="PPLA" state.geoname_id="2199295" timezone="Pacific/Fiji" />
+  <City geoname_id="2205310" name="Ahau" latitude="-12.5" longitude="177.05" country.iso2="FJ" feature_code="PPLA" state.geoname_id="6324593" timezone="Pacific/Fiji" />
+  <City geoname_id="4035863" name="Tubou" latitude="-18.23652" longitude="-178.81232" country.iso2="FJ" feature_code="PPLA2" state.geoname_id="4036647" timezone="Pacific/Fiji" />
+  <City geoname_id="8335413" name="Ba" latitude="-17.5343" longitude="177.67407" country.iso2="FJ" feature_code="PPLA2" state.geoname_id="2194371" timezone="Pacific/Fiji" />
+  <City geoname_id="8740209" name="Nasinu" latitude="-18.07051" longitude="178.51313" country.iso2="FJ" feature_code="PPL" state.geoname_id="2205272" timezone="Pacific/Fiji" />
+</SeedData>

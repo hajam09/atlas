@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="MRU" name="Ouguiya" />
+  <Country geoname_id="2378080" name="Mauritania" iso2="MR" iso3="MRT" numeric_code="478" currency.code="MRU" capital="Nouakchott" continent="AF" dialling_code="222" languages="ar-MR,fuc,snk,fr,mey,wo" timezones="Africa/Nouakchott" neighbours.iso2="SN,DZ,EH,ML" latitude="20.25" longitude="-10.5" />
+  <State geoname_id="2375742" name="Trarza" country.iso2="MR" code="MR.06" type="ADM1" latitude="17.8665" longitude="-14.65878" />
+  <State geoname_id="2375989" name="Tiris Zemmour" country.iso2="MR" code="MR.11" type="ADM1" latitude="24.25" longitude="-9.5" />
+  <State geoname_id="2376551" name="Tagant" country.iso2="MR" code="MR.09" type="ADM1" latitude="18.66667" longitude="-10.33333" />
+  <State geoname_id="2378903" name="Inchiri" country.iso2="MR" code="MR.12" type="ADM1" latitude="20" longitude="-15.08333" />
+  <State geoname_id="2379024" name="Hodh El Gharbi" country.iso2="MR" code="MR.02" type="ADM1" latitude="16.58333" longitude="-9.83333" />
+  <State geoname_id="2379025" name="Hodh Ech Chargi" country.iso2="MR" code="MR.01" type="ADM1" latitude="18.88333" longitude="-7" />
+  <State geoname_id="2379216" name="Guidimaka" country.iso2="MR" code="MR.10" type="ADM1" latitude="15.38333" longitude="-12.13333" />
+  <State geoname_id="2379384" name="Gorgol" country.iso2="MR" code="MR.04" type="ADM1" latitude="16" longitude="-12.83333" />
+  <State geoname_id="2380426" name="Dakhlet Nouadhibou" country.iso2="MR" code="MR.08" type="ADM1" latitude="20.71667" longitude="-16.16667" />
+  <State geoname_id="2380635" name="Brakna" country.iso2="MR" code="MR.05" type="ADM1" latitude="17.25" longitude="-13.4" />
+  <State geoname_id="2381344" name="Assaba" country.iso2="MR" code="MR.03" type="ADM1" latitude="16.58333" longitude="-11.58333" />
+  <State geoname_id="2381972" name="Adrar" country.iso2="MR" code="MR.07" type="ADM1" latitude="20.75" longitude="-10.25" />
+  <State geoname_id="11496391" name="Nouakchott West" country.iso2="MR" code="MR.13" type="ADM1" latitude="18.26667" longitude="-15.98333" />
+  <State geoname_id="11496392" name="Nouakchott North" country.iso2="MR" code="MR.14" type="ADM1" latitude="18.23333" longitude="-15.91667" />
+  <State geoname_id="11496393" name="Nouakchott South" country.iso2="MR" code="MR.15" type="ADM1" latitude="17.96667" longitude="-15.95" />
+  <City geoname_id="2375558" name="Zouérat" latitude="22.73542" longitude="-12.47134" country.iso2="MR" feature_code="PPLA" state.geoname_id="2375989" timezone="Africa/Nouakchott" />
+  <City geoname_id="2375689" name="Woumpou" latitude="15.1308" longitude="-12.7253" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376115" name="Tembedgha" latitude="16.24137" longitude="-8.17321" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376189" name="Tékane" latitude="16.60175" longitude="-15.34866" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376193" name="Tidjikja" latitude="18.55644" longitude="-11.42715" country.iso2="MR" feature_code="PPLA" state.geoname_id="2376551" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376218" name="Tîchît" latitude="18.44134" longitude="-9.49394" country.iso2="MR" feature_code="PPL" state.geoname_id="2376551" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376398" name="Tachott Brana" latitude="15.43263" longitude="-12.26792" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376467" name="Tenaha" latitude="15.12375" longitude="-10.89849" country.iso2="MR" feature_code="PPLL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376486" name="Tamchekett" latitude="17.24475" longitude="-10.66983" country.iso2="MR" feature_code="PPL" state.geoname_id="2379024" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376719" name="Sélibaby" latitude="15.15846" longitude="-12.1843" country.iso2="MR" feature_code="PPLA" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376859" name="Sagné" latitude="15.20457" longitude="-12.78979" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376898" name="Rosso" latitude="16.51378" longitude="-15.80503" country.iso2="MR" feature_code="PPLA" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2376976" name="Elghabra" latitude="16.64713" longitude="-12.67113" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377211" name="Ould Yenjé" latitude="15.54038" longitude="-11.71467" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377262" name="Oujeft" latitude="19.96222" longitude="-13.05944" country.iso2="MR" feature_code="PPL" state.geoname_id="2381972" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377327" name="Oualata" latitude="17.29784" longitude="-7.02346" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377339" name="Ouadane" latitude="20.92767" longitude="-11.62138" country.iso2="MR" feature_code="PPL" state.geoname_id="2381972" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377442" name="Nouâmghâr" latitude="19.35644" longitude="-16.51389" country.iso2="MR" feature_code="PPL" state.geoname_id="2380426" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377450" name="Nouakchott" latitude="18.08581" longitude="-15.9785" country.iso2="MR" feature_code="PPLC" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377457" name="Nouadhibou" latitude="20.94188" longitude="-17.03842" country.iso2="MR" feature_code="PPLA" state.geoname_id="2380426" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377539" name="Néma" latitude="16.61702" longitude="-7.25649" country.iso2="MR" feature_code="PPLA" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377580" name="Ndiago" latitude="16.16763" longitude="-16.51026" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377796" name="Moudjeria" latitude="17.87655" longitude="-12.33346" country.iso2="MR" feature_code="PPL" state.geoname_id="2376551" timezone="Africa/Nouakchott" />
+  <City geoname_id="2377822" name="Mônguel" latitude="16.42361" longitude="-13.14087" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378000" name="Mederdra" latitude="16.92256" longitude="-15.65646" country.iso2="MR" feature_code="PPLA2" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378025" name="Mboutt" latitude="16.02322" longitude="-12.57872" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378070" name="Mbagne" latitude="16.14497" longitude="-13.79258" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378160" name="Magṭa‘ Laḥjar" latitude="17.506" longitude="-13.0927" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378170" name="Maghama" latitude="15.51014" longitude="-12.85096" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378538" name="Kiffa" latitude="16.62073" longitude="-11.40208" country.iso2="MR" feature_code="PPLA" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378646" name="KeurMassène" latitude="16.53848" longitude="-16.21491" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378716" name="Kankossa" latitude="15.93891" longitude="-11.52701" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378736" name="Kaédi" latitude="16.15071" longitude="-13.50582" country.iso2="MR" feature_code="PPLA" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2378792" name="’Elb el Jmel" latitude="17.0105" longitude="-13.97102" country.iso2="MR" feature_code="PPLL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379072" name="Hassi Chegar" latitude="15.36628" longitude="-12.08663" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379131" name="Hamoud" latitude="15.64004" longitude="-11.51864" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379471" name="Ganki Un" latitude="16.21413" longitude="-13.24037" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379615" name="Fderîck" latitude="22.678" longitude="-12.711" country.iso2="MR" feature_code="PPL" state.geoname_id="2375989" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379619" name="Vassala" latitude="15.5571" longitude="-5.516" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379856" name="El Medda" latitude="19.91667" longitude="-13.31667" country.iso2="MR" feature_code="PPL" state.geoname_id="2381972" timezone="Africa/Nouakchott" />
+  <City geoname_id="2379886" name="Lexeiba Un" latitude="16.22506" longitude="-13.14089" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380066" name="El ’Ayoûn" latitude="15.55791" longitude="-11.18004" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380162" name="Djowol" latitude="16.06393" longitude="-13.37292" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380225" name="Djiguenni" latitude="15.73208" longitude="-8.66561" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380254" name="Diogountourou" latitude="14.77" longitude="-12.2509" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380306" name="Diaguily" latitude="14.84796" longitude="-12.39271" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380399" name="Dar el Barka" latitude="16.68294" longitude="-14.70031" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380517" name="Chkata" latitude="15.28779" longitude="-11.01281" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380519" name="Chingueṭṭi" latitude="20.463" longitude="-12.362" country.iso2="MR" feature_code="PPL" state.geoname_id="2381972" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380670" name="Boutilimitt" latitude="17.54584" longitude="-14.69777" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380695" name="Bousteila" latitude="15.5754" longitude="-8.08563" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380764" name="Bouly" latitude="15.31753" longitude="-11.80095" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380817" name="Bougadoum" latitude="15.86702" longitude="-7.36924" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380894" name="Bouanzé" latitude="15.81852" longitude="-12.23218" country.iso2="MR" feature_code="PPL" state.geoname_id="2379216" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380954" name="Bogué" latitude="16.59153" longitude="-14.26309" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2380975" name="Bîr Mogreïn" latitude="25.22125" longitude="-11.57928" country.iso2="MR" feature_code="PPL" state.geoname_id="2375989" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381152" name="Basseknou" latitude="15.86652" longitude="-5.94604" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381163" name="Barkéwol" latitude="16.64039" longitude="-12.49849" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381231" name="Bagodine" latitude="16.24013" longitude="-13.72224" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381249" name="Bababé" latitude="16.3371" longitude="-13.95287" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381291" name="Ayoun El Atrous" latitude="16.6614" longitude="-9.6149" country.iso2="MR" feature_code="PPLA" state.geoname_id="2379024" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381334" name="Atar" latitude="20.51875" longitude="-13.04637" country.iso2="MR" feature_code="PPLA" state.geoname_id="2381972" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381659" name="Aleg" latitude="17.05314" longitude="-13.91312" country.iso2="MR" feature_code="PPLA" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="2381690" name="Akjoujt" latitude="19.74163" longitude="-14.38534" country.iso2="MR" feature_code="PPLA" state.geoname_id="2378903" timezone="Africa/Nouakchott" />
+  <City geoname_id="2595352" name="Ksar" latitude="18.0995" longitude="-15.9574" country.iso2="MR" feature_code="PPL" state.geoname_id="11496391" timezone="Africa/Nouakchott" />
+  <City geoname_id="2597434" name="Boulenouar" latitude="21.28965" longitude="-16.52404" country.iso2="MR" feature_code="PPL" state.geoname_id="2380426" timezone="Africa/Nouakchott" />
+  <City geoname_id="2597435" name="Choum" latitude="21.29957" longitude="-13.06684" country.iso2="MR" feature_code="PPL" state.geoname_id="2381972" timezone="Africa/Nouakchott" />
+  <City geoname_id="2597437" name="Kobenni" latitude="15.81722" longitude="-9.36528" country.iso2="MR" feature_code="PPL" state.geoname_id="2379024" timezone="Africa/Nouakchott" />
+  <City geoname_id="2598168" name="Ouâd Nâga" latitude="17.9525" longitude="-15.69528" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="2598196" name="Nbeika" latitude="17.98083" longitude="-12.25331" country.iso2="MR" feature_code="PPL" state.geoname_id="2376551" timezone="Africa/Nouakchott" />
+  <City geoname_id="2598205" name="El Ghediya" latitude="17.8283" longitude="-11.57889" country.iso2="MR" feature_code="PPL" state.geoname_id="2376551" timezone="Africa/Nouakchott" />
+  <City geoname_id="2598228" name="Amourj" latitude="16.10916" longitude="-7.21387" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="6910063" name="Çangarâfa" latitude="17.592" longitude="-12.8365" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="6911696" name="Ṭinṭâne" latitude="16.3946" longitude="-10.1737" country.iso2="MR" feature_code="PPL" state.geoname_id="2379024" timezone="Africa/Nouakchott" />
+  <City geoname_id="9222766" name="Arafat" latitude="18.04639" longitude="-15.97194" country.iso2="MR" feature_code="PPLA" state.geoname_id="11496393" timezone="Africa/Nouakchott" />
+  <City geoname_id="9224943" name="R'kiz" latitude="16.9151" longitude="-15.23701" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="9224945" name="El Ghayra" latitude="17.19778" longitude="-12.24" country.iso2="MR" feature_code="PPL" state.geoname_id="2376551" timezone="Africa/Nouakchott" />
+  <City geoname_id="11009418" name="Tevragh Zeina" latitude="18.09894" longitude="-15.98848" country.iso2="MR" feature_code="PPLA" state.geoname_id="11496391" timezone="Africa/Nouakchott" />
+  <City geoname_id="11496397" name="Dar Naim" latitude="18.10808" longitude="-15.92666" country.iso2="MR" feature_code="PPLA" state.geoname_id="11496392" timezone="Africa/Nouakchott" />
+  <City geoname_id="11748651" name="Bir Mogran" latitude="25.22967" longitude="-11.57912" country.iso2="MR" feature_code="PPLL" state.geoname_id="2375989" timezone="Africa/Nouakchott" />
+  <City geoname_id="12534952" name="Ghouba" latitude="16.62799" longitude="-15.95537" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="12625837" name="Taguilalett" latitude="17.04045" longitude="-15.52049" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="12718652" name="Bouhdida" latitude="16.92809" longitude="-13.99918" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+  <City geoname_id="12718653" name="Guerou" latitude="17.07754" longitude="-12.03869" country.iso2="MR" feature_code="PPL" state.geoname_id="2381344" timezone="Africa/Nouakchott" />
+  <City geoname_id="12718654" name="Mbera" latitude="15.85615" longitude="-5.79067" country.iso2="MR" feature_code="PPL" state.geoname_id="2379025" timezone="Africa/Nouakchott" />
+  <City geoname_id="12718656" name="Ouad Naga" latitude="17.96636" longitude="-15.51802" country.iso2="MR" feature_code="PPL" state.geoname_id="2375742" timezone="Africa/Nouakchott" />
+  <City geoname_id="12718657" name="Wali Djantang" latitude="15.33255" longitude="-12.87464" country.iso2="MR" feature_code="PPL" state.geoname_id="2379384" timezone="Africa/Nouakchott" />
+  <City geoname_id="13527105" name="Fondé Elimane" latitude="16.31684" longitude="-13.91911" country.iso2="MR" feature_code="PPL" state.geoname_id="2380635" timezone="Africa/Nouakchott" />
+</SeedData>

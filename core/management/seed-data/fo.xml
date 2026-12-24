@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="DKK" name="Danish Krone" />
+  <Country geoname_id="2622320" name="Faroe Islands" iso2="FO" iso3="FRO" numeric_code="234" currency.code="DKK" capital="Torshavn" continent="EU" dialling_code="298" languages="fo,da-FO" timezones="Atlantic/Faroe" />
+  <State geoname_id="2610816" name="Vágar" country.iso2="FO" code="FO.VG" type="ADM1" latitude="62.08333" longitude="-7.25" />
+  <State geoname_id="2612137" name="Suðuroy" country.iso2="FO" code="FO.SU" type="ADM1" latitude="61.48333" longitude="-6.81667" />
+  <State geoname_id="2612225" name="Streymoy" country.iso2="FO" code="FO.ST" type="ADM1" latitude="62.13333" longitude="-7" />
+  <State geoname_id="2614219" name="Sandoy" country.iso2="FO" code="FO.SA" type="ADM1" latitude="61.83333" longitude="-6.75" />
+  <State geoname_id="2616145" name="Norðoyar" country.iso2="FO" code="FO.NO" type="ADM1" latitude="62.28333" longitude="-6.58333" />
+  <State geoname_id="2622387" name="Eysturoy" country.iso2="FO" code="FO.OS" type="ADM1" latitude="62.21667" longitude="-6.86667" />
+  <City geoname_id="2609913" name="Ytri Skáli" latitude="62.15853" longitude="-6.78301" country.iso2="FO" feature_code="PPL" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="2610294" name="Við Sjógv" latitude="62.11967" longitude="-6.75005" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2610302" name="Viðareiði" latitude="62.35999" longitude="-6.5313" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2616145" timezone="Atlantic/Faroe" />
+  <City geoname_id="2610343" name="Vestmanna" latitude="62.15354" longitude="-7.17291" country.iso2="FO" feature_code="PPL" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="2610806" name="Vágur" latitude="61.47324" longitude="-6.81185" country.iso2="FO" feature_code="PPL" state.geoname_id="2612137" timezone="Atlantic/Faroe" />
+  <City geoname_id="2611060" name="Tvøroyri" latitude="61.55557" longitude="-6.81109" country.iso2="FO" feature_code="PPLA" state.geoname_id="2612137" timezone="Atlantic/Faroe" />
+  <City geoname_id="2611209" name="Trongisvágur" latitude="61.56262" longitude="-6.84793" country.iso2="FO" feature_code="PPL" state.geoname_id="2612137" timezone="Atlantic/Faroe" />
+  <City geoname_id="2611396" name="Tórshavn" latitude="62.00973" longitude="-6.77164" country.iso2="FO" feature_code="PPLC" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="2611567" name="Toftir" latitude="62.0928" longitude="-6.73475" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2612233" name="Strendur" latitude="62.10729" longitude="-6.75721" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2612890" name="Sørvágur" latitude="62.07203" longitude="-7.30749" country.iso2="FO" feature_code="PPL" state.geoname_id="2610816" timezone="Atlantic/Faroe" />
+  <City geoname_id="2613477" name="Skúvoy" latitude="61.77103" longitude="-6.80501" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2614219" timezone="Atlantic/Faroe" />
+  <City geoname_id="2613660" name="Skopun" latitude="61.90285" longitude="-6.88234" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2614219" timezone="Atlantic/Faroe" />
+  <City geoname_id="2613915" name="Skáli" latitude="62.15536" longitude="-6.7794" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2613921" name="Skálavík" latitude="61.83141" longitude="-6.6623" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2614219" timezone="Atlantic/Faroe" />
+  <City geoname_id="2614212" name="Sandur" latitude="61.8425" longitude="-6.80778" country.iso2="FO" feature_code="PPLA" state.geoname_id="2614219" timezone="Atlantic/Faroe" />
+  <City geoname_id="2614265" name="Sandavágur" latitude="62.05372" longitude="-7.14982" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2610816" timezone="Atlantic/Faroe" />
+  <City geoname_id="2614304" name="Saltangará" latitude="62.11647" longitude="-6.71797" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2614402" name="Runavík" latitude="62.10892" longitude="-6.72123" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2615132" name="Porkeri" latitude="61.48135" longitude="-6.74497" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2612137" timezone="Atlantic/Faroe" />
+  <City geoname_id="2616142" name="Norðragøta" latitude="62.20071" longitude="-6.74191" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2616914" name="Miðvágur" latitude="62.05111" longitude="-7.19389" country.iso2="FO" feature_code="PPLA" state.geoname_id="2610816" timezone="Atlantic/Faroe" />
+  <City geoname_id="2617844" name="Leirvík" latitude="62.20992" longitude="-6.69284" country.iso2="FO" feature_code="PPL" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2618085" name="Kvívík" latitude="62.11731" longitude="-7.07471" country.iso2="FO" feature_code="PPL" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="2618119" name="Kunoy" latitude="62.30388" longitude="-6.64754" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2616145" timezone="Atlantic/Faroe" />
+  <City geoname_id="2618511" name="Kollafjørður" latitude="62.11167" longitude="-6.91067" country.iso2="FO" feature_code="PPL" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="2618795" name="Klaksvík" latitude="62.22655" longitude="-6.58901" country.iso2="FO" feature_code="PPLA" state.geoname_id="2616145" timezone="Atlantic/Faroe" />
+  <City geoname_id="2618855" name="Kirkja" latitude="62.31851" longitude="-6.31646" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2616145" timezone="Atlantic/Faroe" />
+  <City geoname_id="2619596" name="Hvalba" latitude="61.60237" longitude="-6.96063" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2612137" timezone="Atlantic/Faroe" />
+  <City geoname_id="2619693" name="Hoyvík" latitude="62.03407" longitude="-6.78127" country.iso2="FO" feature_code="PPL" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="2619734" name="Hov" latitude="61.50684" longitude="-6.75993" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2612137" timezone="Atlantic/Faroe" />
+  <City geoname_id="2621808" name="Fuglafjørður" latitude="62.24398" longitude="-6.81395" country.iso2="FO" feature_code="PPLA" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2622676" name="Eiði" latitude="62.2993" longitude="-7.09245" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+  <City geoname_id="2624653" name="Argir" latitude="61.99595" longitude="-6.77154" country.iso2="FO" feature_code="PPL" state.geoname_id="2612225" timezone="Atlantic/Faroe" />
+  <City geoname_id="7798678" name="Eystur" latitude="62.20907" longitude="-6.75247" country.iso2="FO" feature_code="PPLA2" state.geoname_id="2622387" timezone="Atlantic/Faroe" />
+</SeedData>

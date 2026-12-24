@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="EUR" name="Euro" />
+  <Country geoname_id="146669" name="Cyprus" iso2="CY" iso3="CYP" numeric_code="196" currency.code="EUR" capital="Nicosia" continent="EU" dialling_code="357" languages="el-CY,tr-CY,en" timezones="Asia/Famagusta,Asia/Nicosia" latitude="35" longitude="33" />
+  <State geoname_id="146213" name="Pafos" country.iso2="CY" code="CY.06" type="ADM1" latitude="34.9" longitude="32.51667" />
+  <State geoname_id="146267" name="Nicosia" country.iso2="CY" code="CY.04" type="ADM1" latitude="35.06667" longitude="33.1" />
+  <State geoname_id="146383" name="Limassol" country.iso2="CY" code="CY.05" type="ADM1" latitude="34.76667" longitude="32.93333" />
+  <State geoname_id="146398" name="Larnaka" country.iso2="CY" code="CY.03" type="ADM1" latitude="34.91521" longitude="33.52615" />
+  <State geoname_id="146411" name="Keryneia" country.iso2="CY" code="CY.02" type="ADM1" latitude="35.28333" longitude="33.25" />
+  <State geoname_id="146615" name="Ammochostos" country.iso2="CY" code="CY.01" type="ADM1" latitude="35.33333" longitude="33.86667" />
+  <City geoname_id="18918" name="Protaras" latitude="35.0125" longitude="34.05833" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="145946" name="Zýgi" latitude="34.72887" longitude="33.33779" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="145952" name="Ýpsonas" latitude="34.68797" longitude="32.96191" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="145954" name="Giólou" latitude="34.92416" longitude="32.47469" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="145955" name="Aigialoúsa" latitude="35.53513" longitude="34.18944" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="145959" name="Geroskípou (quarter)" latitude="34.75581" longitude="32.44915" country.iso2="CY" feature_code="PPLA3" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="145963" name="Germasógeia" latitude="34.72073" longitude="33.08447" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="145964" name="Géri" latitude="35.1056" longitude="33.41977" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="145971" name="Xylotymbou" latitude="35.01627" longitude="33.7435" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="145972" name="Xylofágou" latitude="34.97743" longitude="33.84894" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="145981" name="Tséri" latitude="35.07307" longitude="33.32344" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="145987" name="Voróklini" latitude="34.98138" longitude="33.65648" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146012" name="Tsáda" latitude="34.83862" longitude="32.47499" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146015" name="Troúlloi" latitude="35.03263" longitude="33.61551" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146018" name="Tróodos" latitude="34.92344" longitude="32.8805" country.iso2="CY" feature_code="PPLA2" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146027" name="Tríkomo" latitude="35.28628" longitude="33.89167" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146033" name="Trachóni" latitude="34.65756" longitude="32.96534" country.iso2="CY" feature_code="PPL" timezone="Asia/Famagusta" />
+  <City geoname_id="146036" name="Tími" latitude="34.73177" longitude="32.51613" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146040" name="Tersefánou" latitude="34.85408" longitude="33.54739" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146045" name="Tála" latitude="34.83632" longitude="32.43097" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146054" name="Stróvolos" latitude="35.14867" longitude="33.33384" country.iso2="CY" feature_code="PPLA2" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146055" name="Stroumpí" latitude="34.88784" longitude="32.48134" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146069" name="Sotíra" latitude="34.71189" longitude="32.8634" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146084" name="Siá" latitude="34.95523" longitude="33.38997" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146105" name="Rizokárpaso" latitude="35.59719" longitude="34.37916" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146107" name="Pyrgos" latitude="34.74167" longitude="33.18333" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146110" name="Pýla" latitude="35.00469" longitude="33.68907" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146112" name="Psimolofou" latitude="35.0625" longitude="33.2625" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146114" name="Psevdás" latitude="34.94478" longitude="33.46072" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146132" name="Potámi" latitude="35.10439" longitude="33.02982" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146134" name="Pomós" latitude="35.16037" longitude="32.54574" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146137" name="Pólis" latitude="35.03403" longitude="32.4255" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146138" name="Polémi" latitude="34.88613" longitude="32.50712" country.iso2="CY" feature_code="PPLA2" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146150" name="Pissoúri" latitude="34.66942" longitude="32.70132" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146154" name="Frénaros" latitude="35.04121" longitude="33.92242" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146175" name="Pégeia" latitude="34.88385" longitude="32.38188" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146183" name="Perivólia" latitude="34.82894" longitude="33.58272" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146187" name="Peristeróna" latitude="35.12928" longitude="33.07858" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146189" name="Pérgamos" latitude="35.04167" longitude="33.70833" country.iso2="CY" feature_code="PPLA2" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146192" name="Péra" latitude="35.0335" longitude="33.25413" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146198" name="Peléndri" latitude="34.89597" longitude="32.96817" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146204" name="Parekklisha" latitude="34.74583" longitude="33.15833" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146209" name="Paralímni" latitude="35.03945" longitude="33.98181" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146214" name="Paphos" latitude="34.77679" longitude="32.42451" country.iso2="CY" feature_code="PPLA" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146216" name="Páno Polemídia" latitude="34.70559" longitude="32.99269" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146219" name="Pano Panagia" latitude="34.91954" longitude="32.63155" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146220" name="Páno Léfkara" latitude="34.81667" longitude="33.28333" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146223" name="Páno Kivídes" latitude="34.75743" longitude="32.85725" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146225" name="Páno Defterá" latitude="35.07778" longitude="33.26584" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146235" name="Palodeia" latitude="34.74504" longitude="33.00578" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146245" name="Páchna" latitude="34.77874" longitude="32.79355" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146250" name="Oroúnta" latitude="35.10123" longitude="33.09357" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146252" name="Ormidhia" latitude="34.99176" longitude="33.77721" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146268" name="Nicosia" latitude="35.17284" longitude="33.35397" country.iso2="CY" feature_code="PPLC" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146278" name="Mouttagiáka" latitude="34.72022" longitude="33.10066" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146283" name="Mosfilotí" latitude="34.95322" longitude="33.42518" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146286" name="Mórfou" latitude="35.19869" longitude="32.99338" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146296" name="Mitseró" latitude="35.04267" longitude="33.12401" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146303" name="Mesógi" latitude="34.81529" longitude="32.45627" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146308" name="Mesa Chorio" latitude="34.80888" longitude="32.46196" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146311" name="Meneou" latitude="34.86075" longitude="33.59314" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146318" name="Meládeia" latitude="34.98816" longitude="32.50665" country.iso2="CY" feature_code="PPLA2" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146319" name="Mazotós" latitude="34.80364" longitude="33.48947" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146327" name="Mathiátis" latitude="34.96349" longitude="33.33627" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146331" name="Maróni" latitude="34.75735" longitude="33.35657" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146347" name="Mámmari" latitude="35.17604" longitude="33.20435" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146358" name="Lythrodóntas" latitude="34.95105" longitude="33.29777" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146362" name="Lýmpia" latitude="34.99889" longitude="33.46175" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146371" name="Livádia" latitude="34.95515" longitude="33.62734" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146375" name="Liopétri" latitude="35.00885" longitude="33.89256" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146384" name="Limassol" latitude="34.68406" longitude="33.03794" country.iso2="CY" feature_code="PPLA" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146386" name="Leonárisso" latitude="35.46892" longitude="34.13886" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146390" name="Lempa" latitude="34.80863" longitude="32.4079" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146391" name="Lefkónoiko" latitude="35.2598" longitude="33.73189" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146392" name="Léfka" latitude="35.11199" longitude="32.84997" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146400" name="Larnaca" latitude="34.9221" longitude="33.62794" country.iso2="CY" feature_code="PPLA" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146403" name="Lápithos" latitude="35.33823" longitude="33.17368" country.iso2="CY" feature_code="PPL" state.geoname_id="146411" timezone="Asia/Famagusta" />
+  <City geoname_id="146412" name="Kyrenia" latitude="35.33634" longitude="33.31729" country.iso2="CY" feature_code="PPLA" state.geoname_id="146411" timezone="Asia/Famagusta" />
+  <City geoname_id="146414" name="Kyperoúnta" latitude="34.93815" longitude="32.97551" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146434" name="Kouklia" latitude="34.70987" longitude="32.57331" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146438" name="Kórnos" latitude="34.92221" longitude="33.39587" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146443" name="Korákou" latitude="35.04108" longitude="32.88737" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146445" name="Kofínou" latitude="34.82427" longitude="33.39133" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146446" name="Konia" latitude="34.78516" longitude="32.459" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146451" name="Kolossi" latitude="34.66865" longitude="32.93375" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146452" name="Koloni" latitude="34.74858" longitude="32.46565" country.iso2="CY" feature_code="PPLA3" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146455" name="Kokkinotrimithiá" latitude="35.15303" longitude="33.19966" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146461" name="Klírou" latitude="35.02004" longitude="33.17806" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146469" name="Kíti" latitude="34.84898" longitude="33.57523" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146472" name="Kissonerga" latitude="34.82279" longitude="32.40131" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146490" name="Chlórakas" latitude="34.79836" longitude="32.40653" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146491" name="Choirokoitía" latitude="34.79747" longitude="33.33519" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146515" name="Káto Pýrgos" latitude="35.17897" longitude="32.686" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146516" name="Káto Polemídia" latitude="34.69721" longitude="32.99324" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146523" name="Káto Lakatámeia" latitude="35.11755" longitude="33.32539" country.iso2="CY" feature_code="PPLA2" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146529" name="Káto Defterá" latitude="35.08489" longitude="33.27558" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146573" name="Kálo Chorió" latitude="34.92852" longitude="33.5362" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146579" name="Kalavasos" latitude="34.7584" longitude="33.30798" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146582" name="Kakopetriá" latitude="34.98768" longitude="32.90468" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146612" name="Galáta" latitude="34.99699" longitude="32.8993" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146617" name="Famagusta" latitude="35.12489" longitude="33.94135" country.iso2="CY" feature_code="PPLA" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146619" name="Aglantziá" latitude="35.15422" longitude="33.39643" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146622" name="Evrýchou" latitude="35.04136" longitude="32.90229" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146627" name="Avdímou" latitude="34.69406" longitude="32.76263" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146628" name="Erími" latitude="34.67766" longitude="32.91815" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="146629" name="Episkopeió" latitude="35.04259" longitude="33.24578" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146638" name="Égkomi" latitude="35.16272" longitude="33.88322" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146639" name="Emba" latitude="34.807" longitude="32.42406" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146654" name="Dhromolaxia" latitude="34.87551" longitude="33.58684" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146661" name="Derýneia" latitude="35.06484" longitude="33.96083" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146666" name="Dáli" latitude="35.02294" longitude="33.42195" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146692" name="Ágios Týchon" latitude="34.72606" longitude="33.13872" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146732" name="Ágios Dométios" latitude="35.17346" longitude="33.34045" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146748" name="Ayia Napa" latitude="34.98213" longitude="34.00183" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146761" name="Avgórou" latitude="35.03615" longitude="33.83918" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146767" name="Áchna" latitude="35.05515" longitude="33.78388" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146768" name="Athíenou" latitude="35.06183" longitude="33.54166" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146770" name="Astromerítis" latitude="35.14096" longitude="33.03793" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146791" name="Ergátes" latitude="35.05365" longitude="33.24292" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146793" name="Argáka" latitude="35.06586" longitude="32.49226" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146796" name="Aradíppou" latitude="34.94779" longitude="33.58813" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146797" name="Aredioú" latitude="35.04844" longitude="33.1961" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146817" name="Anaríta" latitude="34.74057" longitude="32.53375" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="146818" name="Anafotída" latitude="34.82435" longitude="33.46357" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146831" name="Alethrikó" latitude="34.86099" longitude="33.4943" country.iso2="CY" feature_code="PPL" state.geoname_id="146398" timezone="Asia/Nicosia" />
+  <City geoname_id="146834" name="Alámpra" latitude="34.98898" longitude="33.39887" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146842" name="Acherítou" latitude="35.10022" longitude="33.86155" country.iso2="CY" feature_code="PPL" state.geoname_id="146615" timezone="Asia/Famagusta" />
+  <City geoname_id="146850" name="Akáki" latitude="35.13341" longitude="33.12873" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="146851" name="Agrós" latitude="34.91784" longitude="33.01811" country.iso2="CY" feature_code="PPL" state.geoname_id="146383" timezone="Asia/Nicosia" />
+  <City geoname_id="414384" name="Méniko" latitude="35.10945" longitude="33.14474" country.iso2="CY" feature_code="PPL" state.geoname_id="146267" timezone="Asia/Nicosia" />
+  <City geoname_id="11919534" name="Geroskipou" latitude="34.76091" longitude="32.44844" country.iso2="CY" feature_code="PPL" state.geoname_id="146213" timezone="Asia/Nicosia" />
+  <City geoname_id="12060431" name="Tsada - Tremithousa - Tala (Borders)" latitude="34.8343" longitude="32.45363" country.iso2="CY" feature_code="PPLA3" state.geoname_id="146213" timezone="Europe/Athens" />
+</SeedData>

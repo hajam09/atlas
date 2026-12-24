@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="WST" name="Tala" />
+  <Country geoname_id="4034894" name="Samoa" iso2="WS" iso3="WSM" numeric_code="882" currency.code="WST" capital="Apia" continent="OC" dialling_code="685" languages="sm,en-WS" timezones="Pacific/Apia" latitude="-13.8" longitude="-172.13333" />
+  <State geoname_id="4034910" name="Vaisigano" country.iso2="WS" code="WS.11" type="ADM1" latitude="-13.53333" longitude="-172.73333" />
+  <State geoname_id="4034943" name="Va'a-o-Fonoti" country.iso2="WS" code="WS.06" type="ADM1" latitude="-13.95" longitude="-171.53333" />
+  <State geoname_id="4034977" name="Tuamasaga" country.iso2="WS" code="WS.10" type="ADM1" latitude="-13.91667" longitude="-171.8" />
+  <State geoname_id="4035046" name="Satupa'itea" country.iso2="WS" code="WS.09" type="ADM1" latitude="-13.63333" longitude="-172.63333" />
+  <State geoname_id="4035154" name="Palauli" country.iso2="WS" code="WS.08" type="ADM1" latitude="-13.7" longitude="-172.46667" />
+  <State geoname_id="4035313" name="Gaga'ifomauga" country.iso2="WS" code="WS.07" type="ADM1" latitude="-13.5" longitude="-172.5" />
+  <State geoname_id="4035314" name="Gaga'emauga" country.iso2="WS" code="WS.05" type="ADM1" latitude="-13.5" longitude="-172.25" />
+  <State geoname_id="4035383" name="Fa'asaleleaga" country.iso2="WS" code="WS.04" type="ADM1" latitude="-13.66667" longitude="-172.25" />
+  <State geoname_id="4035402" name="Atua" country.iso2="WS" code="WS.03" type="ADM1" latitude="-13.95" longitude="-171.63333" />
+  <State geoname_id="4035425" name="Aiga-i-le-Tai" country.iso2="WS" code="WS.02" type="ADM1" latitude="-13.85" longitude="-172.25" />
+  <State geoname_id="4035434" name="A'ana" country.iso2="WS" code="WS.01" type="ADM1" latitude="-13.88333" longitude="-171.96667" />
+  <City geoname_id="4034891" name="Toamua" latitude="-13.80781" longitude="-171.81205" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4034897" name="Vaovai" latitude="-14.03602" longitude="-171.67951" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4034903" name="Vaiusu" latitude="-13.82678" longitude="-171.79333" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4034908" name="Vaitele" latitude="-13.82933" longitude="-171.80604" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4034912" name="Vaisala" latitude="-13.51439" longitude="-172.67522" country.iso2="WS" feature_code="PPL" state.geoname_id="4034910" timezone="Pacific/Apia" />
+  <City geoname_id="4034917" name="Vaimoso" latitude="-13.83655" longitude="-171.77713" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4034924" name="Vailima" latitude="-13.86417" longitude="-171.76126" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4034934" name="Vaigaga" latitude="-13.82369" longitude="-171.79484" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4034938" name="Vailoa" latitude="-13.75551" longitude="-172.30698" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035154" timezone="Pacific/Apia" />
+  <City geoname_id="4034939" name="Vaiala" latitude="-13.82877" longitude="-171.75396" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4034968" name="Tufulele" latitude="-13.80496" longitude="-171.91602" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4034972" name="Tuana‘i" latitude="-13.79956" longitude="-171.86158" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4034995" name="Tanugamanono" latitude="-13.85099" longitude="-171.75921" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4034998" name="Taga" latitude="-13.794" longitude="-172.5111" country.iso2="WS" feature_code="PPL" state.geoname_id="4035154" timezone="Pacific/Apia" />
+  <City geoname_id="4035013" name="Solosolo" latitude="-13.87504" longitude="-171.64181" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035018" name="Siutu" latitude="-13.72099" longitude="-172.59541" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035019" name="Siusega" latitude="-13.84432" longitude="-171.81397" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4035023" name="Si’umu" latitude="-14.00943" longitude="-171.77682" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4035029" name="Sili" latitude="-13.75602" longitude="-172.37733" country.iso2="WS" feature_code="PPL" state.geoname_id="4035154" timezone="Pacific/Apia" />
+  <City geoname_id="4035045" name="Satupa‘itea" latitude="-13.76593" longitude="-172.32686" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035046" timezone="Pacific/Apia" />
+  <City geoname_id="4035053" name="Satitoa" latitude="-14.0276" longitude="-171.43022" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035056" name="Sataua" latitude="-13.51742" longitude="-172.69436" country.iso2="WS" feature_code="PPL" state.geoname_id="4034910" timezone="Pacific/Apia" />
+  <City geoname_id="4035059" name="Satapuala" latitude="-13.83535" longitude="-171.97963" country.iso2="WS" feature_code="PPL" state.geoname_id="4035434" timezone="Pacific/Apia" />
+  <City geoname_id="4035062" name="Sasina" latitude="-13.46995" longitude="-172.4492" country.iso2="WS" feature_code="PPL" state.geoname_id="4035313" timezone="Pacific/Apia" />
+  <City geoname_id="4035064" name="Sapulu" latitude="-13.80472" longitude="-171.92229" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035066" name="Sapapali’i" latitude="-13.68726" longitude="-172.1918" country.iso2="WS" feature_code="PPL" state.geoname_id="4035383" timezone="Pacific/Apia" />
+  <City geoname_id="4035071" name="Samusu" latitude="-14.00122" longitude="-171.42635" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035075" name="Samatau" latitude="-13.89964" longitude="-172.05706" country.iso2="WS" feature_code="PPL" state.geoname_id="4035434" timezone="Pacific/Apia" />
+  <City geoname_id="4035078" name="Samamea" latitude="-13.93375" longitude="-171.53122" country.iso2="WS" feature_code="PPLA" state.geoname_id="4034943" timezone="Pacific/Apia" />
+  <City geoname_id="4035079" name="Samalaeulu" latitude="-13.50098" longitude="-172.30015" country.iso2="WS" feature_code="PPL" state.geoname_id="4035314" timezone="Pacific/Apia" />
+  <City geoname_id="4035091" name="Salepou‘a‘e" latitude="-13.80358" longitude="-171.89432" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035095" name="Sale’imoa" latitude="-13.80314" longitude="-171.89098" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035096" name="Saleilua" latitude="-14.02882" longitude="-171.6984" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035099" name="Sale’aula" latitude="-13.44894" longitude="-172.33521" country.iso2="WS" feature_code="PPL" state.geoname_id="4035046" timezone="Pacific/Apia" />
+  <City geoname_id="4035105" name="Sale’a’aumua" latitude="-14.00873" longitude="-171.42559" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035106" name="Salani" latitude="-14" longitude="-171.56667" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035110" name="Sala’ilua" latitude="-13.71626" longitude="-172.59517" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035111" name="Saipipi" latitude="-13.62921" longitude="-172.1979" country.iso2="WS" feature_code="PPL" state.geoname_id="4035383" timezone="Pacific/Apia" />
+  <City geoname_id="4035113" name="Sagone" latitude="-13.68733" longitude="-172.61864" country.iso2="WS" feature_code="PPL" state.geoname_id="4035046" timezone="Pacific/Apia" />
+  <City geoname_id="4035117" name="Safotulafai" latitude="-13.67147" longitude="-172.17768" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035383" timezone="Pacific/Apia" />
+  <City geoname_id="4035118" name="Safotu" latitude="-13.45132" longitude="-172.40177" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035313" timezone="Pacific/Apia" />
+  <City geoname_id="4035123" name="Sa’asa’ai" latitude="-13.63714" longitude="-172.1942" country.iso2="WS" feature_code="PPL" state.geoname_id="4035383" timezone="Pacific/Apia" />
+  <City geoname_id="4035141" name="Patamea" latitude="-13.52463" longitude="-172.30678" country.iso2="WS" feature_code="PPL" state.geoname_id="4035314" timezone="Pacific/Apia" />
+  <City geoname_id="4035153" name="Palauli" latitude="-13.75859" longitude="-172.29858" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035174" name="Nofoali‘i" latitude="-13.8217" longitude="-171.95873" country.iso2="WS" feature_code="PPL" state.geoname_id="4035434" timezone="Pacific/Apia" />
+  <City geoname_id="4035196" name="Mulifanua" latitude="-13.83183" longitude="-172.03602" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035425" timezone="Pacific/Apia" />
+  <City geoname_id="4035200" name="Moata‘a" latitude="-13.83745" longitude="-171.74828" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035209" name="Matavai" latitude="-14.03208" longitude="-171.64768" country.iso2="WS" feature_code="PPL" state.geoname_id="4035313" timezone="Pacific/Apia" />
+  <City geoname_id="4035213" name="Matautu" latitude="-14.03831" longitude="-171.67763" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035236" name="Malie" latitude="-13.80044" longitude="-171.8469" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4035249" name="Lufilufi" latitude="-13.87449" longitude="-171.59857" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035250" name="Luatuanu‘u" latitude="-13.86296" longitude="-171.67828" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035251" name="Lotofaga" latitude="-14.04288" longitude="-171.57036" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035252" name="Lotofagā" latitude="-13.97643" longitude="-171.85781" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035255" name="Levī" latitude="-13.91361" longitude="-172.01095" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035260" name="Leulumoega" latitude="-13.82297" longitude="-171.96127" country.iso2="WS" feature_code="PPLA" state.geoname_id="4035434" timezone="Pacific/Apia" />
+  <City geoname_id="4035263" name="Letogo" latitude="-13.85252" longitude="-171.72167" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4035268" name="Lepea" latitude="-13.83575" longitude="-171.79" country.iso2="WS" feature_code="PPL" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4035284" name="Lauli’i" latitude="-13.86392" longitude="-171.70438" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035294" name="Lano" latitude="-13.61749" longitude="-172.19919" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035300" name="Lalomanu" latitude="-14.04454" longitude="-171.43925" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035310" name="Gataivai" latitude="-13.7736" longitude="-172.38802" country.iso2="WS" feature_code="PPL" state.geoname_id="4035154" timezone="Pacific/Apia" />
+  <City geoname_id="4035319" name="Fusi" latitude="-13.88645" longitude="-171.6218" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035335" name="Fasito‘outa" latitude="-13.81163" longitude="-171.94063" country.iso2="WS" feature_code="PPL" state.geoname_id="4035434" timezone="Pacific/Apia" />
+  <City geoname_id="4035340" name="Falevao" latitude="-13.92067" longitude="-171.58658" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035345" name="Faleula" latitude="-13.79457" longitude="-171.83126" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+  <City geoname_id="4035347" name="Faleapuna" latitude="-13.87761" longitude="-171.59235" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035358" name="Falefa" latitude="-13.88695" longitude="-171.58805" country.iso2="WS" feature_code="PPL" state.geoname_id="4035402" timezone="Pacific/Apia" />
+  <City geoname_id="4035359" name="Faleatiu" latitude="-13.82885" longitude="-171.97895" country.iso2="WS" feature_code="PPL" state.geoname_id="4035434" timezone="Pacific/Apia" />
+  <City geoname_id="4035400" name="Auala" latitude="-13.5167" longitude="-172.65245" country.iso2="WS" feature_code="PPL" state.geoname_id="4034910" timezone="Pacific/Apia" />
+  <City geoname_id="4035413" name="Apia" latitude="-13.83333" longitude="-171.76666" country.iso2="WS" feature_code="PPLC" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="4035432" name="Afega" latitude="-13.79726" longitude="-171.85308" country.iso2="WS" feature_code="PPLA" state.geoname_id="4034977" timezone="Pacific/Apia" />
+  <City geoname_id="7106456" name="Asau" latitude="-13.51963" longitude="-172.63784" country.iso2="WS" feature_code="PPLA" state.geoname_id="4034910" timezone="Pacific/Apia" />
+  <City geoname_id="7667632" name="Le'auva'a" latitude="-13.8" longitude="-171.85" country.iso2="WS" feature_code="PPL" timezone="Pacific/Apia" />
+</SeedData>

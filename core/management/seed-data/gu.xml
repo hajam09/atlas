@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="4043988" name="Guam" iso2="GU" iso3="GUM" numeric_code="316" currency.code="USD" capital="Hagatna" continent="OC" dialling_code="+1-671" languages="en-GU,ch-GU" timezones="Pacific/Guam" />
+  <State geoname_id="4038478" name="Piti" country.iso2="GU" code="GU.PI" type="ADM1" latitude="13.46256" longitude="144.69282" />
+  <State geoname_id="4038555" name="Santa Rita" country.iso2="GU" code="GU.SR" type="ADM1" latitude="13.38609" longitude="144.67208" />
+  <State geoname_id="4038590" name="Sinajana" country.iso2="GU" code="GU.SJ" type="ADM1" latitude="13.46334" longitude="144.75381" />
+  <State geoname_id="4038652" name="Talofofo" country.iso2="GU" code="GU.TF" type="ADM1" latitude="13.35522" longitude="144.7588" />
+  <State geoname_id="4038661" name="Tamuning" country.iso2="GU" code="GU.TM" type="ADM1" latitude="13.48759" longitude="144.78094" />
+  <State geoname_id="4038739" name="Umatac" country.iso2="GU" code="GU.UM" type="ADM1" latitude="13.30739" longitude="144.66909" />
+  <State geoname_id="4038796" name="Yigo" country.iso2="GU" code="GU.YG" type="ADM1" latitude="13.53603" longitude="144.88913" />
+  <State geoname_id="4038811" name="Yona" country.iso2="GU" code="GU.YN" type="ADM1" latitude="13.40972" longitude="144.77714" />
+  <State geoname_id="4043396" name="Merizo" country.iso2="GU" code="GU.ME" type="ADM1" latitude="13.27125" longitude="144.67464" />
+  <State geoname_id="4043416" name="Mangilao" country.iso2="GU" code="GU.MA" type="ADM1" latitude="13.44766" longitude="144.80071" />
+  <State geoname_id="4043524" name="Agana Heights" country.iso2="GU" code="GU.AH" type="ADM1" latitude="13.46559" longitude="144.74773" />
+  <State geoname_id="4043614" name="Chalan Pago-Ordot" country.iso2="GU" code="GU.CP" type="ADM1" latitude="13.4474" longitude="144.75888" />
+  <State geoname_id="4043691" name="Asan" country.iso2="GU" code="GU.AS" type="ADM1" latitude="13.47214" longitude="144.7164" />
+  <State geoname_id="4043725" name="Agat" country.iso2="GU" code="GU.AT" type="ADM1" latitude="13.35619" longitude="144.66938" />
+  <State geoname_id="4043877" name="Dededo" country.iso2="GU" code="GU.DD" type="ADM1" latitude="13.51776" longitude="144.83898" />
+  <State geoname_id="4043885" name="Barrigada" country.iso2="GU" code="GU.BA" type="ADM1" latitude="13.46906" longitude="144.7988" />
+  <State geoname_id="4044019" name="Hagatna" country.iso2="GU" code="GU.AN" type="ADM1" latitude="13.47279" longitude="144.75788" />
+  <State geoname_id="4044041" name="Inarajan" country.iso2="GU" code="GU.IN" type="ADM1" latitude="13.29414" longitude="144.73479" />
+  <State geoname_id="4044148" name="Mongmong-Toto-Maite" country.iso2="GU" code="GU.MT" type="ADM1" latitude="13.46857" longitude="144.78191" />
+  <City geoname_id="4038473" name="Piti Village" latitude="13.46256" longitude="144.69331" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038478" timezone="Pacific/Guam" />
+  <City geoname_id="4038554" name="Santa Rita Village" latitude="13.38608" longitude="144.67226" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038555" timezone="Pacific/Guam" />
+  <City geoname_id="4038588" name="Sinajana Village" latitude="13.46334" longitude="144.75406" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038590" timezone="Pacific/Guam" />
+  <City geoname_id="4038647" name="Talofofo Village" latitude="13.35513" longitude="144.75835" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038652" timezone="Pacific/Guam" />
+  <City geoname_id="4038659" name="Tamuning-Tumon-Harmon Village" latitude="13.48773" longitude="144.78138" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038661" timezone="Pacific/Guam" />
+  <City geoname_id="4038733" name="Umatac Village" latitude="13.29843" longitude="144.66314" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038739" timezone="Pacific/Guam" />
+  <City geoname_id="4038794" name="Yigo Village" latitude="13.53605" longitude="144.88855" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038796" timezone="Pacific/Guam" />
+  <City geoname_id="4038809" name="Yona Village" latitude="13.40974" longitude="144.77697" country.iso2="GU" feature_code="PPLA" state.geoname_id="4038811" timezone="Pacific/Guam" />
+  <City geoname_id="4043399" name="Merizo Village" latitude="13.26584" longitude="144.66908" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043396" timezone="Pacific/Guam" />
+  <City geoname_id="4043499" name="Inarajan Village" latitude="13.27363" longitude="144.74845" country.iso2="GU" feature_code="PPLA" state.geoname_id="4044041" timezone="Pacific/Guam" />
+  <City geoname_id="4043525" name="Agana Heights Village" latitude="13.46559" longitude="144.74795" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043524" timezone="Pacific/Guam" />
+  <City geoname_id="4043615" name="Chalan Pago-Ordot Village" latitude="13.44741" longitude="144.75902" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043614" timezone="Pacific/Guam" />
+  <City geoname_id="4043656" name="Barrigada Village" latitude="13.46913" longitude="144.79901" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043885" timezone="Pacific/Guam" />
+  <City geoname_id="4043804" name="Agat Village" latitude="13.383" longitude="144.66003" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043725" timezone="Pacific/Guam" />
+  <City geoname_id="4043812" name="Asan-Maina Village" latitude="13.47215" longitude="144.71654" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043691" timezone="Pacific/Guam" />
+  <City geoname_id="4043909" name="Dededo Village" latitude="13.51777" longitude="144.8391" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043877" timezone="Pacific/Guam" />
+  <City geoname_id="4044012" name="Hagåtña" latitude="13.47567" longitude="144.74886" country.iso2="GU" feature_code="PPLC" state.geoname_id="4044019" timezone="Pacific/Guam" />
+  <City geoname_id="7268049" name="Mangilao Village" latitude="13.44761" longitude="144.80109" country.iso2="GU" feature_code="PPLA" state.geoname_id="4043416" timezone="Pacific/Guam" />
+  <City geoname_id="7873866" name="Mongmong-Toto-Maite Village" latitude="13.46857" longitude="144.78214" country.iso2="GU" feature_code="PPLA" state.geoname_id="4044148" timezone="Pacific/Guam" />
+  <City geoname_id="7874008" name="Hagåtña Village" latitude="13.47279" longitude="144.75802" country.iso2="GU" feature_code="PPL" state.geoname_id="4044019" timezone="Pacific/Guam" />
+  <City geoname_id="7874277" name="Apotgan" latitude="13.48817" longitude="144.77644" country.iso2="GU" feature_code="PPLX" state.geoname_id="4038661" timezone="Pacific/Guam" />
+  <City geoname_id="7874393" name="Asan" latitude="13.47174" longitude="144.71581" country.iso2="GU" feature_code="PPLX" state.geoname_id="4043691" timezone="Pacific/Guam" />
+  <City geoname_id="7874631" name="Tamuning" latitude="13.48754" longitude="144.78143" country.iso2="GU" feature_code="PPLX" state.geoname_id="4038661" timezone="Pacific/Guam" />
+  <City geoname_id="13237018" name="Adacao" latitude="13.49242" longitude="144.8447" country.iso2="GU" feature_code="PPL" state.geoname_id="4043416" timezone="Pacific/Guam" />
+  <City geoname_id="13237019" name="Anao" latitude="13.5289" longitude="144.9182" country.iso2="GU" feature_code="PPL" state.geoname_id="4038796" timezone="Pacific/Guam" />
+  <City geoname_id="13237020" name="Apra Harbor" latitude="13.42827" longitude="144.65252" country.iso2="GU" feature_code="PPL" state.geoname_id="4038555" timezone="Pacific/Guam" />
+  <City geoname_id="13237021" name="Chaguian" latitude="13.57175" longitude="144.88058" country.iso2="GU" feature_code="PPL" state.geoname_id="4038796" timezone="Pacific/Guam" />
+  <City geoname_id="13609086" name="Ipan" latitude="13.35374" longitude="144.76726" country.iso2="GU" feature_code="PPL" state.geoname_id="4038652" timezone="Pacific/Guam" />
+</SeedData>

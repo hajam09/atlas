@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="USD" name="US Dollar" />
+  <Country geoname_id="7626844" name="Bonaire, Saint Eustatius and Saba " iso2="BQ" iso3="BES" numeric_code="535" currency.code="USD" continent="NA" dialling_code="599" languages="nl,pap,en" timezones="America/Kralendijk" />
+  <State geoname_id="7609816" name="Bonaire" country.iso2="BQ" code="BQ.BO" type="ADM1" latitude="12.2" longitude="-68.28333" />
+  <State geoname_id="7610358" name="Saba" country.iso2="BQ" code="BQ.SB" type="ADM1" latitude="17.63333" longitude="-63.23333" />
+  <State geoname_id="7610359" name="Sint Eustatius" country.iso2="BQ" code="BQ.SE" type="ADM1" latitude="17.49167" longitude="-62.97917" />
+  <City geoname_id="3513146" name="Upper Hell's Gate" latitude="17.643" longitude="-63.22649" country.iso2="BQ" feature_code="PPL" state.geoname_id="7610358" timezone="America/Kralendijk" />
+  <City geoname_id="3513173" name="The Bottom" latitude="17.62652" longitude="-63.24971" country.iso2="BQ" feature_code="PPLA" state.geoname_id="7610358" timezone="America/Kralendijk" />
+  <City geoname_id="3513426" name="Oranjestad" latitude="17.48303" longitude="-62.9864" country.iso2="BQ" feature_code="PPLA" state.geoname_id="7610359" timezone="America/Kralendijk" />
+  <City geoname_id="3513563" name="Kralendijk" latitude="12.15" longitude="-68.26667" country.iso2="BQ" feature_code="PPLC" state.geoname_id="7609816" timezone="America/Kralendijk" />
+  <City geoname_id="3513714" name="Golden Rock" latitude="17.49142" longitude="-62.98119" country.iso2="BQ" feature_code="PPLL" state.geoname_id="7610359" timezone="America/Kralendijk" />
+  <City geoname_id="3513760" name="Dorp Tera Kora" latitude="12.13728" longitude="-68.26039" country.iso2="BQ" feature_code="PPL" state.geoname_id="7609816" timezone="America/Kralendijk" />
+  <City geoname_id="3513765" name="Dorp Rincon" latitude="12.23762" longitude="-68.33059" country.iso2="BQ" feature_code="PPL" state.geoname_id="7609816" timezone="America/Kralendijk" />
+  <City geoname_id="3513767" name="Dorp Nikiboko" latitude="12.14444" longitude="-68.26121" country.iso2="BQ" feature_code="PPL" state.geoname_id="7609816" timezone="America/Kralendijk" />
+  <City geoname_id="3513768" name="Dorp Antriol" latitude="12.16631" longitude="-68.27042" country.iso2="BQ" feature_code="PPL" state.geoname_id="7609816" timezone="America/Kralendijk" />
+  <City geoname_id="6692388" name="Belnem" latitude="12.12329" longitude="-68.28739" country.iso2="BQ" feature_code="PPL" state.geoname_id="7609816" timezone="America/Kralendijk" />
+</SeedData>

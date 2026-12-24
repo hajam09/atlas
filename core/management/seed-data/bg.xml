@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="BGN" name="Bulgarian Lev" />
+  <Country geoname_id="732800" name="Bulgaria" iso2="BG" iso3="BGR" numeric_code="100" currency.code="BGN" capital="Sofia" continent="EU" dialling_code="359" languages="bg,tr-BG,rom" timezones="Europe/Sofia" neighbours.iso2="MK,GR,RO,TR,RS" latitude="42.66667" longitude="25.25" />
+  <State geoname_id="453751" name="Razgrad" country.iso2="BG" code="BG.52" type="ADM1" latitude="43.65" longitude="26.6" />
+  <State geoname_id="453753" name="Montana" country.iso2="BG" code="BG.47" type="ADM1" latitude="43.5" longitude="23.18333" />
+  <State geoname_id="725713" name="Vratsa" country.iso2="BG" code="BG.64" type="ADM1" latitude="43.4" longitude="23.76667" />
+  <State geoname_id="726051" name="Varna" country.iso2="BG" code="BG.61" type="ADM1" latitude="43.21667" longitude="27.6" />
+  <State geoname_id="726419" name="Dobrich" country.iso2="BG" code="BG.40" type="ADM1" latitude="43.68333" longitude="27.9" />
+  <State geoname_id="727012" name="Sofia" country.iso2="BG" code="BG.58" type="ADM1" latitude="42.66667" longitude="23.8" />
+  <State geoname_id="727524" name="Ruse" country.iso2="BG" code="BG.53" type="ADM1" latitude="43.7" longitude="26" />
+  <State geoname_id="728194" name="Plovdiv" country.iso2="BG" code="BG.51" type="ADM1" latitude="42.26667" longitude="24.83333" />
+  <State geoname_id="728204" name="Pleven" country.iso2="BG" code="BG.50" type="ADM1" latitude="43.5" longitude="24.63333" />
+  <State geoname_id="728331" name="Pernik" country.iso2="BG" code="BG.49" type="ADM1" latitude="42.63333" longitude="22.88333" />
+  <State geoname_id="728379" name="Pazardzhik" country.iso2="BG" code="BG.48" type="ADM1" latitude="42.08333" longitude="24.16667" />
+  <State geoname_id="729560" name="Lovech" country.iso2="BG" code="BG.46" type="ADM1" latitude="43.03333" longitude="24.56667" />
+  <State geoname_id="730436" name="Haskovo" country.iso2="BG" code="BG.43" type="ADM1" latitude="41.83333" longitude="25.91667" />
+  <State geoname_id="731061" name="Sofia-Capital" country.iso2="BG" code="BG.42" type="ADM1" latitude="42.66667" longitude="23.38333" />
+  <State geoname_id="732771" name="Burgas" country.iso2="BG" code="BG.39" type="ADM1" latitude="42.53333" longitude="27.23333" />
+  <State geoname_id="733192" name="Blagoevgrad" country.iso2="BG" code="BG.38" type="ADM1" latitude="41.73333" longitude="23.45" />
+  <State geoname_id="864552" name="Gabrovo" country.iso2="BG" code="BG.41" type="ADM1" latitude="42.95" longitude="25.25" />
+  <State geoname_id="864553" name="Kardzhali" country.iso2="BG" code="BG.44" type="ADM1" latitude="41.53333" longitude="25.43333" />
+  <State geoname_id="864554" name="Kyustendil" country.iso2="BG" code="BG.45" type="ADM1" latitude="42.25" longitude="22.9" />
+  <State geoname_id="864555" name="Shumen" country.iso2="BG" code="BG.54" type="ADM1" latitude="43.33333" longitude="27" />
+  <State geoname_id="864556" name="Silistra" country.iso2="BG" code="BG.55" type="ADM1" latitude="43.93333" longitude="27.05" />
+  <State geoname_id="864557" name="Sliven" country.iso2="BG" code="BG.56" type="ADM1" latitude="42.66667" longitude="26.28333" />
+  <State geoname_id="864558" name="Smolyan" country.iso2="BG" code="BG.57" type="ADM1" latitude="41.61667" longitude="24.65" />
+  <State geoname_id="864559" name="Stara Zagora" country.iso2="BG" code="BG.59" type="ADM1" latitude="42.45" longitude="25.56667" />
+  <State geoname_id="864560" name="Targovishte" country.iso2="BG" code="BG.60" type="ADM1" latitude="43.26667" longitude="26.38333" />
+  <State geoname_id="864561" name="Veliko Tarnovo" country.iso2="BG" code="BG.62" type="ADM1" latitude="43.23333" longitude="25.65" />
+  <State geoname_id="864562" name="Vidin" country.iso2="BG" code="BG.63" type="ADM1" latitude="43.81667" longitude="22.71667" />
+  <State geoname_id="864563" name="Yambol" country.iso2="BG" code="BG.65" type="ADM1" latitude="42.33333" longitude="26.63333" />
+  <City geoname_id="725213" name="Beloslav" latitude="43.18717" longitude="27.70352" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="725271" name="Zlatograd" latitude="41.3795" longitude="25.09605" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="725283" name="Zlatitsa" latitude="42.71667" longitude="24.13333" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="725295" name="Zlataritsa" latitude="43.05" longitude="25.9" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="725402" name="Zemen" latitude="42.47889" longitude="22.74917" country.iso2="BG" feature_code="PPL" state.geoname_id="728331" timezone="Europe/Sofia" />
+  <City geoname_id="725404" name="Zelenikovo" latitude="42.4" longitude="25.08333" country.iso2="BG" feature_code="PPLA3" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="725435" name="Zavet" latitude="43.76036" longitude="26.68063" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="725541" name="Yasenovo" latitude="42.68333" longitude="25.25" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="725578" name="Yambol" latitude="42.48243" longitude="26.50006" country.iso2="BG" feature_code="PPLA" state.geoname_id="864563" timezone="Europe/Sofia" />
+  <City geoname_id="725586" name="Yakoruda" latitude="42.02528" longitude="23.68417" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="725588" name="Yakimovo" latitude="43.63472" longitude="23.3535" country.iso2="BG" feature_code="PPL" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="725611" name="Yablanitsa" latitude="43.02813" longitude="24.10244" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="725623" name="Varshets" latitude="43.19356" longitude="23.2868" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="725649" name="Varbitsa" latitude="42.993" longitude="26.672" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="725679" name="Valchidol" latitude="43.4" longitude="27.55" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="725683" name="Valchedram" latitude="43.69281" longitude="23.44518" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="725712" name="Vratsa" latitude="43.21052" longitude="23.56312" country.iso2="BG" feature_code="PPLA" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="725771" name="Voynegovtsi" latitude="42.80088" longitude="23.42225" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="725816" name="Sveti Vlas" latitude="42.7136" longitude="27.75867" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="725883" name="Vinograd" latitude="43.33333" longitude="25.83333" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="725905" name="Vidin" latitude="43.99159" longitude="22.88236" country.iso2="BG" feature_code="PPLA" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="725924" name="Vetrino" latitude="43.31667" longitude="27.43333" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="725935" name="Vetovo" latitude="43.7" longitude="26.26667" country.iso2="BG" feature_code="PPL" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="725967" name="Venets" latitude="43.55" longitude="26.93333" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="725988" name="Velingrad" latitude="42.02754" longitude="23.99155" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="725993" name="Veliko Tŭrnovo" latitude="43.08124" longitude="25.62904" country.iso2="BG" feature_code="PPLA" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="726050" name="Varna" latitude="43.21912" longitude="27.91024" country.iso2="BG" feature_code="PPLA" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="726114" name="Ugarchin" latitude="43.1" longitude="24.41667" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="726130" name="Tvarditsa" latitude="42.7" longitude="25.9" country.iso2="BG" feature_code="PPL" state.geoname_id="864557" timezone="Europe/Sofia" />
+  <City geoname_id="726141" name="Tutrakan" latitude="44.04906" longitude="26.61206" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="726174" name="Targovishte" latitude="43.2512" longitude="26.57215" country.iso2="BG" feature_code="PPLA" state.geoname_id="864560" timezone="Europe/Sofia" />
+  <City geoname_id="726190" name="Tuhovishta" latitude="41.49947" longitude="24.04394" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="726245" name="Tsenovo" latitude="43.53588" longitude="25.65764" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="726287" name="Tryavna" latitude="42.86667" longitude="25.5" country.iso2="BG" feature_code="PPL" state.geoname_id="864552" timezone="Europe/Sofia" />
+  <City geoname_id="726307" name="Tran" latitude="42.83528" longitude="22.65167" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728331" timezone="Europe/Sofia" />
+  <City geoname_id="726320" name="Troyan" latitude="42.89427" longitude="24.71589" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="726381" name="Topolovo" latitude="41.9" longitude="25" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="726384" name="Topolovgrad" latitude="42.08333" longitude="26.33333" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="726418" name="Dobrich" latitude="43.56491" longitude="27.83138" country.iso2="BG" feature_code="PPLA" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="726434" name="Tochilari" latitude="43.85" longitude="26.46667" country.iso2="BG" feature_code="PPLA3" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="726464" name="Teteven" latitude="42.91667" longitude="24.26667" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="726474" name="Tervel" latitude="43.74789" longitude="27.40911" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="726489" name="Batanovtsi" latitude="42.59692" longitude="22.95634" country.iso2="BG" feature_code="PPL" state.geoname_id="728331" timezone="Europe/Sofia" />
+  <City geoname_id="726524" name="Svoge" latitude="42.96667" longitude="23.35" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="726534" name="Svishtov" latitude="43.61875" longitude="25.35033" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="726546" name="Svilengrad" latitude="41.76836" longitude="26.19775" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="726550" name="Svetovrachane" latitude="42.78261" longitude="23.38766" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="726591" name="Suvorovo" latitude="43.33058" longitude="27.59908" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="726612" name="Sarnitsa" latitude="41.73835" longitude="24.02435" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="726629" name="Sungurlare" latitude="42.76667" longitude="26.78333" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="726643" name="Suhindol" latitude="43.19167" longitude="25.18111" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="726657" name="Saedinenie" latitude="42.26667" longitude="24.55" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="726693" name="Strumyani" latitude="41.63333" longitude="23.2" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="726723" name="Strelcha" latitude="42.5" longitude="24.31667" country.iso2="BG" feature_code="PPL" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="726727" name="Strazhitsa" latitude="43.23333" longitude="25.96667" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="726748" name="Straldzha" latitude="42.6" longitude="26.68333" country.iso2="BG" feature_code="PPL" state.geoname_id="864563" timezone="Europe/Sofia" />
+  <City geoname_id="726848" name="Stara Zagora" latitude="42.43205" longitude="25.64262" country.iso2="BG" feature_code="PPLA" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="726863" name="Stara Kresna" latitude="41.8" longitude="23.18333" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="726872" name="Dupnitsa" latitude="42.26478" longitude="23.11723" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="726888" name="Stambolovo" latitude="41.76667" longitude="25.65" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="726890" name="Stamboliyski" latitude="42.13333" longitude="24.53333" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="726954" name="Spasovo" latitude="43.70168" longitude="28.30399" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="726963" name="Sozopol" latitude="42.41801" longitude="27.6956" country.iso2="BG" feature_code="PPLA2" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="727011" name="Sofia" latitude="42.69751" longitude="23.32415" country.iso2="BG" feature_code="PPLC" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="727025" name="Smyadovo" latitude="43.06667" longitude="27.01667" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="727030" name="Smolyan" latitude="41.57439" longitude="24.71204" country.iso2="BG" feature_code="PPLA" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="727067" name="Slivo Pole" latitude="43.94248" longitude="26.20464" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="727069" name="Slivnitsa" latitude="42.85182" longitude="23.03792" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="727079" name="Sliven" latitude="42.68607" longitude="26.32558" country.iso2="BG" feature_code="PPLA" state.geoname_id="864557" timezone="Europe/Sofia" />
+  <City geoname_id="727087" name="Slavyanovo" latitude="43.46667" longitude="24.86667" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="727146" name="Skobelevo" latitude="42.67971" longitude="25.19751" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="727175" name="Sitovo" latitude="44.0273" longitude="27.01982" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="727212" name="Simitli" latitude="41.88333" longitude="23.11667" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="727217" name="Simeonovgrad" latitude="42.03333" longitude="25.83333" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="727221" name="Silistra" latitude="44.1171" longitude="27.26056" country.iso2="BG" feature_code="PPLA" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="727233" name="Shumen" latitude="43.27064" longitude="26.92286" country.iso2="BG" feature_code="PPLA" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="727291" name="Shipka" latitude="42.71172" longitude="25.3353" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="727301" name="Sheynovo" latitude="42.68333" longitude="25.31667" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="727329" name="Shabla" latitude="43.53983" longitude="28.53429" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="727337" name="Sevlievo" latitude="43.02295" longitude="25.10364" country.iso2="BG" feature_code="PPL" state.geoname_id="864552" timezone="Europe/Sofia" />
+  <City geoname_id="727346" name="Seslavtsi" latitude="42.78333" longitude="23.51667" country.iso2="BG" feature_code="PPLX" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="727354" name="Septemvri" latitude="42.22016" longitude="24.11854" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="727358" name="Senovo" latitude="43.65" longitude="26.36667" country.iso2="BG" feature_code="PPL" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="727391" name="Seliminovo" latitude="42.65" longitude="26.15" country.iso2="BG" feature_code="PPL" state.geoname_id="864557" timezone="Europe/Sofia" />
+  <City geoname_id="727423" name="Satovcha" latitude="41.61667" longitude="23.98333" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="727434" name="Sarafovo" latitude="42.56079" longitude="27.52195" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="727441" name="Sapareva Banya" latitude="42.28923" longitude="23.26313" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="727447" name="Sandanski" latitude="41.56667" longitude="23.28333" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="727455" name="Samuil" latitude="43.51667" longitude="26.75" country.iso2="BG" feature_code="PPL" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="727462" name="Samokov" latitude="42.33855" longitude="23.55805" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="727479" name="Sadovo" latitude="42.13178" longitude="24.93999" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="727495" name="Ruzhintsi" latitude="43.62179" longitude="22.83286" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="727523" name="Ruse" latitude="43.84872" longitude="25.9534" country.iso2="BG" feature_code="PPLA" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="727547" name="Ruen" latitude="42.8" longitude="27.28333" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="727552" name="Rudozem" latitude="41.48751" longitude="24.84945" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="727598" name="Roman" latitude="43.15" longitude="23.91667" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="727628" name="Rila" latitude="42.12625" longitude="23.13283" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="727689" name="Razlog" latitude="41.8863" longitude="23.46714" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="727696" name="Razgrad" latitude="43.53331" longitude="26.51849" country.iso2="BG" feature_code="PPLA" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="727759" name="Ravda" latitude="42.64185" longitude="27.67713" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="727791" name="Rakovski" latitude="42.28819" longitude="24.96779" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="727801" name="Rakitovo" latitude="41.99012" longitude="24.0873" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="727832" name="Radomir" latitude="42.54565" longitude="22.96553" country.iso2="BG" feature_code="PPL" state.geoname_id="728331" timezone="Europe/Sofia" />
+  <City geoname_id="727838" name="Radnevo" latitude="42.3" longitude="25.93333" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="727884" name="Parvomaytsi" latitude="43.15" longitude="25.65" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="727886" name="Parvomay" latitude="42.1" longitude="25.21667" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="727921" name="Provadia" latitude="43.179" longitude="27.442" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="727964" name="Primorsko" latitude="42.26791" longitude="27.75611" country.iso2="BG" feature_code="PPLA2" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="727987" name="Veliki Preslav" latitude="43.16667" longitude="26.81667" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="728011" name="Pravets" latitude="42.89163" longitude="23.91525" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="728053" name="Porominovo" latitude="42.07641" longitude="23.08592" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="728056" name="Pordim" latitude="43.38333" longitude="24.85" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="728075" name="Popovo" latitude="43.35" longitude="26.23333" country.iso2="BG" feature_code="PPL" state.geoname_id="864560" timezone="Europe/Sofia" />
+  <City geoname_id="728108" name="Pomorie" latitude="42.56326" longitude="27.62986" country.iso2="BG" feature_code="PPLA2" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="728124" name="Polski Trambesh" latitude="43.37233" longitude="25.63525" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="728130" name="Polkovnik Zhelyazovo" latitude="41.46227" longitude="25.67538" country.iso2="BG" feature_code="PPL" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="728146" name="Polenitsa" latitude="41.56667" longitude="23.3" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="728169" name="Podgumer" latitude="42.80258" longitude="23.40311" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="728193" name="Plovdiv" latitude="42.15387" longitude="24.75001" country.iso2="BG" feature_code="PPLA" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="728199" name="Pliska" latitude="43.36667" longitude="27.11667" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="728203" name="Pleven" latitude="43.41791" longitude="24.61666" country.iso2="BG" feature_code="PPLA" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="728251" name="Pirdop" latitude="42.7" longitude="24.18333" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="728288" name="Petrich" latitude="41.39846" longitude="23.20702" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="728317" name="Peshtera" latitude="42.03372" longitude="24.29995" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="728321" name="Perushtitsa" latitude="42.05" longitude="24.55" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="728330" name="Pernik" latitude="42.59671" longitude="23.03318" country.iso2="BG" feature_code="PPLA" state.geoname_id="728331" timezone="Europe/Sofia" />
+  <City geoname_id="728348" name="Iskar" latitude="43.45963" longitude="24.25739" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="728378" name="Pazardzhik" latitude="42.19934" longitude="24.33318" country.iso2="BG" feature_code="PPLA" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="728385" name="Pavlikeni" latitude="43.24278" longitude="25.32194" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="728389" name="Pavel Banya" latitude="42.6" longitude="25.2" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="728448" name="Panagyurishte" latitude="42.49518" longitude="24.19021" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="728565" name="Oryahovo" latitude="43.73805" longitude="23.95874" country.iso2="BG" feature_code="PPLA2" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="728627" name="Opan" latitude="42.21667" longitude="25.7" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="728631" name="Opaka" latitude="43.45" longitude="26.16667" country.iso2="BG" feature_code="PPL" state.geoname_id="864560" timezone="Europe/Sofia" />
+  <City geoname_id="728634" name="Omurtag" latitude="43.1" longitude="26.41667" country.iso2="BG" feature_code="PPL" state.geoname_id="864560" timezone="Europe/Sofia" />
+  <City geoname_id="728674" name="Obzor" latitude="42.81998" longitude="27.88007" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="728709" name="Novo Selo" latitude="44.16214" longitude="22.78376" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="728734" name="Novi Pazar" latitude="43.35" longitude="27.2" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="728742" name="Nova Zagora" latitude="42.48333" longitude="26.01667" country.iso2="BG" feature_code="PPL" state.geoname_id="864557" timezone="Europe/Sofia" />
+  <City geoname_id="728782" name="Nikopol" latitude="43.70528" longitude="24.89521" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="728791" name="Nikola-Kozlevo" latitude="43.56667" longitude="27.23333" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="728795" name="Nikolaevo" latitude="42.63333" longitude="25.8" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="728818" name="Nevestino" latitude="42.25465" longitude="22.84899" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="728825" name="Nesebar" latitude="42.65921" longitude="27.73602" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="728836" name="Negovan" latitude="42.7697" longitude="23.4044" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="728851" name="Nedelino" latitude="41.45602" longitude="25.08008" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="728923" name="Rupite" latitude="41.44245" longitude="23.24168" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="728928" name="Maglizh" latitude="42.6" longitude="25.55" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="728969" name="Moravitsa" latitude="43.15" longitude="23.65" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="729040" name="Mizia" latitude="43.68623" longitude="23.85371" country.iso2="BG" feature_code="PPLA2" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="729064" name="Mirkovo" latitude="42.7" longitude="23.98333" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="729073" name="Mineralni Bani" latitude="41.91667" longitude="25.35" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="729114" name="Montana" latitude="43.41285" longitude="23.22174" country.iso2="BG" feature_code="PPLA" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="729125" name="Tsarevo" latitude="42.16955" longitude="27.84541" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="729134" name="Mezdra" latitude="43.1448" longitude="23.71415" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="729170" name="Medovene" latitude="43.76667" longitude="26.51667" country.iso2="BG" feature_code="PPLA3" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="729174" name="Medkovets" latitude="43.62403" longitude="23.16876" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="729322" name="Malko Tarnovo" latitude="41.97958" longitude="27.52477" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="729401" name="Makresh" latitude="43.76794" longitude="22.66406" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="729428" name="Madzharovo" latitude="41.63461" longitude="25.86439" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="729435" name="Madara" latitude="43.28333" longitude="27.1" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="729439" name="Madan" latitude="41.49869" longitude="24.93973" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="729466" name="Lyubimets" latitude="41.84432" longitude="26.08115" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="729489" name="Lyaskovets" latitude="43.11111" longitude="25.72833" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="729507" name="Lukovit" latitude="43.2" longitude="24.16667" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="729509" name="Laki" latitude="41.85" longitude="24.81667" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="729530" name="Loznitsa" latitude="43.36667" longitude="26.6" country.iso2="BG" feature_code="PPL" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="729541" name="Lozenets" latitude="42.20878" longitude="27.80627" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="729543" name="Lozen" latitude="42.6027" longitude="23.47589" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="729559" name="Lovech" latitude="43.13227" longitude="24.71763" country.iso2="BG" feature_code="PPLA" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="729581" name="Lom" latitude="43.8317" longitude="23.23793" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="729584" name="Lokorsko" latitude="42.79408" longitude="23.44766" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="729636" name="Levski" latitude="43.36667" longitude="25.13333" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="729646" name="Letnitsa" latitude="43.31167" longitude="25.07333" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="729667" name="Lesichovo" latitude="42.35626" longitude="24.1119" country.iso2="BG" feature_code="PPL" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="729722" name="Lakatnik" latitude="43.05" longitude="23.4" country.iso2="BG" feature_code="PPLA3" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="729730" name="Kyustendil" latitude="42.28314" longitude="22.69224" country.iso2="BG" feature_code="PPLA" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="729794" name="Kardzhali" latitude="41.64502" longitude="25.36578" country.iso2="BG" feature_code="PPLA" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="729809" name="Kanchevo" latitude="42.54302" longitude="25.45287" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="729825" name="Kula" latitude="43.8879" longitude="22.52241" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="729837" name="Kubratovo" latitude="42.77291" longitude="23.35899" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="729839" name="Kubrat" latitude="43.79658" longitude="26.50063" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="729861" name="Krushovene" latitude="43.64349" longitude="24.40147" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="729880" name="Krushari" latitude="43.81675" longitude="27.75552" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="729888" name="Kran" latitude="42.66667" longitude="25.38333" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="729896" name="Krumovgrad" latitude="41.47127" longitude="25.65485" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="729909" name="Krivodol" latitude="43.37444" longitude="23.48444" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="729936" name="Krichim" latitude="42.05" longitude="24.46667" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="729942" name="Kresna" latitude="41.73333" longitude="23.15" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="729947" name="Kremikovtsi" latitude="42.78333" longitude="23.5" country.iso2="BG" feature_code="PPLX" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="729984" name="Kranevo" latitude="43.34157" longitude="28.05759" country.iso2="BG" feature_code="PPL" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="730013" name="Kozloduy" latitude="43.77691" longitude="23.73001" country.iso2="BG" feature_code="PPLA2" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="730040" name="Koynare" latitude="43.35" longitude="24.13333" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="730073" name="Kotel" latitude="42.88333" longitude="26.45" country.iso2="BG" feature_code="PPL" state.geoname_id="864557" timezone="Europe/Sofia" />
+  <City geoname_id="730084" name="Kostinbrod" latitude="42.81667" longitude="23.21667" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="730159" name="Koprivshtitsa" latitude="42.63333" longitude="24.35" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="730165" name="Koprinka" latitude="42.63333" longitude="25.33333" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="730205" name="Komuniga" latitude="41.8" longitude="25.23333" country.iso2="BG" feature_code="PPL" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="730241" name="Kolarovo" latitude="41.36385" longitude="23.10669" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="730268" name="Kocherinovo" latitude="42.08439" longitude="23.0571" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="730287" name="Knezha" latitude="43.5" longitude="24.08333" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="730301" name="Klisura" latitude="42.69334" longitude="24.45019" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="730306" name="Klimentovo" latitude="43.36667" longitude="25.6" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="730337" name="Kiten" latitude="43.08333" longitude="27.31667" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="730338" name="Kiten" latitude="42.23424" longitude="27.7749" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="730355" name="Kirkovo" latitude="41.32715" longitude="25.36379" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="730367" name="Kilifarevo" latitude="42.98333" longitude="25.63333" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="730415" name="Tsar Kaloyan" latitude="43.61667" longitude="26.25" country.iso2="BG" feature_code="PPL" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="730419" name="Hisarya" latitude="42.5" longitude="24.7" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="730425" name="Hayredin" latitude="43.60193" longitude="23.66135" country.iso2="BG" feature_code="PPLA2" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="730435" name="Haskovo" latitude="41.93415" longitude="25.55557" country.iso2="BG" feature_code="PPLA" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="730442" name="Harmanli" latitude="41.93233" longitude="25.90172" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="730464" name="Hadzhidimovo" latitude="41.52222" longitude="23.86861" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="730469" name="Hadzhidimitrovo" latitude="42.67354" longitude="25.35072" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="730478" name="Kermen" latitude="42.5" longitude="26.25" country.iso2="BG" feature_code="PPL" state.geoname_id="864557" timezone="Europe/Sofia" />
+  <City geoname_id="730496" name="Kazanlak" latitude="42.61667" longitude="25.4" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="730504" name="Kaynardzha" latitude="43.99278" longitude="27.50713" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="730518" name="Kavarna" latitude="43.43601" longitude="28.33953" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="730542" name="Kaspichan" latitude="43.31667" longitude="27.16667" country.iso2="BG" feature_code="PPLA3" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="730559" name="Karnobat" latitude="42.65" longitude="26.98333" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="730565" name="Karlovo" latitude="42.63333" longitude="24.8" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="730651" name="Kaolinovo" latitude="43.61667" longitude="27.11667" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="730680" name="Kameno" latitude="42.57084" longitude="27.29875" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="730733" name="Kaloyanovo" latitude="42.35" longitude="24.73333" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="730744" name="Kalofer" latitude="42.61667" longitude="24.98333" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="730837" name="Ivaylovgrad" latitude="41.52672" longitude="26.1249" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="730852" name="Ivanovo" latitude="43.68568" longitude="25.95565" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="730866" name="Isperih" latitude="43.71667" longitude="26.83333" country.iso2="BG" feature_code="PPL" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="730873" name="Iskar" latitude="43.6708" longitude="24.45233" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="730919" name="Ihtiman" latitude="42.43821" longitude="23.81608" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="730960" name="Garmen" latitude="41.6" longitude="23.81667" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="730969" name="Gurkovo" latitude="42.66667" longitude="25.8" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="730982" name="Gulyantsi" latitude="43.64109" longitude="24.69368" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="730987" name="Gŭlŭbovo" latitude="42.13333" longitude="25.85" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="731016" name="Sredets" latitude="42.34747" longitude="27.17898" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="731056" name="Gramada" latitude="43.83738" longitude="22.65279" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="731100" name="Gyovren" latitude="41.66326" longitude="24.37557" country.iso2="BG" feature_code="PPL" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="731108" name="Gotse Delchev" latitude="41.56667" longitude="23.73333" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="731233" name="Gorna Oryahovitsa" latitude="43.12778" longitude="25.70167" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="731239" name="Gorna Malina" latitude="42.693" longitude="23.707" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="731268" name="Gorichevo" latitude="43.85" longitude="26.45" country.iso2="BG" feature_code="PPLA3" state.geoname_id="453751" timezone="Europe/Sofia" />
+  <City geoname_id="731384" name="Godech" latitude="43.01682" longitude="23.04852" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="731415" name="Glavinitsa" latitude="43.91667" longitude="26.83333" country.iso2="BG" feature_code="PPL" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="731453" name="Dolni Chiflik" latitude="42.99296" longitude="27.71596" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="731458" name="Georgi Damyanovo" latitude="43.38611" longitude="23.03056" country.iso2="BG" feature_code="PPL" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="731464" name="General Toshevo" latitude="43.70123" longitude="28.03787" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="731520" name="Gara Hitrino" latitude="43.43333" longitude="26.91667" country.iso2="BG" feature_code="PPL" state.geoname_id="864555" timezone="Europe/Sofia" />
+  <City geoname_id="731549" name="Gabrovo" latitude="42.87419" longitude="25.31823" country.iso2="BG" feature_code="PPLA" state.geoname_id="864552" timezone="Europe/Sofia" />
+  <City geoname_id="731551" name="Gabrovo" latitude="41.8" longitude="25.26667" country.iso2="BG" feature_code="PPLA3" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="731626" name="Etropole" latitude="42.8328" longitude="23.99636" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="731646" name="Enina" latitude="42.66667" longitude="25.4" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="731669" name="Elkhovo" latitude="42.57572" longitude="25.74801" country.iso2="BG" feature_code="PPLA3" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="731670" name="Elhovo" latitude="42.16667" longitude="26.56667" country.iso2="BG" feature_code="PPL" state.geoname_id="864563" timezone="Europe/Sofia" />
+  <City geoname_id="731675" name="Elin Pelin" latitude="42.66667" longitude="23.6" country.iso2="BG" feature_code="PPLA3" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="731696" name="Elena" latitude="42.93333" longitude="25.88333" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="731733" name="Dzhigurovo" latitude="41.55" longitude="23.31667" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="731741" name="Dzhebel" latitude="41.49566" longitude="25.30363" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="731771" name="Dve Mogili" latitude="43.59258" longitude="25.87486" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="731809" name="Dunavtsi" latitude="43.92111" longitude="22.82111" country.iso2="BG" feature_code="PPL" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="731811" name="Dunavtsi" latitude="42.65" longitude="25.3" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="731818" name="Dulovo" latitude="43.81667" longitude="27.15" country.iso2="BG" feature_code="PPL" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="731822" name="Dalgopol" latitude="43.05" longitude="27.35" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="731882" name="Dryanovo" latitude="42.97897" longitude="25.4785" country.iso2="BG" feature_code="PPL" state.geoname_id="864552" timezone="Europe/Sofia" />
+  <City geoname_id="731961" name="Dragoman" latitude="42.92191" longitude="22.93109" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="732015" name="Dospat" latitude="41.64462" longitude="24.15857" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="732099" name="Dolni Dabnik" latitude="43.4" longitude="24.43333" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="732122" name="Dolna Mitropolia" latitude="43.46667" longitude="24.53333" country.iso2="BG" feature_code="PPL" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="732132" name="Dolna Kremena" latitude="43.16667" longitude="23.73333" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="732145" name="Dolna Banya" latitude="42.31093" longitude="23.76459" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="732253" name="Dimovo" latitude="43.74167" longitude="22.72694" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="732263" name="Dimitrovgrad" latitude="42.05" longitude="25.6" country.iso2="BG" feature_code="PPL" state.geoname_id="730436" timezone="Europe/Sofia" />
+  <City geoname_id="732280" name="Devnya" latitude="43.22222" longitude="27.56944" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="732285" name="Devin" latitude="41.74327" longitude="24.40003" country.iso2="BG" feature_code="PPL" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="732359" name="Debelets" latitude="43.03333" longitude="25.61667" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="732400" name="Chuprene" latitude="43.51806" longitude="22.66611" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="732452" name="Chirpan" latitude="42.2" longitude="25.33333" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="732456" name="Chiprovtsi" latitude="43.38417" longitude="22.88083" country.iso2="BG" feature_code="PPL" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="732491" name="Cherven Bryag" latitude="43.27884" longitude="24.08251" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="732519" name="Chernomorets" latitude="42.44408" longitude="27.63902" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="732618" name="Chepintsi" latitude="42.75798" longitude="23.42603" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="732627" name="Chepelare" latitude="41.73333" longitude="24.68333" country.iso2="BG" feature_code="PPL" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="732634" name="Chelopechene" latitude="42.73244" longitude="23.47387" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="732636" name="Chelopech" latitude="42.7" longitude="24.08333" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="732655" name="Chavdar" latitude="42.65" longitude="24.05" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="732704" name="Byala Slatina" latitude="43.46667" longitude="23.93333" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="732717" name="Byala Cherkva" latitude="43.2" longitude="25.3" country.iso2="BG" feature_code="PPL" state.geoname_id="864561" timezone="Europe/Sofia" />
+  <City geoname_id="732721" name="Byala" latitude="42.87426" longitude="27.88865" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="732770" name="Burgas" latitude="42.50651" longitude="27.46886" country.iso2="BG" feature_code="PPLA" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="732824" name="Buhovtsi" latitude="43.3" longitude="26.71667" country.iso2="BG" feature_code="PPL" state.geoname_id="864560" timezone="Europe/Sofia" />
+  <City geoname_id="732825" name="Buhovo" latitude="42.76667" longitude="23.56667" country.iso2="BG" feature_code="PPL" state.geoname_id="731061" timezone="Europe/Sofia" />
+  <City geoname_id="732862" name="Brusartsi" latitude="43.66325" longitude="23.06692" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="732874" name="Brezovo" latitude="42.34666" longitude="25.07618" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="732883" name="Breznik" latitude="42.74085" longitude="22.90723" country.iso2="BG" feature_code="PPL" state.geoname_id="728331" timezone="Europe/Sofia" />
+  <City geoname_id="732915" name="Bregovo" latitude="44.15191" longitude="22.63877" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="732920" name="Bratya Daskalovi" latitude="42.30155" longitude="25.21205" country.iso2="BG" feature_code="PPL" state.geoname_id="864559" timezone="Europe/Sofia" />
+  <City geoname_id="732924" name="Bratsigovo" latitude="42.02391" longitude="24.37557" country.iso2="BG" feature_code="PPL" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="732954" name="Bozhurishte" latitude="42.76305" longitude="23.19733" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="732973" name="Boynitsa" latitude="43.9573" longitude="22.53238" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="732986" name="Boychinovtsi" latitude="43.47058" longitude="23.33499" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="733001" name="Bov" latitude="43.03257" longitude="23.37751" country.iso2="BG" feature_code="PPLA3" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="733014" name="Botevgrad" latitude="42.90799" longitude="23.79274" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="733043" name="Borovo" latitude="43.49802" longitude="25.8082" country.iso2="BG" feature_code="PPLA2" state.geoname_id="727524" timezone="Europe/Sofia" />
+  <City geoname_id="733055" name="Borovets" latitude="42.10566" longitude="23.02003" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="733058" name="Borovan" latitude="43.42959" longitude="23.75331" country.iso2="BG" feature_code="PPL" state.geoname_id="725713" timezone="Europe/Sofia" />
+  <City geoname_id="733067" name="Borino" latitude="41.68534" longitude="24.29023" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="733092" name="Bolyarovo" latitude="42.14868" longitude="26.81022" country.iso2="BG" feature_code="PPL" state.geoname_id="864563" timezone="Europe/Sofia" />
+  <City geoname_id="733151" name="Bobov Dol" latitude="42.36378" longitude="22.99827" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="733153" name="Boboshevo" latitude="42.15323" longitude="23.00037" country.iso2="BG" feature_code="PPL" state.geoname_id="864554" timezone="Europe/Sofia" />
+  <City geoname_id="733165" name="Bliznatsi" latitude="43.06192" longitude="27.86797" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="733191" name="Blagoevgrad" latitude="42.01457" longitude="23.09804" country.iso2="BG" feature_code="PPLA" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="733264" name="Berkovitsa" latitude="43.23741" longitude="23.12509" country.iso2="BG" feature_code="PPLA2" state.geoname_id="453753" timezone="Europe/Sofia" />
+  <City geoname_id="733286" name="Belovo" latitude="42.21395" longitude="24.01733" country.iso2="BG" feature_code="PPL" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="733309" name="Belogradchik" latitude="43.62722" longitude="22.68361" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864562" timezone="Europe/Sofia" />
+  <City geoname_id="733322" name="Belitsa" latitude="41.95077" longitude="23.55831" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="733359" name="Belene" latitude="43.65062" longitude="25.1343" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728204" timezone="Europe/Sofia" />
+  <City geoname_id="733433" name="Batak" latitude="41.94307" longitude="24.21833" country.iso2="BG" feature_code="PPLA2" state.geoname_id="728379" timezone="Europe/Sofia" />
+  <City geoname_id="733434" name="Bata" latitude="42.73816" longitude="27.49722" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="733462" name="Bansko" latitude="41.8361" longitude="23.48745" country.iso2="BG" feature_code="PPL" state.geoname_id="733192" timezone="Europe/Sofia" />
+  <City geoname_id="733474" name="Banite" latitude="41.61667" longitude="25.01667" country.iso2="BG" feature_code="PPL" state.geoname_id="864558" timezone="Europe/Sofia" />
+  <City geoname_id="733515" name="Balchik" latitude="43.42166" longitude="28.15848" country.iso2="BG" feature_code="PPLA2" state.geoname_id="726419" timezone="Europe/Sofia" />
+  <City geoname_id="733579" name="Aytos" latitude="42.70322" longitude="27.25464" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="733587" name="Avren" latitude="43.11667" longitude="27.66667" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="733606" name="Asparuhovo" latitude="43.18067" longitude="27.88823" country.iso2="BG" feature_code="PPLX" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="733618" name="Asenovgrad" latitude="42.01667" longitude="24.86667" country.iso2="BG" feature_code="PPL" state.geoname_id="728194" timezone="Europe/Sofia" />
+  <City geoname_id="733638" name="Ardino" latitude="41.58322" longitude="25.13371" country.iso2="BG" feature_code="PPL" state.geoname_id="864553" timezone="Europe/Sofia" />
+  <City geoname_id="733649" name="Apriltsi" latitude="42.84142" longitude="24.91759" country.iso2="BG" feature_code="PPL" state.geoname_id="729560" timezone="Europe/Sofia" />
+  <City geoname_id="733657" name="Antonovo" latitude="43.15022" longitude="26.16032" country.iso2="BG" feature_code="PPL" state.geoname_id="864560" timezone="Europe/Sofia" />
+  <City geoname_id="733660" name="Anton" latitude="42.73501" longitude="24.25958" country.iso2="BG" feature_code="PPL" state.geoname_id="727012" timezone="Europe/Sofia" />
+  <City geoname_id="733679" name="Alfatar" latitude="43.94691" longitude="27.28587" country.iso2="BG" feature_code="PPLA2" state.geoname_id="864556" timezone="Europe/Sofia" />
+  <City geoname_id="733716" name="Aksakovo" latitude="43.25907" longitude="27.81755" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="733722" name="Ahtopol" latitude="42.10013" longitude="27.94361" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="6355004" name="Zlatni Pyasatsi" latitude="43.285" longitude="28.0418" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+  <City geoname_id="7874334" name="Aheloy" latitude="42.64987" longitude="27.64838" country.iso2="BG" feature_code="PPL" state.geoname_id="732771" timezone="Europe/Sofia" />
+  <City geoname_id="8604898" name="Balgarevo" latitude="43.40296" longitude="28.41189" country.iso2="BG" feature_code="PPL" state.geoname_id="726051" timezone="Europe/Sofia" />
+</SeedData>

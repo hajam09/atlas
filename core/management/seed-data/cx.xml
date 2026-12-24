@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GeoNames CC BY 4.0; cities500 extract; retrieved 2026-12-24. -->
+<SeedData>
+  <Currency code="AUD" name="Australian Dollar" />
+  <Country geoname_id="2078138" name="Christmas Island" iso2="CX" iso3="CXR" numeric_code="162" currency.code="AUD" capital="Flying Fish Cove" continent="OC" dialling_code="61" languages="en,zh,ms-CX" timezones="Indian/Christmas" />
+  <City geoname_id="2078127" name="Flying Fish Cove" latitude="-10.42172" longitude="105.67912" country.iso2="CX" feature_code="PPLC" timezone="Indian/Christmas" />
+</SeedData>
